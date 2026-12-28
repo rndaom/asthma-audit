@@ -337,6 +337,8 @@ erratum,MED:28915273,MED:29772000,linked|target,Y,0,Y,1,IDX-542*|NZ-108,IDX-542,
 erratum,MED:28921377,MED:29484507,target,Y,0,,,,,https://europepmc.org/article/MED/28921377,https://europepmc.org/article/MED/29484507
 erratum,MED:28982831,MED:29275356,linked|target,Y,0,Y,1,IDX-549*|NZ-109,IDX-549,https://europepmc.org/article/MED/28982831,https://europepmc.org/article/MED/29275356
 erratum,MED:28986128,MED:29856328,target,N,0,,,,,https://europepmc.org/article/MED/28986128,https://europepmc.org/article/MED/29856328
+erratum,MED:29011279,MED:29011140,linked|target,Y,0,Y,1,IDX-645*,IDX-645,https://europepmc.org/article/MED/29011279,https://europepmc.org/article/MED/29011140
+erratum,MED:29012798,MED:29012876,linked|target,Y,0,Y,1,IDX-644*,IDX-644,https://europepmc.org/article/MED/29012798,https://europepmc.org/article/MED/29012876
 erratum,MED:29016794,MED:29040478,target,N,0,,,,,https://europepmc.org/article/MED/29016794,https://europepmc.org/article/MED/29040478
 erratum,MED:29017524,MED:29207992,linked|target,Y,0,Y,1,IDX-589*|NZ-110,IDX-589,https://europepmc.org/article/MED/29017524,https://europepmc.org/article/MED/29207992
 erratum,MED:29035391,MED:29955109,linked|target,N,0,N,1,IDX-506*|NZ-111,IDX-506,https://europepmc.org/article/MED/29035391,https://europepmc.org/article/MED/29955109

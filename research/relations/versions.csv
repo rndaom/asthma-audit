@@ -21,7 +21,7 @@ reprint,MED:25030199,MED:25504973,linked|target,N,0,N,0,,,https://europepmc.org/
 reprint,MED:25354514,MED:26187954,linked|target,N,0,N,0,,,https://europepmc.org/article/MED/25354514,https://europepmc.org/article/MED/26187954
 reprint,MED:25825005,MED:26607737,linked|target,N,0,N,0,,,https://europepmc.org/article/MED/25825005,https://europepmc.org/article/MED/26607737
 reprint,MED:30681662,MED:30860558,linked|target,N,0,N,0,,,https://europepmc.org/article/MED/30681662,https://europepmc.org/article/MED/30860558
-reprint,MED:730122,MED:12405926,linked,,,N,0,,,https://europepmc.org/article/MED/730122,https://europepmc.org/article/MED/12405926
+reprint,MED:730122,MED:12405926,linked|target,N,0,N,0,,,https://europepmc.org/article/MED/730122,https://europepmc.org/article/MED/12405926
 republication,MED:10464887,MED:10464829,linked|target,N,0,N,1,EXT-014*,EXT-014,https://europepmc.org/article/MED/10464887,https://europepmc.org/article/MED/10464829
 republication,MED:29485975,MED:29634828,linked|target,N,0,N,1,EXT-017|EXT-017*|NZ-006,EXT-017|NZ-006,https://europepmc.org/article/MED/29485975,https://europepmc.org/article/MED/29634828
 republication,MED:7559263,MED:7629007,linked|target,N,0,N,1,EXT-015*,EXT-015,https://europepmc.org/article/MED/7559263,https://europepmc.org/article/MED/7629007

@@ -4,11 +4,11 @@ An asthma article can carry a link to a journal warning even when its own title 
 
 ## Snapshot
 
-The first 200 pages held 200,000 distinct records out of 223,698 reported by Europe PMC, ending 28 December 2026 at 19:36:12 UTC. This is a partial cursor snapshot. It includes 158,205 records marked N for open access and 41,795 marked Y. Of these, 19,355 contained some type of link, including ordinary commentary.
+The direct search reached the end of its cursor on 28 December 2026 at 19:40:12 UTC. Its 225 pages, including the empty final page, returned all 223,698 distinct records in the search count. Europe PMC marked 181,594 records N for open access and 42,104 Y. Of these, 19,370 contained some type of link, including ordinary commentary.
 
 - Fourteen expression-of-concern pairs were identified. Ten target articles scored zero. Six of those had no endpoint in the structured crosswalk, including three marked N. Eight notices were found solely from the article side of this snapshot.
 - All 146 identified retraction pairs had a match on at least one endpoint. One retraction and republication pair was counted separately. Five update links ended in versions headed WITHDRAWN.
-- There were 1,184 erratum pairs. Another 1,032 references lacked a partner ID, including 1,023 erratum references and nine retraction references. Eight of those nine had a known carrying record. The ninth is the hyaluronic acid notice discussed below.
+- There were 1,186 erratum pairs. Another 1,039 references lacked a partner ID, including 1,029 erratum references, nine retraction references and one republication reference. Eight of those nine had a known carrying record. The ninth is the hyaluronic acid notice discussed below.
 
 ## Five controls
 
@@ -60,6 +60,6 @@ Pair counts can overstate scope even when the link is genuine. The [2014 meeting
 From the project root with the original direct core cache and history files available, run the commands below. The digest in [snapshot.json](snapshot.json) covers concatenated uncompressed page bytes in cursor order. Fresh queries can produce different pages even with the same first-indexing cutoff. The published CSV tables alone suffice for the second command.
 
 ```sh
-python -B research/relations/relations.py --pages 200
+python -B research/relations/relations.py --pages 225
 python -B research/relations/verify.py
 ```

@@ -1,10 +1,10 @@
 {
   "counts": {
-    "access_N": 158205,
-    "access_Y": 41795,
-    "records_with_links": 19355
+    "access_N": 181594,
+    "access_Y": 42104,
+    "records_with_links": 19370
   },
-  "cursor_exhausted": false,
+  "cursor_exhausted": true,
   "first_page_utc": "2026-12-28T18:55:19.821226+00:00",
   "first_total": 223698,
   "inputs_sha256": {
@@ -15,13 +15,13 @@
     "scripts/inventory.py": "35ed540e3d577ce2e70936157bf8bcc7fceb928d870968935e70b9b666b5459a",
     "scripts/screen.py": "1e53cb5034a55395f27f6594ce9c2c51216f3ef9cfc38b5076d9fa6a6ddc543a"
   },
-  "last_page_utc": "2026-12-28T19:36:12.016228+00:00",
+  "last_page_utc": "2026-12-28T19:40:12.533309+00:00",
   "last_total": 223698,
-  "missing_link_id": 1032,
-  "page_count": 200,
+  "missing_link_id": 1039,
+  "page_count": 225,
   "pairs": {
     "concern": 14,
-    "erratum": 1184,
+    "erratum": 1186,
     "reprint": 23,
     "republication": 4,
     "retraction": 146,
@@ -29,7 +29,7 @@
     "update": 350
   },
   "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
-  "uncompressed_pages_sha256": "75d23e0cf3e9adee78ea7df901a229c9a892decb2788fafeed512bf8becf2823",
-  "unique": 200000,
+  "uncompressed_pages_sha256": "7c1ebbf0ebce365a4d4cb98841af90e2503fe98bfd852b8b69d3b00cf831a00d",
+  "unique": 223698,
   "withdrawal_updates": 5
 }

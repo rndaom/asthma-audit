@@ -852,6 +852,7 @@ MED:2732408,Erratum in,target,N,0,,J Allergy Clin Immunol 1990 Jan;85(1 Pt 1):13
 MED:2754147,Erratum in,target,N,0,,J Allergy Clin Immunol 1989 Nov;84(5 Pt 1):677
 MED:2763227,Erratum in,target,N,0,,Thorax 1989 Oct;44(10):833
 MED:2837106,Erratum in,target,N,0,,Allergy 1988 Jul;43(5):399
+MED:2868404,Erratum in,target,N,0,,Med J Aust 1985 Dec 14;291(6510):111
 MED:2871242,Erratum in,target,N,0,,Lancet 1987 Jun 6;1(8545):1321
 MED:2891047,Erratum in,target,N,0,,Ned Tijdschr Geneeskd 1987 Dec 5;131(49):2280
 MED:2891047,Erratum in,target,N,0,,Ned Tijdschr Geneeskd 1987 Nov 21;131(24):2168
@@ -859,10 +860,12 @@ MED:2913892,Erratum in,target,N,0,,Am Rev Respir Dis 1989 Apr;139(4):1065
 MED:2929607,Erratum in,target,N,0,,Am J Ind Med 1989;16(3):337
 MED:2958072,Erratum in,target,N,0,,Br J Dis Chest 1987 Oct;81(4):320
 MED:2973663,Erratum in,target,N,0,,S Afr Med J 1989 Feb 4;75(3):148
+MED:2983853,Erratum in,target,N,0,,Clin Rev Allergy 1986 Feb;4(1):139
 MED:3013352,Erratum in,target,N,0,,Br J Hosp Med 1987 Mar;37(3):269
 MED:3040835,Erratum in,target,N,0,,J Allergy Clin Immunol 1988 Feb;81(2):454
 MED:3040837,Erratum in,target,N,0,,J Allergy Clin Immunol 1987 Dec;80(6):890
 MED:3053741,Erratum in,target,N,0,,Hosp Pract (Off Ed) 1989 Jan 15;24(1):17
+MED:3083171,Erratum in,target,N,0,,Lipids 1990 Feb;25(2):124
 MED:3145060,Erratum in,target,N,0,,BMJ 1988 Dec 10;297(6662):1500
 MED:3182640,Erratum in,target,N,0,,J Assoc Physicians India 1988 Jul;36(7):448
 MED:3194881,Erratum in,target,N,0,,Thorax 1988 Dec;43(12):1028
@@ -875,6 +878,7 @@ MED:3327908,Erratum in,target,N,0,,J Epidemiol Community Health 1987 Dec;41(4):3
 MED:3345037,Erratum in,target,N,0,,Am Rev Respir Dis 1990 Feb;141(2):518
 MED:33663801,Retraction in,target,N,1,IDX-043,10.1016/j.injury.2021.02.065
 MED:34742738,Retraction in,target,N,1,IDX-010,10.1016/j.yexmp.2021.104717
+MED:3533563,Erratum in,target,N,0,,Eur J Clin Pharmacol 1987; 31(6):744
 MED:3606493,Erratum in,target,N,0,,Aust Fam Physician 1987 Jun;16(6):73
 MED:3616977,Erratum in,target,N,0,,Thorax 1987 Aug;42(8):640
 MED:3661573,Erratum in,target,N,0,,Am J Med 1988;13(4):527
@@ -883,6 +887,8 @@ MED:3739876,Erratum in,target,N,0,,Allergol Immunopathol (Madr) 1986 Sep-Oct;14(
 MED:3745698,Erratum in,target,N,0,,J Am Coll Cardiol 1986 Nov;8(5):1244
 MED:3760403,Erratum in,target,N,0,,J Allergy Clin Immunol 1987 Jan;79(1):15
 MED:3786218,Erratum in,target,N,0,,Pediatr Emerg Care 1987 Mar;3(1):9
+MED:3949902,Erratum in,target,N,0,,J Child Psychol Psychiatry 1987 Jul;28(4):639
+MED:4084702,Erratum in,target,N,0,,Br J Hosp Med 1986 Mar;35(3):205
 MED:7525343,Erratum in,target,N,0,,Eur Respir J 1994 Oct;7(10):1910
 MED:7527762,Erratum in,target,N,0,,Drugs 1994 Nov;48(5):793
 MED:7552921,Erratum in,target,N,0,,Ann Allergy Asthma Immunol 1995 Dec;75(6 Pt 1):474
@@ -1013,6 +1019,7 @@ MED:9564978,Erratum in,target,N,0,,Ann Allergy Asthma Immunol 1998 Aug;81(2):126
 MED:9615559,Erratum in,target,N,0,,J Am Osteopath Assoc 1998 Dec;98(12):676
 MED:9623112,Erratum in,target,N,0,,Ned Tijdschr Geneeskd 1998 Apr 4;142(14):824
 MED:9624297,Erratum in,target,N,0,,Thorax 1999 Apr;54(4):366
+MED:963870,Erratum in,target,N,0,,Clin Allergy 1990 Nov;20(6):727-8
 MED:9654257,Erratum in,target,N,0,registry:9654257,Lancet 1998 Oct 10;352(9135):1230
 MED:9672866,Erratum in,target,N,0,,Med Clin (Barc) 1998 Nov 21;111(17):662
 MED:9673591,Erratum in,target,N,0,,J Allergy Clin Immunol 1998 Aug;102(2):264
