@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checking 11 years of asthma inhaler prescriptions</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#192f3d,#ebf2f3);--quiet:light-dark(#475d6c,#b0c3cd);--paper:light-dark(#f9faf7,#111d24);--line:light-dark(#d8e0df,#344954);--p:light-dark(#a23c14,#ffad86);--m:light-dark(#00665c,#72ded0);--active:light-dark(#e0f1ee,#183b3e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif}
+main{max-width:1110px;margin:0 auto;padding:clamp(20px,4vw,55px) clamp(16px,4vw,54px)}
+header{border-top:3px solid var(--ink);padding-top:18px}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2rem,4vw,3.65rem)/1.07 Georgia,serif;max-width:16em;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:1.12rem;font-weight:680;line-height:1.25;letter-spacing:-.015em}
+p{max-width:77ch}
+header p{font-size:1.05rem;margin:16px 0 20px}
+label,small,footer,.sub{font-size:.87rem;color:var(--quiet)}
+select{font:inherit;max-width:100%;background:var(--paper);color:var(--ink);border:1px solid var(--quiet);border-radius:5px;padding:8px}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.layout{display:grid;grid-template-columns:1.03fr 1fr;gap:clamp(20px,4vw,48px);border-block:1px solid var(--line);padding:24px 0;align-items:start}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.81rem;margin-top:10px}
+.report{color:var(--p)}
+.floor{color:var(--m)}
+.legend span{display:inline-flex;gap:5px;align-items:center}
+.legend span:before{content:"";background:currentColor;width:.63rem;height:.63rem;border-radius:50%}
+.legend .floor:before{border-radius:1px}
+.axis,.row{display:grid;grid-template-columns:3.2em 1fr 3.4em 3.6em;gap:6px;align-items:center;padding-inline:7px;text-align:right;font-variant-numeric:tabular-nums}
+.axis{text-align:right;padding-block:14px 5px;color:var(--quiet);font-size:.77rem;grid-template-columns:4.15em 1fr 4.42em 4.68em}
+.axis>span:first-child,.row>span:first-child{text-align:left}
+.scale{display:flex;justify-content:space-between}
+.row{width:100%;color:var(--ink);font:inherit;font-variant-numeric:tabular-nums;min-height:40px;cursor:pointer;background:none;border:0;border-top:1px solid var(--line)}
+.row[aria-pressed=true]{background:var(--active);font-weight:750}
+.row:hover{outline:1px solid var(--m);outline-offset:-1px}
+.track{position:relative;height:16px;display:block;background:linear-gradient(90deg,var(--line),var(--line)) center/100% 1px no-repeat}
+.track i{display:block;height:3px;position:absolute;top:6px;background:var(--quiet)}
+.track i:before,.track i:after{position:absolute;content:"";width:10px;height:10px;top:-3.5px;left:-5px;background:var(--p);border-radius:50%}
+.track i:after{background:var(--m);left:auto;right:-5px;border-radius:1px}
+#headline{margin:13px 0 15px;line-height:1.25;font-size:1.22rem;font-variant-numeric:tabular-nums}
+#headline b{font-size:1.55rem;white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:.89rem;font-variant-numeric:tabular-nums;text-align:right}
+td,th{padding:7px 3px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.79rem;line-height:1.25;color:var(--quiet);font-weight:550}
+tfoot th,tfoot td{font-weight:700}
+tr.highlight{background:var(--active)}
+#calculation{padding:15px 0 10px;font-size:1rem;font-variant-numeric:tabular-nums}
+#why{font-size:.9rem;color:var(--quiet)}
+#instruction{margin-top:9px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px 0}
+.notes p{margin-top:7px;font-size:.94rem}
+a{color:var(--m);text-underline-offset:3px}
+footer{border-top:1px solid var(--line);padding-top:16px;display:flex;gap:6px 21px;flex-wrap:wrap}
+@media(max-width:810px){.layout,.notes{grid-template-columns:1fr}.layout{gap:24px}.row{min-height:44px}#breakdown{border-top:1px solid var(--line);padding-top:20px}.controls{gap:4px}.notes{gap:19px}}
+@media(max-width:405px){.row{font-size:.89rem;gap:3px;grid-template-columns:2.8em 1fr 3.2em 3.25em;padding-inline:4px}.axis{gap:3px;grid-template-columns:3.45em 1fr 3.7em 3.95em;padding-inline:4px;font-size:.72rem}table{font-size:.8rem}thead th{font-size:.72rem}td,th{padding:7px 2px}}
+@media print{main{padding:0}body{font-size:12px}h1{font-size:26pt}.layout,.notes{grid-template-columns:1fr 1fr}.row{min-height:28px}*{print-color-adjust:exact}#instruction{display:none}footer{font-size:9pt}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>The inhaler counts put a lower limit on the average</h1>
+<p>In every year from 2002 to 2012, a Korean asthma study reported fewer reliever inhalers per person than its own counts allow. Even giving everyone the smallest number in their group leaves a gap.</p>
+<div class="controls"><label for="group">Show annual prescriptions for</label><select id="group"><option value="users">People prescribed at least one</option><option value="all">Everyone in the asthma sample</option></select></div>
+</header>
+<div class="layout">
+<section>
+<h2>Canisters per person per year</h2>
+<div class="legend"><span class="report">Published average</span><span class="floor">Smallest possible average</span></div>
+<div class="axis" aria-hidden="true"><span>Year</span><span class="scale"><span>0</span><span id="max"></span></span><span>Paper</span><span>Min.</span></div>
+<div id="chart" aria-label="Select a year"></div>
+<p class="sub" id="instruction">Choose a year to check the counts.</p>
+</section>
+<section id="breakdown" aria-live="polite">
+<h2 id="annual"></h2>
+<p id="headline"></p>
+<table>
+<thead><tr><th scope="col">Canisters<br>per person</th><th scope="col">People</th><th scope="col">Fewest<br>each</th><th scope="col">Minimum<br>canisters</th></tr></thead>
+<tbody id="bins"></tbody>
+<tfoot><tr><th scope="row">Total</th><td id="total"></td><td></td><td id="least"></td></tr></tfoot>
+</table>
+<p id="calculation"></p>
+<p id="why"></p>
+</section>
+</div>
+<section class="notes">
+<div><h2>A possible explanation</h2><p>Number the six groups from 0 to 5. Someone prescribed 13 or more canisters now contributes just 5. Averaging these group numbers gives the published average in all 22 comparisons, including both populations. The original calculations would be needed to confirm how this happened.</p></div>
+<div><h2>What the counts still support</h2><p>The percentage prescribed at least three canisters a year still comes to 2.4%–3.5% of the asthma sample. The last group has no upper limit, so the true average is unknown. These figures describe prescriptions. They cannot tell us how much medicine people took.</p></div>
+</section>
+<footer><span>Supplementary Table S1, rows 4–14</span><a href="https://pubmed.ncbi.nlm.nih.gov/34734512/">Study abstract</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8569021/">Full article</a><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC8569021.1/aair-13-945-s001.xls">Original spreadsheet (.xls)</a></footer>
+</main>
+<script type="text/plain" id="values">
+2002,15661,14497,615,171,184,96,98,0.15,0.65,2.05,1.33
+2003,16209,14699,804,219,261,117,109,0.19,0.71,2.01,1.29
+2004,18439,16718,935,279,272,132,103,0.18,0.68,1.95,1.24
+2005,21332,19322,1135,285,315,138,137,0.18,0.69,1.93,1.27
+2006,21729,19388,1208,369,416,180,168,0.22,0.76,2.03,1.28
+2007,25428,22825,1350,369,459,212,213,0.21,0.76,2.07,1.32
+2008,28918,26283,1353,416,451,205,210,0.19,0.71,2.05,1.31
+2009,31413,28804,1378,389,445,201,196,0.17,0.67,2.02,1.30
+2010,32160,29434,1383,456,473,203,211,0.17,0.67,2.05,1.29
+2011,36775,33430,1755,474,587,287,242,0.19,0.71,2.04,1.30
+2012,41695,38155,1852,517,611,284,276,0.17,0.69,2.04,1.31
+</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const records = el('values').textContent.trim().split(/\r?\n/).map(s => s.split(',').map(Number));
+const minimums = [0,1,2,3,7,13], labels = ['0','1','2','3–6','7–12','13 or more'];
+const fmt = n => n.toLocaleString('en-US');
+let selected = 2002;
+function calculate(row, users) {
+  const [year,total,none] = row;
+  const counts = row.slice(2,8);
+  const n = users ? total-none : total;
+  const min = counts.reduce((s,c,i)=>s+c*minimums[i],0);
+  const coded = counts.reduce((s,c,i)=>s+c*i,0);
+  const reported = row[users ? 10 : 8];
+  return {year,n,counts,min,reported,floor:min/n,coded:coded/n};
+}
+function detail(r,users) {
+  selected=r.year;
+  for (const button of el('chart').children) button.setAttribute('aria-pressed', String(Number(button.dataset.year)===selected));
+  el('annual').textContent=selected+' · '+fmt(r.n)+' people';
+  el('headline').innerHTML='<b class="report">'+r.reported.toFixed(2)+'</b> reported, <b class="floor">'+r.floor.toFixed(2)+'</b> minimum';
+  el('bins').innerHTML=r.counts.map((n,i) => users && i===0 ? '' :
+    '<tr'+(i===5?' class="highlight"':'')+'><td>'+labels[i]+'</td><td>'+fmt(n)+'</td><td>× '+minimums[i]+'</td><td>'+fmt(n*minimums[i])+'</td></tr>').join('');
+  el('total').textContent=fmt(r.n);
+  el('least').textContent=fmt(r.min);
+  el('calculation').innerHTML=fmt(r.min)+' ÷ '+fmt(r.n)+' = <strong>'+r.floor.toFixed(3)+'</strong> canisters per person at minimum.';
+  el('why').textContent='The '+fmt(r.counts[5])+' people in the last group alone account for at least '+fmt(r.counts[5]*13)+' canisters. Replacing the amounts with group numbers gives '+r.coded.toFixed(3)+' points per person, which rounds to '+r.reported.toFixed(2)+'.';
+}
+function draw() {
+  const users=el('group').value==='users', max=users ? 3.2 : 0.32;
+  el('max').textContent=max;
+  el('chart').replaceChildren();
+  for(const row of records) {
+    const r=calculate(row,users);
+    const button=document.createElement('button');
+    button.type='button';
+    button.dataset.year=r.year;
+    button.className='row';
+    button.setAttribute('aria-label',r.year+', reported '+r.reported.toFixed(2)+', minimum '+r.floor.toFixed(3));
+    button.innerHTML='<span>'+r.year+'</span><span class="track"><i style="left:'+100*r.reported/max+'%;width:'+100*(r.floor-r.reported)/max+'%"></i></span><span class="report">'+r.reported.toFixed(2)+'</span><span class="floor">'+r.floor.toFixed(2)+'</span>';
+    button.addEventListener('click',()=>detail(r,users));
+    el('chart').append(button);
+  }
+  detail(calculate(records.find(row=>row[0]===selected),users),users);
+}
+el('group').addEventListener('change',draw);
+draw();
+</script>
+</body>
+</html>
