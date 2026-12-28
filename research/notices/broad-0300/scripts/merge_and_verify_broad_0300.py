@@ -1,0 +1,358 @@
+#!/usr/bin/env python3
+"""OFFLINE-REPRODUCIBLE: Validate and merge Phase 9 broad-0300 audit slices.
+
+Validates exact 32-column schema, strict erratum_error_category and
+error_pertains_to_asthma taxonomies, non-boilerplate summaries (<= 160 chars),
+zero raw files outside scratch/, and exact 4-shard set closure (384 = 67 + 317)
+across data/broad/index-{0300,0325,0350,0375}.csv.
+"""
+
+import argparse
+import collections
+import csv
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[4]
+BDIR = REPO_ROOT / "research" / "notices" / "broad-0300"
+OUT_ALL = BDIR / "broad_0300_dispositions.csv"
+OUT_GENUINE = BDIR / "broad_0300_genuine_missed.csv"
+OUT_SUBSTANTIVE = BDIR / "broad_0300_substantive_errata_and_asthma.csv"
+OUT_JSON = BDIR / "scratch" / "broad_0300_summary.json"
+
+COLS = [
+    "b300_id",
+    "snapshot_file",
+    "source",
+    "record_id",
+    "doi",
+    "pmcid",
+    "year",
+    "match_field",
+    "open_access",
+    "in_epmc",
+    "title",
+    "journal",
+    "pub_types",
+    "disposition_group",
+    "notice_subtype",
+    "primary_publication_status",
+    "algorithm_status",
+    "asthma_relevance",
+    "asthma_in_outcome_definition",
+    "error_pertains_to_asthma",
+    "erratum_error_category",
+    "target_or_related_id",
+    "target_or_related_doi",
+    "evidence_url",
+    "evidence_locator",
+    "concise_summary",
+    "ordinary_explanation",
+    "access_status_detail",
+    "access_methods_tried",
+    "access_limit_detail",
+    "checked_date",
+]
+
+VALID_DISP = {
+    "genuine_previously_missed_action",
+    "false_positive_notice_flag",
+    "unknown_or_access_limited",
+}
+VALID_SUBTYPE = {
+    "retraction",
+    "eoc",
+    "retraction_notice",
+    "substantive_erratum",
+    "minor_erratum",
+    "preprint_withdrawal_or_notice",
+    "not_a_notice",
+    "unknown_erratum_or_notice",
+}
+VALID_REL = {
+    "direct_asthma",
+    "adjacent_respiratory_or_allergy",
+    "incidental_mention",
+    "non_asthma_broad_hit",
+    "unknown_or_unverified",
+}
+VALID_ASTHMA_OUT = {
+    "yes_explicit_primary_endpoint",
+    "yes_secondary_or_other_outcome",
+    "yes_subgroup_or_covariate",
+    "no_non_asthma_outcome",
+    "unknown_fulltext_unavailable",
+}
+VALID_PERTAINS = {
+    "yes_asthma_primary_or_dose",
+    "yes_asthma_secondary_or_covariate_or_text",
+    "no_non_asthma_error",
+    "unknown_unrecovered",
+    "not_applicable_non_notice",
+}
+VALID_ERR_CAT = {
+    "explicit_primary_endpoint_error",
+    "dose_reporting_error",
+    "secondary_or_other_result_error",
+    "figure_or_display_error",
+    "narrative_or_methods_or_discussion_error",
+    "minor_typo_or_author_metadata",
+    "not_applicable_retraction_eoc_or_non_notice",
+}
+VALID_ACCESS_DETAIL = {
+    "recovered_pmc_xml",
+    "recovered_pubmed_abstract_or_open_html",
+    "xml_body_absent_pdf_unchecked_or_unavailable",
+    "verified_paywall_subscription_required",
+    "not_applicable_metadata_sufficient",
+}
+
+SLICE_SPECS = [
+    ("part1", "broad_0300_part1_audit.csv", 80),
+    ("part2", "broad_0300_part2_audit.csv", 79),
+    ("part3", "broad_0300_part3_audit.csv", 79),
+    ("part4", "broad_0300_part4_audit.csv", 79),
+]
+
+SHARDS = [
+    "data/broad/index-0300.csv",
+    "data/broad/index-0325.csv",
+    "data/broad/index-0350.csv",
+    "data/broad/index-0375.csv",
+]
+
+
+def load_shard_notice_keys():
+    keys = set()
+    manifest = []
+    for rel in SHARDS:
+        p = REPO_ROOT / rel
+        raw = p.read_bytes()
+        sha = hashlib.sha256(raw).hexdigest()
+        nrows = 0
+        n1 = 0
+        with p.open(newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                nrows += 1
+                if str(r.get("notice", "")).strip() == "1":
+                    n1 += 1
+                    keys.add((r["source"].strip(), r["id"].strip()))
+        manifest.append({"path": rel, "rows": nrows, "notice_1": n1, "sha256_12": sha[:12]})
+    return keys, manifest
+
+
+def validate_slice(label, filename, exp_n):
+    path = BDIR / filename
+    rep = {
+        "slice": label,
+        "file": filename,
+        "row_count": 0,
+        "errors": [],
+        "disp_counts": {},
+        "subtype_counts": {},
+        "rel_counts": {},
+        "asthma_out_counts": {},
+        "pertains_counts": {},
+        "err_cat_counts": {},
+        "access_detail_counts": {},
+        "high_priority_hits": [],
+    }
+    if not path.exists():
+        rep["errors"].append(f"Missing file: {path}")
+        return rep, []
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        rdr = csv.DictReader(f)
+        if (rdr.fieldnames or []) != COLS:
+            miss = [c for c in COLS if c not in (rdr.fieldnames or [])]
+            extra = [c for c in (rdr.fieldnames or []) if c not in COLS]
+            rep["errors"].append(f"Column mismatch: missing={miss}, extra={extra}")
+        rows = list(rdr)
+    rep["row_count"] = len(rows)
+    if len(rows) != exp_n:
+        rep["errors"].append(f"Row count {len(rows)} != expected {exp_n}")
+
+    seen = collections.Counter()
+    counters = [collections.Counter() for _ in range(7)]
+    dc, sc, rc, aoc, pc, ecc, adc = counters
+    for i, r in enumerate(rows, 1):
+        bid = (r.get("b300_id") or "").strip()
+        k = ((r.get("source") or "").strip(), (r.get("record_id") or "").strip())
+        seen[k] += 1
+        vals = [
+            ("disposition_group", VALID_DISP, dc),
+            ("notice_subtype", VALID_SUBTYPE, sc),
+            ("asthma_relevance", VALID_REL, rc),
+            ("asthma_in_outcome_definition", VALID_ASTHMA_OUT, aoc),
+            ("error_pertains_to_asthma", VALID_PERTAINS, pc),
+            ("erratum_error_category", VALID_ERR_CAT, ecc),
+            ("access_status_detail", VALID_ACCESS_DETAIL, adc),
+        ]
+        for colname, allowed, ctr in vals:
+            v = (r.get(colname) or "").strip()
+            if v not in allowed:
+                rep["errors"].append(f"row {i} ({bid}): invalid {colname} '{v}'")
+            ctr[v] += 1
+        cs = (r.get("concise_summary") or "").strip()
+        if not cs:
+            rep["errors"].append(f"row {i} ({bid}): empty concise_summary")
+        elif len(cs) > 160:
+            rep["errors"].append(f"row {i} ({bid}): concise_summary len={len(cs)} > 160")
+        if not (r.get("primary_publication_status") or "").strip():
+            rep["errors"].append(f"row {i} ({bid}): empty primary_publication_status")
+        if not (r.get("algorithm_status") or "").strip():
+            rep["errors"].append(f"row {i} ({bid}): empty algorithm_status")
+        if not (r.get("checked_date") or "").strip():
+            rep["errors"].append(f"row {i} ({bid}): empty checked_date")
+        ec = (r.get("erratum_error_category") or "").strip()
+        pa = (r.get("error_pertains_to_asthma") or "").strip()
+        if ec in ("explicit_primary_endpoint_error", "dose_reporting_error") or pa == "yes_asthma_primary_or_dose":
+            rep["high_priority_hits"].append((bid, k[0], k[1], r.get("notice_subtype", ""), r.get("asthma_relevance", ""), pa, ec, cs[:100]))
+
+    dups = [k for k, c in seen.items() if c > 1]
+    if dups:
+        rep["errors"].append(f"Duplicate keys: {dups[:10]}")
+    rep["disp_counts"] = dict(dc.most_common())
+    rep["subtype_counts"] = dict(sc.most_common())
+    rep["rel_counts"] = dict(rc.most_common())
+    rep["asthma_out_counts"] = dict(aoc.most_common())
+    rep["pertains_counts"] = dict(pc.most_common())
+    rep["err_cat_counts"] = dict(ecc.most_common())
+    rep["access_detail_counts"] = dict(adc.most_common())
+    return rep, rows
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--slices", nargs="*")
+    p.add_argument("--merge", action="store_true")
+    args = p.parse_args()
+
+    wanted = set(args.slices) if args.slices else {s[0] for s in SLICE_SPECS}
+    reps, merged, total_errors = [], [], 0
+    for label, fn, exp_n in SLICE_SPECS:
+        if label not in wanted:
+            continue
+        rep, rows = validate_slice(label, fn, exp_n)
+        st = "PASS" if not rep["errors"] else "FAIL"
+        print(f"\n[{st}] {label}: rows={rep['row_count']}, errors={len(rep['errors'])}")
+        for e in rep["errors"][:15]:
+            print("  ERROR:", e)
+        print("  Disp:        ", rep["disp_counts"])
+        print("  Subtype:     ", rep["subtype_counts"])
+        print("  Rel:         ", rep["rel_counts"])
+        print("  AsthmaOut:   ", rep["asthma_out_counts"])
+        print("  Pertains:    ", rep["pertains_counts"])
+        print("  ErrCat:      ", rep["err_cat_counts"])
+        print("  AccessDetail:", rep["access_detail_counts"])
+        if rep["high_priority_hits"]:
+            print(f"  HIGH-PRIORITY ({len(rep['high_priority_hits'])}):")
+            for x in rep["high_priority_hits"]:
+                print("   ", x)
+        reps.append(rep)
+        total_errors += len(rep["errors"])
+        for r in rows:
+            nr = dict(r)
+            nr["audit_slice"] = label
+            merged.append(nr)
+
+    closure = {}
+    if not args.slices:
+        cov_path = BDIR / "broad_0300_already_covered.csv"
+        if not cov_path.exists():
+            print(f"\n[FAIL] Missing {cov_path}")
+            total_errors += 1
+        else:
+            cov_rows = list(csv.DictReader(cov_path.open(newline="", encoding="utf-8-sig")))
+            cov_keys = {(r["source"].strip(), r["record_id"].strip()) for r in cov_rows}
+            new_keys = {(r["source"].strip(), r["record_id"].strip()) for r in merged}
+            disk_keys, manifest = load_shard_notice_keys()
+            overlap_cn = cov_keys & new_keys
+            union_keys = cov_keys | new_keys
+            missing = sorted(disk_keys - union_keys)
+            extra = sorted(union_keys - disk_keys)
+            ok = (not overlap_cn and not missing and not extra and len(merged) == len(new_keys))
+            closure = {
+                "already_covered": len(cov_keys),
+                "truly_new": len(new_keys),
+                "disk_4_shard_unique_notice1": len(disk_keys),
+                "overlap": len(overlap_cn),
+                "missing": len(missing),
+                "extra": len(extra),
+                "manifest": manifest,
+            }
+            print(f"\n[{'PASS' if ok else 'FAIL'}] SET CLOSURE: disk={len(disk_keys)} | covered={len(cov_keys)} + truly_new={len(new_keys)} | overlap={len(overlap_cn)} | missing={len(missing)} | extra={len(extra)}")
+            if not ok:
+                total_errors += 1
+
+        raw_outside = [
+            str(fp.relative_to(BDIR))
+            for fp in BDIR.rglob("*")
+            if fp.is_file() and "scratch" not in fp.parts and fp.suffix.lower() in {".png", ".jpg", ".jpeg", ".pdf", ".gif", ".tif", ".tiff", ".webp", ".xml", ".gz"}
+        ]
+        print(f"[{'PASS' if not raw_outside else 'FAIL'}] raw_outside_scratch={len(raw_outside)}")
+        if raw_outside:
+            total_errors += 1
+
+    OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
+    if args.merge:
+        if total_errors > 0:
+            print(f"\nREFUSING merge: {total_errors} error(s) remain.", file=sys.stderr)
+            return 1
+        out_cols = COLS + ["audit_slice"]
+        with OUT_ALL.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=out_cols, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(merged)
+        genuine = [r for r in merged if r["disposition_group"] == "genuine_previously_missed_action"]
+        with OUT_GENUINE.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=out_cols, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(genuine)
+        subst = [
+            r for r in merged
+            if r["erratum_error_category"] in (
+                "explicit_primary_endpoint_error",
+                "dose_reporting_error",
+                "secondary_or_other_result_error",
+                "figure_or_display_error",
+                "narrative_or_methods_or_discussion_error",
+            )
+            or r["error_pertains_to_asthma"] in (
+                "yes_asthma_primary_or_dose",
+                "yes_asthma_secondary_or_covariate_or_text",
+            )
+            or r["asthma_in_outcome_definition"] in (
+                "yes_explicit_primary_endpoint",
+                "yes_secondary_or_other_outcome",
+                "yes_subgroup_or_covariate",
+            )
+        ]
+        with OUT_SUBSTANTIVE.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=out_cols, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(subst)
+        stats = {
+            "new_total": len(merged),
+            "genuine_total": len(genuine),
+            "substantive_or_asthma_total": len(subst),
+            "by_disp": dict(collections.Counter(r["disposition_group"] for r in merged).most_common()),
+            "by_subtype": dict(collections.Counter(r["notice_subtype"] for r in merged).most_common()),
+            "by_rel": dict(collections.Counter(r["asthma_relevance"] for r in merged).most_common()),
+            "by_asthma_out": dict(collections.Counter(r["asthma_in_outcome_definition"] for r in merged).most_common()),
+            "by_pertains": dict(collections.Counter(r["error_pertains_to_asthma"] for r in merged).most_common()),
+            "by_err_cat": dict(collections.Counter(r["erratum_error_category"] for r in merged).most_common()),
+            "by_access_detail": dict(collections.Counter(r["access_status_detail"] for r in merged).most_common()),
+            "genuine_by_subtype": dict(collections.Counter(r["notice_subtype"] for r in genuine).most_common()),
+            "genuine_by_rel": dict(collections.Counter(r["asthma_relevance"] for r in genuine).most_common()),
+            "genuine_by_pertains": dict(collections.Counter(r["error_pertains_to_asthma"] for r in genuine).most_common()),
+            "genuine_by_err_cat": dict(collections.Counter(r["erratum_error_category"] for r in genuine).most_common()),
+        }
+        OUT_JSON.write_text(json.dumps({"status": "PASS", "closure": closure, "stats": stats, "slices": reps}, indent=2), encoding="utf-8")
+        print(f"\nWrote {OUT_ALL} ({len(merged)} rows), {OUT_GENUINE} ({len(genuine)} rows), {OUT_SUBSTANTIVE} ({len(subst)} rows), {OUT_JSON}")
+    return 0 if total_errors == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

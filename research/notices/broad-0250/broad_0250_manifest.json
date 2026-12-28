@@ -1,0 +1,92 @@
+{
+  "checked_date": "2026-12-28",
+  "cli_command": "python3 research/notices/broad-0250/scripts/screen_broad_0250.py --broad-from 0250 --broad-to 0275",
+  "parameters": {
+    "broad_from": "0250",
+    "broad_to": "0275",
+    "out_dir": "research/notices/broad-0250"
+  },
+  "next_broad_from": "0300",
+  "prior_covered_sets": {
+    "master_csv": "research/notices/master_notices_audit.csv",
+    "prior_direct_shards": [
+      "0000",
+      "0025",
+      "0050",
+      "0075",
+      "0100",
+      "0125",
+      "0150",
+      "0175",
+      "0200"
+    ],
+    "prior_direct_notice_keys": 941,
+    "prior_broad_shards": [
+      "0000",
+      "0025",
+      "0050",
+      "0075",
+      "0100",
+      "0125",
+      "0150",
+      "0175",
+      "0200",
+      "0225"
+    ],
+    "prior_broad_notice_keys": 1351
+  },
+  "broad_summary_json": {
+    "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+    "first_total": 733096,
+    "last_total": 733096,
+    "unique_records": 299986,
+    "repeated_rows": 14,
+    "cursor_exhausted": false,
+    "latest_page_utc": "2026-12-28T19:48:44.101857+00:00",
+    "counts": {
+      "extracted": 0,
+      "flags": 0,
+      "notices": 1627,
+      "other": 235257,
+      "title": 64729
+    }
+  },
+  "included_shards": [
+    {
+      "path": "data/broad/index-0250.csv",
+      "shard_num": 250,
+      "raw_rows": 24999,
+      "unique_rows": 24999,
+      "intra_shard_repeats": 0,
+      "notice_flag_1_rows": 144,
+      "sha256": "df2e6ea33048334fea334b63a4456de5e30a72de2141c29883e02a28cf2ce073"
+    },
+    {
+      "path": "data/broad/index-0275.csv",
+      "shard_num": 275,
+      "raw_rows": 24998,
+      "unique_rows": 24998,
+      "intra_shard_repeats": 0,
+      "notice_flag_1_rows": 132,
+      "sha256": "07593ab21987099748fe8e3d08afc9554b536fd02869248f9569ca6bff552edd"
+    }
+  ],
+  "total_raw_rows": 49997,
+  "total_unique_rows": 49997,
+  "total_intra_shard_repeats": 0,
+  "screen_counts": {
+    "union_unique_notice_1": 276,
+    "already_covered": 68,
+    "already_covered_by_reason": {
+      "prior_direct_0000_0200": 16,
+      "master_direct": 48,
+      "master_linked": 4
+    },
+    "truly_new_total": 208,
+    "truly_new_by_source": {
+      "MED": 205,
+      "PMC": 2,
+      "PPR": 1
+    }
+  }
+}
