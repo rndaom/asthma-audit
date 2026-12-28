@@ -1,0 +1,8 @@
+item,pmcid,rule,cell,severity,detail
+25,PMC13441557,count_pct,R6C4,minor,700 (21.0) vs 700/3402=20.58%
+25,PMC13441557,count_pct,R7C3,minor,"1,155 (70.0) vs 1155/1656=69.75%"
+25,PMC13441557,count_pct,R8C3,minor,232 (13.8) vs 232/1656=14.01%
+25,PMC13441557,count_pct,R8C4,minor,778 (22.4) vs 778/3402=22.87%
+273,PMC4055937,sum_check,R4C7,major,"country_Ns=[32, 123, 116, 55, 71] sum=397 vs total=347"
+273,PMC4055937,count_pct,R6C4,major,34 (52) vs 34/116=29.31%
+484,PMC6221547,degenerate_separation,R273C2,note,"s3 ic10_cd: OR=7.6e-47, CI=[0,0], p=1 (complete separation)"
