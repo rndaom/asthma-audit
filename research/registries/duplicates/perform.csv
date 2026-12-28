@@ -1,0 +1,9 @@
+metric,arm,modified1_table2,full_supplement,delta,site_exclusions,source_supplement_table
+Analysis set,FF/UMEC/VI,619,678,59,59,3
+Analysis set,ICS/LABA,617,671,54,54,3
+FEV1 n,FF/UMEC/VI,562,621,59,59,8
+FEV1 n,ICS/LABA,546,600,54,54,8
+ACQ responders,FF/UMEC/VI,489,510,21,59,10
+ACQ responders,ICS/LABA,443,465,22,54,10
+ACQ missing nonresponders,FF/UMEC/VI,61,61,0,59,10
+ACQ missing nonresponders,ICS/LABA,72,75,3,54,10
