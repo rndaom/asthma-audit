@@ -1,0 +1,74 @@
+{
+  "checked_date": "2026-12-28",
+  "corpus_verification": {
+    "pages_streamed": 225,
+    "unique_records": 223698,
+    "notice_flag_1": 941,
+    "notice_flag_0": 222757,
+    "mismatches_vs_data_direct_index": 0,
+    "relations_snapshot_sha256": "3e1f0f91afc450aff479139986acaf70b158022eba45a78b7a0e239238da5ed6"
+  },
+  "flag1_census": {
+    "total": 941,
+    "by_prior_census_status": {
+      "unknown_or_access_limited": 225,
+      "confirmed_tp": 612,
+      "confirmed_fp": 104
+    },
+    "by_source": {
+      "MED": 829,
+      "PAT": 2,
+      "PMC": 99,
+      "PPR": 11
+    }
+  },
+  "filtered_clinical_noise_counts": {
+    "probe_b_clinical_withdrawal_filtered": 62,
+    "probe_d_preprint_clinical_withdrawal_filtered": 1,
+    "probe_e_clinical_removal_filtered": 3
+  },
+  "preprint_notice0_stats": {
+    "total_preprints_notice0": 3841,
+    "has_version_list": 2560,
+    "version_gt_1": 199
+  },
+  "probes_raw_hits": {
+    "A_structured_bib": 462,
+    "B_spelling_and_regex_gaps": 58,
+    "D_preprint_withdrawals_versions": 33,
+    "E_inplace_and_editorial_notes": 31,
+    "F_legacy_med_and_terse": 34
+  },
+  "probes_skipped_already_covered": {
+    "A_structured_bib": 21,
+    "E_inplace_and_editorial_notes": 1
+  },
+  "probes_skipped_relations_erratum": {
+    "A_structured_bib": 1,
+    "B_spelling_and_regex_gaps": 1
+  },
+  "probes_unskipped_candidates": {
+    "A_structured_bib": 440,
+    "B_spelling_and_regex_gaps": 57,
+    "D_preprint_withdrawals_versions": 33,
+    "E_inplace_and_editorial_notes": 30,
+    "F_legacy_med_and_terse": 34
+  },
+  "unique_skipped_covered_total": 23,
+  "unique_skipped_by_reason": {
+    "relations_erratum_tracked": 2,
+    "already_covered_non_fp": 21
+  },
+  "unique_fn_candidates_total": 588,
+  "unique_fn_candidates_by_source": {
+    "MED": 550,
+    "PAT": 3,
+    "PMC": 2,
+    "PPR": 33
+  },
+  "output_sha256": {
+    "research/notices/term-audit/scratch/direct_flag1_census.csv": "2034bcb3255b53d45ca08e26364f6e7cce411ee0fca239d00e3c7d2dcdee9291",
+    "research/notices/term-audit/term_audit_skipped_covered.csv": "8ee97003868c41825512c5dec99f64b976af3d6b09e58a4f588decf74e106457",
+    "research/notices/term-audit/scratch/fn_candidates_queue.csv": "09171b57497157a2b1dc66769493f4e7c3c4cd7417a0ea2e426387f314ef27f5"
+  }
+}
