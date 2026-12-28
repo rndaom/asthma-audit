@@ -22,30 +22,14 @@ Positions count from one in the XML. The individual methods describe merged cell
 
 ## Reproduction
 
-From the project root, run `python -B -m unittest discover -s research/fulltext`. Use `python -B research/fulltext/collect.py direct --limit 2500` for the first 2,500 documents on a fresh checkout. The limit counts new requests, so omit it to finish or resume. Then run `python -B research/fulltext/export.py direct --upto 2500` for the corresponding snapshot. Omit the export cutoff to include all completed entries. To extend to the broad index, substitute `broad --last 0375` for `direct` in both commands, using the final fully indexed segment available.
+From the project root, run `python -B -m unittest discover -s research/fulltext`. Use `python -B research/fulltext/collect.py direct --limit 2500` for the first 2,500 documents on a fresh checkout. The limit counts new requests, so omit it to finish or resume. Then run `python -B research/fulltext/export.py direct --upto 2500` for the corresponding snapshot. Omit the export cutoff to include all completed entries. To extend to the broad index, substitute `broad --last 0725` for `direct` in both commands, using the final fully indexed segment available.
 
 The local line-oriented files retain results and checksums only. A lock prevents two collectors appending together. An incomplete final line stops a restart for review. The export verifies identifier order, method coverage, t-test calculations and flag structure. Live versions and availability can change. No error rate for the wider literature can be inferred from these checks.
 
 ## Source reviews
 
-The first 12,500 retrievals yielded 12,010 parsed documents, 484 case reports set aside and six missing version-one files. Only 2,547 documents supplied at least one eligible comparison. All 350 flags in 131 articles received a source review. The assessments identify 197 discrepancies in 93 articles, including 55 articles directly related to asthma. Other flags reflect table layout or test selection (71), plausible explanations such as rounding or different denominators (55), or unresolved questions (27). These are selected arithmetic checks. Several flags can describe a single result and a discrepancy can be minor.
+[Reviewed batches](direct/reviewed.csv) lists the exact file ranges, articles with flags, adjudications and distinct articles with at least one discrepancy. Each folder links a group of checks to the corresponding XML location, values and source hash in its `adjudications.csv`. Run `python -B research/fulltext/review_summary.py direct` to verify those links and reproduce the ledger. Add `--through 22500` to rebuild the first nine batches from their folders.
 
-| Retrievals | Papers flagged | Flags | Discrepancies | Layout or test | Plausible explanation | Unresolved |
-|---|---:|---:|---:|---:|---:|---:|
-| [1–2,500](review-0000/README.md) | 15 | 33 | 20 | 5 | 7 | 1 |
-| [2,501–5,000](review-2500/README.md) | 25 | 83 | 40 | 34 | 5 | 4 |
-| [5,001–7,500](review-5000/README.md) | 36 | 90 | 49 | 10 | 25 | 6 |
-| [7,501–10,000](review-7500/README.md) | 28 | 90 | 56 | 15 | 10 | 9 |
-| [10,001–12,500](review-10000/README.md) | 27 | 54 | 32 | 7 | 8 | 7 |
+Among the first 22,500 retrievals, 21,708 files were parsed, 734 case reports were skipped and 58 paths returned HTTP 404. Only 4,303 documents had at least one comparison. Of 741 flags in 252 articles, 367 were classified as numerical or table discrepancies, 142 had plausible explanations, 192 arose from table interpretation by the parser and 40 remained unresolved. The 367 discrepancies occurred in 190 articles, of which 114 directly concerned asthma. Some are minor display defects. A discrepancy alone establishes neither the intended value nor its effect on the conclusions.
 
-From the repository root, the following checks compare the assessments with their source file hashes, table positions, methods and values.
-
-```sh
-python -B research/fulltext/verify_reviews.py direct 0 2500 review-0000
-python -B research/fulltext/verify_reviews.py direct 2500 5000 review-2500
-python -B research/fulltext/verify_reviews.py direct 5000 7500 review-5000
-python -B research/fulltext/verify_reviews.py direct 7500 10000 review-7500
-python -B research/fulltext/verify_reviews.py direct 10000 12500 review-10000
-```
-
-The article type field records the XML tag when collected. The first 5,769 direct files predate this field. A blank means the tag is unknown. The checks for case reports ran throughout. Before resuming, the collector now checks the whole saved sequence against the requested inventory.
+The article type field records the XML tag when collected. The first 5,769 direct files predate this field. A blank means the tag is unknown. The checks for case reports ran throughout. Before resuming, the collector checks the saved sequence against the requested inventory.
