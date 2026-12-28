@@ -1,0 +1,16 @@
+{
+  "across_articles": {
+    "articles": 22,
+    "number_sets": 15,
+    "sets_with_ordered_matches": 15
+  },
+  "direct": {
+    "HTTP_404": 116,
+    "case_report_skipped": 1023,
+    "checked": 40291,
+    "sources_with_signatures": 14528,
+    "tables_checked": 90635,
+    "tables_compared": 30427,
+    "version_content_changed": 2
+  }
+}
