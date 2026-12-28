@@ -1,0 +1,16 @@
+{
+  "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+  "last_observation_utc": "2026-12-28T19:40:12.533309+00:00",
+  "exhausted": true,
+  "counts": {
+    "fits": 5469,
+    "flagged_records": 80,
+    "pages": 225,
+    "records": 223698,
+    "records_with_triples": 2730,
+    "review": 91,
+    "small_gap": 343,
+    "triples": 5903,
+    "with_text": 185293
+  }
+}

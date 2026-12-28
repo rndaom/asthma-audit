@@ -1,0 +1,29 @@
+scenario,rows,k,OR,lower,upper,p,Q,I2_percent,tau2
+M0 printed mortality,sen_print uk_copd kr_copd kr_asthma uk_high wang_print dk_print kr_hospital,8,1.4477577,1.0972693,1.9101986,0.0088874,21.7381731,67.7985819,0.09055
+M1 printed COPD,sen_print uk_copd kr_copd,3,1.5192419,1.2404953,1.8606244,5.26e-05,0.2231411,0,0
+M2 printed asthma,kr_asthma uk_high,2,1.2892703,0.2803745,5.9285627,0.744122,3.2235841,68.9786288,0.911283
+M3 printed all patients,wang_print dk_print kr_hospital,3,1.2438742,0.7517563,2.0581445,0.3956622,7.6346969,73.8038063,0.14144
+M4 retain Korea overall only,sen_print uk_copd uk_high wang_print dk_print kr_hospital,6,1.4684425,1.0910171,1.976434,0.0112546,19.8257169,74.780231,0.0957255
+M5 retain Korea strata only,sen_print uk_copd kr_copd kr_asthma uk_high wang_print dk_print,7,1.3652054,1.0289881,1.8112802,0.03092,18.7951873,68.0769343,0.0834446
+M6 omit UK only,sen_print kr_copd kr_asthma wang_print dk_print kr_hospital,6,1.2585018,0.9061252,1.7479115,0.1701152,10.2823311,51.3728943,0.0760129
+M7 substitute low-medium dose only,sen_print uk_copd kr_copd kr_asthma uk_low_mid wang_print dk_print kr_hospital,8,1.3203707,1.0741492,1.6230322,0.0083077,13.0074128,46.1845327,0.0350523
+M8 combine UK doses only,sen_print uk_copd kr_copd kr_asthma uk_any wang_print dk_print kr_hospital,8,1.3446744,1.0891421,1.6601591,0.0058854,13.5517425,48.3461258,0.0380228
+M9 ICU-free death ambiguity omit Denmark,sen_print uk_copd kr_copd kr_asthma uk_high wang_print kr_hospital,7,1.5295096,1.1108263,2.1059996,0.0092122,17.32346,65.3648866,0.1028302
+M10 Sen hospitalized denominator only,sen_hospital uk_copd kr_copd kr_asthma uk_high wang_print dk_print kr_hospital,8,1.3678217,1.0156409,1.8421237,0.0391906,24.6387213,71.5894347,0.1101391
+M11 Wang conditional reconstruction only,sen_print uk_copd kr_copd kr_asthma uk_high wang_combined_if_disjoint dk_print kr_hospital,8,1.4461583,1.0948766,1.9101456,0.0093649,21.9085021,68.0489339,0.091595
+M12 asthma both UK doses,kr_asthma uk_any,2,1.1346399,0.4223477,3.0482179,0.8021823,1.7592043,43.1561199,0.3083142
+M13 asthma positive series conditional,kr_asthma wang_combined_if_disjoint,2,0.7821978,0.5061293,1.2088482,0.2687163,0.4035466,0,0
+M14 hospitalized cohorts,sen_hospital kr_hospital,2,1.4985262,0.5198572,4.3196107,0.4539533,5.9431373,83.1738701,0.4864868
+M15 hospitalized cohorts and asthma series conditional,sen_hospital kr_hospital wang_combined_if_disjoint,3,1.1843461,0.6216958,2.2562094,0.6068794,8.3348483,76.0043624,0.2441567
+M16 full Korea and asthma series conditional,kr_full wang_combined_if_disjoint,2,1.5526415,0.4062295,5.9343202,0.5201341,11.222168,91.0890658,0.853455
+M17 nonoverlap including UK conditional,sen_hospital uk_copd uk_any kr_hospital wang_combined_if_disjoint,5,1.3168437,0.9685622,1.7903623,0.0790565,12.2447384,67.3329077,0.0763092
+M18 COPD hospitalized cohorts,sen_hospital kr_copd,2,1.1542879,0.6112575,2.179737,0.6582168,1.737854,42.4577653,0.0961848
+I0 printed ICU,chhiba_icu_print kr_respiratory dk_icu_print sen_icu wang_icu_print,5,1.3693056,0.430382,4.3565893,0.5945428,113.2504507,96.4680052,1.6190526
+I1 printed ICU omit Denmark,chhiba_icu_print kr_respiratory sen_icu wang_icu_print,4,2.0631831,1.2329427,3.4524917,0.00583,7.9671218,62.3452474,0.156952
+I2 Denmark denominator only,chhiba_icu_print kr_respiratory dk_icu sen_icu wang_icu_print,5,1.7509182,1.0874193,2.819257,0.0211751,17.6029484,77.2765339,0.1999519
+I3 ICU hospitalized Denmark Sen,dk_icu sen_icu,2,1.1615855,0.9266607,1.4560679,0.1938429,0.2929114,0,0
+I4 ICU hospitalized,dk_icu sen_icu chhiba_icu_hospital,3,1.1942726,0.9575954,1.4894462,0.1151444,1.5955294,0,0
+I5 ICU hospitalized conditional,dk_icu sen_icu chhiba_icu_hospital wang_icu_if_disjoint,4,1.0813527,0.8040282,1.4543317,0.6049384,5.9053047,49.1982185,0.0422544
+H0 printed admission,chhiba_admit sen_admit wang_admit_print,3,1.4880595,1.1587034,1.9110335,0.0018454,4.1237277,51.5001924,0.0244466
+H1 omit Wang,chhiba_admit sen_admit,2,1.7229003,1.3809435,2.1495344,1.4e-06,0.2959999,0,0
+H2 admission conditional,chhiba_admit sen_admit wang_admit_if_disjoint,3,1.3784117,0.9146545,2.0773075,0.1251073,11.5596602,82.6984534,0.1029491
