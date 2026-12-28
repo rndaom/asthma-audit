@@ -1,0 +1,4 @@
+result_index,case,count_2019,rate_per_100py,CI_low,CI_high,compatible_person_years_min,compatible_person_years_max
+1,first RSV respiratory illness,332,7.93,7.1,8.84,4183.995,4184.533
+3,WHO lower tract,206,4.75,4.13,5.45,4332.282,4335.225
+3,WHO severe lower tract,69,1.53,1.19,1.94,4495.114,4512.864

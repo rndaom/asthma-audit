@@ -1,0 +1,5 @@
+arm,individual_N_sum,individual_events_sum,pooled_N,pooled_events,N_difference,events_difference,crude_pct_individual_sum,crude_pct_pooled,weighted_pct_from_individual_tables,published_pct
+BGF 14.4,726,436,726,436,0,0,60.0551,60.0551,59.99139,60.0
+BGF 28.8,1179,627,1179,627,0,0,53.18066,53.18066,53.20243,53.2
+BFF Aerosphere,1210,667,1208,666,2,1,55.12397,55.13245,55.15175,55.2
+Symbicort,1196,698,1196,698,0,0,58.3612,58.3612,58.37193,58.4

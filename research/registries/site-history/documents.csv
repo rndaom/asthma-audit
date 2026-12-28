@@ -1,0 +1,52 @@
+NCT,label,document_date,upload_date,primary_completion,URL,retrieval
+NCT00079937,no study document in v2 snapshot,,,2008-03,https://clinicaltrials.gov/study/NCT00079937?tab=results,no file listed
+NCT00337675,no study document in v2 snapshot,,,2009-08,https://clinicaltrials.gov/study/NCT00337675?tab=results,no file listed
+NCT00783198,no study document in v2 snapshot,,,2011-05,https://clinicaltrials.gov/study/NCT00783198?tab=results,no file listed
+NCT01197794,no study document in v2 snapshot,,,2012-02,https://clinicaltrials.gov/study/NCT01197794?tab=results,no file listed
+NCT01199289,no study document in v2 snapshot,,,2011-12-21,https://clinicaltrials.gov/study/NCT01199289?tab=results,no file listed
+NCT01431950,no study document in v2 snapshot,,,2012-10,https://clinicaltrials.gov/study/NCT01431950?tab=results,no file listed
+NCT01436071,no study document in v2 snapshot,,,2012-06,https://clinicaltrials.gov/study/NCT01436071?tab=results,no file listed
+NCT01479621,no study document in v2 snapshot,,,2013-07,https://clinicaltrials.gov/study/NCT01479621?tab=results,no file listed
+NCT01576718,no study document in v2 snapshot,,,2013-07,https://clinicaltrials.gov/study/NCT01576718?tab=results,no file listed
+NCT01629823,no study document in v2 snapshot,,,2014-10,https://clinicaltrials.gov/study/NCT01629823?tab=results,no file listed
+NCT01995175,Statistical Analysis Plan,2018-05-18,2018-10-02,2017-10-03,https://cdn.clinicaltrials.gov/large-docs/75/NCT01995175/SAP_001.pdf,text extracted
+NCT02054130,no study document in v2 snapshot,,,2016-12-12,https://clinicaltrials.gov/study/NCT02054130?tab=results,no file listed
+NCT02258542,Statistical Analysis Plan,2017-12-11,2018-10-15,2017-10-18,https://cdn.clinicaltrials.gov/large-docs/42/NCT02258542/SAP_001.pdf,text extracted
+NCT02452190,Statistical Analysis Plan,2017-05-01,2018-12-05,2017-12-04,https://cdn.clinicaltrials.gov/large-docs/90/NCT02452190/SAP_001.pdf,text extracted
+NCT04157335,Statistical Analysis Plan,2024-06-20,2025-11-27,2024-08-06,https://cdn.clinicaltrials.gov/large-docs/35/NCT04157335/SAP_001.pdf,text extracted
+NCT04178967,Statistical Analysis Plan,2022-05-19,2022-06-30,2021-07-12,https://cdn.clinicaltrials.gov/large-docs/67/NCT04178967/SAP_001.pdf,text extracted
+NCT04250337,Statistical Analysis Plan,2021-10-15,2022-03-12,2021-08-11,https://cdn.clinicaltrials.gov/large-docs/37/NCT04250337/SAP_001.pdf,text extracted
+NCT04570657,Statistical Analysis Plan,2023-01-10,2023-12-12,2022-12-12,https://cdn.clinicaltrials.gov/large-docs/57/NCT04570657/SAP_001.pdf,text extracted
+NCT04609878,Statistical Analysis Plan,2025-03-24,2026-02-19,2025-03-21,https://cdn.clinicaltrials.gov/large-docs/78/NCT04609878/SAP_001.pdf,text extracted
+NCT04609904,Statistical Analysis Plan,2025-03-24,2026-02-19,2025-03-20,https://cdn.clinicaltrials.gov/large-docs/04/NCT04609904/SAP_001.pdf,text extracted
+NCT04718103,Statistical Analysis Plan,2024-04-03,2024-10-08,2024-04-11,https://cdn.clinicaltrials.gov/large-docs/03/NCT04718103/SAP_001.pdf,text extracted
+NCT04718389,Statistical Analysis Plan,2024-07-23,2026-03-13,2025-09-14,https://cdn.clinicaltrials.gov/large-docs/89/NCT04718389/SAP_001.pdf,text extracted
+NCT04719832,Statistical Analysis Plan,2023-12-14,2024-11-21,2023-11-21,https://cdn.clinicaltrials.gov/large-docs/32/NCT04719832/SAP_001.pdf,text extracted
+NCT05202262,Statistical Analysis Plan,2024-11-27,2025-09-18,2025-02-26,https://cdn.clinicaltrials.gov/large-docs/62/NCT05202262/SAP_001.pdf,text extracted
+NCT05243680,Statistical Analysis Plan,2024-07-23,2025-11-18,2025-05-19,https://cdn.clinicaltrials.gov/large-docs/80/NCT05243680/SAP_001.pdf,text extracted
+NCT05274750,Statistical Analysis Plan,2024-07-15,2025-07-30,2024-07-30,https://cdn.clinicaltrials.gov/large-docs/50/NCT05274750/SAP_001.pdf,text extracted
+NCT05274815,Statistical Analysis Plan,2023-11-09,2025-08-26,2024-09-09,https://cdn.clinicaltrials.gov/large-docs/15/NCT05274815/SAP_001.pdf,text extracted
+NCT05281523,Statistical Analysis Plan,2024-07-15,2025-07-09,2024-07-12,https://cdn.clinicaltrials.gov/large-docs/23/NCT05281523/SAP_001.pdf,text extracted
+NCT05398263,Statistical Analysis Plan,2025-02-05,2026-06-17,2025-03-24,https://cdn.clinicaltrials.gov/large-docs/63/NCT05398263/SAP_005.pdf,text extracted
+NCT05755906,Statistical Analysis Plan,2024-11-27,2025-10-02,2024-11-19,https://cdn.clinicaltrials.gov/large-docs/06/NCT05755906/SAP_001.pdf,text extracted
+NCT06372496,Statistical Analysis Plan,2025-08-08,2026-07-27,2025-07-28,https://cdn.clinicaltrials.gov/large-docs/96/NCT06372496/SAP_001.pdf,text extracted
+NCT01995175,Study Protocol,2017-12-15,2018-10-02,2017-10-03,https://cdn.clinicaltrials.gov/large-docs/75/NCT01995175/Prot_000.pdf,text extracted
+NCT02258542,Study Protocol,2016-12-16,2018-10-15,2017-10-18,https://cdn.clinicaltrials.gov/large-docs/42/NCT02258542/Prot_000.pdf,text extracted
+NCT02452190,Study Protocol,2016-10-24,2018-12-05,2017-12-04,https://cdn.clinicaltrials.gov/large-docs/90/NCT02452190/Prot_000.pdf,text extracted
+NCT04157335,Study Protocol,2024-03-20,2025-11-28,2024-08-06,https://cdn.clinicaltrials.gov/large-docs/35/NCT04157335/Prot_000.pdf,text extracted
+NCT04178967,Study Protocol,2020-05-20,2022-06-30,2021-07-12,https://cdn.clinicaltrials.gov/large-docs/67/NCT04178967/Prot_000.pdf,text extracted
+NCT04250337,Study Protocol,2020-05-13,2022-03-12,2021-08-11,https://cdn.clinicaltrials.gov/large-docs/37/NCT04250337/Prot_000.pdf,text extracted
+NCT04570657,Study Protocol,2022-03-08,2023-12-12,2022-12-12,https://cdn.clinicaltrials.gov/large-docs/57/NCT04570657/Prot_000.pdf,text extracted
+NCT04609878,Study Protocol,2024-11-19,2026-02-19,2025-03-21,https://cdn.clinicaltrials.gov/large-docs/78/NCT04609878/Prot_000.pdf,text extracted
+NCT04609904,Study Protocol,2024-11-19,2026-02-19,2025-03-20,https://cdn.clinicaltrials.gov/large-docs/04/NCT04609904/Prot_000.pdf,text extracted
+NCT04718103,Study Protocol,2022-04-05,2024-10-08,2024-04-11,https://cdn.clinicaltrials.gov/large-docs/03/NCT04718103/Prot_000.pdf,text extracted
+NCT04718389,Study Protocol,2024-08-23,2026-03-13,2025-09-14,https://cdn.clinicaltrials.gov/large-docs/89/NCT04718389/Prot_000.pdf,text extracted
+NCT04719832,Study Protocol,2022-04-08,2024-11-21,2023-11-21,https://cdn.clinicaltrials.gov/large-docs/32/NCT04719832/Prot_000.pdf,text extracted
+NCT05202262,Study Protocol,2024-11-07,2025-09-18,2025-02-26,https://cdn.clinicaltrials.gov/large-docs/62/NCT05202262/Prot_000.pdf,text extracted
+NCT05243680,Study Protocol,2025-01-16,2025-11-18,2025-05-19,https://cdn.clinicaltrials.gov/large-docs/80/NCT05243680/Prot_000.pdf,text extracted
+NCT05274750,Study Protocol,2024-06-26,2025-07-30,2024-07-30,https://cdn.clinicaltrials.gov/large-docs/50/NCT05274750/Prot_000.pdf,text extracted
+NCT05274815,Study Protocol,2022-11-10,2025-08-26,2024-09-09,https://cdn.clinicaltrials.gov/large-docs/15/NCT05274815/Prot_000.pdf,text extracted
+NCT05281523,Study Protocol,2024-06-26,2025-07-09,2024-07-12,https://cdn.clinicaltrials.gov/large-docs/23/NCT05281523/Prot_000.pdf,text extracted
+NCT05398263,Study Protocol,2023-03-28,2026-06-17,2025-03-24,https://cdn.clinicaltrials.gov/large-docs/63/NCT05398263/Prot_004.pdf,text extracted
+NCT05755906,Study Protocol,2024-10-15,2025-10-02,2024-11-19,https://cdn.clinicaltrials.gov/large-docs/06/NCT05755906/Prot_000.pdf,text extracted
+NCT06372496,Study Protocol,2025-03-21,2026-07-27,2025-07-28,https://cdn.clinicaltrials.gov/large-docs/96/NCT06372496/Prot_000.pdf,text extracted

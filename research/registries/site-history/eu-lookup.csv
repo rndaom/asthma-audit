@@ -1,0 +1,23 @@
+NCT,EudraCT,ID_source,mode,query,URL,response
+NCT00783198,2008-003863-38,https://clinicaltrials.gov/api/v2/studies/NCT00783198,search,NCT00783198,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT00783198,no matches
+NCT00783198,2008-003863-38,https://clinicaltrials.gov/api/v2/studies/NCT00783198,search,2008-003863-38,https://www.clinicaltrialsregister.eu/ctr-search/search?query=2008-003863-38,no matches
+NCT00783198,2008-003863-38,https://clinicaltrials.gov/api/v2/studies/NCT00783198,search,P05233,https://www.clinicaltrialsregister.eu/ctr-search/search?query=P05233,no matches
+NCT00783198,2008-003863-38,https://clinicaltrials.gov/api/v2/studies/NCT00783198,search,MK-3641-002,https://www.clinicaltrialsregister.eu/ctr-search/search?query=MK-3641-002,no matches
+NCT00783198,2008-003863-38,https://clinicaltrials.gov/api/v2/studies/NCT00783198,result,2008-003863-38/results,https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-003863-38/results,no public results
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,search,NCT01431950,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT01431950,no matches
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,search,2011-001895-20,https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-001895-20,no matches
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,search,114496,https://www.clinicaltrialsregister.eu/ctr-search/search?query=114496,no matches
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,search,FFA114496,https://www.clinicaltrialsregister.eu/ctr-search/search?query=FFA114496,no matches
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,result,2011-001895-20/results,https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001895-20/results,no public results
+NCT01431950,2011-001895-20,https://www.gsk-studyregister.com/trials/114496,protocol,2011-001895-20/FR,https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001895-20/FR,trial not found
+NCT01436071,2011-001901-29,https://www.gsk-studyregister.com/trials/115283,search,NCT01436071,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT01436071,no matches
+NCT01436071,2011-001901-29,https://www.gsk-studyregister.com/trials/115283,search,2011-001901-29,https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-001901-29,no matches
+NCT01436071,2011-001901-29,https://www.gsk-studyregister.com/trials/115283,search,115283,https://www.clinicaltrialsregister.eu/ctr-search/search?query=115283,no matches
+NCT01436071,2011-001901-29,https://www.gsk-studyregister.com/trials/115283,search,FFA115283,https://www.clinicaltrialsregister.eu/ctr-search/search?query=FFA115283,no matches
+NCT01436071,2011-001901-29,https://www.gsk-studyregister.com/trials/115283,result,2011-001901-29/results,https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001901-29/results,no public results
+NCT01629823,,https://clinicaltrials.gov/api/v2/studies/NCT01629823,search,NCT01629823,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT01629823,no matches
+NCT01629823,,https://clinicaltrials.gov/api/v2/studies/NCT01629823,search,ALA-ACRC-13,https://www.clinicaltrialsregister.eu/ctr-search/search?query=ALA-ACRC-13,no matches
+NCT01995175,,https://clinicaltrials.gov/api/v2/studies/NCT01995175,search,NCT01995175,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT01995175,no matches
+NCT01995175,,https://clinicaltrials.gov/api/v2/studies/NCT01995175,search,200150,https://www.clinicaltrialsregister.eu/ctr-search/search?query=200150,no matches
+NCT06372496,,https://clinicaltrials.gov/api/v2/studies/NCT06372496,search,NCT06372496,https://www.clinicaltrialsregister.eu/ctr-search/search?query=NCT06372496,no matches
+NCT06372496,,https://clinicaltrials.gov/api/v2/studies/NCT06372496,search,219912,https://www.clinicaltrialsregister.eu/ctr-search/search?query=219912,no matches
