@@ -1,0 +1,4 @@
+source,record_id,doi,pmcid,year,match_field,open_access,in_epmc,snapshot_file,covered_source,covered_ref,checked_date
+MED,29011140,,PMC5232010,1926,title,Y,Y,data/broad/index-0700.csv,master_direct,IDX-645,2026-12-28
+MED,29012876,,PMC5169755,1935,title,Y,Y,data/broad/index-0700.csv,master_direct,IDX-644,2026-12-28
+PMC,PMC2450018,,PMC2450018,1929,title,N,Y,data/broad/index-0700.csv,prior_direct_all,data/direct/index-0200.csv,2026-12-28
