@@ -1,0 +1,3 @@
+pmcid,pmid,doi,pub_year,journal,pubmed_comments_corrections,crossref_updates,crossref_cited_by,openalex_is_retracted,openalex_cited_by,pubmed_cited_in,access_status_2026_12_28
+PMC11450442,39363768,10.4168/aair.2024.16.5.490,2024,Allergy Asthma Immunol Res,none,none,1,False,1,0,PubMed XML + CrossRef + OpenAlex HTTP 200; OpenAlex citing-works list HTTP 429
+PMC11982636,40204510,10.4168/aair.2025.17.2.271,2025,Allergy Asthma Immunol Res,none,none,0,False,0,0,PubMed XML + CrossRef + OpenAlex HTTP 200; 0 citing works
