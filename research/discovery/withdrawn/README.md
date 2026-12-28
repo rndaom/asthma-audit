@@ -29,7 +29,15 @@ Together with 28222, 31694 and 17103 above, the following twelve rows account fo
 - Four exact title candidates illustrate why titles cannot establish an article’s status. **61121** returns [the notice itself](https://pubmed.ncbi.nlm.nih.gov/37946964/). **56534** finds a [preprint](https://europepmc.org/article/PPR/PPR645259) with the title of a [retracted journal paper](https://doi.org/10.1155/2023/9864582). No withdrawal of that preprint was established. **36217** and **4920** match [a different journal DOI](https://pubmed.ncbi.nlm.nih.gov/31734469/) and [a different publication](https://pubmed.ncbi.nlm.nih.gov/21692888/) respectively. Crossref records label the [first correction](https://api.crossref.org/works/10.1016/j.yrmex.2019.100012) and [second correction](https://api.crossref.org/works/10.1016/j.jaci.2014.03.004) as errata in publisher metadata and retractions in Retraction Watch. Do not transfer either flag by title.
 - **32783–32785** are three versions linked to [one vitamin C review withdrawal](https://pubmed.ncbi.nlm.nih.gov/24155047/). **25061** is the known [antibiotic study retraction and republication](https://pubmed.ncbi.nlm.nih.gov/33464281/). An original, notice and replacement must not be counted as separate trials.
 
-## Coverage and reproduction
+## Full search comparison
+
+[All 878 matches](complete/matches.csv) use all 30 broad index segments and the earlier direct inventory. Of these, 856 matched an original article identifier, four more matched only a notice identifier, and 18 entered through a title or a previously documented citation trail. These are records in the external database. They include incidental mentions, updates and more than one event for the same article. The [counts](complete/counts.json) classify 785 retractions, 54 expressions of concern, 34 corrections and five reinstatements.
+
+Of 386 additional source records since the earlier comparison, 336 link to an existing original or notice review. The other 50 require separate evaluation, including 20 expressions of concern, 17 retractions, ten corrections and three reinstatements. A link to a reviewed article does not itself confirm the event in this edition. The presence of a source record alone does not establish an asthma-related error.
+
+To repeat the full comparison from this directory, use `python -B compare.py --broad -1 --include-extensions --out complete`. The frozen inputs included 225 direct and 735 broad search pages for title checks. Check the two `title_pages` counts when using a partial local cache. The original comparison below remains available separately.
+
+## Earlier coverage and reproduction
 
 [Crossref Retraction Watch data](https://gitlab.com/crossref/retraction-watch-data/-/tree/fd02de51641b7a45082217e496bbc7122b53c9c9), 24 December 2026 edition, accessed 28 December 2026. [Crossref’s licensing table](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/) identifies the database as CC0. [Source documentation](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/) notes that coverage is less comprehensive for corrections and concerns. This edition cannot establish coverage through 28 December. Crossref incorporates these records, so agreement with that field in its API is not independent corroboration.
 
