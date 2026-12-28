@@ -32,3 +32,9 @@ Keep public metadata, aggregate calculations and original commentary here. Exclu
 [Search methods and coverage](data/README.md) · [Registry inventory](research/registries/inventory.csv) · [Published interval checks](research/intervals) · [Dataset overlap](research/datasets) · [Inhaler identifiers](research/product)
 
 [US federal findings](research/enforcement/ori.md) · [Canada](research/enforcement/canada.md) · [UK](research/enforcement/uk.md) · [Japan](research/japan) · [Spanish and Portuguese records](research/latam) · [Financial disclosures](research/disclosures-gina) · [Selective reporting studies](research/disclosure)
+
+## Additional checks
+
+- The [publication notice ledger](research/notices/REPORT.md) covers 645 initial records and 102 additional candidates. These include corrections and false matches. Some classifications rest on metadata. The validation log identifies 86 dates recorded at partial or nonstandard precision.
+- The [registry audit](research/registries/README.md) separates the 5,347 asthma condition records from 249 more records with asthma outcome measures. See [safety and validity exclusions](research/registries/duplicates/QUALITY.md) for the underlying sources.
+- The [three-year trial](research/intervals/chawes.md) reports 69 asthma diagnoses while its two groups sum to 79. The [six-year trial check](research/intervals/vdaart-check.md) traces another discrepancy through a review. Neither reconstruction establishes the cause of the discrepancy.

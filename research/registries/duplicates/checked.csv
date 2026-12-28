@@ -1,0 +1,59 @@
+A,B,assessment,locator,PMID
+NCT00634036,NCT00787644,likely same GLITZ trial,Identical flow by arm and withdrawal cause despite 23 vs 28 enrolled. See stopped report,26610598
+NCT00267202,NCT00329381,likely parent and site,Protocol CIGE025AUS23 normalized match. Sponsor multicentre 275 vs Jackson 14 and matching 26 week intervention,
+NCT00329381,NCT00691873,likely same site cohort,University of Mississippi Medical Center Jackson. Both n=14 same official title dates summary and primary reaction endpoint,
+NCT00514436,NCT00910585,probable overlap,St Louis Asthma Coach age 2–8 Medicaid hospitalization January 1997 ES08711. 189 versus 191 unresolved,
+NCT00826969,NCT03839433,possible common protocol,BY9010/CH-101 Basel 320 mcg four weeks mannitol endpoint. Nonoverlapping dates and 64 vs 72 leave independent cohorts possible,
+NCT00817817,NCT00975741,probable overlap,Identical official title and October 2002 mometasone DPI study. Article methods 74 randomized vs 93 and 97 registry enrollment. PubMed indexes only second NCT,20835586
+NCT03899740,NCT03934801,probable duplicate panel,Same OCS taper Delphi in Montpellier with identical dates and descriptions. 30 estimated versus 140 actual. Expert panel rather than patient trial,33112646
+NCT04653116,NCT06811155,probable duplicate,Malaga cross-sectional study same official title and stated aim. FIM vs FIS-ASP-2020-01 overlapping dates 300 estimated vs 288 actual,
+NCT06239441,NCT06348173,likely shared patients,Same ethics ID 2021-2190 at Montreal Sacre-Coeur anti IL5 clinic. Initiation windows 2012–20 vs 2016–20 and 108 vs 109 prevent exact subset claim,
+NCT00006565,NCT00395096,secondary analysis,Second description and eligibility name CAP parent. Both 225. Shared cotinine citation uses 222,15743729
+NCT00001908,NCT00001909,ancillary study,First eligibility requires enrollment in 99-I-0115,
+NCT00001909,NCT00017693,unresolved title match,First beta agonist monotherapy vs steroid-dependent patients in the 62-person paper,11398072
+NCT01606306,NCT01606319,shared factorial population,AVICA methods two-step randomization to controller sequence and analgesic in 300 children,27532828
+NCT00576069,NCT01225913,likely linked,Same investigator site official title and study dates. 20070934 versus 20070934A exacerbation assessment. Actual overlap unclear,22560478
+NCT00576069,NCT03263130,different eligibility,Asthma nonsmokers vs COPD current or former smokers. Shared investigator literature,
+NCT05028153,NCT05043116,planned linked interventions,Protocol methods 250 acute and 320 prevention independent allocation. Both now target 320. Actual overlap pending,35418427
+NCT06560255,NCT06570889,distinct allocation,Protocol methods 4000 assigned to one of two 2000-person pregnancy trials,39740942
+NCT05992519,NCT07011394,distinct child and adult substudies,DIVE and DIVE2 within PROPULSION SANTE NCT06981169 protocol methods,41314665
+NCT01061424,NCT01065883,distinct school cohorts,Abstract results elementary 51 and high school 50,25162304
+NCT00532363,NCT00532831,joint analysis membership uncertain,Article methods obese 44 and nonobese 44 cites both. Each record lists 44. Cannot assign strata to registrations from abstract,18641097
+NCT07137923,NCT07138027,linked clinic trials,Common implementation protocol. Clinic unit and successive strategies make participant counts inappropriate,42602550
+NCT00044811,NCT00044824,possible parallel protocols,Matching titles summary and estimated 1000. Protocols 3001 and 3002 under M016455. No actual enrollment comparison,
+NCT01863654,NCT01943942,distinct formulations,Same 32 and dates but protocols 117012 and 117015 compare 5 mg chewable vs 10 mg tablets,
+NCT02712047,NCT02719899,date collision,Same 28 and dates but FF VI FeNO and food interventions differ,
+NCT06573164,NCT06918418,date collision,Same 60 and dates but different interventions Hangzhou vs Multan,
+NCT00491790,NCT00494572,distinct age groups,Ages 2–5 and 6–18,
+NCT00215358,NCT00215371,related protocols overlap unknown,DL-048 vs DL-050 both 32 start July 2002 with a shared city Medford,
+NCT00733317,NCT00733473,possible overlap,Emergency vs inpatient setting Ankara identical 100 September 2007. Distinct local numbers,
+NCT00784953,NCT01647646,possible overlap,Real life asthma control same official title and overlapping timelines different sponsors n=842 vs 200,
+NCT00770315,NCT00783198,parallel trial signal,Shared MK code but different EudraCT identifiers 2008-003864-20 and 2008-003863-38 and separate papers,23622121
+NCT04191434,NCT04191447,different doses and severity,Flamboyant 125/12 moderate versus 200/12 severe,
+NCT04658992,NCT04714489,different ages,Feilike minors vs adults,
+NCT04944160,NCT05348616,possible historical overlap,RSV surveillance 502 and 502_4. Check years before counting admissions,
+NCT05348616,NCT05348655,possible historical overlap,RSV surveillance Lyon 502_4 versus 502_3. Overlapping duration and outcome,
+NCT03676413,NCT04665895,distinct protocols,BREATH vs ANASSA sequential powder comparisons,
+NCT03676413,NCT05664061,distinct protocols,BREATH vs AERO sequential comparisons and latter enrollment estimated,
+NCT04665895,NCT05664061,distinct protocols,ANASSA vs AERO sequential comparisons,
+NCT07276724,NCT07359846,parallel protocol signal,SOLAIRIA 1 and 2 distinct identifiers 301 and 302 differing site counts,
+NCT07772921,NCT07869043,parallel protocol signal,Tilrekimig C4531037 vs C4531009 different site lists,
+NCT07904052,NCT07904195,parallel protocol signal,Allergoid study 063 vs 069 differing site lists,
+NCT00113633,NCT00124176,identifier collision,Video follow-up education vs levalbuterol intervention despite 2004-12-4130,
+NCT04289714,NCT04896502,identifier collision,239759 London adherence feasibility vs Little Rock home assessment,
+NCT05728749,NCT06567977,regional protocols,TriMaximize France versus Poland. Do not add to any combined report,
+NCT03073187,NCT03329066,successive protocols,School sleep I vs II shared grant. Overlap not quantified,
+NCT03460834,NCT04113746,possible overlap,Asthma and obesity observational vs pilot shared sites grant and time,
+NCT05111262,NCT05689983,related protocols,Same grants concurrent symptom driven therapy and adolescent study. Membership unresolved,
+NCT05137223,NCT05832437,successive protocols,BREATHE focus groups versus trial and post-trial,
+NCT00772538,NCT00776984,pooled endpoints,See pooled.csv,
+NCT01172808,NCT01172821,pooled endpoints,See pooled.csv,
+NCT02676076,NCT02676089,pooled endpoints,See pooled.csv,31582314
+NCT04609878,NCT04609904,pooled endpoints,See pooled.csv,41692019
+NCT05202262,NCT05755906,pooled endpoints,See pooled.csv,42741605
+NCT05274750,NCT05281523,pooled endpoints,See pooled.csv,40037388
+NCT03280537,NCT03280550,parallel protocol signal,POLYP 2 GA39855 versus POLYP 1 GA39688 and shared extension NCT03478930,
+NCT04531358,NCT04532762,distinct products shared site,Vienna 42 each Aug–Dec 2020 Callergin versus Coldamaris. Individual overlap unknown,
+NCT07690371,NCT07711418,parallel protocol signal,Identical planned 510 but protocols 25-358-09 versus 25-358-10 and different regional identifiers,
+NCT03428646,NCT03992417,related observational studies,Atopic dermatitis separate protocols R668-AD-1762 vs OBS15990 with different site lists,
+NCT05545072,NCT06461949,no enrolled overlap,First terminated with five second withdrawn with zero,

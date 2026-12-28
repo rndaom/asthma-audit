@@ -1,0 +1,105 @@
+NCT,PMID,outcome,analysis,type,registry_estimate,low,high,p,paper_estimate,paper_low,paper_high,paper_p,scale,p_review,URL
+NCT00414817,22216772,1,1,PRIMARY,0.018,0.006,0.03,.002,0.02,0.01,0.03,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/22216772/
+NCT01312961,23688323,1,1,PRIMARY,0.077,0.021,0.28,<0.0001,0.08,0.02,0.28,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/23688323/
+NCT01086384,24253831,1,1,PRIMARY,0.795,0.642,0.985,,0.795,0.642,0.985,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/24253831/
+NCT00861926,24321801,2,2,PRIMARY,0.636,0.494,0.82,<0.001,0.64,0.49,0.82,=0.0005,1,same side,https://pubmed.ncbi.nlm.nih.gov/24321801/
+NCT00812929,24717789,2,7,SECONDARY,6.3,3.06,9.54,,6.30,3.06,9.54,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/24717789/
+NCT00812929,24717789,2,6,SECONDARY,3.49,1.02,5.95,,3.49,1.02,5.95,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/24717789/
+NCT01425801,25398689,1,4,PRIMARY,0.274,0.221,0.327,<0.0001,0.274,0.221,0.327,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/25398689/
+NCT01360021,25596138,1,1,PRIMARY,1.1,1.06,1.14,0.001,1.10,1.06,1.14,< 0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/25596138/
+NCT01360021,25596138,1,2,PRIMARY,1.01,0.97,1.05,,1.01,0.97,1.05,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/25596138/
+NCT01360021,25596138,2,1,PRIMARY,1.03,0.99,1.08,,1.03,0.99,1.08,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/25596138/
+NCT01172808,25682232,18,2,PRIMARY,1.32,1.02,1.71,0.0348,1.32,1.02,1.71,=0.035,1,same side,https://pubmed.ncbi.nlm.nih.gov/25682232/
+NCT01172821,25682232,18,2,PRIMARY,1.32,1.02,1.71,0.0348,1.32,1.02,1.71,=0.035,1,same side,https://pubmed.ncbi.nlm.nih.gov/25682232/
+NCT01287039,25736990,1,1,PRIMARY,0.501,0.3726,0.6737,<0.0001,0.50,0.37,0.67,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/25736990/
+NCT01430403,26518090,1,1,PRIMARY,0.48,0.25,0.92,0.03,0.48,0.25,0.92,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/26518090/
+NCT01430403,26518090,2,1,PRIMARY,0.73,0.33,1.64,0.45,0.73,0.33,1.64,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/26518090/
+NCT01272635,26575060,1,1,PRIMARY,0.64,0.41,0.98,0.04,0.64,0.41,0.98,= .04,1,same side,https://pubmed.ncbi.nlm.nih.gov/26575060/
+NCT01854047,27130691,1,1,PRIMARY,0.21,0.06,0.36,0.0063,0.21,0.06,0.36,=0.0063,1,same side,https://pubmed.ncbi.nlm.nih.gov/27130691/
+NCT01606319,27532828,1,1,PRIMARY,0.94,0.69,1.28,0.67,0.94,0.69,1.28,=0.67,1,same side,https://pubmed.ncbi.nlm.nih.gov/27532828/
+NCT01462344,27579634,2,1,PRIMARY,0.859,0.729,1.012,,0.86,0.73,1.01,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/27579634/
+NCT01444430,27579635,2,1,PRIMARY,0.835,0.745,0.937,0.002,0.84,0.74,0.94,=0.002,1,same side,https://pubmed.ncbi.nlm.nih.gov/27579635/
+NCT01914757,27609406,1,1,PRIMARY,0.64,0.49,0.85,0.002,0.64,0.49,0.85,=0.0018,1,same side,https://pubmed.ncbi.nlm.nih.gov/27609406/
+NCT01914757,27609406,1,2,PRIMARY,0.72,0.54,0.95,0.019,0.72,0.54,0.95,=0.0188,1,same side,https://pubmed.ncbi.nlm.nih.gov/27609406/
+NCT01928771,27609408,1,1,PRIMARY,0.55,0.42,0.71,<0.001,0.55,0.42,0.71,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/27609408/
+NCT01928771,27609408,8,2,SECONDARY,-0.25,-0.45,-0.06,0.012,-0.25,-0.45,-0.06,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/27609408/
+NCT01868061,27616196,4,1,PRIMARY,0.74,0.54,1.01,0.0571,0.74,0.54,1.01,=0.0609,1,same side,https://pubmed.ncbi.nlm.nih.gov/27616196/
+NCT01868061,27616196,4,2,PRIMARY,0.74,0.54,1.01,0.0560,0.74,0.54,1.01,=0.0609,1,same side,https://pubmed.ncbi.nlm.nih.gov/27616196/
+NCT02322788,28232118,1,3,PRIMARY,0.92,0.75,1.13,,0.92,0.75,1.13,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/28232118/
+NCT02322788,28232118,1,4,PRIMARY,0.88,0.72,1.08,,0.88,0.72,1.08,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/28232118/
+NCT02281318,28395936,1,1,PRIMARY,-7.7,-10.5,-4.9,<0.001,-7.7,-10.5,-4.9,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/28395936/
+NCT01706198,28903864,1,1,PRIMARY,2.0,1.7,2.34,<0.001,2.00,1.70,2.34,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/28903864/
+NCT01634113,29361462,1,1,PRIMARY,-0.08,-0.312,0.152,0.4963,-0.080,-0.312,0.152,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/29361462/
+NCT02224157,29768147,2,1,SECONDARY,0.955,0.777,1.174,0.664,0.96,0.78,1.17,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/29768147/
+NCT02149199,29768149,1,2,PRIMARY,0.64,0.57,0.73,,0.64,0.57,0.73,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/29768149/
+NCT02149199,29768149,19,1,SECONDARY,0.36,0.27,0.49,<0.001,0.36,0.27,0.49,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/29768149/
+NCT02149199,29768149,19,2,SECONDARY,0.83,0.59,1.16,0.279,0.83,0.59,1.16,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/29768149/
+NCT02161757,29792288,1,1,PRIMARY,0.93,0.72,1.21,0.5859,0.93,0.72,1.21,=0.59,1,same side,https://pubmed.ncbi.nlm.nih.gov/29792288/
+NCT02194699,29792288,1,1,PRIMARY,0.84,0.53,1.34,0.4656,0.84,0.53,1.34,=0.47,1,same side,https://pubmed.ncbi.nlm.nih.gov/29792288/
+NCT02449473,29793857,1,1,PRIMARY,1.43,0.63,3.27,0.3862,1.43,0.63,3.27,=0.39,1,same side,https://pubmed.ncbi.nlm.nih.gov/29793857/
+NCT02449473,29793857,2,1,SECONDARY,1.21,1.0,1.48,0.0546,1.21,1.00,1.48,=0.055,1,same side,https://pubmed.ncbi.nlm.nih.gov/29793857/
+NCT02712047,30001712,1,25,PRIMARY,0.72,0.61,0.86,,0.72,0.61,0.86,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/30001712/
+NCT02446418,30053956,1,1,PRIMARY,0.8,0.1,1.5,0.033,0.8,0.1,1.5,= 0.033,1,same side,https://pubmed.ncbi.nlm.nih.gov/30053956/
+NCT01471340,30537475,1,1,PRIMARY,1.22,0.76,1.94,0.411,1.22,0.76,1.94,= .411,1,same side,https://pubmed.ncbi.nlm.nih.gov/30537475/
+NCT01471340,30537475,2,1,SECONDARY,0.89,0.8,0.98,0.021,0.89,0.80,0.98,= .021,1,same side,https://pubmed.ncbi.nlm.nih.gov/30537475/
+NCT02676076,31582314,2,1,PRIMARY,0.846,0.725,0.987,0.033,0.85,0.73,0.99,=0.033,1,same side,https://pubmed.ncbi.nlm.nih.gov/31582314/
+NCT02483975,32042286,2,1,PRIMARY,0.93,0.8096,1.062,,0.93,0.8096,1.0620,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/32042286/
+NCT02452190,32066536,1,1,PRIMARY,0.79,0.562,1.124,0.194,0.79,0.56,1.12,=0.19,1,same side,https://pubmed.ncbi.nlm.nih.gov/32066536/
+NCT02501629,32066536,1,1,PRIMARY,1.23,0.702,2.157,0.468,1.23,0.70,2.16,=0.47,1,same side,https://pubmed.ncbi.nlm.nih.gov/32066536/
+NCT02687815,32840597,1,1,PRIMARY,1.13,0.69,1.85,0.63,1.13,0.69,1.85,= .63,1,same side,https://pubmed.ncbi.nlm.nih.gov/32840597/
+NCT02924688,32918892,4,1,SECONDARY,-0.057,-0.124,0.01,0.094,-0.06,-0.12,0.01,=0.094,1,same side,https://pubmed.ncbi.nlm.nih.gov/32918892/
+NCT02555683,32979986,1,1,PRIMARY,1.04,0.77,1.41,0.800,1.04,0.77,1.41,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/32979986/
+NCT02555683,32979986,5,1,PRIMARY,0.96,0.75,1.22,0.819,0.96,0.75,1.22,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/32979986/
+NCT03380429,33334936,1,1,PRIMARY,12.0,5.2,18.8,<0.001,12.0,5.2,18.8,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33334936/
+NCT03170271,33357499,1,1,PRIMARY,0.51,0.39,0.65,<0.0001,0.51,0.39,0.65,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33357499/
+NCT03170271,33357499,2,1,SECONDARY,-8.11,-11.41,-4.82,<0.0001,-8.11,-11.41,-4.82,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33357499/
+NCT03347279,33979488,1,1,PRIMARY,0.44,0.37,0.53,<0.001,0.44,0.37,0.53,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33979488/
+NCT03347279,33979488,2,1,PRIMARY,0.59,0.46,0.75,<0.001,0.59,0.46,0.75,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33979488/
+NCT03347279,33979488,5,1,SECONDARY,-0.33,-0.46,-0.2,<0.001,-0.33,-0.46,-0.20,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/33979488/
+NCT03387852,34706171,1,2,PRIMARY,0.52,0.256,1.057,=0.0709,0.52,0.26,1.06,= 0.07,1,same side,https://pubmed.ncbi.nlm.nih.gov/34706171/
+NCT02995733,35213105,1,1,PRIMARY,0.85,0.72,0.999,0.048,0.85,0.72,0.999,= 0.048,1,same side,https://pubmed.ncbi.nlm.nih.gov/35213105/
+NCT02995733,35213105,2,1,SECONDARY,0.9,0.5,1.2,,0.9,0.5,1.2,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35213105/
+NCT02995733,35213105,3,1,SECONDARY,0.04,0.02,0.05,,0.04,0.02,0.05,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35213105/
+NCT02995733,35213105,4,1,SECONDARY,0.8,0.67,0.95,,0.80,0.67,0.95,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35213105/
+NCT03683576,35248549,1,1,PRIMARY,0.674,0.398,1.142,0.1425,0.674,0.398,1.142,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35248549/
+NCT03683576,35248549,1,2,PRIMARY,0.677,0.399,1.149,0.1482,0.677,0.399,1.149,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35248549/
+NCT03683576,35248549,1,3,PRIMARY,0.651,0.385,1.1,0.1086,0.651,0.385,1.100,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35248549/
+NCT03406078,35364018,1,1,PRIMARY,1.28,0.69,2.35,0.434,1.28,0.69,2.35,=0.43,1,same side,https://pubmed.ncbi.nlm.nih.gov/35364018/
+NCT01875003,35846226,1,2,PRIMARY,0.49,0.28,0.83,,0.49,0.28,0.83,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35846226/
+NCT01875003,35846226,1,1,PRIMARY,0.6,0.35,1.03,,0.60,0.35,1.03,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/35846226/
+NCT04813354,36368290,3,1,SECONDARY,0.25,0.03,0.74,0.005,0.25,0.03,0.74,= 0.005,1,same side,https://pubmed.ncbi.nlm.nih.gov/36368290/
+NCT03706079,36702146,1,1,SECONDARY,0.42,0.35,0.51,,0.42,0.35,0.51,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/36702146/
+NCT03847896,37003355,1,3,PRIMARY,80.7,28.4,132.9,0.003,80.7,28.4,132.9,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/37003355/
+NCT03847896,37003355,2,3,PRIMARY,132.8,63.6,201.9,<0.001,132.8,63.6,201.9,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/37003355/
+NCT03847896,37003355,2,5,PRIMARY,120.8,51.5,190.1,<0.001,120.8,51.5,190.1,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/37003355/
+NCT03562195,38770009,1,2,PRIMARY,0.35,0.24,0.5,<0.001,0.35,0.24,0.50,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/38770009/
+NCT04719832,39248309,1,1,PRIMARY,0.42,0.3,0.59,< 0.001,0.42,0.30,0.59,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/39248309/
+NCT04718103,39248309,1,1,PRIMARY,0.52,0.36,0.73,<0.001,0.52,0.36,0.73,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/39248309/
+NCT04092582,39250147,1,1,PRIMARY,0.9,0.55,1.47,0.6835,0.90,0.55,1.47,= 0.6835,1,same side,https://pubmed.ncbi.nlm.nih.gov/39250147/
+NCT04145219,39678704,1,1,PRIMARY,1.0,0.5,1.4,<0.0001,1.0,0.5,1.4,< 0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/39678704/
+NCT04400318,39947221,1,1,PRIMARY,9.81,3.13,30.82,<0.001,9.8,3.1,30.8,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/39947221/
+NCT04400318,39947221,2,1,PRIMARY,21.76,-7.73,51.25,0.138,21.8,-7.7,51.3,=0.14,1,same side,https://pubmed.ncbi.nlm.nih.gov/39947221/
+NCT05274750,40037388,1,1,PRIMARY,-0.7,-1.1,-0.3,<0.001,-0.7,-1.1,-0.3,<0.001,1,same side,https://pubmed.ncbi.nlm.nih.gov/40037388/
+NCT05505734,40388330,2,1,SECONDARY,0.539,0.397,0.733,<0.001,0.54,0.40,0.73,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/40388330/
+NCT05505734,40388330,5,1,SECONDARY,0.47,0.34,0.64,<0.001,0.47,0.34,0.64,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/40388330/
+NCT04998604,41033334,1,1,PRIMARY,-1.6,-1.96,-1.25,<0.001,-1.60,-1.96,-1.25,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/41033334/
+NCT03654976,41064908,1,1,PRIMARY,0.89,0.6,1.31,0.5412,0.89,0.60,1.31,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/41064908/
+NCT05292586,41231513,1,1,PRIMARY,0.104,0.061,0.148,<0.001,104,61,148,,1000,unpaired,https://pubmed.ncbi.nlm.nih.gov/41231513/
+NCT04609878,41692019,2,2,PRIMARY,0.896,0.779,1.031,0.124,0.90,0.78,1.03,=0.12,1,same side,https://pubmed.ncbi.nlm.nih.gov/41692019/
+NCT04609904,41692019,2,2,PRIMARY,0.896,0.779,1.031,0.124,0.90,0.78,1.03,=0.12,1,same side,https://pubmed.ncbi.nlm.nih.gov/41692019/
+NCT05398263,42150582,1,1,PRIMARY,2.93,1.43,6.03,0.003,2.93,1.43,6.03,=0.0034,1,same side,https://pubmed.ncbi.nlm.nih.gov/42150582/
+NCT05826561,42315888,4,1,SECONDARY,0.1,0.01,0.18,0.02,0.10,0.01,0.18,= .02,1,same side,https://pubmed.ncbi.nlm.nih.gov/42315888/
+NCT05202262,42741605,1,1,PRIMARY,0.173,0.112,0.233,<0.0001,173,112,233,,1000,unpaired,https://pubmed.ncbi.nlm.nih.gov/42741605/
+NCT05202262,42741605,2,1,SECONDARY,0.061,0.001,0.12,0.0447,61,1,120,,1000,unpaired,https://pubmed.ncbi.nlm.nih.gov/42741605/
+NCT05202262,42741605,3,1,SECONDARY,0.144,0.11,0.177,<0.0001,144,110,177,,1000,unpaired,https://pubmed.ncbi.nlm.nih.gov/42741605/
+NCT05202262,42741605,9,1,SECONDARY,1.02,0.61,1.7,0.9473,1.02,0.61,1.70,=0.9473,1,same side,https://pubmed.ncbi.nlm.nih.gov/42741605/
+NCT01920893,26836729,1,1,PRIMARY,-1.55,-2.43,-0.67,0.0009,-1.6,-2.4,-0.7,< .001,1,same side,https://pubmed.ncbi.nlm.nih.gov/26836729/
+NCT02912468,31543428,2,1,PRIMARY,-2.06,-2.43,-1.69,<0.0001,-2.06,-2.43,-1.69,<0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/31543428/
+NCT02918071,31695439,1,2,PRIMARY,96.6,91.41,99.05,,96.6,91.41,99.05,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/31695439/
+NCT02918071,31695439,1,3,PRIMARY,93.1,86.86,96.98,,93.1,86.86,96.98,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/31695439/
+NCT03186209,38570145,1,1,PRIMARY,0.26,0.19,0.36,<0.0001,0.26,0.19,0.36,< 0.0001,1,same side,https://pubmed.ncbi.nlm.nih.gov/38570145/
+NCT03409367,40699587,1,1,PRIMARY,0.84,0.73,0.97,0.019,0.84,0.73,0.97,= .02,1,same side,https://pubmed.ncbi.nlm.nih.gov/40699587/
+NCT02995733,41926605,1,1,PRIMARY,0.85,0.72,0.999,0.048,0.85,0.72,0.999,= .048,1,same side,https://pubmed.ncbi.nlm.nih.gov/41926605/
+NCT02995733,41926605,2,1,SECONDARY,0.9,0.5,1.2,,0.9,0.5,1.2,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/41926605/
+NCT02995733,41926605,3,1,SECONDARY,0.04,0.02,0.05,,0.04,0.02,0.05,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/41926605/
+NCT02995733,41926605,4,1,SECONDARY,0.8,0.67,0.95,,0.80,0.67,0.95,,1,unpaired,https://pubmed.ncbi.nlm.nih.gov/41926605/

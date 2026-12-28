@@ -1,0 +1,513 @@
+NCT,outcome,analysis,type,groups,parameter,estimate,CI_percent,sides,low,high,p,method,test,screen
+NCT00113880,1,1,PRIMARY,OG000|OG001,,,,,,,0.01,Exact method or Cox model,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00113880,1,2,PRIMARY,OG000|OG002,,,,,,,0.01,Exact method or Cox model,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00113880,1,3,PRIMARY,OG000|OG003,,,,,,,0.02,Exact method or Cox model,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00113880,1,4,PRIMARY,OG000|OG001,Hazard Ratio (HR),1.59,95,TWO_SIDED,0.64,3.92,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,p vs CI
+NCT00113880,1,5,PRIMARY,OG000|OG002,Hazard Ratio (HR),7.35,95,TWO_SIDED,2.20,24.54,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,1,6,PRIMARY,OG000|OG003,Hazard Ratio (HR),7.17,95,TWO_SIDED,2.13,24.13,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.05,95,TWO_SIDED,0.00,0.79,0.03,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,2,PRIMARY,OG000|OG002,Hazard Ratio (HR),0.13,95,TWO_SIDED,0.02,1.00,0.05,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,3,PRIMARY,OG000|OG003,Hazard Ratio (HR),0.11,95,TWO_SIDED,0.01,0.86,0.04,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,4,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.37,95,TWO_SIDED,0.20,0.70,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,5,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.40,95,TWO_SIDED,0.22,0.74,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,6,PRIMARY,OG000|OG002,Hazard Ratio (HR),0.05,95,TWO_SIDED,0.03,0.08,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,2,7,PRIMARY,OG000|OG003,Hazard Ratio (HR),0.02,95,TWO_SIDED,0.01,0.03,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,3,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),2.06,95,TWO_SIDED,1.02,4.13,0.04,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,5,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.71,95,TWO_SIDED,0.56,0.89,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,5,2,PRIMARY,OG000|OG001,Risk Ratio (RR),0.59,95,TWO_SIDED,0.41,0.83,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,5,3,PRIMARY,OG000|OG002,Risk Ratio (RR),0.68,95,TWO_SIDED,0.46,0.99,0.04,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.33,95,TWO_SIDED,0.27,0.41,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,2,PRIMARY,OG000|OG001,Risk Ratio (RR),0.30,95,TWO_SIDED,0.22,0.42,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,3,PRIMARY,OG000|OG001,Risk Ratio (RR),0.34,95,TWO_SIDED,0.24,0.47,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,4,PRIMARY,OG000|OG001,Risk Ratio (RR),0.42,95,TWO_SIDED,0.23,0.75,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,5,PRIMARY,OG000|OG001,Risk Ratio (RR),0.38,95,TWO_SIDED,0.33,0.44,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,6,PRIMARY,OG000|OG001,Risk Ratio (RR),0.40,95,TWO_SIDED,0.32,0.50,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,7,PRIMARY,OG000|OG001,Risk Ratio (RR),0.36,95,TWO_SIDED,0.28,0.45,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,8,PRIMARY,OG000|OG001,Risk Ratio (RR),0.41,95,TWO_SIDED,0.27,0.60,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,6,9,PRIMARY,OG000|OG001,Risk Ratio (RR),0.47,95,TWO_SIDED,0.21,0.99,0.05,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,7,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.92,95,TWO_SIDED,0.86,0.98,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,7,2,PRIMARY,OG000|OG001,Risk Ratio (RR),0.83,95,TWO_SIDED,0.75,0.92,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,7,3,PRIMARY,OG000|OG001,Risk Ratio (RR),0.87,95,TWO_SIDED,0.81,0.94,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,7,4,PRIMARY,OG000|OG001,Risk Ratio (RR),0.79,95,TWO_SIDED,0.70,0.88,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,7,5,PRIMARY,OG000|OG001,Risk Ratio (RR),0.49,95,TWO_SIDED,0.29,0.79,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.48,95,TWO_SIDED,0.45,0.51,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,2,PRIMARY,OG000|OG001,Risk Ratio (RR),0.51,95,TWO_SIDED,0.47,0.56,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,3,PRIMARY,OG000|OG001,Risk Ratio (RR),0.42,95,TWO_SIDED,0.38,0.46,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,4,PRIMARY,OG000|OG001,Risk Ratio (RR),0.57,95,TWO_SIDED,0.49,0.67,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,5,PRIMARY,OG000|OG001,Risk Ratio (RR),0.51,95,TWO_SIDED,0.33,0.76,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,6,PRIMARY,OG000|OG001,Risk Ratio (RR),0.42,95,TWO_SIDED,0.39,0.45,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,7,PRIMARY,OG000|OG001,Risk Ratio (RR),0.42,95,TWO_SIDED,0.38,0.47,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,8,PRIMARY,OG000|OG001,Risk Ratio (RR),0.37,95,TWO_SIDED,0.34,0.41,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,9,PRIMARY,OG000|OG001,Risk Ratio (RR),0.58,95,TWO_SIDED,0.49,0.68,0.05,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,10,PRIMARY,OG000|OG001,Risk Difference (RD),0.28,95,TWO_SIDED,0.15,0.52,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,11,PRIMARY,OG000|OG001,Risk Ratio (RR),0.75,95,TWO_SIDED,0.66,0.85,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,12,PRIMARY,OG000|OG001,Risk Ratio (RR),0.83,95,TWO_SIDED,0.70,0.97,0.02,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,13,PRIMARY,OG000|OG001,Risk Ratio (RR),0.72,95,TWO_SIDED,0.58,0.88,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,8,14,PRIMARY,OG000|OG001,Risk Ratio (RR),0.47,95,TWO_SIDED,0.27,0.78,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,9,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.00,95,TWO_SIDED,0.00,0.82,0.04,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,10,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.65,95,TWO_SIDED,0.47,0.91,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,10,2,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.34,95,TWO_SIDED,0.21,0.57,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,10,3,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.60,95,TWO_SIDED,0.47,0.77,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,10,4,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.33,95,TWO_SIDED,0.23,0.48,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,11,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.65,95,TWO_SIDED,0.47,0.91,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,11,2,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.34,95,TWO_SIDED,0.21,0.57,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,11,3,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.60,95,TWO_SIDED,0.47,0.77,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,11,4,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.33,95,TWO_SIDED,0.23,0.48,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,12,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.64,95,TWO_SIDED,0.57,0.73,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,12,2,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.43,95,TWO_SIDED,0.36,0.51,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,13,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.29,95,TWO_SIDED,0.26,0.33,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,13,2,PRIMARY,OG000|OG001,Hazard Ratio (HR),0.16,95,TWO_SIDED,0.13,0.18,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.16,95,TWO_SIDED,0.03,0.93,0.04,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,2,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.60,95,TWO_SIDED,0.40,0.92,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,3,SECONDARY,OG000|OG001,Risk Ratio (RR),0.49,95,TWO_SIDED,0.28,0.84,0.01,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,4,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.29,95,TWO_SIDED,0.10,0.78,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,5,SECONDARY,OG000|OG001,Risk Ratio (RR),0.78,95,TWO_SIDED,0.63,0.96,0.02,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,6,SECONDARY,OG000|OG001,Risk Ratio (RR),0.69,95,TWO_SIDED,0.50,0.97,0.03,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,14,7,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.41,95,,0.21,0.79,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,interval only
+NCT00113880,15,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),1.95,95,TWO_SIDED,1.14,3.34,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,15,2,SECONDARY,OG000|OG001,,,,TWO_SIDED,,,0.02,Exact method or Cox model,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00113880,16,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.30,95,TWO_SIDED,0.15,0.57,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,2,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.33,95,TWO_SIDED,0.12,0.92,0.03,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,3,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.31,95,TWO_SIDED,0.13,0.74,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,4,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.74,95,TWO_SIDED,0.55,0.99,0.04,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,5,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.36,95,TWO_SIDED,0.14,0.93,0.04,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,6,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.83,95,TWO_SIDED,0.71,0.97,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,7,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.73,95,TWO_SIDED,0.57,0.92,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,8,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.36,95,TWO_SIDED,0.22,0.61,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,9,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.33,95,TWO_SIDED,0.16,0.68,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,16,10,SECONDARY,OG000|OG001,Risk Ratio (RR),0.00,95,TWO_SIDED,0.00,0.82,0.03,Fisher Exact,SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,17,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.72,95,TWO_SIDED,0.58,0.91,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,17,2,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.67,95,TWO_SIDED,0.49,0.91,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,17,3,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.75,95,TWO_SIDED,0.61,0.92,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,17,4,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.69,95,TWO_SIDED,0.52,0.91,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.41,95,TWO_SIDED,0.33,0.51,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,2,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.37,95,TWO_SIDED,0.26,0.55,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,3,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.42,95,TWO_SIDED,0.31,0.56,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,4,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.29,95,TWO_SIDED,0.26,0.91,0.02,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,5,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.45,95,,0.37,0.55,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,interval only
+NCT00113880,18,6,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.49,95,TWO_SIDED,0.35,0.67,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,7,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.43,95,TWO_SIDED,0.33,0.56,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,18,8,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.46,95,TWO_SIDED,0.25,0.85,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,19,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.47,95,TWO_SIDED,0.32,0.69,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT00113880,19,2,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.31,95,TWO_SIDED,0.17,0.54,0.01,"Regression, Cox",SUPERIORITY_OR_OTHER,threshold aligned or borderline
+NCT02304380,5,1,SECONDARY,OG000|OG001,Difference in differences,-0.0064,95,TWO_SIDED,-0.0469,0.0340,,,OTHER,interval only
+NCT02304380,6,1,SECONDARY,OG000|OG001,Difference in Differences,0.0506,95,TWO_SIDED,0.0290,0.0722,,,OTHER,interval only
+NCT02304380,7,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0005,95,TWO_SIDED,-0.0109,0.0099,,,OTHER,interval only
+NCT02304380,8,1,SECONDARY,OG000|OG001,Difference in differences,-0.0207,95,TWO_SIDED,-0.0318,0.0096,,,OTHER,interval only
+NCT02304380,9,1,SECONDARY,OG000|OG001,Difference in differences,0.0163,95,TWO_SIDED,0.0036,0.0289,,,OTHER,interval only
+NCT02304380,10,1,SECONDARY,OG000|OG001,Difference in differences,0.0046,95,TWO_SIDED,-0.0020,0.0111,,,OTHER,interval only
+NCT02304380,11,1,SECONDARY,OG000|OG001,Difference in differences,0.0151,95,TWO_SIDED,-0.0129,0.0431,,,OTHER,interval only
+NCT02304380,12,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0066,95,TWO_SIDED,-0.0328,0.0197,,,OTHER,interval only
+NCT02304380,13,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0105,95,TWO_SIDED,-0.0374,0.0163,,,OTHER,interval only
+NCT02304380,14,1,SECONDARY,OG000|OG001,Difference in Differences,0.0006,95,TWO_SIDED,-0.0031,0.0044,,,OTHER,interval only
+NCT02304380,15,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0293,95,TWO_SIDED,-0.1025,0.0440,,,OTHER,interval only
+NCT02304380,16,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0579,95,TWO_SIDED,-0.1492,0.0116,,,OTHER,interval only
+NCT02304380,17,1,SECONDARY,OG000|OG001,Difference in differences,0.0072,95,TWO_SIDED,0.0010,0.0134,,,OTHER,interval only
+NCT02304380,18,1,SECONDARY,OG000|OG001,Difference in Differences,0.0058,95,TWO_SIDED,0.0009,0.0107,,,OTHER,interval only
+NCT02304380,19,1,SECONDARY,OG000|OG001,Difference in Differences,0.0054,95,TWO_SIDED,0.0001,0.0106,,,OTHER,interval only
+NCT02304380,20,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0039,95,TWO_SIDED,-0.0096,0.0017,,,OTHER,interval only
+NCT02304380,21,1,SECONDARY,OG000|OG001,Difference in Differences,-0.0110,95,TWO_SIDED,-0.0178,-0.0043,,,OTHER,interval only
+NCT02304380,22,1,SECONDARY,OG000|OG001,Difference in Differences,0.0026,95,TWO_SIDED,-0.0036,0.0086,,,OTHER,interval only
+NCT02304380,23,1,SECONDARY,OG000|OG001,Difference in differences,0.0197,95,TWO_SIDED,0.0110,0.0284,,,OTHER,interval only
+NCT01920893,1,1,PRIMARY,OG000|OG001,Least Square (LS) mean difference,-1.55,95,TWO_SIDED,-2.43,-0.67,0.0009,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,1,1,PRIMARY,OG002|OG003,Mean Difference (Net),-1.6,95,TWO_SIDED,-4.1,0.1,0.19,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,1,2,PRIMARY,OG000|OG001,Mean Difference (Net),-3.3,95,TWO_SIDED,-5.6,-1.0,0.005,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,2,1,PRIMARY,OG002|OG003,Incidence Rate Ratio,1.28,95,TWO_SIDED,1.04,1.58,0.02,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,2,2,PRIMARY,OG000|OG001,Incidence Rate Ratio,1.09,95,TWO_SIDED,0.868,1.38,0.45,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,3,1,PRIMARY,OG002|OG003,Incidence Rate Ratio,1.35,95,TWO_SIDED,1.08,1.69,0.01,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,3,2,PRIMARY,OG000|OG001,Incidence Rate Ratio,1.33,95,TWO_SIDED,0.969,1.81,0.08,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,4,1,PRIMARY,OG002|OG003,Odds Ratio (OR),0.64,95,TWO_SIDED,0.51,0.81,0.0001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,4,2,PRIMARY,OG000|OG001,Odds Ratio (OR),1.2,95,TWO_SIDED,0.84,1.72,0.32,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,5,1,PRIMARY,OG002|OG003,Odds Ratio (OR),0.85,95,TWO_SIDED,0.69,1.05,0.14,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,5,2,PRIMARY,OG000|OG001,Odds Ratio (OR),0.74,95,TWO_SIDED,0.51,1.08,0.12,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,6,1,SECONDARY,OG002|OG003,Odds Ratio (OR),1.086,95,TWO_SIDED,0.243,4.861,0.914,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,6,2,SECONDARY,OG000|OG001,Odds Ratio (OR),1.009,95,TWO_SIDED,0.327,3.114,0.987,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,7,1,SECONDARY,OG002|OG003,Odds Ratio (OR),1.257,95,TWO_SIDED,0.883,1.79,0.204,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,7,2,SECONDARY,OG000|OG001,Odds Ratio (OR),0.399,95,TWO_SIDED,0.166,0.958,0.04,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,8,1,SECONDARY,OG002|OG003,Odds Ratio (OR),1.257,95,TWO_SIDED,0.814,1.939,0.302,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,8,2,SECONDARY,OG000|OG001,Odds Ratio (OR),0.84,95,TWO_SIDED,0.647,1.092,0.192,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,9,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.438,95,TWO_SIDED,0.086,2.22,0.318,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,9,2,SECONDARY,OG000|OG001,Odds Ratio (OR),1.793,95,TWO_SIDED,0.433,7.426,0.421,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,10,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.906,95,TWO_SIDED,0.606,1.356,0.632,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,10,2,SECONDARY,OG000|OG001,Odds Ratio (OR),0.845,95,TWO_SIDED,0.523,1.366,0.492,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,11,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.856,95,TWO_SIDED,0.594,1.234,0.405,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,11,2,SECONDARY,OG000|OG001,Odds Ratio (OR),0.559,95,TWO_SIDED,0.374,0.834,0.004,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,12,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.151,95,TWO_SIDED,0.02,1.173,0.071,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,12,2,SECONDARY,OG000|OG001,Mean Difference (Net),0.023,95,TWO_SIDED,0.002,0.268,0.003,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,13,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.884,95,TWO_SIDED,0.587,1.333,0.557,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,13,2,SECONDARY,OG000|OG001,Mean Difference (Net),0.624,95,TWO_SIDED,0.376,1.037,0.069,Mixed Models Analysis,SUPERIORITY,p vs CI
+NCT04957979,14,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.539,95,TWO_SIDED,0.185,1.565,0.256,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,14,2,SECONDARY,OG000|OG001,Odds Ratio (OR),1.117,95,TWO_SIDED,0.308,4.047,0.866,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,15,1,SECONDARY,OG002|OG003,Odds Ratio (OR),0.797,95,TWO_SIDED,0.307,2.069,0.641,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,15,2,SECONDARY,OG000|OG001,Odds Ratio (OR),0.569,95,TWO_SIDED,0.187,1.729,0.32,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04957979,16,1,SECONDARY,OG002|OG003,Risk Difference (RD),9.3,95,TWO_SIDED,5.6,13,<.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,16,2,SECONDARY,OG000|OG001,Risk Difference (RD),11,95,TWO_SIDED,4.2,18,0.002,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,17,1,SECONDARY,OG002|OG003,Risk Difference (RD),6.0,95,TWO_SIDED,0.86,11.0,0.023,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,17,2,SECONDARY,OG000|OG001,Risk Difference (RD),-3.7,95,TWO_SIDED,-14.0,7.0,0.5,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,18,1,SECONDARY,OG002|OG003,Mean Difference (Net),0.13,95,TWO_SIDED,0.06,0.19,<0.001,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,18,2,SECONDARY,OG002|OG003,Mean Difference (Net),0.19,95,TWO_SIDED,0.06,0.32,<0.001,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,19,1,SECONDARY,OG002|OG003,Mean Difference (Net),-0.11,95,TWO_SIDED,-0.16,-0.06,<0.001,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,19,2,SECONDARY,OG000|OG001,Mean Difference (Net),-0.11,95,TWO_SIDED,-0.2,-0.03,0.006,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,20,1,SECONDARY,OG002|OG003,Risk Difference (RD),-2.4,95,TWO_SIDED,-4.9,0.00,0.059,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,20,2,SECONDARY,OG000|OG001,Risk Difference (RD),-5.7,95,TWO_SIDED,-10.0,-1.3,0.014,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,21,1,SECONDARY,OG002|OG003,Risk Difference (RD),11.0,95,TWO_SIDED,6.8,15.0,<0.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,21,2,SECONDARY,OG000|OG001,Risk Difference (RD),12.0,95,TWO_SIDED,4.7,20.0,0.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,22,1,SECONDARY,OG002|OG003,Mean Difference (Net),-7.6,95,TWO_SIDED,-10,-5,<.001,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,22,2,SECONDARY,OG000|OG001,Mean Difference (Net),-6,95,TWO_SIDED,-10,-2,0.007,"t-test, 2 sided",SUPERIORITY,threshold aligned or borderline
+NCT04957979,23,1,SECONDARY,OG002|OG003,Risk Difference (RD),-2.5,95,TWO_SIDED,-4.8,-0.14,0.046,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,23,2,SECONDARY,OG000|OG001,Risk Difference (RD),-4.5,95,TWO_SIDED,-8.4,-0.52,0.033,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,24,1,SECONDARY,OG002|OG003,Risk Difference (RD),-10.0,95,TWO_SIDED,-13.0,-6.8,<0.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,24,2,SECONDARY,OG000|OG001,Risk Difference (RD),-11.0,95,TWO_SIDED,-17.0,-5.6,<0.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,25,1,SECONDARY,OG002|OG003,Risk Difference (RD),-7.2,95,TWO_SIDED,-10.0,-4.1,<0.001,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,25,2,SECONDARY,OG000|OG001,Risk Difference (RD),-8.2,95,TWO_SIDED,-13.0,-3.2,0.002,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,26,1,SECONDARY,OG002|OG003,Risk Difference (RD),-3.4,95,TWO_SIDED,-5.5,-1.4,0.002,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT04957979,26,2,SECONDARY,OG000|OG001,Risk Difference (RD),-2.4,95,TWO_SIDED,-6.1,1.4,0.3,Chi-squared,SUPERIORITY,threshold aligned or borderline
+NCT02911935,1,1,PRIMARY,OG000|OG001,Hazard Ratio (HR),1.49,95,TWO_SIDED,0.95,2.34,0.08,Log Rank,SUPERIORITY,threshold aligned or borderline
+NCT02911935,1,2,PRIMARY,OG000|OG001,Hazard Ratio (HR),1.45,95,TWO_SIDED,0.92,2.29,0.11,"Regression, Cox",SUPERIORITY,threshold aligned or borderline
+NCT02911935,2,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),1.95,95,TWO_SIDED,0.83,4.61,0.12,Log Rank,SUPERIORITY,threshold aligned or borderline
+NCT02911935,3,1,SECONDARY,OG000|OG001,Rate Ratio,1.18,95,TWO_SIDED,0.86,1.62,0.31,Negative Binomial Regression Analysis,SUPERIORITY,threshold aligned or borderline
+NCT02911935,4,1,SECONDARY,OG000|OG001,Rate Ratio,1.22,95,TWO_SIDED,0.6,2.48,0.57,Negative Binomial Regression Analysis,SUPERIORITY,threshold aligned or borderline
+NCT02911935,5,1,SECONDARY,OG000|OG001,Rate Ratio,1.34,95,TWO_SIDED,0.70,2.57,0.38,Negative Binomial Regression Analysis,SUPERIORITY,threshold aligned or borderline
+NCT02911935,6,1,SECONDARY,OG000|OG001,Rate Ratio,0.92,95,TWO_SIDED,0.7,1.22,0.56,Negative Binomial Regression Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04442269,1,1,PRIMARY,OG000|OG001,Mean Difference,0.201,95,TWO_SIDED,0.0768,0.3256,0.0022,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT02898454,1,1,PRIMARY,OG000|OG001,LS mean difference,-0.87,95,TWO_SIDED,-1.03,-0.71,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,2,1,PRIMARY,OG000|OG001,LS mean difference,-1.80,95,TWO_SIDED,-2.10,-1.51,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,3,1,SECONDARY,OG000|OG001,LS mean difference,-5.13,95,TWO_SIDED,-5.80,-4.46,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,4,1,SECONDARY,OG000|OG001,LS mean difference,-2.44,95,TWO_SIDED,-2.87,-2.02,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,5,1,SECONDARY,OG000|OG001,LS mean difference,10.52,95,TWO_SIDED,8.98,12.07,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,6,1,SECONDARY,OG000|OG001,LS mean difference,-0.98,95,TWO_SIDED,-1.15,-0.81,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,7,1,SECONDARY,OG000|OG001,LS mean difference,-17.36,95,TWO_SIDED,-20.87,-13.85,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,8,1,SECONDARY,OG000|OG001,LS mean difference,-2.21,95,TWO_SIDED,-2.59,-1.83,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,8,2,SECONDARY,OG000|OG002,LS mean difference,-2.41,95,TWO_SIDED,-2.78,-2.03,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,9,1,SECONDARY,OG000|OG001,LS mean difference,-1.11,95,TWO_SIDED,-1.30,-0.92,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,9,2,SECONDARY,OG000|OG002,LS mean difference,-0.99,95,TWO_SIDED,-1.18,-0.80,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,10,1,SECONDARY,OG000|OG001,LS mean difference,-21.36,95,TWO_SIDED,-25.45,-17.27,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02898454,10,2,SECONDARY,OG000|OG002,LS mean difference,-20.73,95,TWO_SIDED,-24.81,-16.65,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,1,1,PRIMARY,OG000|OG001,Risk Difference (RD),29.7,95,TWO_SIDED,21.6,37.8,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,2,1,PRIMARY,OG000|OG001,Risk Difference (RD),42.0,95,TWO_SIDED,33.3,50.6,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,3,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.7,95,TWO_SIDED,-0.6,4.0,0.218644,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,4,1,SECONDARY,OG000|OG001,Risk Difference (RD),9.6,95,TWO_SIDED,5.7,13.6,0.000498,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,5,1,SECONDARY,OG000|OG001,Risk Difference (RD),30.8,95,TWO_SIDED,22.1,39.4,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,6,1,SECONDARY,OG000|OG001,Risk Difference (RD),28.8,95,TWO_SIDED,21.3,36.3,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,7,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-30.42,95,TWO_SIDED,-38.1,-22.7,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,8,1,SECONDARY,OG000|OG001,Risk Difference (RD),32.9,95,TWO_SIDED,24.6,41.3,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,9,1,SECONDARY,OG000|OG001,Risk Difference (RD),35.1,95,TWO_SIDED,26.3,43.9,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,10,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-38.31,95,TWO_SIDED,-46.4,-30.2,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,11,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-18.5,95,TWO_SIDED,-22.4,-14.5,<0.000001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04146363,12,1,SECONDARY,OG000|OG001,Risk Difference (RD),10.7,95,TWO_SIDED,6.2,15.2,0.000412,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,13,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-5.8,95,TWO_SIDED,-7.1,-4.5,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,14,1,SECONDARY,OG000|OG001,Risk Difference (RD),38.8,95,TWO_SIDED,28.3,49.3,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,15,1,SECONDARY,OG000|OG001,Risk Difference (RD),41.8,95,TWO_SIDED,31.2,52.3,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,16,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-32.35,95,TWO_SIDED,-42.6,-22.1,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,17,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.75,95,TWO_SIDED,-0.9,-0.6,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,18,1,SECONDARY,OG000|OG001,Risk Difference (RD),34.6,95,TWO_SIDED,26.2,43.0,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,19,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.5,95,TWO_SIDED,-0.8,3.9,0.275529,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,20,1,SECONDARY,OG000|OG001,Risk Difference (RD),5.3,95,TWO_SIDED,1.9,8.6,0.016656,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,21,1,SECONDARY,OG000|OG001,Risk Difference (RD),19.3,95,TWO_SIDED,13.7,25.0,0.000003,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,22,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.8,95,TWO_SIDED,-0.8,4.3,0.244105,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,23,1,SECONDARY,OG000|OG001,Risk Difference (RD),5.8,95,TWO_SIDED,2.2,9.4,0.014450,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,24,1,SECONDARY,OG000|OG001,Risk Difference (RD),20.9,95,TWO_SIDED,14.9,26.9,0.000002,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,25,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-30.29,95,TWO_SIDED,-36.59,-24.00,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,27,1,SECONDARY,OG000|OG001,Risk Difference (RD),17.9,95,TWO_SIDED,-2.3,38.1,0.072375,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,27,2,SECONDARY,OG000|OG002,Risk Difference (RD),17.5,95,TWO_SIDED,-4.5,39.5,0.106653,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,28,1,SECONDARY,OG000|OG001,Risk Difference (RD),28.0,95,TWO_SIDED,2.8,53.2,0.029857,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,28,2,SECONDARY,OG000|OG002,Risk Difference (RD),29.0,95,TWO_SIDED,4.6,53.3,0.019744,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,29,1,SECONDARY,OG000|OG001,Risk Difference (RD),15.8,95,TWO_SIDED,-12.2,43.8,0.268265,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,29,2,SECONDARY,OG000|OG002,Risk Difference (RD),16.6,95,TWO_SIDED,-9.4,42.7,0.192776,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,30,1,SECONDARY,OG000|OG001,Risk Difference (RD),18.6,95,TWO_SIDED,-9.3,46.6,0.185361,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,30,2,SECONDARY,OG000|OG002,Risk Difference (RD),16.6,95,TWO_SIDED,-9.4,42.7,0.192776,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04146363,31,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-1.75,95,TWO_SIDED,-11.15,7.66,0.714208,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,31,2,SECONDARY,OG000|OG002,LS Mean Difference (Final Values),-5.63,95,TWO_SIDED,-15.01,3.76,0.237855,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,32,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.1,95,TWO_SIDED,0.1,0.2,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,32,2,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.1,95,TWO_SIDED,0.1,0.1,<0.000001,ANCOVA,SUPERIORITY,interval only
+NCT04146363,33,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),8.3,95,TWO_SIDED,5.0,11.5,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,34,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-7.3,95,TWO_SIDED,-8.9,-5.7,<0.000001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04146363,35,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-1.07,95,TWO_SIDED,-6.93,4.80,0.716224,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,36,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-4.51,95,TWO_SIDED,-9.73,0.72,0.089275,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,37,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-3.31,95,TWO_SIDED,-4.88,-1.75,0.000040,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,38,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-2.70,95,TWO_SIDED,-4.07,-1.33,0.000127,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,39,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.09,95,TWO_SIDED,-0.33,0.15,0.455291,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04146363,40,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-7.0,95,TWO_SIDED,-10.1,-3.9,0.000069,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04157348,1,1,PRIMARY,OG000|OG001,Difference in remission rates,0.0121,95,TWO_SIDED,-0.1411,0.1653,0.8773,"Regression, Logistic",SUPERIORITY,threshold aligned or borderline
+NCT04157348,2,1,PRIMARY,OG000|OG001,difference in remission rates,0.0544,95,TWO_SIDED,-0.0746,0.1834,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,3,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.32,95,TWO_SIDED,0.72,2.40,,Proportional Odds Model,SUPERIORITY,interval only
+NCT04157348,3,2,SECONDARY,OG000|OG001,Odds Ratio (OR),1.12,95,TWO_SIDED,0.55,2.29,,Proportional Odds Model,SUPERIORITY,interval only
+NCT04157348,4,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.34,95,TWO_SIDED,0.74,2.44,,Proportional Odds Model,SUPERIORITY,interval only
+NCT04157348,4,2,SECONDARY,OG000|OG001,Odds Ratio (OR),1.23,95,TWO_SIDED,0.64,2.34,,Proportional Odds Model,SUPERIORITY,interval only
+NCT04157348,5,1,SECONDARY,OG000|OG001,Hazard Ratio (HR),0.98,95,TWO_SIDED,0.53,1.82,,"Regression, Cox",SUPERIORITY,interval only
+NCT04157348,6,1,SECONDARY,OG000|OG001,Risk Ratio (RR),1.03,95,TWO_SIDED,0.56,1.90,,negative binomial model,SUPERIORITY,interval only
+NCT04157348,8,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.38,95,TWO_SIDED,0.75,2.54,,proportional odds model,SUPERIORITY,interval only
+NCT04157348,9,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.76,95,TWO_SIDED,0.96,3.22,,proportional odds model,SUPERIORITY,interval only
+NCT04157348,10,1,SECONDARY,OG000|OG001,difference in proportions,0.1079,95,TWO_SIDED,-0.0225,0.2383,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,10,2,SECONDARY,OG000|OG001,difference in proportions,0.1569,95,TWO_SIDED,0.0067,0.3017,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,10,3,SECONDARY,OG000|OG001,difference in proportions,-0.0068,95,TWO_SIDED,-0.1555,0.1418,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,11,1,SECONDARY,OG000|OG001,difference in response rates,0.046,95,TWO_SIDED,-0.0422,0.1341,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,11,2,SECONDARY,OG000|OG001,difference in response rates,0.0790,95,TWO_SIDED,-0.0732,0.2312,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,12,1,SECONDARY,OG000|OG001,difference in remission rates,0.0554,95,TWO_SIDED,-0.0930,0.2037,,"Regression, Logistic",SUPERIORITY,interval only
+NCT04157348,12,2,SECONDARY,OG000|OG001,difference in remission rates,0.0467,95,TWO_SIDED,-0.1021,0.1956,,"Regression, Logistic",SUPERIORITY,interval only
+NCT03546413,1,1,PRIMARY,OG000|OG001,,,,,,,<0.001,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,2,1,PRIMARY,OG002|OG003,,,,,,,0.055,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,3,1,SECONDARY,OG000|OG001,,,,,,,<0.001,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT03546413,3,2,SECONDARY,OG002|OG003,,,,,,,<0.001,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,3,3,SECONDARY,OG004|OG005,,,,,,,0.939,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,3,4,SECONDARY,OG006|OG007,,,,,,,0.002,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,4,1,SECONDARY,OG000|OG001,,,,,,,0.131,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT03546413,4,2,SECONDARY,OG002|OG003,,,,,,,0.208,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,4,3,SECONDARY,OG004|OG005,,,,,,,0.587,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,4,4,SECONDARY,OG006|OG007,,,,,,,0.268,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,5,1,SECONDARY,OG000|OG001,,,,,,,0.985,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT03546413,5,2,SECONDARY,OG002|OG003,,,,,,,0.371,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,5,3,SECONDARY,OG004|OG005,,,,,,,0.483,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,5,4,SECONDARY,OG006|OG007,,,,,,,0.643,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,6,1,SECONDARY,OG000|OG001,,,,,,,0.225,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT03546413,6,2,SECONDARY,OG002|OG003,,,,,,,0.857,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,6,3,SECONDARY,OG004|OG005,,,,,,,0.870,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,7,1,SECONDARY,OG000|OG001,,,,,,,0.658,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,7,2,SECONDARY,OG002|OG003,,,,,,,0.100,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,7,3,SECONDARY,OG004|OG005,,,,,,,0.502,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,7,4,SECONDARY,OG006|OG007,,,,,,,0.397,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,8,1,SECONDARY,OG000|OG001,,,,,,,0.659,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,8,2,SECONDARY,OG002|OG003,,,,,,,0.260,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,8,3,SECONDARY,OG004|OG005,,,,,,,0.075,"Regression, Linear",SUPERIORITY,no numeric interval
+NCT03546413,8,4,SECONDARY,OG006|OG007,,,,,,,0.192,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,9,1,SECONDARY,OG000|OG001,,,,,,,0.729,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,9,2,SECONDARY,OG002|OG003,,,,,,,0.750,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,9,3,SECONDARY,OG004|OG005,,,,,,,0.155,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,9,4,SECONDARY,OG006|OG007,,,,,,,0.458,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,10,1,SECONDARY,OG000|OG001,,,,,,,0.330,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,10,2,SECONDARY,OG002|OG003,,,,,,,0.351,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,10,3,SECONDARY,OG004|OG005,,,,,,,0.502,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,10,4,SECONDARY,OG006|OG007,,,,,,,0.732,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,11,1,SECONDARY,OG002|OG003,,,,,,,0.202,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,11,2,SECONDARY,OG004|OG005,,,,,,,,"Regression, Logistic",OTHER,no numeric interval
+NCT03546413,11,3,SECONDARY,OG006|OG007,,,,,,,,"Regression, Logistic",OTHER,no numeric interval
+NCT03546413,12,1,SECONDARY,OG000|OG001,,,,,,,0.029,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,12,2,SECONDARY,OG002|OG003,,,,,,,0.489,"Regression, Logistic",SUPERIORITY,no numeric interval
+NCT03546413,12,3,SECONDARY,OG004|OG005,,,,,,,,"Regression, Logistic",OTHER,no numeric interval
+NCT01486758,1,1,PRIMARY,OG000|OG001,,,,,,,0.6,ANCOVA,SUPERIORITY_OR_OTHER,no numeric interval
+NCT01486758,5,1,SECONDARY,OG000|OG001,,,,,,,0.048,Log Rank,SUPERIORITY_OR_OTHER,no numeric interval
+NCT03280550,1,1,PRIMARY,OG000|OG001,Difference in Least Squares Means,-1.14,95,TWO_SIDED,-1.59,-0.69,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,2,1,PRIMARY,OG000|OG001,Difference in Least Squares Means,-0.55,95,TWO_SIDED,-0.84,-0.25,0.0004,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,3,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.33,95,TWO_SIDED,-0.60,-0.06,0.0161,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,4,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.56,95,TWO_SIDED,-0.84,-0.28,0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,5,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-1.01,95,TWO_SIDED,-1.43,-0.60,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,6,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.57,95,TWO_SIDED,-0.83,-0.31,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,7,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-16.12,95,TWO_SIDED,-21.86,-10.38,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,8,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.43,95,TWO_SIDED,-0.70,-0.16,0.0023,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,9,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.61,95,TWO_SIDED,0.05,5.51,0.6716,Fisher Exact,SUPERIORITY,threshold aligned or borderline
+NCT03280550,10,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.00,95,TWO_SIDED,0.00,17.64,0.4815,Fisher Exact,SUPERIORITY,threshold aligned or borderline
+NCT03280550,11,1,SECONDARY,OG000|OG001,Odds Ratio (OR),3.71,95,TWO_SIDED,1.00,13.71,0.0492,Wald Chi-Square,SUPERIORITY,threshold aligned or borderline
+NCT03280550,12,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.61,95,TWO_SIDED,0.05,5.51,0.6716,Fisher Exact,SUPERIORITY,threshold aligned or borderline
+NCT03280550,13,1,SECONDARY,OG000|OG001,Odds Ratio (OR),6.25,95,TWO_SIDED,1.32,29.60,0.0209,Wald Chi-Square,SUPERIORITY,threshold aligned or borderline
+NCT03280550,14,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-1.91,95,TWO_SIDED,-2.85,-0.96,0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280550,15,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,3.81,95,TWO_SIDED,1.38,6.24,0.0024,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT04250337,1,1,PRIMARY,OG000|OG001,Risk Difference (RD),18.3,95,TWO_SIDED,5.1,31.5,0.011,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,2,1,PRIMARY,OG000|OG001,Risk Difference (RD),26.4,95,TWO_SIDED,12.1,40.8,<.001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,3,1,SECONDARY,OG000|OG001,Risk Difference (RD),18.9,95,TWO_SIDED,6.1,31.7,0.008,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,4,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-15.21,95,TWO_SIDED,-27.7,-2.7,0.017263,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,5,1,SECONDARY,OG000|OG001,Risk Difference (RD),19.2,95,TWO_SIDED,4.3,34.1,0.017,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,6,1,SECONDARY,OG000|OG001,Risk Difference (RD),21.6,95,TWO_SIDED,7.1,36.1,0.007,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,7,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-23.64,95,TWO_SIDED,-33.6,-13.7,0.000003,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,8,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-12.28,95,TWO_SIDED,-17.07,-7.49,<0.001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04250337,9,1,SECONDARY,OG000|OG001,Risk Difference (RD),3.5,95,TWO_SIDED,-4.9,11.8,0.454,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,10,1,SECONDARY,OG000|OG001,Markov Chain Monte Carlo (MCMC),-20.14,95,TWO_SIDED,-45.4,5.1,0.117607,ANCOVA,SUPERIORITY,interval only
+NCT04250337,11,1,SECONDARY,OG000|OG001,Markov Chain Monte Carlo (MCMC),-0.30,95,TWO_SIDED,-0.6,-0.0,0.025293,ANCOVA,SUPERIORITY,interval only
+NCT04250337,12,1,SECONDARY,OG000|OG001,Risk Difference (RD),14.2,95,TWO_SIDED,3.8,24.7,0.022,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,13,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.2,95,TWO_SIDED,-7.3,9.7,0.764,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,14,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.9,95,TWO_SIDED,-2.9,6.7,0.498,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,15,1,SECONDARY,OG000|OG001,Risk Difference (RD),15.6,95,TWO_SIDED,5.3,25.9,0.014,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,16,1,SECONDARY,OG000|OG001,Risk Difference (RD),1.1,95,TWO_SIDED,-8.0,10.2,0.818,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,17,1,SECONDARY,OG000|OG001,Risk Difference (RD),2.0,95,TWO_SIDED,-3.1,7.1,0.499,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,18,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),7.29,95,TWO_SIDED,-2.78,17.36,0.155,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04250337,20,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-17.69,95,TWO_SIDED,-26.37,-9.01,<0.001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,21,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-3.33,95,TWO_SIDED,-5.3,-1.3,0.001031,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,22,1,SECONDARY,OG000|OG001,Risk Difference (RD),17.2,95,TWO_SIDED,0.1,34.3,0.036,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04250337,23,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.11,95,TWO_SIDED,0.06,0.16,<0.001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,23,2,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.07,95,TWO_SIDED,0.04,0.11,<0.001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,24,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),3.62,95,TWO_SIDED,-1.08,8.32,0.131,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,25,1,SECONDARY,OG000,LS Mean Difference (Final Values),-4.00,95,TWO_SIDED,-6.26,-1.74,<0.001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04250337,26,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.80,95,TWO_SIDED,-3.58,1.98,0.571,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,27,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.17,95,TWO_SIDED,-2.40,2.06,0.882,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,28,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),3.46,95,TWO_SIDED,-1.56,8.48,0.171,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,29,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),4.43,95,TWO_SIDED,-1.03,9.89,0.109,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,30,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.01,95,TWO_SIDED,-0.22,0.24,0.922,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04250337,31,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-4.62,95,TWO_SIDED,-7.22,-2.03,0.001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04687059,1,1,PRIMARY,OG000|OG002,Median Difference (Final Values),-33.1,80,TWO_SIDED,-48.8,-17.4,0.0325,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,1,2,PRIMARY,OG001|OG002,Mean Difference (Final Values),-39.5,80,TWO_SIDED,-54.7,-24.4,0.0112,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,2,1,SECONDARY,OG000|OG002,Mean Difference (Final Values),-25.1,80,TWO_SIDED,-43.3,-6.8,0.1314,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,2,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),-38.8,80,TWO_SIDED,-55.8,-21.7,0.0197,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,3,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-40.8,80,TWO_SIDED,-56.4,-25.1,0.0120,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,3,2,SECONDARY,OG000|OG002,Mean Difference (Final Values),-35.0,80,TWO_SIDED,-51.2,-18.9,0.0298,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,4,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-39.9,80,TWO_SIDED,-57.5,-22.2,0.0202,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,4,2,SECONDARY,OG000|OG002,Mean Difference (Final Values),-26.9,80,TWO_SIDED,-45.6,-8.2,0.1158,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,5,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-29.2,80,TWO_SIDED,-44.7,-13.7,0.0474,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,5,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),-31.2,80,TWO_SIDED,-47.9,-14.6,0.0415,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,6,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-55.3,80,TWO_SIDED,-74.0,-36.7,0.0089,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,6,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),-53.5,80,TWO_SIDED,-75.6,-31.4,0.0316,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,7,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-29.6,80,TWO_SIDED,-44.9,-14.3,0.0426,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,7,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),-31.3,80,TWO_SIDED,-47.8,-14.8,0.0396,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,8,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-55.8,80,TWO_SIDED,-75.4,-36.2,0.0127,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,8,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),-54.2,80,TWO_SIDED,-77.3,-31.1,0.0326,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,10,1,SECONDARY,OG001|OG002,Odds Ratio (OR),1.860,80,TWO_SIDED,0.958,3.612,,,SUPERIORITY,interval only
+NCT04687059,10,2,SECONDARY,OG001|OG002,Odds Ratio (OR),0.310,80,TWO_SIDED,0.158,0.607,,,SUPERIORITY,interval only
+NCT04687059,11,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),16.48,80,TWO_SIDED,10.14,22.82,0.0011,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,11,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),6.60,80,TWO_SIDED,-0.54,13.75,0.2362,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,11,3,SECONDARY,OG001|OG002,Mean Difference (Final Values),0.03,80,TWO_SIDED,-0.01,0.07,0.2863,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,11,4,SECONDARY,OG001|OG002,Mean Difference (Final Values),-0.01,80,TWO_SIDED,-0.04,0.03,0.8516,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,12,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),3.34,80,TWO_SIDED,2.12,4.56,0.0006,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,12,2,SECONDARY,OG001|OG002,Mean Difference (Final Values),1.71,80,TWO_SIDED,0.98,2.45,0.0033,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,13,1,SECONDARY,OG001|OG002,Mean Difference (Final Values),-0.72,80,TWO_SIDED,-1.13,-0.32,0.0243,Mixed Models Analysis,SUPERIORITY,interval only
+NCT04687059,13,2,SECONDARY,OG000|OG002,Mean Difference (Final Values),-0.44,80,TWO_SIDED,-0.85,-0.03,0.1706,Mixed Models Analysis,SUPERIORITY,interval only
+NCT00329784,1,1,PRIMARY,OG000|OG001,,,,,,,<0.0001,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,1,2,PRIMARY,OG002|OG003,,,,,,,0.004,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,2,1,PRIMARY,OG000|OG001,,,,,,,<0.0001,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,3,1,SECONDARY,OG000|OG001,,,,,,,0.369,Wilcoxon (Mann-Whitney),SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,4,1,SECONDARY,OG000|OG001,,,,,,,0.642,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,5,1,SECONDARY,OG000|OG001,,,,,,,0.417,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,5,2,SECONDARY,OG000|OG001,,,,,,,0.926,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,1,SECONDARY,OG000|OG001,,,,,,,<0.001,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,2,SECONDARY,OG000|OG001,,,,,,,0.361,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,3,SECONDARY,OG000|OG001,,,,,,,0.760,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,4,SECONDARY,OG000|OG001,,,,,,,0.834,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,5,SECONDARY,OG000|OG001,,,,,,,0.882,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,6,SECONDARY,OG000|OG001,,,,,,,0.226,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,7,SECONDARY,OG000|OG001,,,,,,,0.024,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,8,SECONDARY,OG000|OG001,,,,,,,0.204,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,6,9,SECONDARY,OG000|OG001,,,,,,,0.194,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,1,SECONDARY,OG000|OG001,,,,,,,0.859,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,2,SECONDARY,OG000|OG001,,,,,,,0.885,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,3,SECONDARY,OG000|OG001,,,,,,,0.403,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,4,SECONDARY,OG000|OG001,,,,,,,0.106,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,5,SECONDARY,OG000|OG001,,,,,,,0.202,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,6,SECONDARY,OG000|OG001,,,,,,,0.108,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,7,SECONDARY,OG000|OG001,,,,,,,0.157,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,8,SECONDARY,OG000|OG001,,,,,,,0.040,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT00329784,7,9,SECONDARY,OG000|OG001,,,,,,,0.262,Chi-squared,SUPERIORITY_OR_OTHER,no numeric interval
+NCT04178967,1,1,PRIMARY,OG000|OG001,Risk Difference (RD),21.9,95,TWO_SIDED,14.2,29.6,0.000004,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,2,1,PRIMARY,OG000|OG001,Risk Difference (RD),33.3,95,TWO_SIDED,24.4,42.2,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,3,1,SECONDARY,OG000|OG001,Risk Difference (RD),0.7,95,TWO_SIDED,-0.3,1.7,0.308463,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,4,1,SECONDARY,OG000|OG001,Risk Difference (RD),8.1,95,TWO_SIDED,4.1,12.0,0.001607,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,5,1,SECONDARY,OG000|OG001,Risk Difference (RD),21.9,95,TWO_SIDED,14.2,29.6,0.000004,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,6,1,SECONDARY,OG000|OG001,Risk Difference (RD),20.7,95,TWO_SIDED,13.3,28.1,0.000008,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,7,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-27.53,95,TWO_SIDED,-34.9,-20.2,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,8,1,SECONDARY,OG000|OG001,Risk Difference (RD),28.3,95,TWO_SIDED,20.0,36.5,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,9,1,SECONDARY,OG000|OG001,Risk Difference (RD),29.7,95,TWO_SIDED,21.0,38.4,<0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,10,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-33.57,95,TWO_SIDED,-41.2,-26.0,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,11,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-16.2,95,TWO_SIDED,-20.3,-12.0,<0.000001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04178967,12,1,SECONDARY,OG000|OG001,Risk Difference (RD),4.9,95,TWO_SIDED,1.4,8.4,0.022921,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,13,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-4.9,95,TWO_SIDED,-6.3,-3.5,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,14,1,SECONDARY,OG000|OG001,Risk Difference (RD),32.9,95,TWO_SIDED,22.2,43.6,0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,15,1,SECONDARY,OG000|OG001,Risk Difference (RD),33.0,95,TWO_SIDED,22.2,43.8,0.000001,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,16,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-37.09,95,TWO_SIDED,-47.4,-26.8,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,17,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.70,95,TWO_SIDED,-0.9,-0.5,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,18,1,SECONDARY,OG000|OG001,Risk Difference (RD),18.9,95,TWO_SIDED,9.6,28.1,0.000571,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,19,1,SECONDARY,OG000|OG001,Risk Difference (RD),0.4,95,TWO_SIDED,-0.4,1.2,0.469221,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,20,1,SECONDARY,OG000|OG001,Risk Difference (RD),2.7,95,TWO_SIDED,-0.1,5.4,0.113194,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,21,1,SECONDARY,OG000|OG001,Risk Difference (RD),13.2,95,TWO_SIDED,7.7,18.7,0.000230,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,22,1,SECONDARY,OG000|OG001,Risk Difference (RD),0.4,95,TWO_SIDED,-0.4,1.3,0.468160,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,23,1,SECONDARY,OG000|OG001,Risk Difference (RD),2.9,95,TWO_SIDED,-0.1,5.8,0.115770,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,24,1,SECONDARY,OG000|OG001,Risk Difference (RD),14.2,95,TWO_SIDED,8.2,20.1,0.000252,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,25,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-30.76,95,TWO_SIDED,-36.93,-24.59,<0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,27,1,SECONDARY,OG000|OG001,Risk Difference (RD),12.8,95,TWO_SIDED,-9.5,35.1,0.238245,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,27,2,SECONDARY,OG000|OG002,Risk Difference (RD),4.8,95,TWO_SIDED,-17.8,27.3,0.612427,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,28,1,SECONDARY,OG000|OG001,Risk Difference (RD),32.6,95,TWO_SIDED,2.6,62.5,0.033876,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,28,2,SECONDARY,OG000|OG002,Risk Difference (RD),13.4,95,TWO_SIDED,-17.5,44.3,0.407417,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,29,1,SECONDARY,OG000|OG001,Risk Difference (RD),20.3,95,TWO_SIDED,-11.4,52.0,0.159281,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,29,2,SECONDARY,OG000|OG002,Risk Difference (RD),20.4,95,TWO_SIDED,-10.6,51.4,0.164950,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,30,1,SECONDARY,OG000|OG001,Risk Difference (RD),19.7,95,TWO_SIDED,-12.2,51.2,0.179704,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,30,2,SECONDARY,OG000|OG002,Risk Difference (RD),24.3,95,TWO_SIDED,-6.5,55.1,0.083080,Cochran-Mantel-Haenszel,SUPERIORITY,threshold aligned or borderline
+NCT04178967,31,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-6.29,95,TWO_SIDED,-15.46,2.87,0.176748,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,31,2,SECONDARY,OG000|OG002,LS Mean Difference (Final Values),-6.25,95,TWO_SIDED,-15.48,2.99,0.183151,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,32,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.1,95,TWO_SIDED,0.1,0.1,0.000001,ANCOVA,SUPERIORITY,interval only
+NCT04178967,32,2,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),0.1,95,TWO_SIDED,0.0,0.1,0.000001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,33,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),4.5,95,TWO_SIDED,1.3,7.6,0.005304,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,34,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-6.0,95,TWO_SIDED,-7.7,-4.3,<0.000001,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT04178967,35,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-2.91,95,TWO_SIDED,-7.85,2.03,0.241275,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,36,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-2.74,95,TWO_SIDED,-4.12,-1.36,0.000116,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,37,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-1.10,95,TWO_SIDED,-5.86,3.67,0.645132,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,38,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-2.75,95,TWO_SIDED,-4.03,-1.47,0.000031,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,39,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-0.00,95,TWO_SIDED,-0.27,0.26,0.974417,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT04178967,40,1,SECONDARY,OG000|OG001,LS Mean Difference (Final Values),-4.2,95,TWO_SIDED,-9.1,0.6,0.084769,Mixed Models Analysis,SUPERIORITY,threshold aligned or borderline
+NCT00116584,1,1,PRIMARY,OG000|OG001,,,,,,,<0.05,Fisher Exact,SUPERIORITY,no numeric interval
+NCT00116584,2,1,SECONDARY,OG000|OG001,,,,,,,<0.05,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT00116584,3,1,SECONDARY,OG000|OG001,,,,,,,<0.05,Wilcoxon (Mann-Whitney),SUPERIORITY,no numeric interval
+NCT03280537,1,1,PRIMARY,OG000|OG001,Difference in Least Squares Means,-0.59,95,TWO_SIDED,-1.05,-0.12,0.0140,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,2,1,PRIMARY,OG000|OG001,Difference in Least Squares Means,-0.50,95,TWO_SIDED,-0.80,-0.19,0.0017,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,3,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.45,95,TWO_SIDED,-0.73,-0.16,0.0024,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,4,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.54,95,TWO_SIDED,-0.81,-0.27,0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,5,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.91,95,TWO_SIDED,-1.39,-0.44,0.0002,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,6,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.59,95,TWO_SIDED,-0.87,-0.30,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,7,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-15.04,95,TWO_SIDED,-21.26,-8.82,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,8,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-0.63,95,TWO_SIDED,-0.90,-0.35,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,9,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.20,95,TWO_SIDED,0.02,1.89,0.1594,Wald Chi-Square,SUPERIORITY,threshold aligned or borderline
+NCT03280537,10,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.00,95,TWO_SIDED,0.00,20.61,1.0000,Fisher Exact,SUPERIORITY,threshold aligned or borderline
+NCT03280537,11,1,SECONDARY,OG000|OG001,Odds Ratio (OR),4.04,95,TWO_SIDED,1.07,15.25,0.0396,Wald Chi-Square,SUPERIORITY,threshold aligned or borderline
+NCT03280537,12,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.20,95,TWO_SIDED,0.02,1.89,0.1594,Wald Chi-Square,SUPERIORITY,threshold aligned or borderline
+NCT03280537,13,1,SECONDARY,OG000|OG001,Odds Ratio (OR),6.22,95,TWO_SIDED,1.23,60.23,0.0139,Fisher Exact,SUPERIORITY,threshold aligned or borderline
+NCT03280537,14,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,-2.09,95,TWO_SIDED,-3.00,-1.18,<0.0001,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT03280537,15,1,SECONDARY,OG000|OG001,Difference in Least Squares Means,3.86,95,TWO_SIDED,1.57,6.15,0.0011,Mixed-Effect Model of Repeated Measures,SUPERIORITY,threshold aligned or borderline
+NCT05022784,2,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,<.0001,ANOVA,OTHER,no numeric interval
+NCT05022784,3,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,<.0001,Chi-squared,OTHER,no numeric interval
+NCT05022784,4,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.37,Chi-squared,OTHER,no numeric interval
+NCT05022784,5,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.477,Chi-squared,OTHER,no numeric interval
+NCT05022784,6,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.644,ANOVA,OTHER,no numeric interval
+NCT05022784,7,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.206,ANOVA,OTHER,no numeric interval
+NCT05022784,8,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.052,Chi-squared,OTHER,no numeric interval
+NCT05022784,9,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.044,Chi-squared,OTHER,no numeric interval
+NCT05022784,10,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.525,Chi-squared,OTHER,no numeric interval
+NCT05022784,11,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.024,Chi-squared,OTHER,no numeric interval
+NCT05022784,12,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.016,Chi-squared,OTHER,no numeric interval
+NCT05022784,13,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.913,Chi-squared,OTHER,no numeric interval
+NCT05022784,14,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.448,Chi-squared,OTHER,no numeric interval
+NCT05022784,15,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.515,Chi-squared,OTHER,no numeric interval
+NCT05022784,16,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.829,Chi-squared,OTHER,no numeric interval
+NCT05022784,17,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.471,Chi-squared,OTHER,no numeric interval
+NCT05022784,18,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.915,Chi-squared,OTHER,no numeric interval
+NCT05022784,19,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.190,Chi-squared,OTHER,no numeric interval
+NCT05022784,20,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.928,Chi-squared,OTHER,no numeric interval
+NCT05022784,21,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.490,Chi-squared,OTHER,no numeric interval
+NCT05022784,22,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.667,Chi-squared,OTHER,no numeric interval
+NCT05022784,23,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.032,ANOVA,OTHER,no numeric interval
+NCT05022784,24,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.721,ANOVA,OTHER,no numeric interval
+NCT05022784,25,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.352,ANOVA,OTHER,no numeric interval
+NCT05022784,26,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.136,Chi-squared,OTHER,no numeric interval
+NCT05022784,27,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.270,ANOVA,OTHER,no numeric interval
+NCT05022784,28,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.306,ANOVA,OTHER,no numeric interval
+NCT05022784,29,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.145,ANOVA,OTHER,no numeric interval
+NCT05022784,30,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.109,ANOVA,OTHER,no numeric interval
+NCT05022784,31,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.454,ANOVA,OTHER,no numeric interval
+NCT05022784,32,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.960,ANOVA,OTHER,no numeric interval
+NCT05022784,33,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.265,ANOVA,OTHER,no numeric interval
+NCT05022784,34,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.026,ANOVA,OTHER,no numeric interval
+NCT05022784,35,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.016,ANOVA,OTHER,no numeric interval
+NCT05022784,36,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.937,ANOVA,OTHER,no numeric interval
+NCT05022784,37,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.948,ANOVA,OTHER,no numeric interval
+NCT05022784,38,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.574,ANOVA,OTHER,no numeric interval
+NCT05022784,39,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.491,ANOVA,OTHER,no numeric interval
+NCT05022784,40,1,SECONDARY,OG000|OG001|OG002|OG003|OG004,,,,,,,0.432,ANOVA,OTHER,no numeric interval
+NCT02912468,1,1,PRIMARY,OG000|OG001,LS mean difference,-0.89,95,TWO_SIDED,-1.07,-0.71,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,2,1,PRIMARY,OG000|OG001,LS mean difference,-2.06,95,TWO_SIDED,-2.43,-1.69,<0.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,3,1,SECONDARY,OG000|OG001,LS mean difference,-7.44,95,TWO_SIDED,-8.35,-6.53,<.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,4,1,SECONDARY,OG000|OG001,LS mean difference,-2.61,95,TWO_SIDED,-3.04,-2.17,<.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,5,1,SECONDARY,OG000|OG001,LS mean difference,10.56,95,TWO_SIDED,8.79,12.34,<.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,6,1,SECONDARY,OG000|OG001,LS mean difference,-1.12,95,TWO_SIDED,-1.31,-0.93,<.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT02912468,7,1,SECONDARY,OG000|OG001,LS mean difference,-21.12,95,TWO_SIDED,-25.17,-17.06,<.0001,ANCOVA,SUPERIORITY,threshold aligned or borderline
+NCT03409367,1,1,PRIMARY,OG000|OG001,Risk Ratio (RR),0.84,95,TWO_SIDED,0.73,0.97,0.019,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,2,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.76,95,TWO_SIDED,0.65,0.90,0.002,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,3,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.86,95,TWO_SIDED,0.65,1.15,0.323,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,4,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.83,95,TWO_SIDED,0.70,0.99,0.044,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,5,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.68,95,TWO_SIDED,0.55,0.84,0.0004,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,6,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.70,95,TWO_SIDED,0.55,0.89,0.004,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,7,1,SECONDARY,OG000|OG001,Odds Ratio (OR),0.72,95,TWO_SIDED,0.56,0.93,0.013,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,8,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.92,95,TWO_SIDED,0.73,1.17,0.509,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,9,1,SECONDARY,OG000|OG001,Risk Ratio (RR),1.05,95,TWO_SIDED,0.50,2.18,0.900,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,10,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.47,95,TWO_SIDED,0.98,2.21,0.064,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,11,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.62,95,TWO_SIDED,1.14,2.30,0.007,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,12,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.45,95,TWO_SIDED,0.97,2.18,0.070,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,13,1,SECONDARY,OG000|OG001,Odds Ratio (OR),1.36,95,TWO_SIDED,0.96,1.91,0.085,"Regression, proportional odds",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,14,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.75,95,TWO_SIDED,0.55,1.03,0.079,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,15,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.87,95,TWO_SIDED,0.45,1.66,0.669,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,16,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.77,95,TWO_SIDED,0.62,0.95,0.013,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,17,1,SECONDARY,OG000|OG001,Risk Ratio (RR),0.80,95,TWO_SIDED,0.67,0.94,0.009,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,18,1,OTHER_PRE_SPECIFIED,OG000|OG001,Risk Ratio (RR),0.77,95,TWO_SIDED,0.63,0.94,0.012,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline
+NCT03409367,19,1,OTHER_PRE_SPECIFIED,OG000|OG001,Risk Ratio (RR),0.90,95,TWO_SIDED,0.73,1.10,0.303,"Regression, log-binomial",EQUIVALENCE,threshold aligned or borderline

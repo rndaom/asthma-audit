@@ -1,0 +1,131 @@
+NCT,source_file,row,disposition,URL,in_candidate_search
+NCT00046748,biologics/comparisons.csv,1,protocol only,https://pubmed.ncbi.nlm.nih.gov/15679715/,False
+NCT00079937,biologics/comparisons.csv,2,aligned,https://pubmed.ncbi.nlm.nih.gov/19910033/,True
+NCT00314574,biologics/comparisons.csv,3,aligned,https://pubmed.ncbi.nlm.nih.gov/21536936/,True
+NCT01113437,biologics/comparisons.csv,4,hierarchy,https://pubmed.ncbi.nlm.nih.gov/27824606/,True
+NCT01285323,biologics/comparisons.csv,5,aligned,https://pubmed.ncbi.nlm.nih.gov/25736990/,True
+NCT01287039,biologics/comparisons.csv,6,aligned,https://pubmed.ncbi.nlm.nih.gov/25736990/,True
+NCT01433523,biologics/comparisons.csv,7,EU aligned,https://pubmed.ncbi.nlm.nih.gov/27115376/,False
+NCT01691508,biologics/comparisons.csv,8,aligned,https://pubmed.ncbi.nlm.nih.gov/25199060/,True
+NCT01691521,biologics/comparisons.csv,9,corrected,https://pubmed.ncbi.nlm.nih.gov/25199059/,True
+NCT01867125,biologics/comparisons.csv,10,numeric gap,https://pubmed.ncbi.nlm.nih.gov/27616196/,True
+NCT01868061,biologics/comparisons.csv,11,numeric gap,https://pubmed.ncbi.nlm.nih.gov/27616196/,True
+NCT01875003,biologics/comparisons.csv,12,aligned,https://pubmed.ncbi.nlm.nih.gov/35846226/,True
+NCT01914757,biologics/comparisons.csv,13,aligned,https://pubmed.ncbi.nlm.nih.gov/27609406/,True
+NCT01928771,biologics/comparisons.csv,14,aligned,https://pubmed.ncbi.nlm.nih.gov/27609408/,True
+NCT02075255,biologics/comparisons.csv,17,aligned,https://pubmed.ncbi.nlm.nih.gov/28530840/,True
+NCT02135692,biologics/comparisons.csv,18,aligned,https://pubmed.ncbi.nlm.nih.gov/31447130/,True
+NCT02161757,biologics/comparisons.csv,19,aligned,https://pubmed.ncbi.nlm.nih.gov/29792288/,True
+NCT02194699,biologics/comparisons.csv,20,aligned,https://pubmed.ncbi.nlm.nih.gov/29792288/,True
+NCT02281357,biologics/comparisons.csv,21,aligned,https://pubmed.ncbi.nlm.nih.gov/30442714/,False
+NCT02414854,biologics/comparisons.csv,22,aligned,https://pubmed.ncbi.nlm.nih.gov/29782217/,True
+NCT02452190,biologics/comparisons.csv,23,aligned,https://pubmed.ncbi.nlm.nih.gov/32066536/,True
+NCT02501629,biologics/comparisons.csv,24,aligned,https://pubmed.ncbi.nlm.nih.gov/32066536/,True
+NCT02528214,biologics/comparisons.csv,25,aligned,https://pubmed.ncbi.nlm.nih.gov/29782224/,True
+NCT02555371,biologics/comparisons.csv,26,aligned,https://pubmed.ncbi.nlm.nih.gov/34172470/,True
+NCT02948959,biologics/comparisons.csv,27,aligned,https://pubmed.ncbi.nlm.nih.gov/34879449/,True
+NCT03170271,biologics/comparisons.csv,28,aligned,https://pubmed.ncbi.nlm.nih.gov/33357499/,True
+NCT03186209,biologics/comparisons.csv,29,aligned,https://pubmed.ncbi.nlm.nih.gov/38570145/,True
+NCT03347279,biologics/comparisons.csv,30,aligned,https://pubmed.ncbi.nlm.nih.gov/33979488/,True
+NCT03406078,biologics/comparisons.csv,31,aligned,https://pubmed.ncbi.nlm.nih.gov/35364018/,True
+NCT03468790,biologics/comparisons.csv,32,protocol only,https://pubmed.ncbi.nlm.nih.gov/41345745/,True
+NCT03557307,biologics/comparisons.csv,33,aligned,https://pubmed.ncbi.nlm.nih.gov/34619104/,True
+NCT03562195,biologics/comparisons.csv,34,aligned,https://pubmed.ncbi.nlm.nih.gov/38770009/,True
+NCT03654976,biologics/comparisons.csv,35,aligned,https://pubmed.ncbi.nlm.nih.gov/41064908/,True
+NCT03927157,biologics/comparisons.csv,36,aligned,https://pubmed.ncbi.nlm.nih.gov/40782846/,False
+NCT04718103,biologics/comparisons.csv,37,aligned,https://pubmed.ncbi.nlm.nih.gov/39248309/,True
+NCT04718389,biologics/comparisons.csv,38,aligned,https://pubmed.ncbi.nlm.nih.gov/41738176/,True
+NCT04719832,biologics/comparisons.csv,39,aligned,https://pubmed.ncbi.nlm.nih.gov/39248309/,True
+NCT05274815,biologics/comparisons.csv,40,aligned,https://pubmed.ncbi.nlm.nih.gov/41317738/,True
+NCT05398263,biologics/comparisons.csv,41,aligned,https://pubmed.ncbi.nlm.nih.gov/42150582/,True
+NCT05813470,biologics/comparisons.csv,44,equivalence gap,https://pubmed.ncbi.nlm.nih.gov/39136011/,True
+NCT02149199,controllers/comparisons.csv,1,match,https://pubmed.ncbi.nlm.nih.gov/29768149/,True
+NCT02149199,controllers/comparisons.csv,2,match,https://pubmed.ncbi.nlm.nih.gov/29768149/,True
+NCT02149199,controllers/comparisons.csv,3,match,https://pubmed.ncbi.nlm.nih.gov/29768149/,True
+NCT02149199,controllers/comparisons.csv,4,match,https://pubmed.ncbi.nlm.nih.gov/29768149/,True
+NCT02224157,controllers/comparisons.csv,5,match,https://pubmed.ncbi.nlm.nih.gov/29768147/,True
+NCT02224157,controllers/comparisons.csv,6,rounding,https://pubmed.ncbi.nlm.nih.gov/29768147/,True
+NCT02995733,controllers/comparisons.csv,7,match after site exclusion,https://pubmed.ncbi.nlm.nih.gov/35213105/,True
+NCT03769090,controllers/comparisons.csv,8,Fig 2B on-treatment matches,https://pubmed.ncbi.nlm.nih.gov/35569035/,True
+NCT03769090,controllers/comparisons.csv,9,"Fig 2B on-treatment rounding, threshold depends on analysis",https://pubmed.ncbi.nlm.nih.gov/35569035/,True
+NCT03769090,controllers/comparisons.csv,10,Table 2 match,https://pubmed.ncbi.nlm.nih.gov/35569035/,True
+NCT03769090,controllers/comparisons.csv,11,Table 2 match,https://pubmed.ncbi.nlm.nih.gov/35569035/,True
+NCT03847896,controllers/comparisons.csv,12,match,https://pubmed.ncbi.nlm.nih.gov/37003355/,True
+NCT03847896,controllers/comparisons.csv,13,match,https://pubmed.ncbi.nlm.nih.gov/37003355/,True
+NCT03847896,controllers/comparisons.csv,14,match,https://pubmed.ncbi.nlm.nih.gov/37003355/,True
+NCT04234464,controllers/comparisons.csv,15,"opposite sign, consistent reversed contrast",https://pubmed.ncbi.nlm.nih.gov/34699967/,True
+NCT05440097,controllers/comparisons.csv,16,"change rounds, interval scales differ",https://pubmed.ncbi.nlm.nih.gov/41689572/,True
+NCT05505734,controllers/comparisons.csv,17,rounding,https://pubmed.ncbi.nlm.nih.gov/40388330/,True
+NCT05505734,controllers/comparisons.csv,18,rounding,https://pubmed.ncbi.nlm.nih.gov/40388330/,True
+NCT05505734,controllers/comparisons.csv,19,match,https://pubmed.ncbi.nlm.nih.gov/40388330/,True
+NCT05555290,controllers/comparisons.csv,20,synopsis p12 margin met,https://www.astrazenecaclinicaltrials.com/study/D6930C00017/,
+NCT05555290,controllers/comparisons.csv,21,synopsis p12 margin met,https://www.astrazenecaclinicaltrials.com/study/D6930C00017/,
+NCT06245551,controllers/comparisons.csv,22,synopsis p7 match,https://www.astrazenecaclinicaltrials.com/study/AZ-RU-00004/,
+NCT01475721,safety/outcomes.csv,1,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/26949137/,True
+NCT01475721,safety/outcomes.csv,2,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/26949137/,True
+NCT01475721,safety/outcomes.csv,3,Overall counts agree. Registry HRs are subgroup-specific. FDA overall HR 0.787.,https://pubmed.ncbi.nlm.nih.gov/26949137/,True
+NCT01475721,safety/outcomes.csv,4,Overall counts agree. Registry HRs are subgroup-specific. FDA overall HR 0.787.,https://pubmed.ncbi.nlm.nih.gov/26949137/,True
+NCT01462344,safety/outcomes.csv,5,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/27579634/,True
+NCT01462344,safety/outcomes.csv,6,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/27579634/,True
+NCT01462344,safety/outcomes.csv,7,Counts and HR agree. Registry text mentions subgroup despite full denominators.,https://pubmed.ncbi.nlm.nih.gov/27579634/,True
+NCT01462344,safety/outcomes.csv,8,Counts and HR agree. Registry text mentions subgroup despite full denominators.,https://pubmed.ncbi.nlm.nih.gov/27579634/,True
+NCT01444430,safety/outcomes.csv,9,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/27579635/,True
+NCT01444430,safety/outcomes.csv,10,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/27579635/,True
+NCT01444430,safety/outcomes.csv,11,Counts agree with article. HR compatible at displayed precision.,https://pubmed.ncbi.nlm.nih.gov/27579635/,True
+NCT01444430,safety/outcomes.csv,12,Counts agree with article. HR compatible at displayed precision.,https://pubmed.ncbi.nlm.nih.gov/27579635/,True
+NCT01471340,safety/outcomes.csv,13,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/30537475/,True
+NCT01471340,safety/outcomes.csv,14,Safety counts agree,https://pubmed.ncbi.nlm.nih.gov/30537475/,True
+NCT01471340,safety/outcomes.csv,15,Counts and HR agree with individual paper. Pooled combination count 20 lower.,https://pubmed.ncbi.nlm.nih.gov/30537475/,True
+NCT01471340,safety/outcomes.csv,16,Counts and HR agree with individual paper. Pooled combination count 20 lower.,https://pubmed.ncbi.nlm.nih.gov/30537475/,True
+NCT01845025,safety/outcomes.csv,17,Safety counts agree,https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-004854-27/results,
+NCT01845025,safety/outcomes.csv,18,Safety counts agree,https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-004854-27/results,
+NCT01845025,safety/outcomes.csv,19,EU means agree. Full-arm interpretation conflicts with pooled incidence if same endpoint.,https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-004854-27/results,
+NCT01845025,safety/outcomes.csv,20,EU means agree. Full-arm interpretation conflicts with pooled incidence if same endpoint.,https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-004854-27/results,
+NCT00384813,missing/primary-review.csv,1,not posted despite completion,https://pubmed.ncbi.nlm.nih.gov/22353006/,True
+NCT00384813,missing/primary-review.csv,2,not posted despite completion,https://pubmed.ncbi.nlm.nih.gov/22353006/,True
+NCT00779870,missing/primary-review.csv,3,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/21799075/,True
+NCT00779870,missing/primary-review.csv,4,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/21799075/,True
+NCT02902809,missing/primary-review.csv,7,early stop or inadequate enrollment,https://pubmed.ncbi.nlm.nih.gov/29536781/,True
+NCT02902809,missing/primary-review.csv,8,early stop or inadequate enrollment,https://pubmed.ncbi.nlm.nih.gov/29536781/,True
+NCT02902809,missing/primary-review.csv,9,early stop or inadequate enrollment,https://pubmed.ncbi.nlm.nih.gov/29536781/,True
+NCT02902809,missing/primary-review.csv,10,early stop or inadequate enrollment,https://pubmed.ncbi.nlm.nih.gov/29536781/,True
+NCT00776984,missing/primary-review.csv,17,median unreached,https://pubmed.ncbi.nlm.nih.gov/22938706/,True
+NCT03045887,missing/primary-review.csv,22,screening only,https://pubmed.ncbi.nlm.nih.gov/30940692/,False
+NCT03045887,missing/primary-review.csv,23,screening only,https://pubmed.ncbi.nlm.nih.gov/30940692/,False
+NCT00180661,missing/primary-review.csv,24,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/18492738/,True
+NCT01651195,missing/primary-review.csv,26,file loss,https://pubmed.ncbi.nlm.nih.gov/27048835/,True
+NCT04868500,missing/primary-review.csv,28,no eligible logs reported,https://pubmed.ncbi.nlm.nih.gov/39479373/,True
+NCT00772538,missing/primary-review.csv,32,median unreached,https://pubmed.ncbi.nlm.nih.gov/22938706/,True
+NCT00581048,missing/primary-review.csv,38,file loss,https://pubmed.ncbi.nlm.nih.gov/22435735/,False
+NCT00676572,missing/primary-review.csv,40,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/19840967/,True
+NCT00129701,missing/primary-review.csv,47,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/17448649/,True
+NCT00861926,missing/primary-review.csv,50,median unreached,https://pubmed.ncbi.nlm.nih.gov/24321801/,True
+NCT00124709,missing/primary-review.csv,56,early stop or inadequate enrollment,https://pubmed.ncbi.nlm.nih.gov/27273433/,False
+NCT04684836,missing/primary-review.csv,62,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,63,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,64,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,65,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,66,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,67,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,68,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,69,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,70,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,71,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,72,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,73,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,74,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,75,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,76,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT04684836,missing/primary-review.csv,77,reported uncollected,https://pubmed.ncbi.nlm.nih.gov/42594240/,True
+NCT00359801,missing/additional-review.csv,1,early closeout,https://pubmed.ncbi.nlm.nih.gov/32478195/,True
+NCT01486758,missing/additional-review.csv,2,comma grouped number and time mismatch,https://pubmed.ncbi.nlm.nih.gov/25458910/,False
+NCT01979588,unlinked/recovery.csv,1,probable interim,https://academic.oup.com/ofid/article/1/suppl_1/S78/2338987,
+NCT07436104,unlinked/recovery.csv,2,probable conference result,https://nirwoh.icmr.gov.in/wp-content/uploads/2025/08/THS-Abstracts.pdf#page=64,
+NCT01852656,unlinked/recovery.csv,3,probable full report,https://ajmc.s3.amazonaws.com/_media/_pdf/AJMC_07_2015_Shoup%20%28final%29.pdf,
+NCT01039324,unlinked/recovery.csv,4,direct grant match,https://digital.ahrq.gov/sites/default/files/docs/publication/r18hs017795-eisenstein-final-report-2012.pdf,
+NCT03248869,unlinked/recovery.csv,5,related cohort only,https://pmc.ncbi.nlm.nih.gov/articles/PMC5559298/,
+NCT06419400,unlinked/recovery.csv,6,probable full report,https://doi.org/10.1186/s44247-025-00226-9,
+NCT00979225,unlinked/recovery.csv,7,direct grant match,https://digital.ahrq.gov/sites/default/files/docs/publication/r18hs017072-lobach-final-report-2011.pdf,
+NCT02596087,unlinked/recovery.csv,8,probable full report,https://pmc.ncbi.nlm.nih.gov/articles/PMC10114117/,
+NCT00304304,unlinked/recovery.csv,9,unresolved,https://clinicaltrials.gov/study/NCT00304304,
+NCT03879837,unlinked/recovery.csv,10,submission documented,https://clinicaltrials.gov/study/NCT03879837?a=9&tab=history,

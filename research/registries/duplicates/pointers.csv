@@ -1,0 +1,130 @@
+from,to,first_module,relation_screen,target_in_search,registry
+NCT00000577,NCT00200967,descriptionModule,network reference,True,https://clinicaltrials.gov/study/NCT00000577
+NCT00017693,NCT00016705,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00017693
+NCT00160563,NCT00152464,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00160563
+NCT00189228,NCT00201097,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00189228
+NCT00244686,NCT02543112,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00244686
+NCT00272441,NCT00000622,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00272441
+NCT00329784,NCT01366846,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT00329784
+NCT00377390,NCT00377572,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00377390
+NCT00401986,NCT00214539,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00401986
+NCT00442013,NCT00604851,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00442013
+NCT00448812,NCT00214526,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00448812
+NCT00509028,NCT00504062,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00509028
+NCT00557180,NCT00495157,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00557180
+NCT00557180,NCT00565266,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00557180
+NCT00585260,NCT00495157,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00585260
+NCT00595114,NCT00318708,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00595114
+NCT00595114,NCT01097694,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00595114
+NCT00675285,NCT00496496,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00675285
+NCT00772538,NCT00776984,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT00772538
+NCT00776984,NCT00772538,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT00776984
+NCT00812136,NCT00800020,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00812136
+NCT00826189,NCT00318695,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00826189
+NCT00826189,NCT00365469,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00826189
+NCT00920621,NCT00856947,descriptionModule,replication or parallel cohorts,True,https://clinicaltrials.gov/study/NCT00920621
+NCT00943397,NCT00943683,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT00943397
+NCT00986323,NCT00986388,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00986323
+NCT00986323,NCT00986622,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00986323
+NCT00986323,NCT00986726,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00986323
+NCT00986323,NCT00986934,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT00986323
+NCT01086527,NCT00513760,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT01086527
+NCT01113034,NCT01131286,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT01113034
+NCT01125748,NCT00252135,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01125748
+NCT01140048,NCT00076973,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT01140048
+NCT01172808,NCT01172821,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT01172808
+NCT01172821,NCT01172808,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT01172821
+NCT01175369,NCT00296998,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT01175369
+NCT01221285,NCT00829985,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01221285
+NCT01225913,NCT01225900,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT01225913
+NCT01290887,NCT01270464,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01290887
+NCT01290887,NCT01285323,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01290887
+NCT01290887,NCT01287039,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01290887
+NCT01349673,NCT01008410,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01349673
+NCT01349673,NCT01008423,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01349673
+NCT01350414,NCT00231114,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01350414
+NCT01380327,NCT00829985,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01380327
+NCT01420705,NCT00146302,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT01420705
+NCT01430403,NCT00377572,eligibilityModule,prior enrollment exclusion,True,https://clinicaltrials.gov/study/NCT01430403
+NCT01545245,NCT01072552,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT01545245
+NCT01606826,NCT01761058,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT01606826
+NCT01779180,NCT00168610,eligibilityModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT01779180
+NCT01906853,NCT01694108,outcomesModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT01906853
+NCT01981564,NCT01970085,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT01981564
+NCT02134028,NCT02528214,outcomesModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT02134028
+NCT02197702,NCT01999907,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT02197702
+NCT02197702,NCT03365687,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT02197702
+NCT02256397,NCT02128776,descriptionModule,prior trial or background only,False,https://clinicaltrials.gov/study/NCT02256397
+NCT02336425,NCT01716754,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT02336425
+NCT02502890,NCT02513264,eligibilityModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT02502890
+NCT02528214,NCT02134028,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT02528214
+NCT02808819,NCT02258542,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT02808819
+NCT03061890,NCT01022580,armsInterventionsModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03061890
+NCT03061890,NCT01378273,armsInterventionsModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03061890
+NCT03061890,NCT01435187,armsInterventionsModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03061890
+NCT03061890,NCT01963065,armsInterventionsModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03061890
+NCT03103880,NCT05712863,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT03103880
+NCT03203603,NCT01723696,eligibilityModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03203603
+NCT03206710,NCT00632476,eligibilityModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03206710
+NCT03206710,NCT01723696,eligibilityModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03206710
+NCT03269110,NCT01355159,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03269110
+NCT03280537,NCT03280550,descriptionModule,replication or parallel cohorts,True,https://clinicaltrials.gov/study/NCT03280537
+NCT03280550,NCT03280537,descriptionModule,replication or parallel cohorts,True,https://clinicaltrials.gov/study/NCT03280550
+NCT03337542,NCT03126227,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03337542
+NCT03358147,NCT03547466,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT03358147
+NCT03478930,NCT03280537,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03478930
+NCT03478930,NCT03280550,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03478930
+NCT03486756,NCT03158194,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT03486756
+NCT03546413,NCT00329784,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03546413
+NCT03546413,NCT01366846,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03546413
+NCT03587675,NCT02432183,descriptionModule,prior trial or background only,False,https://clinicaltrials.gov/study/NCT03587675
+NCT03620747,NCT02134028,armsInterventionsModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03620747
+NCT03620747,NCT02528214,armsInterventionsModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03620747
+NCT03632421,NCT03589989,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT03632421
+NCT03646357,NCT01155635,descriptionModule,pooled analysis reported or planned,False,https://clinicaltrials.gov/study/NCT03646357
+NCT03646357,NCT03278509,descriptionModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT03646357
+NCT03646357,NCT03596385,descriptionModule,pooled analysis reported or planned,False,https://clinicaltrials.gov/study/NCT03646357
+NCT03646357,NCT03778554,descriptionModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT03646357
+NCT03778554,NCT01155635,descriptionModule,pooled analysis reported or planned,False,https://clinicaltrials.gov/study/NCT03778554
+NCT03778554,NCT03278509,descriptionModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT03778554
+NCT03778554,NCT03596385,descriptionModule,pooled analysis reported or planned,False,https://clinicaltrials.gov/study/NCT03778554
+NCT03778554,NCT03646357,descriptionModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT03778554
+NCT03976310,NCT03102749,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT03976310
+NCT04230369,NCT03158194,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT04230369
+NCT04230369,NCT03486756,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT04230369
+NCT04410523,NCT04946318,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT04410523
+NCT04494529,NCT05114096,descriptionModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT04494529
+NCT04558671,NCT02806466,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT04558671
+NCT04609878,NCT04609904,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT04609878
+NCT04609904,NCT04609878,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT04609904
+NCT04790604,NCT03077386,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT04790604
+NCT04790617,NCT03077386,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT04790617
+NCT04791267,NCT03077386,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT04791267
+NCT04821908,NCT02114034,armsInterventionsModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT04821908
+NCT04821908,NCT04336761,armsInterventionsModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT04821908
+NCT04946318,NCT04410523,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT04946318
+NCT05040997,NCT03797404,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05040997
+NCT05043116,NCT03365687,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05043116
+NCT05064631,NCT05710081,identificationModule,alias,False,https://clinicaltrials.gov/study/NCT05064631
+NCT05202262,NCT05755906,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT05202262
+NCT05243680,NCT04718103,identificationModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT05243680
+NCT05243680,NCT04719832,identificationModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT05243680
+NCT05274750,NCT05281523,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT05274750
+NCT05281523,NCT05274750,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT05281523
+NCT05441059,NCT01000506,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05441059
+NCT05441059,NCT01691508,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05441059
+NCT05441059,NCT01691521,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05441059
+NCT05441059,NCT02281318,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05441059
+NCT05476484,NCT04125888,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT05476484
+NCT05572658,NCT05127434,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT05572658
+NCT05685381,NCT05341726,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT05685381
+NCT05755906,NCT05202262,outcomesModule,pooled analysis reported or planned,True,https://clinicaltrials.gov/study/NCT05755906
+NCT05903612,NCT05667662,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT05903612
+NCT06069310,NCT03085797,descriptionModule,prior trial or background only,False,https://clinicaltrials.gov/study/NCT06069310
+NCT06106646,NCT01723696,eligibilityModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT06106646
+NCT06935084,NCT03847142,descriptionModule,prior trial or background only,True,https://clinicaltrials.gov/study/NCT06935084
+NCT06966479,NCT06196879,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT06966479
+NCT06970535,NCT01869530,descriptionModule,"extension, ancillary analysis or overlap possible",False,https://clinicaltrials.gov/study/NCT06970535
+NCT07011394,NCT05992519,descriptionModule,replication or parallel cohorts,True,https://clinicaltrials.gov/study/NCT07011394
+NCT07134855,NCT07050823,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT07134855
+NCT07134855,NCT07093021,descriptionModule,"extension, ancillary analysis or overlap possible",True,https://clinicaltrials.gov/study/NCT07134855

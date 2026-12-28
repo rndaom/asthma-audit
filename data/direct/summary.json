@@ -1,17 +1,17 @@
 {
   "counts": {
-    "abstract": 11821,
-    "extracted": 6617,
-    "flags": 15,
-    "notices": 207,
-    "other": 310,
-    "title": 13869
+    "abstract": 23013,
+    "extracted": 12145,
+    "flags": 36,
+    "notices": 423,
+    "other": 610,
+    "title": 26377
   },
   "cursor_exhausted": false,
   "first_total": 223698,
   "last_total": 223698,
-  "latest_page_utc": "2026-12-28T18:59:21.137725+00:00",
+  "latest_page_utc": "2026-12-28T19:05:07.150698+00:00",
   "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
   "repeated_rows": 0,
-  "unique_records": 26000
+  "unique_records": 50000
 }

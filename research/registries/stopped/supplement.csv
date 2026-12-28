@@ -1,0 +1,10 @@
+nct,status,primary_code,results,registry,reason
+NCT06017427,TERMINATED,sufficient_or_complete_claim,0,https://clinicaltrials.gov/study/NCT06017427,Number of inclusions sufficient for answering the main objective
+NCT04535817,WITHDRAWN,pandemic,0,https://clinicaltrials.gov/study/NCT04535817,We are terminating due to loss of funding because of Covid-19.
+NCT00962299,TERMINATED,enrollment,0,https://clinicaltrials.gov/study/NCT00962299,"recruitment was unsuccesfull, only 7 patient have been included untill 2012"
+NCT06083077,WITHDRAWN,enrollment,0,https://clinicaltrials.gov/study/NCT06083077,"As the epidemiology of bronchioles has changed over the last two winters with the introduction of beyfortus, we have few eligible patients."
+NCT05545072,TERMINATED,funding,1,https://clinicaltrials.gov/study/NCT05545072,The study was terminated due to funding ending.
+NCT06024564,TERMINATED,program_or_business,0,https://clinicaltrials.gov/study/NCT06024564,Business/strategic decision
+NCT02282176,WITHDRAWN,empty,0,https://clinicaltrials.gov/study/NCT02282176,
+NCT04408664,TERMINATED,enrollment,0,https://clinicaltrials.gov/study/NCT04408664,Insufficient accrual rate
+NCT02902055,TERMINATED,pandemic,0,https://clinicaltrials.gov/study/NCT02902055,"COVID-19, slow enrolment"

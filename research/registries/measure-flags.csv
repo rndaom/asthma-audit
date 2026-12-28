@@ -1,0 +1,173 @@
+NCT,outcome,class,category,measurement,group,value,lower,upper,dispersion,flag
+NCT00424008,1,1,1,1,OG000,3.43,-0.56,0.79,Standard Deviation,outside
+NCT00424008,1,1,1,2,OG001,3.24,-0.56,0.79,Standard Deviation,outside
+NCT00442559,1,1,1,1,OG000,0.32,-0.29,-0.03,Standard Deviation,outside
+NCT00442559,1,1,1,2,OG001,0.16,-0.30,-0.02,Standard Deviation,outside
+NCT00442559,2,1,1,1,OG000,0.45,-0.36,-0.07,Standard Deviation,outside
+NCT00442559,2,1,1,2,OG001,0.23,-0.24,-0.01,Standard Deviation,outside
+NCT02075255,13,1,1,1,OG000,0.3,0.02,0.19,Standard Deviation,outside
+NCT02075255,13,1,1,2,OG001,0.5,0.00,0.08,Standard Deviation,outside
+NCT02075255,13,1,1,3,OG002,1.2,0.04,0.35,Standard Deviation,outside
+NCT00758589,1,1,1,1,OG000,346.42,-245,334,Standard Deviation,outside
+NCT00758589,1,1,1,2,OG001,362.54,-131,213,Standard Deviation,outside
+NCT00758589,1,1,1,3,OG002,352.87,-158,219,Standard Deviation,outside
+NCT00758589,1,1,1,4,OG003,329.75,-283,158,Standard Deviation,outside
+NCT00758589,2,1,1,1,OG000,359.83,-192,315,Standard Deviation,outside
+NCT00758589,2,1,1,2,OG001,378.98,-179,262,Standard Deviation,outside
+NCT00758589,2,1,1,3,OG002,368.70,-149,225,Standard Deviation,outside
+NCT00758589,2,1,1,4,OG003,348.87,-202,197,Standard Deviation,outside
+NCT00758589,3,1,1,1,OG000,2.45,-1.24,1.80,Standard Deviation,outside
+NCT00758589,3,1,1,2,OG001,2.65,-1.41,1.04,Standard Deviation,outside
+NCT00758589,3,1,1,3,OG002,2.53,-0.503,0.843,Standard Deviation,outside
+NCT00758589,3,1,1,4,OG003,2.31,-2.21,1.12,Standard Deviation,outside
+NCT00758589,4,1,1,1,OG000,2.47,-0.834,1.17,Standard Deviation,outside
+NCT00758589,4,1,1,2,OG001,2.72,-1.56,1.20,Standard Deviation,outside
+NCT00758589,4,1,1,3,OG002,2.63,-0.765,2.03,Standard Deviation,outside
+NCT00758589,4,1,1,4,OG003,2.43,-1.46,1.66,Standard Deviation,outside
+NCT00758589,5,1,1,4,OG003,2.855,-6.79,2.84,Standard Deviation,outside
+NCT00758589,6,1,1,1,OG000,0.998,-2.80,0.733,Standard Deviation,outside
+NCT00758589,6,1,1,2,OG001,0.881,-1.36,0.786,Standard Deviation,outside
+NCT00758589,6,1,1,3,OG002,0.912,-1.83,0.655,Standard Deviation,outside
+NCT00758589,6,1,1,4,OG003,1.008,-2.12,0.714,Standard Deviation,outside
+NCT00758589,7,1,1,1,OG000,1.037,-2.80,0.850,Standard Deviation,outside
+NCT00758589,12,1,1,1,OG000,2.653,-0.760,2.02,Standard Deviation,outside
+NCT00758589,12,1,1,2,OG001,2.739,-0.730,2.16,Standard Deviation,outside
+NCT00758589,12,1,1,3,OG002,2.628,-2.46,2.04,Standard Deviation,outside
+NCT00758589,12,1,1,4,OG003,2.400,-0.740,1.26,Standard Deviation,outside
+NCT00758589,13,1,1,1,OG000,3.704,-1.48,2.21,Standard Deviation,outside
+NCT00758589,13,1,1,2,OG001,3.892,-0.980,2.30,Standard Deviation,outside
+NCT00758589,13,1,1,3,OG002,3.546,-1.03,2.68,Standard Deviation,outside
+NCT00758589,13,1,1,4,OG003,3.563,-0.990,2.02,Standard Deviation,outside
+NCT00758589,14,1,1,1,OG000,1.69,0,4.00,Full Range,negative spread
+NCT00758589,14,1,1,2,OG001,1.58,0,3.80,Full Range,negative spread
+NCT00758589,14,1,1,3,OG002,1.64,0,4.60,Full Range,negative spread
+NCT00758589,14,1,1,4,OG003,1.91,0,4.20,Full Range,negative spread
+NCT00783289,3,1,1,1,OG000,1.152,7,28,Standard Deviation,outside
+NCT00783289,3,1,1,3,OG002,15.637,7,7,Standard Deviation,outside
+NCT00783289,4,1,1,1,OG000,118.335,7,28,Standard Deviation,outside
+NCT00783289,4,1,1,2,OG001,405.868,1,7,Standard Deviation,outside
+NCT00783289,4,1,1,3,OG002,1157.013,7,7,Standard Deviation,outside
+NCT00783289,5,1,1,2,OG001,18.610,1,7,Standard Deviation,outside
+NCT00783289,5,1,1,3,OG002,18.315,7,7,Standard Deviation,outside
+NCT00096954,4,1,1,2,OG001,-0.75,1.23,8.39,Standard Deviation,outside
+NCT00968669,4,1,1,1,OG000,8,0.36,0.88,,outside
+NCT00968669,4,1,1,2,OG001,14,0.36,0.88,,outside
+NCT00968669,5,1,1,1,OG000,16,0.36,0.88,,outside
+NCT00968669,5,1,1,2,OG001,17,0.36,0.88,,outside
+NCT00314574,2,1,1,1,OG000,-1.36,-0.49,-0.01,Standard Deviation,outside
+NCT00314574,2,1,1,2,OG001,-1.61,-0.49,-0.01,Standard Deviation,outside
+NCT00314574,4,1,1,1,OG000,0.96,0.07,0.39,Standard Deviation,outside
+NCT00314574,4,1,1,2,OG001,1.16,0.07,0.39,Standard Deviation,outside
+NCT01165138,11,1,1,3,OG002,97,0,62.0,,outside
+NCT00770315,1,1,1,1,OG000,7.70,-1.98,0.45,Standard Error,outside
+NCT00770315,1,1,1,2,OG001,6.88,-2.80,-0.36,Standard Error,outside
+NCT00770315,1,1,1,3,OG002,6.41,-3.30,-0.79,Standard Error,outside
+NCT00770315,2,1,1,1,OG000,6.22,-1.88,0.13,Standard Error,outside
+NCT00770315,2,1,1,2,OG001,5.81,-2.29,-0.28,Standard Error,outside
+NCT00770315,2,1,1,3,OG002,5.18,-2.95,-0.88,Standard Error,outside
+NCT00770315,3,1,1,1,OG000,5.11,-0.96,0.45,Standard Error,outside
+NCT00770315,3,1,1,2,OG001,4.87,-1.21,0.21,Standard Error,outside
+NCT00770315,3,1,1,3,OG002,4.43,-1.67,-0.21,Standard Error,outside
+NCT00770315,4,1,1,1,OG000,4.24,-0.93,0.25,Standard Error,outside
+NCT00770315,4,1,1,2,OG001,4.19,-0.99,0.20,Standard Error,outside
+NCT00770315,4,1,1,3,OG002,3.62,-1.57,-0.35,Standard Error,outside
+NCT00770315,5,1,1,1,OG000,2.58,-1.26,0.25,Standard Error,outside
+NCT00770315,5,1,1,2,OG001,2.01,-1.84,-0.32,Standard Error,outside
+NCT00770315,5,1,1,3,OG002,1.99,-1.89,-0.32,Standard Error,outside
+NCT00419952,2,1,1,1,OG000,29,-1.01,0.79,,outside
+NCT00419952,2,1,1,2,OG001,51,-1.23,0.61,,outside
+NCT00419952,6,1,1,1,OG000,2,13.43,18.34,,outside
+NCT00419952,6,1,1,2,OG001,1,8.11,13.13,,outside
+NCT00419952,11,1,1,1,OG000,165,46.19,49.80,,outside
+NCT00419952,11,1,1,2,OG001,157,43.95,47.33,,outside
+NCT01018186,11,1,1,3,OG002,2,5.3,780.5,,outside
+NCT01018186,11,3,1,1,OG000,2,4.0,602.3,,outside
+NCT01018186,11,3,1,2,OG001,5,10.4,549.6,,outside
+NCT00939341,1,1,1,1,OG000,-0.58,-0.64,-0.51,95% Confidence Interval,negative spread
+NCT00939341,2,1,1,1,OG000,-0.58,-0.67,-0.49,95% Confidence Interval,negative spread
+NCT00939341,3,1,1,1,OG000,-0.74,-0.92,-0.57,95% Confidence Interval,negative spread
+NCT00939341,4,1,1,1,OG000,-1.18,-1.40,-0.95,95% Confidence Interval,negative spread
+NCT00939341,5,1,1,1,OG000,-0.22,-0.38,-0.06,95% Confidence Interval,negative spread
+NCT00939341,6,1,1,1,OG000,-0.36,-0.48,-0.23,95% Confidence Interval,negative spread
+NCT00939341,12,1,1,1,OG000,-0.30,-0.36,-0.23,95% Confidence Interval,negative spread
+NCT00939341,13,1,1,1,OG000,-0.30,-0.35,-0.24,95% Confidence Interval,negative spread
+NCT04026711,5,1,1,1,OG000,-0.01,0.18,0.24,Inter-Quartile Range,outside
+NCT05384938,7,1,1,1,OG000,83,52.72,69.72,,outside
+NCT05384938,7,2,1,1,OG000,45,25.46,41.96,,outside
+NCT00783198,1,1,1,1,OG000,6.70,-2.95,-0.57,Standard Error,outside
+NCT00783198,1,1,1,2,OG001,6.22,-3.41,-1.07,Standard Error,outside
+NCT00783198,2,1,1,1,OG000,5.92,-2.08,-0.09,Standard Error,outside
+NCT00783198,2,1,1,2,OG001,5.21,-2.78,-0.82,Standard Error,outside
+NCT00783198,3,1,1,1,OG000,4.81,-1.54,-0.01,Standard Error,outside
+NCT00783198,3,1,1,2,OG001,4.65,-1.70,-0.19,Standard Error,outside
+NCT00783198,4,1,1,1,OG000,4.41,-1.11,0.19,Standard Error,outside
+NCT00783198,4,1,1,2,OG001,4.05,-1.46,-0.18,Standard Error,outside
+NCT00783198,5,1,1,1,OG000,1.89,-1.65,-0.32,Standard Error,outside
+NCT00783198,5,1,1,2,OG001,1.57,-1.95,-0.64,Standard Error,outside
+NCT00536913,2,1,1,1,OG000,0.17,-0.38,0.76,Full Range,negative spread
+NCT00536913,2,1,1,2,OG001,0.14,-0.34,0.82,Full Range,negative spread
+NCT00363480,4,1,1,1,OG000,65,23,36,,outside
+NCT00284856,1,1,1,1,OG000,50.70,40.62,49.33,Standard Deviation,outside
+NCT00284856,1,1,1,3,OG002,43.84,34.65,43.45,Standard Deviation,outside
+NCT00284856,2,1,1,1,OG000,1.82,-0.53,-0.37,Standard Deviation,outside
+NCT00284856,2,1,1,2,OG001,1.78,-0.58,-0.42,Standard Deviation,outside
+NCT00284856,2,1,1,3,OG002,1.90,-0.38,-0.23,Standard Deviation,outside
+NCT00139659,32,1,1,1,OG000,-0.5,-999,999,,negative spread
+NCT00139659,32,2,1,2,OG001,-8,-999,999,,negative spread
+NCT00139659,32,3,1,1,OG000,-3,-999,999,,negative spread
+NCT03560466,15,1,1,1,OG000,-76.9,-85.2,-63.4,Inter-Quartile Range,negative spread
+NCT03560466,15,1,1,2,OG001,-86.8,-91.4,-77.3,Inter-Quartile Range,negative spread
+NCT03560466,15,1,1,3,OG002,-75.0,-81.1,-70.0,Inter-Quartile Range,negative spread
+NCT01566149,5,1,1,1,OG000,2.397,0.006,0.214,Standard Deviation,outside
+NCT01566149,5,1,1,2,OG001,2.215,-0.051,0.153,Standard Deviation,outside
+NCT04684836,5,1,1,2,OG001,0.047,0.00,0.0153,Inter-Quartile Range,outside
+NCT00317044,1,1,1,2,OG001,19.1847,0,0,Standard Error,outside
+NCT00317044,1,1,1,3,OG002,15.6771,0,0,Standard Error,outside
+NCT00317044,4,1,1,1,OG000,-0.77,0,17,Standard Error,outside
+NCT00317044,4,1,1,2,OG001,-0.73,0,13,Standard Error,outside
+NCT00317044,4,1,1,3,OG002,-0.68,0,14,Standard Error,outside
+NCT01696071,2,1,1,1,OG000,0.182,-0.032,0.052,Standard Error,outside
+NCT01696071,2,1,1,2,OG001,0.192,-0.032,0.052,Standard Error,outside
+NCT01402986,31,1,1,1,OG000,4.17,0.88,1.43,Standard Error,outside
+NCT01402986,31,1,1,2,OG001,10.48,0.65,1.08,Standard Error,outside
+NCT01402986,31,1,1,3,OG002,4.36,1.03,1.55,Standard Error,outside
+NCT01402986,31,2,1,1,OG000,1.23,0.55,0.95,Standard Error,outside
+NCT01402986,31,2,1,2,OG001,7.46,0.76,1.25,Standard Error,outside
+NCT01402986,31,2,1,3,OG002,1.30,0.45,0.85,Standard Error,outside
+NCT01402986,31,3,1,1,OG000,4.10,0.75,1.15,Standard Error,outside
+NCT01402986,31,3,1,2,OG001,10.40,0.67,1.03,Standard Error,outside
+NCT01402986,31,3,1,3,OG002,2.31,0.87,1.25,Standard Error,outside
+NCT01402986,31,4,1,1,OG000,-1.29,0.58,1.16,Standard Error,outside
+NCT01402986,31,4,1,2,OG001,4.40,0.81,1.56,Standard Error,outside
+NCT01402986,31,4,1,3,OG002,5.99,0.38,1.05,Standard Error,outside
+NCT01402986,31,5,1,1,OG000,2.32,0.76,1.60,Standard Error,outside
+NCT01402986,31,5,1,2,OG001,11.05,0.65,1.25,Standard Error,outside
+NCT01402986,31,5,1,3,OG002,2.97,1.60,2.55,Standard Error,outside
+NCT01402986,31,6,1,1,OG000,2.55,0.69,1.04,Standard Error,outside
+NCT01402986,31,6,1,2,OG001,8.25,0.73,1.11,Standard Error,outside
+NCT01402986,31,6,1,3,OG002,2.94,0.46,0.77,Standard Error,outside
+NCT01402986,32,1,1,1,OG000,-0.88,0.88,1.43,Standard Error,outside
+NCT01402986,32,1,1,2,OG001,-1.18,0.65,1.08,Standard Error,outside
+NCT01402986,32,1,1,3,OG002,-0.85,1.03,1.55,Standard Error,outside
+NCT01402986,32,2,1,1,OG000,-0.77,0.55,0.95,Standard Error,outside
+NCT01402986,32,2,1,2,OG001,-0.81,0.76,1.25,Standard Error,outside
+NCT01402986,32,2,1,3,OG002,-1.03,0.45,0.85,Standard Error,outside
+NCT01402986,32,3,1,1,OG000,-0.86,0.75,1.15,Standard Error,outside
+NCT01402986,32,3,1,2,OG001,-1.04,0.67,1.03,Standard Error,outside
+NCT01402986,32,3,1,3,OG002,-0.93,0.87,1.25,Standard Error,outside
+NCT01402986,32,4,1,1,OG000,-0.73,0.58,1.16,Standard Error,outside
+NCT01402986,32,4,1,2,OG001,-0.95,0.81,1.56,Standard Error,outside
+NCT01402986,32,4,1,3,OG002,-0.92,0.38,1.05,Standard Error,outside
+NCT01402986,32,5,1,1,OG000,-0.75,0.76,1.60,Standard Error,outside
+NCT01402986,32,5,1,2,OG001,-1.25,0.65,1.25,Standard Error,outside
+NCT01402986,32,5,1,3,OG002,-1.01,1.60,2.55,Standard Error,outside
+NCT01402986,32,6,1,1,OG000,-0.84,0.69,1.04,Standard Error,outside
+NCT01402986,32,6,1,2,OG001,-0.92,0.73,1.11,Standard Error,outside
+NCT01402986,32,6,1,3,OG002,-0.91,0.46,0.77,Standard Error,outside
+NCT01402986,33,1,1,2,OG001,1.10,0.65,1.08,Standard Error,outside
+NCT01402986,33,1,1,3,OG002,0.95,1.03,1.55,Standard Error,outside
+NCT01402986,33,2,1,3,OG002,1.07,0.45,0.85,Standard Error,outside
+NCT01402986,33,3,1,2,OG001,1.08,0.67,1.03,Standard Error,outside
+NCT01402986,33,4,1,3,OG002,1.09,0.38,1.05,Standard Error,outside
+NCT01402986,33,5,1,3,OG002,1.13,1.60,2.55,Standard Error,outside
+NCT01402986,33,6,1,3,OG002,0.96,0.46,0.77,Standard Error,outside
