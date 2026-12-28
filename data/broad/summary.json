@@ -2,15 +2,15 @@
   "counts": {
     "extracted": 0,
     "flags": 0,
-    "notices": 1205,
-    "other": 173398,
-    "title": 53591
+    "notices": 1351,
+    "other": 192806,
+    "title": 57183
   },
   "cursor_exhausted": false,
   "first_total": 733096,
   "last_total": 733096,
-  "latest_page_utc": "2026-12-28T19:36:14.515279+00:00",
+  "latest_page_utc": "2026-12-28T19:40:11.307904+00:00",
   "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
   "repeated_rows": 11,
-  "unique_records": 226989
+  "unique_records": 249989
 }
