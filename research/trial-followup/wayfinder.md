@@ -2,6 +2,15 @@
 
 Checked 28 December 2026. WAYFINDER studied tezepelumab and oral corticosteroid use in adults with severe asthma. This follows the [registry screen](../registries/duplicates/QUALITY.md). The public records agree on the **298 analyzed**. They give different accounts of how many people started treatment.
 
+## What changed between the EU filings
+
+| Filing | Reported flow |
+|---|---|
+| [23 October 2025, version 1](https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-005457-85/results/historical/version/1) | 382 enrolled and 298 started treatment |
+| [25 January 2026, version 2](https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-005457-85/results) | 305 initiated treatment and seven were excluded for potential data fraud, leaving 298 in the efficacy and safety summaries |
+
+The earlier public version agrees with the publication on starts. The later version makes the exclusions explicit and changes the number described as enrolled. These dates establish when the two descriptions appeared in the European register. They do not establish when the sponsor first suspected a problem, whether all seven people actually received a dose or why the report used a different definition.
+
 ## What the records say
 
 - [ClinicalTrials.gov NCT05274815](https://clinicaltrials.gov/study/NCT05274815?tab=results), [AstraZeneca D5180C00037](https://frfr.www.astrazenecaclinicaltrials.com/study/D5180C00037/) and [EU results 2021-005457-85](https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-005457-85/results), participant flow, describe **305** starting treatment, with **seven** excluded from both efficacy and safety summaries over potential data fraud. These are overlapping sponsor disclosures. The public language establishes suspicion. It does not identify a site, responsible party or verified count of false observations.
