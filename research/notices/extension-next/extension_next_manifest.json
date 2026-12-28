@@ -1,0 +1,124 @@
+{
+  "checked_date": "2026-12-28",
+  "parameters": {
+    "direct_from": "0175",
+    "direct_to": "0200",
+    "broad_from": "0200",
+    "broad_to": "0225",
+    "broad_complete_only": true,
+    "out_dir": "research/notices/extension-next"
+  },
+  "baseline_counts": {
+    "phase3_frozen_notice_keys": 1009,
+    "phase4_extension_notice_keys": 468
+  },
+  "feeds": {
+    "direct": {
+      "summary_json": {
+        "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+        "first_total": 223698,
+        "last_total": 223698,
+        "unique_records": 223698,
+        "repeated_rows": 0,
+        "cursor_exhausted": true,
+        "latest_page_utc": "2026-12-28T19:40:12.533309+00:00",
+        "counts": {
+          "abstract": 94716,
+          "extracted": 27967,
+          "flags": 97,
+          "notices": 941,
+          "other": 1424,
+          "title": 127558
+        }
+      },
+      "included_shards": [
+        {
+          "path": "data/direct/index-0175.csv",
+          "shard_num": 175,
+          "rows": 25000,
+          "unique_rows": 25000,
+          "intra_shard_repeats": 0,
+          "notice_flag_1_rows": 46,
+          "sha256": "259bee1c8af2c5a8e8435604e7499eeb040879291c8c9ba417e7a3d9d324ca51"
+        },
+        {
+          "path": "data/direct/index-0200.csv",
+          "shard_num": 200,
+          "rows": 23698,
+          "unique_rows": 23698,
+          "intra_shard_repeats": 0,
+          "notice_flag_1_rows": 35,
+          "sha256": "097d3453338788e90ce520f6149ef34e4ae45b8becebb675fee394eaf4428ec1"
+        }
+      ],
+      "skipped_incomplete_shards": [],
+      "included_raw_rows": 48698,
+      "included_unique_records": 48698,
+      "included_unique_notice_flag_1": 81
+    },
+    "broad": {
+      "summary_json": {
+        "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+        "first_total": 733096,
+        "last_total": 733096,
+        "unique_records": 249989,
+        "repeated_rows": 11,
+        "cursor_exhausted": false,
+        "latest_page_utc": "2026-12-28T19:40:11.307904+00:00",
+        "counts": {
+          "extracted": 0,
+          "flags": 0,
+          "notices": 1351,
+          "other": 192806,
+          "title": 57183
+        }
+      },
+      "included_shards": [
+        {
+          "path": "data/broad/index-0200.csv",
+          "shard_num": 200,
+          "rows": 25000,
+          "unique_rows": 25000,
+          "intra_shard_repeats": 0,
+          "notice_flag_1_rows": 152,
+          "sha256": "e2a5f4f21b71a9be7a2305941ae459c58dad5c4e5d980ec874f7e89e69032b4b"
+        },
+        {
+          "path": "data/broad/index-0225.csv",
+          "shard_num": 225,
+          "rows": 25000,
+          "unique_rows": 25000,
+          "intra_shard_repeats": 0,
+          "notice_flag_1_rows": 160,
+          "sha256": "faae0b7cac03adb7407572d2fe4bd4ee22ac2a1418483243416590123472bf37"
+        }
+      ],
+      "skipped_incomplete_shards": [],
+      "included_raw_rows": 50000,
+      "included_unique_records": 50000,
+      "included_unique_notice_flag_1": 312
+    }
+  },
+  "next_direct_from": "cursor_exhausted",
+  "next_broad_from": "0250",
+  "screen_counts": {
+    "direct_unique_notice_1": 81,
+    "broad_unique_notice_1": 312,
+    "union_unique_notice_1": 393,
+    "already_covered": 113,
+    "already_covered_by_reason": {
+      "master_direct": 93,
+      "phase4_extension": 4,
+      "phase3_frozen": 13,
+      "master_linked": 3
+    },
+    "truly_new_total": 280,
+    "truly_new_in_direct": 68,
+    "truly_new_broad_only": 212,
+    "truly_new_by_source": {
+      "MED": 236,
+      "PMC": 41,
+      "PPR": 3
+    }
+  }
+}
