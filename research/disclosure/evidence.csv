@@ -1,0 +1,14 @@
+study,publication,doi,source,location,measure,numerator_a,denominator_a,numerator_b,denominator_b,reported,recalculated,unit,note
+Stockmann,2014-12,10.1016/j.jaci.2014.09.019,https://pmc.ncbi.nlm.nih.gov/articles/PMC4261054/,Results,MEDLINE publication identified,68,212,,,32,32.0755,percent,Historical search
+Stockmann,2014-12,10.1016/j.jaci.2014.09.019,https://pmc.ncbi.nlm.nih.gov/articles/PMC4261054/,Results,Primary outcome discrepancy,6,68,,,9,8.8235,percent,Registry description vs publication
+Stockmann,2014-12,10.1016/j.jaci.2014.09.019,https://pmc.ncbi.nlm.nih.gov/articles/PMC4261054/,Results,Primary outcome result differs,6,29,,,21,20.6897,percent,Trials with results in both sources only
+Stockmann,2014-12,10.1016/j.jaci.2014.09.019,https://pmc.ncbi.nlm.nih.gov/articles/PMC4261054/,Results,Eligibility discrepancy,60,68,,,88,88.2353,percent,Differences may reflect level of detail
+Ntala,2013-11-18,10.4104/pcrj.2013.00089,https://pmc.ncbi.nlm.nih.gov/articles/PMC6442856/,Abstract and Table 3,Adequate harms reporting,12,35,,,34.3,34.2857,percent,Implied numerator assuming 35 scored
+Ntala,2013-11-18,10.4104/pcrj.2013.00089,https://pmc.ncbi.nlm.nih.gov/articles/PMC6442856/,Abstract and Table 3,Adequate protocol access reporting,6,35,,,17.1,17.1429,percent,Implied numerator assuming 35 scored
+Ntala,2013-11-18,10.4104/pcrj.2013.00089,https://pmc.ncbi.nlm.nih.gov/articles/PMC6442856/,Abstract and Table 3,Adequate funding reporting,16,35,,,45.7,45.7143,percent,Implied numerator assuming 35 scored
+Bond,2012 Jul-Aug,10.1155/2012/890457,https://pmc.ncbi.nlm.nih.gov/articles/PMC3411392/,Abstract,Industry involvement,86,91,,,95,94.5055,percent,Declared involvement
+Bond,2012 Jul-Aug,10.1155/2012/890457,https://pmc.ncbi.nlm.nih.gov/articles/PMC3411392/,Table 1,Industry report only,19,86,,,22,22.093,percent,Among industry-involved studies
+Bond,2012 Jul-Aug,10.1155/2012/890457,https://pmc.ncbi.nlm.nih.gov/articles/PMC3411392/,Tables 1 and 2,Significant primary results by affiliation,45,49,24,37,1.42,1.4158,ratio,Author affiliation vs other involvement. Abstract says 1.5
+Bond,2012 Jul-Aug,10.1155/2012/890457,https://pmc.ncbi.nlm.nih.gov/articles/PMC3411392/,Tables 1 and 2,Significant primary results by outcome type,51,54,14,23,1.55,1.5516,ratio,Pulmonary vs asthma control
+Nieto,2007-10-22,10.1001/archinte.167.19.2047,https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/413275,Table 2,Asthma studies with significant harms,59,145,97,151,0.65,0.6334,ratio,Manufacturer funding vs no reported pharmaceutical funding. Inferred from 40.7% vs 64.2%
+Nieto,2007-10-22,10.1001/archinte.167.19.2047,https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/413275,Table 2,All diagnoses studies with significant harms,95,275,149,229,0.53,0.5309,ratio,Manufacturer funding vs no reported pharmaceutical funding. Inferred from 34.5% vs 65.1%

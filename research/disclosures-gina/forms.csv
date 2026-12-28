@@ -1,0 +1,43 @@
+year,member,body,chair,pages,az_fee_field,note
+2021,Boulet,BS,B,4,marked,Grouped company rows
+2021,Bateman,BS,,5,marked,
+2021,Brusselle,BS,,6,marked_institution,Institution named as payee
+2021,Cruz,B,,7,marked,
+2021,Inoue,BS,,8,marked,Grouped company row
+2021,Krishnan,B,,9,no_mark,Overlaid text on this page
+2021,Levy,B,,10,no_mark,
+2021,Reddel,BS,S,11,marked,
+2021,Yorgancioglu,B,,12-13,marked,Plus sign
+2021,Bacharier,S,,14,marked,Handwritten scan
+2021,Brightling,S,,15-16,marked_institution,AZ and MedImmune combined and consultancy paid to institution
+2021,Buhl,S,,17,marked,Scanned grouped company row
+2021,Drazen,S,,18,no_mark,
+2021,Duijts,S,,19,no_mark,
+2021,Mortimer,S,,20-21,marked,Fee on p21
+2021,Pitrez,S,,22,marked,
+2021,Ko,S,,23-24,no_mark,Conference and research support outside fee column
+2021,Fleming,S,,,unlocated,
+2021,Sheikh,S,,,unlocated,
+2025,Allan,B,,4,no_mark,
+2025,Muhwa,B,,5,blank,Signature and date but no visible entity response
+2025,Brusselle,BS,B,6-7,marked,
+2025,Cruz,B,,8-10,marked,Company p8 and fee p9
+2025,Yorgancioglu,B,,11-12,role,Advisory board and invited speaker in fee field
+2025,Reddel,BS,S,13-14,marked,
+2025,Kaplan,S,,15-17,marked,
+2025,Masekela,S,,18-19,marked,
+2025,Ko,S,,20,no_mark,
+2025,Pitrez,S,,21-22,marked,
+2025,Duijts,S,,23-24,no_mark,
+2025,Bonini,S,,25-27,fees_text,Lecture and consultancy fees in fee field
+2025,Zhang,S,,28-29,marked,
+2025,Buhl,S,,30,marked,Grouped company row
+2025,Bacharier,S,,31-33,marked,
+2025,Inoue,BS,,34,marked,Grouped company row
+2025,Ducharme,S,,35-37,marked,Speaker honorarium on p37 separate from grants
+2025,Ramdzan,off,,38,no_mark,Submitted as Science Committee but absent from page 2 roster
+2025,Krishnan,B,,,unlocated,
+2025,Levy,B,,,unlocated,
+2025,Bourdin,S,,,unlocated,
+2025,Brightling,S,,,unlocated,
+2025,Salvi,S,,,unlocated,
