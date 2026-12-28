@@ -16,17 +16,16 @@ All records were probed via OpenAlex, Unpaywall, Semantic Scholar, PMC E-utiliti
 - **Document:** Rafael Sanguinetti Czepielewski (2016), PUCRS PhD thesis (`http://tede2.pucrs.br/tede2/handle/tede/7588`).
 - **Verified full text:** `https://tede2.pucrs.br/bitstreams/0a880970-42e0-4d8f-af76-d045550e27a0/download` (HTTP 200, 5.49 MB, 191 pages).
 - **Retracted paper cited:** Zhou et al., *PNAS* 2011;108(5):2100-5 (`10.1073/pnas.1014792108`, retracted 2015-03-30, `PMC4394302`).
-- **Locators and verbatim excerpts:**
-  - PDF p. 27: `"demonstrando que o GRP pode modular a producao de citocinas de linfocitos Th1 e Th2 em um modelo de asma (ZHOU et al., 2011)"`
-  - PDF p. 50: `"increased GRP production is linked with proinflammatory conditions, modulating immune cells in asthma (ZHOU et al., 2011)"`
-  - PDF p. 92: `"correlate the increased production of GRP with immune cells function and, therefore, its involvement in asthma (Zhou et al. 2011)"`
-  - Bibliographies: PDF pp. 66 and 152 (no mention of retraction).
+- **Locators and factual summary (no mention of retraction):**
+  - PDF p. 27 (Portuguese introduction): cites Zhou et al. (2011) for GRP modulating Th1/Th2 cytokine production in an asthma model.
+  - PDF p. 50 & p. 92 (English chapters): cite Zhou et al. (2011) for increased GRP production linked with immune-cell modulation in asthma.
+  - Bibliographies: PDF pp. 66 and 152 (no retraction note).
 
 ### H6 (`reference_only` -> `supporting_text`)
 - **Document:** Barrera-Mendoza CC et al., *Vitaminas antioxidantes en asma*, *Rev Alerg Mex* 2018;65(1):61-77 (`10.29262/ram.v65i1.306`).
 - **Verified full text:** `https://www.scielo.org.mx/pdf/ram/v65n1/2448-9190-ram-65-01-61.pdf` (HTTP 200, 337 KB, 18 pages).
 - **Retracted paper cited:** Hemila et al., *Clin Transl Allergy* 2011;1(1):9 (`10.1186/2045-7022-1-9`, retracted 2012-03-16, `PMC3320558`).
-- **Locator and verbatim excerpt:** PDF p. 12 (journal p. 72), summary evidence table (Vitamin C, `200 mg/dia`, 60 children aged 7-10 years, Tanta, Egypt), ref 75 (listed on PDF p. 17 / journal p. 77, no mention of retraction): `"Efecto heterogeneo de la ingesta de vitamina C en los sintomas del asma. El efecto de este nutriente en C-ACT y en VEF1 fue dependiente de la edad, presentando el mejor efecto los ninos de 7-8.2 anos75"`.
+- **Locator and factual summary:** PDF p. 12 (journal p. 72), summary evidence table (Vitamin C, `200 mg/day`, 60 children aged 7-10 years, Tanta, Egypt), ref 75 (listed on PDF p. 17 / journal p. 77, no mention of retraction). Reports heterogeneous age-dependent effects on asthma symptoms, C-ACT, and FEV1, with the strongest effect reported in children aged 7-8.2 years.
 
 ## Unresolved OA/blocked records (5)
 

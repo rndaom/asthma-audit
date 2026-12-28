@@ -33,7 +33,7 @@ All slices reconciled against the same 9 snapshot CSV files under `data/direct/`
 
 ---
 
-## 2. Headline Finding: Zero Missed Direct-Asthma Misconduct Retractions
+## 2. Notice classifications within this snapshot
 
 Across all **397** unmatched `notice==1` rows (`121` `direct` + `134` `broad`-only Part 1 + `142` `broad`-only Part 2; `0` errors, `0` warnings, `0` cross-slice duplicates):
 
@@ -43,7 +43,7 @@ Across all **397** unmatched `notice==1` rows (`121` `direct` + `134` `broad`-on
 - **4** linked/duplicate notices whose targets are already in `master_notices_audit.csv`.
 
 **Direct/primary asthma retractions & EoCs among the 253 true omissions:**
-- **0 misconduct retractions** and **0 active EoCs** affecting direct/primary asthma research were missed by `master_notices_audit.csv`!
+- None of these 253 additional records was classified as a misconduct retraction or active expression of concern for a primary asthma paper. This finding covers the title and publication-type screen only. Journal relationships on original articles can reveal further notices, including [PMID 41231741](https://pubmed.ncbi.nlm.nih.gov/41231741/) and [PMID 42152602](https://pubmed.ncbi.nlm.nih.gov/42152602/).
 - The **only 4** `primary_asthma_*` rows classified `true_omission_retraction` are all in `direct_unmatched`:
   1. `DIR-U009` (`MED:25017767`, `10.1016/j.rppneu.2014.05.004`): *Rev Port Pneumol* Portuguese→English journal-transition withdrawal (replaced by `10.1016/j.rppnen.2014.05.004`).
   2. `DIR-U012` (`MED:25445252`, `10.1016/j.rppneu.2014.08.003`): *Rev Port Pneumol* Portuguese→English journal-transition withdrawal (replaced by `10.1016/j.rppnen.2014.08.002`).
