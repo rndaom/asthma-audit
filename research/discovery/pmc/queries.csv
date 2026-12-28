@@ -1,0 +1,18 @@
+name,utc,query,translation,hits,returned
+retraction_link,2026-12-28T20:10:48.328273+00:00,hasretractionin,"""hasretractionin""[All Fields]",21835,9999
+retraction_link-1-5000000,2026-12-28T20:10:52.373660+00:00,(hasretractionin) AND 1:5000000[uid],"""hasretractionin""[All Fields] AND 1:5000000[UID]",3909,3909
+retraction_link-5000001-8000000,2026-12-28T20:10:55.961400+00:00,(hasretractionin) AND 5000001:8000000[uid],"""hasretractionin""[All Fields] AND 5000001:8000000[UID]",5333,5333
+retraction_link-8000001-10000000,2026-12-28T20:10:59.581094+00:00,(hasretractionin) AND 8000001:10000000[uid],"""hasretractionin""[All Fields] AND 8000001:10000000[UID]",9295,9295
+retraction_link-10000001-12000000,2026-12-28T20:11:01.472323+00:00,(hasretractionin) AND 10000001:12000000[uid],"""hasretractionin""[All Fields] AND 10000001:12000000[UID]",2653,2653
+retraction_link-12000001-15000000,2026-12-28T20:11:03.150469+00:00,(hasretractionin) AND 12000001:15000000[uid],"""hasretractionin""[All Fields] AND 12000001:15000000[UID]",645,645
+manuscript,2026-12-28T20:11:06.961560+00:00,"""author manuscript""[filter] AND asthma*","""author manuscript""[filter] AND asthma*",50552,9999
+manuscript-1-3000000,2026-12-28T20:11:11.364108+00:00,"(""author manuscript""[filter] AND asthma*) AND 1:3000000[uid]","(""author manuscript""[filter] AND asthma*) AND 1:3000000[uid]",4977,4977
+manuscript-3000001-4000000,2026-12-28T20:11:18.593372+00:00,"(""author manuscript""[filter] AND asthma*) AND 3000001:4000000[uid]","(""author manuscript""[filter] AND asthma*) AND 3000001:4000000[uid]",8821,8821
+manuscript-4000001-5000000,2026-12-28T20:11:23.532211+00:00,"(""author manuscript""[filter] AND asthma*) AND 4000001:5000000[uid]","(""author manuscript""[filter] AND asthma*) AND 4000001:5000000[uid]",8256,8256
+manuscript-5000001-6000000,2026-12-28T20:11:26.830792+00:00,"(""author manuscript""[filter] AND asthma*) AND 5000001:6000000[uid]","(""author manuscript""[filter] AND asthma*) AND 5000001:6000000[uid]",5396,5396
+manuscript-6000001-7000000,2026-12-28T20:11:29.386169+00:00,"(""author manuscript""[filter] AND asthma*) AND 6000001:7000000[uid]","(""author manuscript""[filter] AND asthma*) AND 6000001:7000000[uid]",4752,4752
+manuscript-7000001-8000000,2026-12-28T20:11:32.340715+00:00,"(""author manuscript""[filter] AND asthma*) AND 7000001:8000000[uid]","(""author manuscript""[filter] AND asthma*) AND 7000001:8000000[uid]",3578,3578
+manuscript-8000001-10000000,2026-12-28T20:11:35.603230+00:00,"(""author manuscript""[filter] AND asthma*) AND 8000001:10000000[uid]","(""author manuscript""[filter] AND asthma*) AND 8000001:10000000[uid]",5309,5309
+manuscript-10000001-12000000,2026-12-28T20:11:38.573887+00:00,"(""author manuscript""[filter] AND asthma*) AND 10000001:12000000[uid]","(""author manuscript""[filter] AND asthma*) AND 10000001:12000000[uid]",5352,5352
+manuscript-12000001-15000000,2026-12-28T20:11:41.133587+00:00,"(""author manuscript""[filter] AND asthma*) AND 12000001:15000000[uid]","(""author manuscript""[filter] AND asthma*) AND 12000001:15000000[uid]",4111,4111
+both_filters,2026-12-28T20:11:43.575678+00:00,"""author manuscript""[filter] AND ""open access""[filter] AND asthma*","""author manuscript""[filter] AND ""open access""[filter] AND asthma*",3073,3073
