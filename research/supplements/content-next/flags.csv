@@ -1,0 +1,8 @@
+item,rule,row,col,displayed_or_comparison
+240,interval_screen,10,6,"(0.908, 0.942, 1.042)"
+240,interval_screen,39,5,"(1.108, 0.972, 1.092)"
+84,p_range,5,4,1.004
+24,fraction,22,4,50/70 (75.7)
+24,fraction,24,5,60/41 (42.6)
+78,smoking_percent,9,3,"(65.0, 142, 54.8)"
+246,regimen_sum,9,3,"(47.0, 27.0)"
