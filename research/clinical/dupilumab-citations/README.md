@@ -12,6 +12,8 @@ Three later papers repeated numerical estimates questioned in the [independent c
 
 In the umbrella review, the Xiong rows in [Figure 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC12162592.1/fmed-12-1573596-g004.jpg), [Figure 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC12162592.1/fmed-12-1573596-g005.jpg) and [Figure 6](https://pmc-oa-opendata.s3.amazonaws.com/PMC12162592.1/fmed-12-1573596-g006.jpg) give mean differences of 0.15, −0.33 and 0.23, respectively. They use a different scale from the standardized effects. I could not verify the conversion or re-extraction underlying those values. I did not count them as exact reuse. Quantifying the effect on the umbrella review would require checking overlap of the underlying trials across the included reviews and refitting the analysis.
 
+A [separate check of row 17](li-conversion.md) traces a year mismatch and tests whether conversion of an odds ratio could reproduce all three printed values.
+
 ## Does removing Xiong change Figure 2?
 
 [Recalculation](umbrella.py) uses the 27 printed log ratios and standard errors in Figure 2. Inverse variance pooling with DerSimonian–Laird heterogeneity reproduces the plotted interval, weight and heterogeneity after rounding. The methods specify a random-effects analysis but do not identify the variance estimator. Run `python umbrella.py` from this directory.
