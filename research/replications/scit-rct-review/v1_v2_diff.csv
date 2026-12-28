@@ -1,0 +1,10 @@
+pmcid,xml_path,v1_value,v2_value,diff_class,note
+PMC8761047,journal-meta/journal-id[@journal-id-type='pmc-domain-id'],3814,365,metadata_only,PMC domain ID migration
+PMC8761047,journal-meta/journal-id[@journal-id-type='pmc-domain'],phenaturepg,springeropen,metadata_only,PMC domain migration
+PMC8761047,journal-meta/custom-meta[pmc-collection-title]/meta-value,Springer Nature - PMC COVID-19 Collection,Springer,metadata_only,Collection reassignment
+PMC8761047,article-meta/article-id[@pub-id-type='pmcid-ver'],PMC8761047.1,PMC8761047.2,metadata_only,Version identifier increment
+PMC8761047,article-meta/article-id[@pub-id-type='pmcaiid'],8761047,9076718,metadata_only,Internal PMC archive ID
+PMC8761047,article-meta/article-version[@article-version-type='pmc-version'],1,2,metadata_only,Version number increment
+PMC8761047,article-meta/issue-id[@pub-id-type='pmc-issue-id'],398574,407145,metadata_only,Internal PMC issue ID
+PMC8761047,article-meta/pub-history/event[@event-type='pmc-last-change']/date,2026-05-29 16:25:18.023,2026-07-07 02:25:18.573,metadata_only,PMC re-deposit timestamp
+PMC8761047,abstract + body + all 6 tables + references,identical (sha256 v1 xml=35267ce64eff),identical (sha256 v2 xml=af669a823129),unchanged,Zero scientific/text/table edits; Table 5 R5 persisted identically
