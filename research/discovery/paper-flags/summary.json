@@ -1,0 +1,57 @@
+{
+  "paperflags_pages_all": 242,
+  "paperflags_unique_records": 24152,
+  "paperflags_asthma_query_records": 60,
+  "direct_index_rows": 223698,
+  "broad_index_rows": 733039,
+  "matches_csv_rows": 448,
+  "overlap_counts": {
+    "in_asthma_query": 60,
+    "in_direct": 85,
+    "in_broad": 441,
+    "in_master": 97,
+    "in_withdrawn": 443,
+    "asthma_query_in_master": 57,
+    "asthma_query_not_in_master": 3,
+    "uncovered_direct_hits": 2,
+    "uncovered_broad_only_hits": 3
+  },
+  "by_remediation_note": {
+    "uncovered_direct_hit": 2,
+    "uncovered_broad_only_hit": 3,
+    "in_withdrawn_matches_only": 346,
+    "already_in_master_notices_audit": 97
+  },
+  "by_status": {
+    "Questioned": 4,
+    "Corrected": 1,
+    "Retracted": 443
+  },
+  "non_master_asthma_query_items": [
+    {
+      "pf_id": "r45340",
+      "doi": "10.1186/s13223-021-00527-4",
+      "pmid": "33676551",
+      "status": "Retracted",
+      "title": "MicroRNA-29 mediates anti-inflammatory effects and alleviation of allergic responses and symptoms in mice with..."
+    },
+    {
+      "pf_id": "r72640",
+      "doi": "10.1186/s13223-016-0135-z",
+      "pmid": "27471520",
+      "status": "Retracted",
+      "title": "Clinical and immuno-proteomic approach on Lantana camara pollen allergy\u2014a major health hazard"
+    },
+    {
+      "pf_id": "x122",
+      "doi": "10.1016/j.acap.2022.08.006",
+      "pmid": "",
+      "status": "Questioned",
+      "title": "Association Between Aluminum Exposure From Vaccines Before Age 24 Months and Persistent Asthma at Age 24 to 59 Months"
+    }
+  ],
+  "uncovered_direct_ids": [
+    "popcorn-workers",
+    "x122"
+  ]
+}
