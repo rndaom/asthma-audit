@@ -1,0 +1,12 @@
+checked_utc,PMID,role,URL,locator,finding,limit
+2026-12-28,37757780,index,https://pmc.ncbi.nlm.nih.gov/articles/PMC10727686/,Abstract Methods Results and Tables 1–2,Kuwait 116 with 26 switches. Doubling wording appears in abstract and Results,Cached article XML. Estimates as printed
+2026-12-28,41299451,citing cohort,https://pmc.ncbi.nlm.nih.gov/articles/PMC12763992/,Discussion refs 11–12 and Methods,Separate Turkish cohort. Qualitative comparison of biomarkers and lung function only,Cached XML. Joint citation
+2026-12-28,40189906,citing cohort,https://pmc.ncbi.nlm.nih.gov/articles/PMC12054927/,Introduction ref 14 and Methods,Switching after loss of efficacy. Southern Spain 110 patients at Virgen de las Nieves University Hospital 2007–2023,Full text. No doubling claim in citation
+2026-12-28,39606642,citing research,https://pmc.ncbi.nlm.nih.gov/articles/PMC11600937/,Introduction refs 6–7 and abstract,Glycosylation and treatment background. GSE63142 gene expression analysis,Full text. No switching estimate in citation
+2026-12-28,40543758,citing review,https://doi.org/10.1016/j.pupt.2025.102375,The era of multiple biologics,Europe PMC citation confirmed,No PMC ID returned. Exact citation text and numeric reuse unresolved
+2026-12-28,42587212,citing review,https://doi.org/10.1007/s12016-026-09192-0,Fucosyltransferases in asthma,Europe PMC citation confirmed,No PMC ID returned. Exact citation text and numeric reuse unresolved
+2026-12-28,37757780,coverage,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/37757780/citations?format=json,MED citation list,Five citing records,Indexed coverage only
+2026-12-28,37757780,metadata,https://api.crossref.org/works/10.1159/000534319,relation and update-to,No linked notice found. Five citations,Count alone cannot confirm citing identities
+2026-12-28,41299451,metadata,https://api.crossref.org/works/10.1186/s12890-025-04044-7,relation and update-to,No linked notice found,Deposited relationships only
+2026-12-28,37757780,notice,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37757780%20AND%20SRC:MED&resultType=core&format=json,commentCorrectionList,None returned,Indexed links only
+2026-12-28,41299451,notice,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41299451%20AND%20SRC:MED&resultType=core&format=json,commentCorrectionList,None returned,Indexed links only

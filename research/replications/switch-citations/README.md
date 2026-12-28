@@ -1,0 +1,14 @@
+# Omalizumab switching and downstream citations
+
+Checked 28 December 2026 UTC. [Evidence and limits](records.csv). The two studies describe **distinct recruitment cohorts**. No shared sample or repetition of the doubling claim was identified in the three accessible citing articles. Two review passages remain unverified.
+
+| Source | Recruitment and selection | What was measured |
+|---|---|---|
+| [Al-Ahmad et al., PMID 37757780](https://pmc.ncbi.nlm.nih.gov/articles/PMC10727686/), Methods, Tables 1–2 | Al-Rashed Allergy Center, Kuwait, January 2010–May 2022. Adults starting omalizumab. Project 2018/935. Of 116, 26 switched and 90 continued. Only 33 had access to multiple biologics. | The abstract and Results describe doubling per percentage point of **sputum** eosinophils. Results report unadjusted and adjusted odds ratios of 1.91 and 1.51 respectively. These describe odds. Neither establishes a doubling of absolute probability. |
+| [Akkuş et al., PMID 41299451](https://pmc.ncbi.nlm.nih.gov/articles/PMC12763992/), Methods, Results and Discussion | Necmettin Erbakan University, Türkiye, January 2015–January 2025. Ethics 2025/5663. Of 97 screened, 51 retained after exclusions for early discontinuation before mepolizumab availability, incomplete records or loss to follow-up. Of these, 23 switched to mepolizumab or benralizumab. | Discussion cites Kuwait jointly with another paper (refs 11–12) for higher eosinophils and lower FEV1 among switchers. Its own comparison uses **blood** eosinophil counts. It neither quotes the multiplier nor replicates the sputum analysis. |
+
+The recruitment periods overlap. Centers, authors, ethics identifiers and access criteria differ. Aggregate sources cannot exclude individual overlap. The joint citation needs care. Kuwait Table 1 reports significant differences for sputum eosinophils and FEV1 percentage, while the two other eosinophil rows give p=.27 and .61. The later paper reports FEV1 in liters. Do not attribute the entire joint statement to the Kuwait study.
+
+[Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/37757780/citations?format=json) returned five citing records. [Crossref](https://api.crossref.org/works/10.1159/000534319) also counted five, without identifying the list. The Spanish paper cites switching qualitatively. The glycosylation article cites the study for a mechanistic claim that the Kuwait clinical comparison did not test. Neither shares the reported cohort. Searches on the paper titles, identifiers, correction terms and the doubling phrase found no verified additional numerical reuse. Abstract reproductions were excluded.
+
+No linked correction surfaced for either focal paper in Europe PMC core records or Crossref relationships. These checks cannot exclude unlinked notices or unindexed citations. The comparison uses public aggregate reports only. The [companion calculation](../switch-effect/README.md) checks the tables.
