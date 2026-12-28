@@ -89,10 +89,10 @@ MED,11676894,8,OR,4.15,16.28,1.06,reversed,https://europepmc.org/article/MED/116
 MED,11676894,9,OR,3.43,10.91,1.08,reversed,https://europepmc.org/article/MED/11676894,11676894.md
 MED,10796600,4,odds ratio,0.55,0.38,0,above,https://europepmc.org/article/MED/10796600,11676894.md
 MED,10232415,2,OR,2.0,15,3.4,reversed,https://europepmc.org/article/MED/10232415,11676894.md
-MED,8880106,3,OR,5.86,2.18,1.7,reversed,https://europepmc.org/article/MED/8880106,
-MED,8671564,2,RR,2.4,1.7,2.2,above,https://europepmc.org/article/MED/8671564,
-MED,8087333,1,RR,1.012,1.019,1.004,reversed,https://europepmc.org/article/MED/8087333,
-MED,8087333,2,RR,1.026,1.040,1.013,reversed,https://europepmc.org/article/MED/8087333,
-MED,8087333,3,RR,1.020,1.032,1.009,reversed,https://europepmc.org/article/MED/8087333,
-MED,8087333,4,RR,1.028,1.049,1.007,reversed,https://europepmc.org/article/MED/8087333,
-MED,7980209,1,odds ratio,7.0,9.4,22.2,below,https://europepmc.org/article/MED/7980209,
+MED,8880106,3,OR,5.86,2.18,1.7,reversed,https://europepmc.org/article/MED/8880106,8880106.md
+MED,8671564,2,RR,2.4,1.7,2.2,above,https://europepmc.org/article/MED/8671564,8880106.md
+MED,8087333,1,RR,1.012,1.019,1.004,reversed,https://europepmc.org/article/MED/8087333,8087333.md
+MED,8087333,2,RR,1.026,1.040,1.013,reversed,https://europepmc.org/article/MED/8087333,8087333.md
+MED,8087333,3,RR,1.020,1.032,1.009,reversed,https://europepmc.org/article/MED/8087333,8087333.md
+MED,8087333,4,RR,1.028,1.049,1.007,reversed,https://europepmc.org/article/MED/8087333,8087333.md
+MED,7980209,1,odds ratio,7.0,9.4,22.2,below,https://europepmc.org/article/MED/7980209,8087333.md
