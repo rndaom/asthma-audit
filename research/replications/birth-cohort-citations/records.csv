@@ -1,0 +1,13 @@
+checked_utc,record,role,source,locator_or_query,finding,access_limit
+2026-12-28,39155741,index,https://pmc.ncbi.nlm.nih.gov/articles/PMC11331189/,Methods and Results Tables 1–2 and S1–S4 captions,Claims study with separate nested comparisons,Cached XML and captions only for sheet scope
+2026-12-28,10.4168/aair.2024.16.4.434,journal,https://e-aair.org/Synapse/Data/PDFData/9999AAIR/aair-16-434.pdf#page=3,Exact title and DOI plus correction erratum letter,No notice or response located,Indexed journal PDF and search results. Direct journal DOI page reset
+2026-12-28,39155741,notice,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39155741%20AND%20SRC:MED&resultType=core&format=json,commentCorrectionList,No linked notice returned,Indexed relationships only
+2026-12-28,10.4168/aair.2024.16.4.434,metadata,https://api.crossref.org/works/10.4168/aair.2024.16.4.434,relation and update-to and is-referenced-by-count,Empty relation and no update-to. Four citations,Count does not supply citing texts or exclude an unlinked correction
+2026-12-28,M20190910959,registration,https://clinicaltrials.gov/api/v2/studies?query.term=M20190910959&countTotal=true,Exact database identifier,Zero results,Other identifiers and registries not excluded
+2026-12-28,AAI p412,earlier abstract,https://aai.org.tr/uploads/pdf_446.pdf#page=412,103126/1381845 with thousands separators,Same counts and severe fraction and 1 to 3 matching,Indexed PDF excerpt. No direct table provenance
+2026-12-28,Arerugi p826,earlier abstract,https://www.jstage.jst.go.jp/article/arerugi/72/6-7/72_807/_pdf#page=20,English Session Oral 7,Same counts and severe fraction. Risk factors applied to whole population,Indexed PDF excerpt
+2026-12-28,39155741,citation search,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/39155741/citations?format=json,MED citations,Three hits listed below,Database coverage varies
+2026-12-28,42223035,associated study,https://pmc.ncbi.nlm.nih.gov/articles/PMC13226870/,Methods and Discussion reference 10,Same M20190910959 and delivery years. Pre-existing asthma and qualitative rhinitis finding,Full XML citation contexts checked. No individual linkage
+2026-12-28,41051000,citing review,https://doi.org/10.1111/all.70087,Asthma in Pregnancy,Denton et al. citation confirmed,Numeric uptake unverified
+2026-12-28,40470800,citing meta-analysis,https://doi.org/10.1080/02770903.2025.2513630,Acupuncture for bronchial asthma,Zhu and Yang citation confirmed,No verification of numerical use or inclusion in synthesis
+2026-12-28,W4401550537,citation search,https://api.openalex.org/works/https://doi.org/10.4168/aair.2024.16.4.434,cited_by_count,Five hits,Enumeration at https://api.openalex.org/works?filter=cites:W4401550537 returned HTTP 429
