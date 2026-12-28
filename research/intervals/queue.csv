@@ -35,21 +35,21 @@ MED,33610780,1,OR,1.04,10.3,1.05,reversed,https://europepmc.org/article/MED/3361
 MED,33470004,4,HR,0.80,0.92,1.27,below,https://europepmc.org/article/MED/33470004,33610780.md
 PPR,PPR261465,4,OR,1.91,0.678,1.193,above,https://europepmc.org/article/PPR/PPR261465,33610780.md
 PPR,PPR261465,5,OR,2.59,0.675,1.199,above,https://europepmc.org/article/PPR/PPR261465,33610780.md
-MED,32597993,2,OR,2.30,2.32,2.35,below,https://europepmc.org/article/MED/32597993,
-MED,32244034,5,OR,0.64,10.43,0.97,reversed,https://europepmc.org/article/MED/32244034,
-MED,31021973,2,OR,1.02,075,1.37,reversed,https://europepmc.org/article/MED/31021973,
-MED,31364481,10,OR,2.10,2.16,2.23,below,https://europepmc.org/article/MED/31364481,
-MED,30678433,8,OR,1.37,1.42,2.14,below,https://europepmc.org/article/MED/30678433,
-MED,30321228,3,OR,151.84,9.93,2.32,reversed,https://europepmc.org/article/MED/30321228,
-MED,30273510,1,RR,0.44,0.35,0.055,reversed,https://europepmc.org/article/MED/30273510,
-MED,32185962,9,OR,4.200,1.344,3.128,above,https://europepmc.org/article/MED/32185962,
-MED,29361812,2,OR,0.34,0.50,1.72,below,https://europepmc.org/article/MED/29361812,
-MED,29174346,1,aOR,1.9,1.1,1.3,above,https://europepmc.org/article/MED/29174346,
-MED,28849295,1,aOR,0.65,0.74,0.97,below,https://europepmc.org/article/MED/28849295,
-MED,28283418,1,risk ratio,1.48,1.24,1.36,above,https://europepmc.org/article/MED/28283418,
-MED,28283418,2,adjusted risk ratio,1.23,1.08,1.15,above,https://europepmc.org/article/MED/28283418,
-MED,27739908,1,adjusted odds ratio,0.26,0.85,0.78,reversed,https://europepmc.org/article/MED/27739908,
-MED,27720448,6,CPR,1.23,1.28,1.18,reversed,https://europepmc.org/article/MED/27720448,
-MED,27634770,8,OR,0.83,0.89,0.96,below,https://europepmc.org/article/MED/27634770,
-MED,27772661,3,OR,.0583,.424,.802,below,https://europepmc.org/article/MED/27772661,
-MED,26974678,5,aOR,1.90,1.02,1.19,above,https://europepmc.org/article/MED/26974678,
+MED,32597993,2,OR,2.30,2.32,2.35,below,https://europepmc.org/article/MED/32597993,32597993.md
+MED,32244034,5,OR,0.64,10.43,0.97,reversed,https://europepmc.org/article/MED/32244034,32597993.md
+MED,31021973,2,OR,1.02,075,1.37,reversed,https://europepmc.org/article/MED/31021973,32597993.md
+MED,31364481,10,OR,2.10,2.16,2.23,below,https://europepmc.org/article/MED/31364481,31364481.md
+MED,30678433,8,OR,1.37,1.42,2.14,below,https://europepmc.org/article/MED/30678433,31364481.md
+MED,30321228,3,OR,151.84,9.93,2.32,reversed,https://europepmc.org/article/MED/30321228,31364481.md
+MED,30273510,1,RR,0.44,0.35,0.055,reversed,https://europepmc.org/article/MED/30273510,30273510.md
+MED,32185962,9,OR,4.200,1.344,3.128,above,https://europepmc.org/article/MED/32185962,30273510.md
+MED,29361812,2,OR,0.34,0.50,1.72,below,https://europepmc.org/article/MED/29361812,30273510.md
+MED,29174346,1,aOR,1.9,1.1,1.3,above,https://europepmc.org/article/MED/29174346,29174346.md
+MED,28849295,1,aOR,0.65,0.74,0.97,below,https://europepmc.org/article/MED/28849295,29174346.md
+MED,28283418,1,risk ratio,1.48,1.24,1.36,above,https://europepmc.org/article/MED/28283418,29174346.md
+MED,28283418,2,adjusted risk ratio,1.23,1.08,1.15,above,https://europepmc.org/article/MED/28283418,29174346.md
+MED,27739908,1,adjusted odds ratio,0.26,0.85,0.78,reversed,https://europepmc.org/article/MED/27739908,27739908.md
+MED,27720448,6,CPR,1.23,1.28,1.18,reversed,https://europepmc.org/article/MED/27720448,27739908.md
+MED,27634770,8,OR,0.83,0.89,0.96,below,https://europepmc.org/article/MED/27634770,27739908.md
+MED,27772661,3,OR,.0583,.424,.802,below,https://europepmc.org/article/MED/27772661,27772661.md
+MED,26974678,5,aOR,1.90,1.02,1.19,above,https://europepmc.org/article/MED/26974678,27772661.md

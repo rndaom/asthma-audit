@@ -1,0 +1,979 @@
+DRKS,scope,title,registration,timing,start,completion,status,planned,total,primary,secondary,NCT,results_date,summary,publications,registry
+DRKS00011650,condition,Regional lung function testing by electrical impedance tomography (EIT) in invasive mechanical ventilation in Asthma and COPD,2017-01-31,PROSPECTIVE,2017-02-06,,RECRUITING,25,,"Measurement of the changes in impedance and consequently of the regional ventilation and the exspiratory time constant (absolute in sec.) by EIT in invasive mechanical ventilation
+in acute exacerbation","•Correlation of blood gas analysis with the regional Ventilation in EIT
+•Correlation of blood gas analysis with the expiratory time constant in EIT
+•Correlation of volume waveforms of the ventilator with EIT Data",,,False,0,https://drks.de/search/en/trial/DRKS00011650
+DRKS00023642,condition,Medical Rehabilitation after Coronavirus Disease (Covid-19)/ Re_Co,2020-12-01,PROSPECTIVE,2021-02-05,2023-11-30,COMPLETE_FOLLOW_UP_COMPLETE,580,542,"Participation (Index to Measure Impairment of Participation, IMET) at the start of rehabilitation and after 6 and 12 months; Quality of Life (VR12) at the start of rehabilitation, after rehabilitation and after 6 and 12 months","At all four measurement points (start of rehab, after rehab and after 6 and 12 months) the following outcomes are assessed Depressiveness, anxiety, stress (DASS); stress-related psychomental limitations and disorders (GAD-7; PHQ-9; ITQ part 1); corona-associated life events (single items); effects of chronic obstructive pulmonary disease (CAT); fatigue (EORTC-FA 12); general health (individual items); performance in different areas of life (QGmR); assessment of work ability (Work Ability Score WAS); subjective prognosis of employment (PES scale)
+Occupational changes (through individual questions from the QGmR) are recorded after 6 and 12 months",,2023-04-27,False,7,https://drks.de/search/en/trial/DRKS00023642
+DRKS00021507,secondary,"A randomized, controlled, investigator-blinded, multicenter, single-cross-over interventional pilot study to investigate the effect of virtual reality enhanced education on rheumatoid arthritis for healthcare professionals on knowledge, illness perception and empathy toward patients with rheumatoid arthritis: the VENTURE trial",2020-08-25,PROSPECTIVE,2021-04-12,2022-05-31,COMPLETE_FOLLOW_UP_COMPLETE,30,40,"The primary outcome of this study is the difference in disease-specific knowledge of RA measured by the Patient Knowledge Questionnaire (PKQ) by Hill et al. [2]
+
+The PKQ was designed to measure RA-specific knowledge and is a validated instrument [2]. The PKQ includes topics which patients themselves had identified as important [11]. Therefore, four major areas were chosen for the PKQ: 1. General knowledge, including etiology, symptoms, and tests; 2. Drugs and how to take them; 3. Exercise regimens; 4. Joint protection, pacing and priorities. The PKQ was designed to be self-administered. Scoring of the questionnaire was one point for each correct answer with a maximum score of 30 points in 16 questions. The general knowledge section of the PKQ included questions on etiology, associated symptoms, and blood tests. A maximum score of 9 can be achieved in this section consisting of four questions. The section on drugs consists of four question with a maximum possible score of 7 points. There are four questions on exercise regiments with a maximum possible score of 7 points. There are four questions in the section on joint protection, pacing, and priorities with a maximum possible score of 7 points. Test-retest reliability was used to test the PKQ’s stability (r = 0.81), and Kuder Richardson formula 20 (r = 0.72) for internal consistency [2]. All questions of the PKQ are shown in the appendix.
+As the PKQ was published in 1991 [2], we designed an additional questionnaire focusing on morphological aspects of the disease like “Which joints are affected by the disease [RA]?” and aspects of the disease known later than 1991 like antibodies against cyclic peptides (ACPA). In nine additional questions a maximum possible score of 21 points can be achieved. All questions are shown in the appendix.","The differences between the two groups (intervention group / control group) in the Brief Illness Perception Questionnaire (BIPQ) by Broadbent et al. [3] and in the adapted Consultation And Relational Empathy (CARE) Questionnaire by Mercer et al. [4] at 4 weeks after the intervention (V3) will serve as secondary outcome measures.
+The BIPQ, a nine-item scale designed to rapidly assess the cognitive and emotional representations of illness, is a validated instrument [3]. The BIPQ showed good test-retest reliability and concurrent validity with relevant measures [3]. The nine items of the BIPQ are shown in the appendix. The items were developed by forming one question that best summarized the items contained in each subscale of the IPQ-R [3,12]. The items (except the causal question) are rated using a 0to 10 response scale. Five of the items assess cognitive illness representations: consequences (Item 1), timeline (Item 2), personal control (Item 3), treatment control (Item 4), and identity (Item 5). Two of the items assess emotional representations: concern (Item 6) and emotions (Item 8). One item assesses illness comprehensibility (Item 7). The causal representation is assessed by an open-ended response item adapted from the IPQ-R [12], which asks patients to list the three most important causal factors for their illness (Item 9). Responses to the causal item can be grouped into categories such as stress, lifestyle, hereditary, etc., determined by the illness studied. Afterwards, a categorical analysis of the causes of illness can be performed. Like the IPQ and IPQ-R, the most general version of the BIPQ uses the word “illness”, but it is possible to replace this with the concrete name of a illness such as diabetes or asthma. Similarly, the treatment control item uses the word “treatment”, but this can be replaced by “surgery” or “inhaler” if researchers are interested in a particular treatment.
+
+The CARE Questionnaire was designed to measure relational empathy and is a validated instrument [4]. The original CARE measure was developed to assess the empathy of a physician from the patient’s point of view. It consists of 10 items with a score range of 10–50, with higher scores indicating a greater physician’s empathy. The CARE measure was also translated into German language [13]. The adapted version of the CARE measure was created to assess the healthcare professional’s empathy with their attended patients from the healthcare professional’s point of view. For the adapted version, 2 items were skipped that were not useful to HCPs (item 2 “letting you tell your story” and item 10 “making a plan of action with you”), resulting in a score range of 8–40 for 8 items.
+
+To determine if Virtual Reality and the Virtual Reality Application Rheumality© is tolerated, acceptable and feasible we use a self-designed questionnaire at V2 and V4, respectively, evaluating tolerance, acceptance, and feasibility of Virtual Reality.
+The self-designed questionnaire consists of eleven qualitative questions focusing on the feasibility of the VR-intervention. All questions can be found in the appendix.",,,False,1,https://drks.de/search/en/trial/DRKS00021507
+DRKS00000595,condition,GPs’ knowledge as a potential implementation barrier with regard to asthma care guidelines in general practice,2010-11-16,RETROSPECTIVE,2009-08-19,,COMPLETE_FOLLOW_UP_CONTINUING,524,295,"The main objective is to evaluate the knowledge of GP trainees and GPs with regard to asthma care. For this issue, a survey will be developped, tested and afterwards launched (to the trainees via mailing, to the GPs via dissemination by the leaders of peer review groups)","Following the results of the survey, recommendations for German respiratory association shall be developped in order to improve the further training of GPs with regard to a guideline conform asthma care",,,False,1,https://drks.de/search/en/trial/DRKS00000595
+DRKS00024724,condition,"TriMaximize: A multicentre, prospective, non-interventional trial monitoring therapy pathways of Asthma patients treated with an extra-fine ICS/LABA/LAMA single-inhaler triple therapy in a real-world setting and characterizing the effects on health-related outcomes",2021-03-25,RETROSPECTIVE,2021-02-11,2026-06-12,COMPLETE_FOLLOW_UP_COMPLETE,3950,1599,"To assess the primary objective (description of patient characteristics and therapy pathways) the following data are collected:
+- Demographic data
+- Medical history
+- Asthma history
+- Asthma treatment history
+- Reason for treatment choice of fixed triple therapy
+- Frequency of application of different strengths of fixed triple therapy","- Change from baseline in ACT scores
+- Change from baseline in Mini-AQLQ scores
+- Change from baseline in TAI scores
+- Change from baseline in relevant lung function parameters (spirometry, body plethysmography)
+- Change from baseline in percentage of patients with low (200-400 ml) or high (above 400 ml) reversibility (FEV1)
+- Change from baseline in percentage of patients with persistant airway limitation (PAL); PAL defined as post-BD FEV1 <80% predicted and post-BD FEV1/FVC Ratio < 0.7
+- Change from baseline in small airway function measured by pre-dose AUCAX (Area under the curve of reactance) using available oscillometry system
+- Change from baseline in percentage of patients with a fraction of exhaled nitric oxide (FeNO) below or above 20 ppb
+- Number and severity of exacerbations 12 months prior to baseline and during study
+- Use of any rescue medication 7 days prior to baseline and during study 7 days prior to respective visit
+- Use of any systemic corticosteroids 12 months prior to baseline and during study
+- Use of spacer
+- Number and type of adverse events
+- Use of asthma related healthcare resources 3 months prior to baseline and during study
+- Assessment of patient satisfaction with therapy
+- Continuation of treatment with Trimbow® (retention rate of Trimbow®) at month 12 and reason for discontinuation incl. follow-up therapy",,2026-07-02,True,1,https://drks.de/search/en/trial/DRKS00024724
+DRKS00023381,condition,Airway Disease Analysis and Prevention,2020-10-27,RETROSPECTIVE,2019-05-28,2021-12-31,COMPLETE_FOLLOW_UP_COMPLETE,800,570,"To assess sensitivity and specificity of biomarkers in local airway secretions in
+comparison to serum expression.",To assess tolerability of sampling methods.,,,False,0,https://drks.de/search/en/trial/DRKS00023381
+DRKS00004655,condition,Eosinophilic vs. Non-eosinophilic Asthma: Phenotyping and Gene Expression Profile,2016-09-19,PROSPECTIVE,,,PENDING,150,,"To determine the predictive value (at visit 1) of the VOC (volatile organic compound) profile analysis regarding sputum eosinophilia (≥ 3%), as assessed by AUC (area unter the curve) of the ROC (Receiver Operator characteristics) curve of the linear discriminant (electronic nose)",- to analyse the predictive value of the VOC (volatile organic compound) profile analysis (at visit 1) for the clinical course (as measured by the change in ACQ-7) within three months,,,False,0,https://drks.de/search/en/trial/DRKS00004655
+DRKS00015884,secondary,"Impact of systemic manifestations/comorbidities on clinical state, prognosis and utilisation of health care resources in patients with COPD-COSYCONET2",2019-05-16,PROSPECTIVE,2019-11-04,,RECRUITING,600,,Main outcome will be the multidimensional BODE-Score: however in COSYCONET-2 this score lays not in the focus of interest. Instead the aim is to answer many specific questions with specific disease entities and specific markers.,"- to elaborate if the therapy of extrapulmonal disorders influence the progress of the COPD
+- to elaborateif the therapy of the COPD influence the progress of extrapulmonal disorders
+-to elaborate to what extend the comorbidity asthma through the analysis of sputume and exhaled nitirc oxide could be quatified
+- to elaborate to what extend a new classification system could be  developed for patients with light to moderate COPD
+- to elaborate if patients with severe COPD could be differentiated in variable phenotypes and progression forms which are relvant for the therapy
+-to describe the knowledge and self-management of COPD patients and to find out if knowledge and way of self-management correlate with the progression of the COPD
+-to collect actual data of therapy of COPD patients and reasons why this therapy was chosen
+-to identify markers in the blood with the aim to characterize the correlation between specific and unspecific markers and the COPD
+- to analyse the utilization of the health care system and the associated costs",,,False,0,https://drks.de/search/en/trial/DRKS00015884
+DRKS00012737,condition,ECCO2R and NIV-NAVA in severe acute exacerbation of COPD,2017-07-20,RETROSPECTIVE,2015-10-04,2017-09-11,COMPLETE_FOLLOW_UP_COMPLETE,25,20,Measurement of ventilatory response to reduced extracorporeal CO2 elimination,"- electrical activity of the diaphragm
+- CO2 in arterial blood gas analysis
+- Patient reported dyspnoea",,,False,0,https://drks.de/search/en/trial/DRKS00012737
+DRKS00017612,condition,Implementation and evaluation of an online self-management program for asthma patients in primary care,2019-07-26,PROSPECTIVE,,,PENDING,70,,"As primary endpoint, it is evaluated by a questionnaire if primary care patients use and benefit from the online self-management program. In addition, the asthma knowledge test (de Vries et al., 2004) examines whether the online self-management program leads to a knowledge gain in asthma patients.","Questionnaire on utilization, content, strengths and weaknesses of the online self-management program. Evaluation of a modified asthma knowledge test.",,,False,0,https://drks.de/search/en/trial/DRKS00017612
+DRKS00000562,condition,Implementation barriers with regard to asthma care guidelines in general practice - GPs' and patients' perspective,2010-11-16,RETROSPECTIVE,2009-04-23,,COMPLETE_FOLLOW_UP_CONTINUING,72,81,Description of the care reality in general practice with regard to asthma care and the use of asthma care guidelines,development of improvement strategies to foster the use of guidelines in asthma care for the German respiratory association,,,False,0,https://drks.de/search/en/trial/DRKS00000562
+DRKS00009983,condition,Non-interventional study of Allergy immunotherapy in adult patients with House dust mite allergy,2016-02-02,PROSPECTIVE,2016-02-08,2018-04-10,COMPLETE_FOLLOW_UP_COMPLETE,2500,1525,Adverse Events (AE) / Adverse Drug Reactions (ADR) / Serious Adverse Events (SAE) during 10 to 12 months of treatment,"Allergy symptoms (physicians assessment: score 0-3 / use of symptomatic medication, level of asthma control (acc. to GINA 2015) during 5 visits with approx. 3 month intervals",,,False,1,https://drks.de/search/en/trial/DRKS00009983
+DRKS00041919,condition,Parental Experiences with the Buteyko Breathing Technique in Children with Bronchial Asthma – A Qualitative Focus Group Study Embedded in a Randomized Controlled Trial,2026-10-13,RETROSPECTIVE,2018-07-10,2018-07-11,COMPLETE_FOLLOW_UP_COMPLETE,32,7,"Qualitative exploration and analysis of parent-perceived changes in children with bronchial asthma following participation in a Buteyko breathing training course. The primary focus is on subjectively reported changes in asthma symptoms, as well as additional changes in physical and psychosocial well-being and everyday functioning that were not, or were insufficiently, captured by the standardized assessment instruments used in the preceding randomized controlled trial. Data will be collected once after completion of the original trial through semi-structured focus group interviews. Interview transcripts will be analyzed using qualitative content analysis supported by MAXQDA software.","Qualitative exploration and analysis of the following aspects based on semi-structured focus group interviews: Perceived additional benefits of the Buteyko breathing technique compared with previously used therapeutic approaches, experiences with individual breathing exercises and their perceived effectiveness in different everyday situations, perceived strengths, weaknesses, and limitations of the breathing technique, including potential negative experiences, parents' perceived explanations for changes in asthma symptoms and other areas of daily life, continued use of the breathing exercises and reasons for continuation or discontinuation, children's and parents' experiences with group-based breathing training and their attitudes towards alternative digital training formats, parents' views on the suitability of the Buteyko breathing technique for other children or patient groups, parents' suggestions and recommendations for the future application and development of the breathing technique. Data will be collected once after completion of the original trial and analyzed using qualitative content analysis.",,,False,0,https://drks.de/search/en/trial/DRKS00041919
+DRKS00036088,condition,Early detection of the development of occupational asthma upon exposure to type I allergens in bakers and confectioners,2025-02-06,RETROSPECTIVE,2021-09-01,2022-07-31,COMPLETE_FOLLOW_UP_COMPLETE,150,127,Allergic bronchial asthma,Significant changes in fractional exhaled nitric oxide (FeNO) and spirometric parameters,,2025-05-27,False,1,https://drks.de/search/en/trial/DRKS00036088
+DRKS00003217,condition,"Open monocentric clinical pilot study in COPD und Asthma patients to investigate static as well
+as dynamic ventilation, intrapulmonary ADC and pO2 using helium-3-MRI after inhalation of
+hyperpolarised helium-3 gas; a comparison with pulmonary function tests und H-MRI (long-term
+observation).",2011-08-22,PROSPECTIVE,2011-11-07,2014-11-07,DISCONTINUED,24,12,Disease specific findings: He-MRI prior to and after bronchodilation at the study start and after 1 year.,Safety and tolerability of helium-3,,,False,0,https://drks.de/search/en/trial/DRKS00003217
+DRKS00010777,condition,The influence of the maintenance of physical activity on mental health of patients with occupational lung diseases after an inpatient rehabilitation in the BG clinic of Falkenstein,2017-12-15,RETROSPECTIVE,2016-07-11,,COMPLETE_FOLLOW_UP_CONTINUING,194,194,"Primary outcome is the physical active level, which is assessed by activity monitors (ActiGraphGT3x+®) and the questionnaire ""PROactive visit questionnaire clinical version"". These data will be collected three weeks before the start of rehabilitation as well as two, six and twelve months after rehabilitation.","Further mental health and other relevant parameters that are associated with physical activity will be assessed three weeks before the start of rehabilitation as well as two, six and twelve months after rehabilitation. These include physical Fitness (Six-Minutes-Walktest), quality of life (Chronic Respiratory Questionnaire), self-efficacy (COPD Self-efficacy Scale), Motivation (Questionnaire for motivational Self-efficacy), depressive symptoms and anxiety (Hospital Anxiety and Depression Scale, COPD Anxiety Questionnaire).",,,False,0,https://drks.de/search/en/trial/DRKS00010777
+DRKS00030042,condition,Factors influencing the decision to vaccinate against Covid-19 and seasonal influenza in adults with and without depression/anxiety in primary care,2022-08-22,PROSPECTIVE,2022-09-01,2023-08-30,COMPLETE_FOLLOW_UP_COMPLETE,744,803,"Vaccination rate of chronically ill patients treated by general practitioners with or without diagnosed depression and/or anxiety disorders against seasonal influenza and/or Covid-19. The respective vaccination status is queried with the help of a paper-based questionnaire from the patient (patient reported outcome) and from the attending general practitioner before the start of the vaccination season against influenza/Covid-19 2022/2023. After the vaccination season against influenza/Covid-19 2022/2023 (from March 2023), the vaccination status will be queried a second and last time with the help of a paper-based questionnaire from the general practitioner.","Survey and analysis of the influence of the doctor-patient relationship, self-management skills, and psychological factors influencing the patient's decision to receive vaccination against influenza and/or Covid-19.
+
+This data will be queried with the help of a paper-based questionnaire from the patient (patient reported outcome) before the start of the vaccination season against influenza/Covid-19 2022/2023.",,2024-09-18,False,2,https://drks.de/search/en/trial/DRKS00030042
+DRKS00032757,condition,An application documentation to study the clinical effects and the tolerability of the immunoBON FSMP in patients with allergic rhinoconcunctivitis,2023-09-28,RETROSPECTIVE,2020-11-10,2021-07-14,COMPLETE_FOLLOW_UP_COMPLETE,60,37,"Rhinoconjunctivitis Score, Combined symptom and medication score (CSMS)",Tolerability and Adherence,,,False,0,https://drks.de/search/en/trial/DRKS00032757
+DRKS00006326,primary,Kids-CAT: Development and Validation of the first German-speaking Computer-Adaptive Test (CAT) for the assessment of Health-Related Quality of Life (HRQOL) in healthy and chronically ill children and adolescents.,2014-08-01,RETROSPECTIVE,2013-06-18,2014-10-31,COMPLETE_FOLLOW_UP_COMPLETE,1500,1505,"(1)  The development of a computer-adaptive test (CAT) assessing health-related quality of life (HRQOL) for children and adolescents
+(2)  The assessment of reliability (internal consistency reliability with Cronbach 
+alpha) and validity (factorial validity by confirmatory factor analyses; construct validity by correlations of the Kids-CAT with other well established quality of life instruments, e.g. the Peds-QL, Kidscreen-27 and Kindl-R) of the HRQOL-CAT among children and adolescents with asthma, arthritis and diabetes
+(3)  To collect norm data in healthy children and adolescents","Implementation of the HRQOL-CAT in routine care to test its feasibility and 
+influences on the patient care process (e.g., physician-patient-communication).",,,False,1,https://drks.de/search/en/trial/DRKS00006326
+DRKS00004914,condition,Post-infectious reprogramming and its association with persistence and chronicity of respiratory allergic diseases,2013-05-16,RETROSPECTIVE,2011-09-26,2016-03-31,COMPLETE_FOLLOW_UP_COMPLETE,300,233,After 0 and 24 month Genexpression with Real-Time PCR and ELISA from blood-PBMC (Peripheral Blood Mononuclear Cell),"By each hospital visit Fractionated Exhaled NO (FeNO-Monitor) Measurement and daily  FEV1 measurement by electronic spirometer, Microbiology Nasal Swabs (Collaboration Prof. Dr. Bogdan)",,2023-01-31,False,8,https://drks.de/search/en/trial/DRKS00004914
+DRKS00030412,primary,ContemporAry ProspecTive Understanding of Migraine Real World Evidence Study,2023-06-05,PROSPECTIVE,2023-09-04,2026-09-22,COMPLETE_FOLLOW_UP_COMPLETE,2000,1774,"Clinical Outcome Variables
+• Change from baseline in monthly headache days every 3 Months at Months 3, 6, 9, 12, 15, 18, 21 and 24;
+• Change from baseline in monthly migraine days at Months 3, 6, 9, 12, 15, 18, 21 and 24;
+• Change from baseline in monthly acute medication use days at Months 3, 6, 9, 12, 15, 18, 21 and 24;
+
+Patient-reported Outcomes
+• Change from baseline in HIT-6 total score at each follow-up visit during the study;
+• Change from baseline in each MSQ v2.1 domain (Role Function Restrictive domain score, Role Function Preventive domain score, and Emotional Function) score at each follow-up visit;
+• Change from baseline in each WPAI: MIGRAINE percent subscale (Absenteeism [work time missed], Presenteeism [impairment at work/reduced on-the-job effectiveness], Work productivity loss [overall work impairment/absenteeism plus presenteeism], and Activity impairment) scores at each follow-up visit;
+• Change from baseline in PGI-S score at each follow-up visit;
+• Change from baseline in HAD-S at each follow-up visit;
+• Change from baseline in mTOQ-6 at each follow-up visit;
+• Change from baseline in MIBS-4 at each follow-up visit;
+• Change from baseline in MIDAS total score at each follow-up visit
+
+Migraine Treatment Pattern Characteristics
+• Demographics: age, gender, race, height, weight, BMI, country of residence
+• Baseline disease characteristics: date of initial diagnosis of migraine, migraine cohort for initial diagnosis, current medication (name, start/stop dates, dose, route, etc.) for migraine, previous medications or therapies for migraine, comorbidities associated with migraine including cardiovascular disorders (i.e., stroke, myocardial infarction), psychiatric disorders (i.e., depression, anxiety, panic disorder, bipolar disorder, personality disorders), neurologic diseases (i.e., epilepsy), sleep conditions (i.e., insomnia, sleep apnea), inflammatory conditions (i.e., asthma), and chronic pain conditions (i.e., fibromyalgia), etc. 
+• Migraine treatment patterns: medication and duration of use with current migraine treatment and subsequent migraine treatment (including no active treatment)
+
+Changes among Migraine Cohorts
+• The number of patients changing among migraine cohorts by Month 12 and Month 24",not applicable,,,False,0,https://drks.de/search/en/trial/DRKS00030412
+DRKS00003541,condition,Assessment of small airway diseases by inert gas washout testing. Evaluation of N2-single and multiple breath washout versus a double tracer single breath technique in healthy adults and patients with small airway diseases,2012-04-04,PROSPECTIVE,2012-04-05,2014-03-31,COMPLETE_FOLLOW_UP_COMPLETE,120,107,"Variability and reproducability of Nitrogen-Single Breath Washout Test (N2-SBW), Nitrogen-Multiple Breath Washout Test (N2-MBW) and Double Tracer Gas Singl Breath Washout Test (DTG-SBW parameters).
+Differences in N2-SBW, N2-MBW and DTG-SBW parameters between patient populations",Define new Double Tracer Gas Single Breath Washout Test parameters,,,False,1,https://drks.de/search/en/trial/DRKS00003541
+DRKS00038781,secondary,"Prospective active surveillance study in infants under 2 years of age with outpatient diagnosed acute lower respiratory tract infection (LRTI) due to RSV, SARS-CoV-2 and other respiratory viruses in Würzburg, Germany",2026-01-12,RETROSPECTIVE,2022-11-01,,RECRUITING,2100,,"•	Estimated incidence of infants <2 YOA with LRTI (overall / RSV-associated / associated with SARS-CoV-2 or other analyzed viral pathogens) in the population <2 YOA in Würzburg City and County (outpatient diagnosed, pediatric-practice population)
+•	Estimated incidence of infants <2 YOA with LRTI (overall / RSV-associated / associated with SARS-CoV-2 or other analyzed viral pathogens) in Würzburg City and County (including data from hospital substudy)
+•	Estimated incidence of infants <2 YOA hospitalized due to LRTI (with documented RSV infection / documented infection with SARS.CoV-2 or other selected viral pathogens) in the population <2 YOA in Würzburg City and County (outpatient diagnosed, pediatric-practice population)
+•	Estimated incidence of infants <2 YOA hospitalized due to LRTI (RSV / SARS-CoV-2 and other analyzed viral pathogens) overall (including directly hospitalized children with LRTI) in Würzburg City and County (including data from hospital substudy)
+•	Proportion of hospitalizations for LRTI due to RSV (from all enrolled LRTI-RSV) and for LRTI due to SARS-CoV-2 and other respiratory viruses (from all enrolled LRTI due to other viral pathogens) in infants <2 YOA treated in the participating practices in Würzburg City and County)","The number and proportions of patients (from all enrolled outpatient study participants <2 YOA) or Median (IQR), respectively, overall and stratified for RSV/ SARS-CoV-2 and other viral pathogens, regarding:
+•	Frequency and duration of single respiratory signs/symptoms 
+•	Frequency of single LRTI signs/symptoms 
+•	Occurrence (yes/no) and duration of body temperature >38.0°C, and maximum temperature recorded
+•	Duration of disease with flu-like illness  (Whitley et al. 2001)  
+•	Occurrence (yes/no) of specific diagnoses and complications 
+•	Outcome (alive without sequelae, alive with sequelae, deceased)
+•	Outcome regarding recurrent/persisting wheezing and other potential respiratory sequelae after 1, 3, and 12 months (to cover “acute”, “long” and “post” viral infection
+
+Exploratory endpoints
+The proportions of potentially eligible patients from the overall study population and from the participating practices’ population
+•	Number of recorded/screened/enrolled children with laboratory-confirmed viral LRTI, proportion of the overall study population and proportion from the participating practices’ population < 2 YOA
+•	Number of recorded/screened/enrolled children with laboratory-confirmed RSV LRTI, proportion of the overall study population and proportion from the participating practices’ population < 2 YOA
+The proportions of patients (from all enrolled outpatient participants <2 YOA) or Mean (SD)/Median (IQR), respectively, regarding:
+•	Occurrence (and duration) of healthcare resource utilizations related to LRTI episode (physician consultations, ED, hospitalization, PICU)
+•	Parent days lost for work
+•	Quality of Life (PedsQL Family Impact ModuleTM) of parents/caregivers of infants (<2 years of age) during LRTI due to RSV / other analyzed viral pathogens, collected at Month 1
+•	Assessment of illness severity by parents by CARIFs (parents/caregivers) at Day 0, Day 3 and Day 6 
+•	Occurrence of viral co-detections 
+•	Occurrence and duration of pharmacological treatment for LRTI (including antiviral / antibiotic treatment)
+•	Assessment of the clinical pathway for LRTI (including Physician consultations related to ARI episode / Emergency Department/ Stationary hospitalization /Duration of hospitalization/ PICU / duration of PICU)  
+•	Occurrence and duration of clinical procedures (radiography) and non-pharmacological treatments (e.g. O2) for LRTI
+•	Presence of co-morbidities (pre-term birth, bronchopulmonary dysplasia, bronchial asthma, cystic fibrosis, congenital heart disease, neuromuscular impairment, trisomy)
+•	Relevant treatment for other medical conditions (systemic steroids, immunosuppressants)
+•	Status of vaccination (SARS-CoV-2 , influenza) or RSV prophylaxis at enrollment  
+•	Socio-demographic data (month and year of birth, sex, first 3 digits of postal code, city/county, body length, body weight, socio-economic status, household size /siblings, daycare / childcare attendance)
+•	Days in bed, days of absence from childcare
+•	Subjective assessment of illness by physician and parents (not ill / mildly ill / moderately ill / severely ill) 
+•	If feasible due to patient numbers, comparison between LRTI due to RSV, SARS-CoV-2 and other respiratory viruses (monoinfections only) regarding relevant indicators of burden of disease (e.g. proportion of hospitalized patients, duration of hospital stay, proportion of patients with PICU treatment, duration of PICU treatment, proportion of patients requiring mechanical ventilation, proportion of patients deceased, duration of symptoms, severity assessed by physician/parents, CARIFs, workdays lost, parents QoL, proportions of children with sequelae, proportions of children developing wheezing during FU)",,2026-04-28,False,1,https://drks.de/search/en/trial/DRKS00038781
+DRKS00027918,secondary,"Relevance of genetic variants of the bitter receptor TAS2R38 for the 
+severity of the course of a COVID-19 disease-pilot-study",2022-10-31,RETROSPECTIVE,2022-01-21,,RECRUITING,316,,Determination of TAS2R38 genotype by sequencing on a buccal mucosal swab (categorical with three expressions) One-time data collection by means of a questionnaire on the severity of the disease.  Correlation between genetic variant of TAS2R38 gene (sequencing SNP) and severity of Covid-19 disease (questionnaire).,"- Verification of perception of ""bitter"" using commercially available test strips (expression) 
+- Symptoms of COVID-19 disease, including ""long-COVID"" symptomatology 
+- Known risk factors for progression to COVID-19 disease: Advanced age, cardiovascular disease, diabetes mellitus, organ transplantation, cancer, stroke, bronchial asthma or chronic obstructive pulmonary disease (COPD), chronic liver or kidney disease, obesity (body mass index,BMI ≥ 40), or smoking (Rommel, von der Lippe et al. 2021), determined by questionnaire.",,,False,0,https://drks.de/search/en/trial/DRKS00027918
+DRKS00016770,secondary,Tolerance induction through early feeding to prevent food allergy in infants with eczema,2020-01-09,PROSPECTIVE,2020-02-01,,RECRUITING,150,,"Food allergy to at least on one of the following Foods: hen´s egg, cow´s milk, hazelnut and peanut at around one year of age.","1. Allergic reactions during Intervention
+2. Multiple food allergies, bronchial asthma,  changes in disease severity of eczema
+3. Changes of the microbiome (Skin and gut), changes in immunological processes
+4. Identification of genetic and epigenetic factors associated with Food allergy 
+5. Identification of biomarker characterizing anaphylactic reactions",,,False,1,https://drks.de/search/en/trial/DRKS00016770
+DRKS00014781,condition,Milk Against Respiratory Tract Infections and Asthma,2018-10-01,PROSPECTIVE,2018-11-07,2026-02-15,COMPLETE_FOLLOW_UP_COMPLETE,960,260,Atopic sensitization at age 3 years,Physician diagnosis of asthma until age 5; Rhinitis irrespective of cough and wheeze until age 3 years; Respiratory tract infections  without wheeze until age 3 years; Otitis media until age 3 years; Atopic eczema  at age 3 years; Levels of high-sensitivity C-reactive protein in serum at age 3 years,,2024-10-23,False,4,https://drks.de/search/en/trial/DRKS00014781
+DRKS00022475,primary,"COVID19 Chronic Morbidity: Follow-up of patients with COVID19 and non-COVID19 pneumonia with respect to clinical status, pulmonary function and radiologic findings",2020-07-27,PROSPECTIVE,2020-08-03,,RECRUITING,500,,"As the long-term consequences of COVID19 are not yet known, this study is intended as an exploratory analysis of different aspects. A formal separation into primary and secondary outcome measures will therefore not be made. 
+The following aspects will be investigated in this study
+
+- Oxygenation (Horovitz index 1,3,6,9, and 12 months after diagnosis)
+- static/dynamic lung volumes
+- gas exchange (capillary blood gas analysis, diffusing capacity, total oxygen uptake, total oxygen uptake during spiroergometry)
+- symptoms (e.g., 18-item community-acquired pneumonia symptom questionnaire, dyspnoea [mMRC scale])
+- occurence of exacerbations of previously known pulmonary disases (COPD, asthma, ILD)
+- medication
+- quality of life (36-item short form survey)
+- development of pathogen-specific antibodies",/ (see above),,,False,0,https://drks.de/search/en/trial/DRKS00022475
+DRKS00035607,condition,"Analysis of inflammatory biomarkers and evaluation of regulatory molecular mechanisms in obstructive lung diseases (COPD and bronchial asthma) with different targeted therapies: a multicenter, prospective, longitudinal observational study.",2026-01-19,RETROSPECTIVE,2025-09-11,,RECRUITING,270,,Therapy response measured by an improvement in FEV₁ or a reduction in exacerbations after 12 months of treatment.,"1. Changes in inflammation-related biomarkers (e.g. eosinophils)
+2. Improvement in quality of life assessed by specific questionnaires
+3. Frequency of hospitalizations and emergency treatments
+Exploratory endpoints:
+1. Changes in the transcriptome, proteome, methylation patterns, microbiome, and metabolome, and their correlation with response to therapy
+2. Imaging data from routine clinical practice for the detection of structural airway changes (no radiographic examinations are performed as part of the study; imaging is limited to standard clinical care)",,,False,2,https://drks.de/search/en/trial/DRKS00035607
+DRKS00039919,condition,Kneipp intervention for children in rehabilitation (KIKeR pilot) as a supplement to standard care for chronic respiratory diseases: feasibility and pilot study (WP2),2026-06-23,PROSPECTIVE,,,PENDING,36,,"The primary endpoints for the second work package (WP2) are the feasibility of implementing a Kneipp-based hydrotherapeutic intervention plan in a rehabilitation clinic, as well as adherence (fidelity) and reach. Adherence (fidelity) is defined as the proportion of measures actually performed relative to the individually planned measures according to the therapy plan. Reach is defined as the proportion of those included in the study out of those who meet the inclusion criteria and are invited to participate.","Secondary or exploratory clinical endpoints (indications of efficacy) include, first, the feasibility of the intervention, which is assessed through a brief structured descriptive interview using a Likert scale. This captures acceptance (perception of the Kneipp concept as satisfactory), adaptability (the extent to which Kneipp interventions can be tailored or refined to individual needs), compatibility (parents’ and staff’s assessment of successful implementation in the rehab setting or at home), and complexity (perception of the comprehensibility/applicability of the intervention and related information as well as the number of intervention components). Second, health-related quality of life is measured using the KINDL survey; third, asthma-specific symptoms are measured using C-ACT as well as the frequency of asthma exacerbations; fourth, respiratory infections or cold symptoms are assessed using CARIFS, CCQ (Common Cold Questionnaire), and NCI CTC-AE scales (gastroenterological endpoints). Additionally, the context and culture of applying Kneipp interventions in the rehab setting are captured through staff (telephone interviews), sustainability among staff and parents (the extent to which an intervention continues to be carried out) is described, and the self-efficacy expectations of parents and therapists in the context of a Kneipp water intervention are recorded immediately before the start (T0) and after completion (T2).",,,False,0,https://drks.de/search/en/trial/DRKS00039919
+DRKS00015204,condition,CHildhood Allergy and tolerance: bioMarkers and Predictors,2020-04-14,RETROSPECTIVE,2019-10-01,,RECRUITING,2000,,Development of molecular biomarkers for occurence of the allergic diseases,Development of molecular biomarkers for severity and course of the allergic diseases,,,False,5,https://drks.de/search/en/trial/DRKS00015204
+DRKS00010531,condition,Comparison of nasal and bronchial house dust mite (HDM) provocation in childhood.,2016-05-27,RETROSPECTIVE,2015-01-05,,RECRUITING,65,,"The Primary endpoint is the concordance of the nasal and bronchial allergen challenge for the grading negative, moderate and severe allergic reaction","Correlation of peak nasal inspiratory flow and nasal symptoms to the lokal and serum IgE.
+Comparison of the IgE repertoire (epitope spectrum) nasal vs. serum IgE.",,,False,0,https://drks.de/search/en/trial/DRKS00010531
+DRKS00036178,secondary,"Obesity and depression – development, acceptance, effectiveness and cost-effectiveness of a self-help strengthening online coach",2025-06-24,PROSPECTIVE,2025-11-22,,RECRUITING,190,,Depressive symptoms at Follow-Up (FU1 after four months): Beck Depression Inventory (BDI-II),"At Follow-Up (FU1 after four months):
+
+Anxiety: Generalized Anxiety Disorder 2-item (GAD-2),
+Quality of Life: Quality of life Short Form (SF-12),
+Activities: Leisure and Sport Activity Questionnaire ,
+Self-efficacy (EPAS),
+Resilience: Brief Resilience Scale (BRS),
+Mental Health literacy: Mental Health Literacy Survey-Germany-Questionnaire 24 (MHLS-Q24),
+Digital health literacy: eHealth Literacy Scale (eHEALS),
+Stress: Perceived Stress Questionnaire (PSQ-20),
+Sleep quality: COPD and Asthma Sleep Impact Scale (CASIS),
+sick leave days, 
+presenteeism,
+Subjective Prognostic Employment Scale (SPE),
+Body mass index (BMI),
+Readiness to achieve weight reduction (Readiness Ruler),
+Weight management activities,
+Self-stigma: Weight Self-Stigma Questionnaire (WSSQ),
+Acceptability of intervention/control condition (SUS),
+Satisfaction with intervention/control condition,
+Uptake/adherence of intervention/control condition,
+Assessment of healthcare utilization and costs + medication (FIMA) (short adapted version)
+
+
+Update November 24, 2026: 
+
+At Post-Trial-Follow-Up (PTFU after twelve months):
+
+Anxiety: Generalized Anxiety Disorder 2-item (GAD-2),
+Quality of Life: Quality of life Short Form (SF-12),
+Activities: Leisure and Sport Activity Questionnaire ,
+Self-efficacy (EPAS),
+Resilience: Brief Resilience Scale (BRS),
+Mental Health literacy: Mental Health Literacy Survey-Germany-Questionnaire 24 (MHLS-Q24),
+Digital health literacy: eHealth Literacy Scale (eHEALS),
+Stress: Perceived Stress Questionnaire (PSQ-20),
+Sleep quality: COPD and Asthma Sleep Impact Scale (CASIS),
+sick leave days, 
+presenteeism,
+Subjective Prognostic Employment Scale (SPE),
+Body mass index (BMI),
+Readiness to achieve weight reduction (Readiness Ruler),
+Weight management activities,
+Self-stigma: Weight Self-Stigma Questionnaire (WSSQ),
+Acceptability of intervention/control condition (SUS),
+Satisfaction with intervention/control condition,
+Uptake/adherence of intervention/control condition,
+Assessment of healthcare utilization and costs + medication (FIMA) (short adapted version)
+Questions regarding implementation strategies and approaches",,,False,2,https://drks.de/search/en/trial/DRKS00036178
+DRKS00029118,condition,Options to control asthma by means of a newly developed FeNO device for use at home,2022-07-01,PROSPECTIVE,2022-10-05,2023-11-08,COMPLETE_FOLLOW_UP_COMPLETE,120,87,"No formal hypothesis, as this is a hypothesis generating study. Patient and device characteristics are only reported in descriptive measures to develop a hypothesis for a planned confirmatory study.",not applicable,,,False,0,https://drks.de/search/en/trial/DRKS00029118
+DRKS00030675,condition,Increasing vaccine uptake against influenza and Covid-19 in chronicall ill: study protocol for a feasibility pilot study of a short intervention in general practice,2023-01-05,PROSPECTIVE,2023-01-16,2023-08-30,COMPLETE_FOLLOW_UP_COMPLETE,50,54,"The patient's participation in the decision-making process during the vaccination appointment is retrospectively evaluated by both sides (physician and patient; PEF-FB-Doc and PEF-FB-9). Furthermore, the effect of the decision aids used (Decisional Conflict Scale) should be evaluated.","After completion of the intervention, the feasibility, strengths and weaknesses of the intervention are evaluated by means of a semi-structured interview with the participating general practitioners.",,,False,0,https://drks.de/search/en/trial/DRKS00030675
+DRKS00035343,condition,RehaSport+ - Effects of rehabilitation sport on functional capacity and quality of life,2024-10-23,RETROSPECTIVE,2024-06-01,,RECRUITING,92,,Adherence to rehabilitation after 3 months (Operationalisation: relative number of patients who have completed at least 75% of the scheduled training sessions),Change in functional capacity in the 6-minute walk test and quality of life,,,False,0,https://drks.de/search/en/trial/DRKS00035343
+DRKS00007664,condition,"Evaluation of the effectiveness of disease management programs (DMP)
+Asthma and COPD - a multicenter epidemiological cross-sectional study
+German DMP asthma (GERDA) / German COPD DMP (GERNOD)",2015-01-15,PROSPECTIVE,2015-06-19,2016-07-31,COMPLETE_FOLLOW_UP_COMPLETE,1680,1878,"Asthma: disease control, as measured by the asthma control test (Nathan et al., 2004; Thomas et al., 2009)
+COPD: impairments by COPD, as measured by the COPD assessment test (CAT; Jones et al., 2009)","Bronchial asthma:
+
+-Patients with well-controlled bronchial asthma (ACT ≥ 20), partially controlled asthma (ACT 16-19) and poorly controlled asthma (ACT ≤ 15) (Nathan et al, 2004; Thomas et al., 2009)
+
+-Quality of life as measured by the Mini Asthma Quality of Life Questionnaire (AQLQ Mini-J; Juniper et al, 1999a)
+
+-Avoidance of anxiety measured with the Fear-Avoidance Beliefs Questionnaire (FABQ) adapted for chronic obstructive pulmonary diseases (Stenzel et al, 2013)
+
+-Social support as measured by the scales of social support in case of illness (SSUK; Ramm and Hasenbring 2003; Revenson and Schiaffino 1990)
+
+-The extent to anxiety and depression as measured by the Health Anxiety and Depression Scale (HADS-D; Zigmond and Snaith, 1983)
+
+-Proportion of patients with guideline-compliant or non-compliant medication according to national asthma care guidelines (German Medical Association et al, 2013)
+
+-Analysis of a potential difference in disease-specific symptoms during recruitment period using the ACT score and the secondary variables, eg SSUK
+
+COPD:
+
+  -Proportion of patients with very severe impairment (CAT score> 30), severe impairment (CAT score 21 - 30), moderate impairment (CAT score 10 - 20) and mild impairment (CAT score <10)
+
+-Quality of life as measured by the self-reported Chronic Respiratory Questionnaire (CRQ-SR; Williams et al., 2001)
+
+-Prevention of anxiety measured with the Fear-Avoidance Beliefs Questionnaire (FABQ) adapted for chronic obstructive pulmonary diseases (Stenzel et al, 2013)
+
+-Social support as measured by the scale of social support in case of illness (SSUK; Ramm and Hasenbring 2003; Revenson and Schiaffino 1990)
+
+-The extent to anxiety and depression as measured by the Hospital Anxiety and Depression Scale (HADS-D; Zigmond and Snaith, 1983)
+
+-Proportion of patients with guideline-compliant or non-compliant medication according to the GOLD guidelines (Global Initiative for Chronic Obstructive Lung Disease, 2014)
+
+-Analysis of a potential difference in disease-specific symptoms during recruitment period using the CAT score and the secondary variables, eg SSUK",,2025-04-22,False,1,https://drks.de/search/en/trial/DRKS00007664
+DRKS00011550,condition,"Efficiacy and safety of Bronchial Thermoplasty, when applied also in the Middle Lobe Bronchus",2017-04-03,RETROSPECTIVE,2017-03-03,2017-03-20,COMPLETE_FOLLOW_UP_COMPLETE,15,15,Safety of BT including the middle lobe bronchus,"Pulmonary function (bodyplethysmography), Quality of Life (AQLQ-Asthma Quality of Life Questionnaire), dosage of orale corticosteroids, treatment complications, asthma exacerbations before and after Bronchial Thermoplasty",,,False,1,https://drks.de/search/en/trial/DRKS00011550
+DRKS00038642,condition,"Effects of speleotherapy on heart rate variability, cortisol levels, and disease-specific questionnaires in patients with sleep disorders, stress burden, and bronchial asthma",2026-01-29,PROSPECTIVE,2026-04-08,2026-12-01,COMPLETE_FOLLOW_UP_COMPLETE,150,116,"Sleep Disorders
+Criterion 1: (Outcome: reduction of the subjective experience of a sleep disorder)
+Measurement instrument: Standardized questionnaire PSQI (Pittsburgh Sleep Quality Index) — a self-report tool assessing sleep quality over a one-month period.
+
+Stress Burden
+Criterion 1: (Outcome: reduction of perceived stress burden)
+Measurement instrument: Standardized questionnaire PSS (Perceived Stress Scale) for perceived stress, including:
+Total score
+Subscore: perceived stress burden
+Subscore: perceived self-efficacy
+
+Asthma
+Criterion 1: (Outcome: increased cortisol excretion within one month)
+Measurement instrument: Total cortisol per cm of hair, measured with a hair length of 4 cm (representing a period of four months)
+
+Assessment Time Points
+T1: Before the intervention
+T2: After the intervention (4 weeks after T1) (not for cortisol measurement in hair)
+T3: 2.5 months after T2
+T4: 2.5 months after T3","Sleep Disorders
+Criterion 2: (Outcome: balanced autonomic nervous system)
+Measurement instrument: HRV measurement (heart rate variability):
+Parameter HF (heart rate)
+Parameter SI (stress index): marker of sympathetic activity
+Parameter RMSSD (Root Mean Square of Successive Differences): marker of parasympathetic activity
+Parameter SDNN (Standard Deviation of Normal-to-Normal intervals): marker of overall variability
+Parameter Alpha 1 (= DFA1, Detrended Fluctuation Analysis)
+
+Stress Burden
+Measurement instrument: HRV measurement (heart rate variability); for details see “Sleep Disorders”
+
+Asthma
+Criterion 2: (Outcome: increase in morning cortisol secretion)
+Measurement instrument: Salivary cortisol daily profile",,,False,0,https://drks.de/search/en/trial/DRKS00038642
+DRKS00010432,condition,Epidemiological screening of severe asthmatics and subsequent allergy diagnostics,2016-04-26,PROSPECTIVE,2016-06-01,2017-01-31,DISCONTINUED,1000,815,Gain of epidemiological data of asthmatics and data collection concerning their immunological status (perennial and seasonal aero-allergens) with an extended ImmunoCAP test.,Development of a standard for testing aero-allergens.,,,False,1,https://drks.de/search/en/trial/DRKS00010432
+DRKS00013938,condition,TriOptimize: A prospective non-interventional Trial on COPD patients’ health related quality of life under a fixed LAMA/LABA/ICS triple therapy and characterization of determinants of treatment adherence,2021-12-28,RETROSPECTIVE,2017-11-17,2020-04-06,COMPLETE_FOLLOW_UP_COMPLETE,2000,2623,The primary observation goal is to investigate the change in quality of life in COPD patients for whom the treating physician has decided to undergo therapy with Trimbow®.,"The secondary observation goal is to investigate adherence to COPD therapy, the reasons for non-adherence, the use of COPD reliever medication and the need to change COPD therapy before and during therapy with Trimbow®. Furthermore, changes in relevant lung function parameters as well as the retention of the Trimbow® treatment are to be examined.
+Furthermore, the aim of this study is to collect as complete as possible patient data from routine care for the purpose of generating hypotheses at a later point in time.",,2023-11-27,False,1,https://drks.de/search/en/trial/DRKS00013938
+DRKS00040791,secondary,Advanced pulmonary function test parameters and clinical relevance,2026-08-17,RETROSPECTIVE,2024-04-01,,RECRUITING,1500,,"Differences in the distribution of advanced pulmonary function parameters (FEV₁, FVC, TLC, RV, IRV, TV, ERV, IC, FRC, PEF, MEF 25/50/75, PIF, MVV, AEX, ITGV, TGCV, anatomical dead spaces, etc.) among the four defined patient groups, measured according to ATS/ERS criteria","(i) Relationship between the severity of obstruction/restriction and the expanded parameters, (ii) Effect of the reversibility test on these parameters, (iii) Modulation by comorbidities (e.g., heart failure, diabetes), (iv) Subgroup analysis of COPD vs. asthma patients by phenotype, (v) Multivariate predictive models for identifying independent factors",,,False,0,https://drks.de/search/en/trial/DRKS00040791
+DRKS00039003,secondary,"Prospective, non-interventional study to evaluate the effectiveness and safety of Depigoid® products in patients suffering from allergic rhinitis/ rhinoconjunctivitis due to clinically relevant sensitization to storage mites, and to assess the clinical relevance of sensitization to storage mites.",2026-09-04,PROSPECTIVE,,,PENDING,75,,"•	Change from baseline after the first year of treatment in daily combined symptoms and medication score (CSMS),  averaged over 4 weeks. 
+•	Occurrence and severity of systemic reactions (WAO classification), immediate and delayed.
+•	Occurrence and severity of local reactions (mild, moderate, severe), immediate and delayed.
+
+Patients use an electronic diary (CCC STUDY Diary) for a period of four weeks at the start of the study and again after the first year of treatment, in which they assess their allergy symptoms and record whether or not they have taken any medication. The CSMS is then calculated from this data.","•	Change from baseline after the first year of treatment in the daily Symptom Score (dSS), averaged over 4 weeks.
+Daily dSS will be calculated from the symptoms (ocular & nasal) recorded in an e-diary during a 4-weeks period, at baseline and after the first year of treatment.
+
+•	Change from baseline after the first year of treatment in the daily medication score (dMS), averaged over 4 weeks. 
+Daily dMS will be calculated from the medications recorded in an e-diary during 4-weeks period, at baseline and after the first year of treatment.
+
+•	Change from baseline after the first year of treatment in the daily VAS (visual analogue scale) of overall allergy symptoms (VASall), averaged over 4 weeks.
+•	Change from baseline after the first year of treatment in the daily VAS of eye symptoms (VASeye), averaged over 4 weeks.
+•	Change from baseline after the first year of treatment in the daily VAS of nasal symptoms (VASnose), averaged over 4 weeks.
+
+Daily VAS will be calculated from the symptoms respectively (VASall: overall; VASeye: ocular; VASnose: nasal) recorded in an e-diary during a 
+4-weeks period, at baseline and after the first year of treatment.
+
+•	Change from baseline after the first year of treatment in Rhinoconjunctivitis Quality of Life Questionnaire for adults/ adolescents (RQLQ/AdolRQLQ) total score, voluntarily. 
+
+In patients with CPT (conjunctival provocation test) performed as part of the clinical routine:
+•	Change from baseline in CPT score at post-baseline timepoints
+•	Drop below threshold indicative of sensitization after baseline
+
+•	Change from baseline after the first year of treatment in number of days with asthma symptoms during a 4-week period.
+•	Change from baseline after the first year of treatment in severity of each asthma symptom (breathlessness, coughing, wheezing, chest tightness), averaged over 4 weeks.
+•	Change from baseline after the first year of treatment in the daily VAS of asthmatic symptoms (VASa), averaged over 4 weeks.
+Daily VAS will be calculated from the symptoms respectively (VASa: breathlessness, coughing, wheezing, chest tightness) recorded in an e-diary during a 4-weeks period, at baseline and after the first year of treatment.
+
+•	Change from baseline after the first year of treatment in number of days with asthma medication use during a 4-week period.
+•	Occurrence of adverse events (AEs) and adverse reactions (ADRs).
+•	Patients are reaching the maintenance treatment phase (Yes/No).
+•	Lung function measured by PEF or FEV1 (in asthmatic patients) before each s.c. injection during the first year of AIT compared to baseline.
+•	Medication/therapy used to treat any AR due to administration of the Depigoid® S-mite(s) products.
+•	Change from baseline after the first year of treatment in number of days with use of asthma inhalation spray during a 4-weeks period.
+•	Any change in the administration schedule of AIT related to an AR, e.g. discontinuation of AIT, split dose, modification of the treatment schedule.",,,False,0,https://drks.de/search/en/trial/DRKS00039003
+DRKS00006046,condition,Therapy monitoring of omalizumab in children and adolescents with severe allergic asthma,2014-04-01,RETROSPECTIVE,2011-05-02,2014-12-15,COMPLETE_FOLLOW_UP_COMPLETE,15,12,Total IgE and free IgE concentrations in serum were determined after 6 and 12 months (Sandwich-Immunassay),"Recordings of exacerbation rate, asthma control and lung function (FEV1) determined after 6 and 12 months start the omalizumab therapy",,2026-01-09,False,1,https://drks.de/search/en/trial/DRKS00006046
+DRKS00015301,condition,Relationship between nocturnal normal and adventitious breath sounds and asthma control status in patients with asthma bronchiale,2018-10-16,RETROSPECTIVE,2018-09-13,,RECRUITING,100,,"Aim aof this study is a correlation check between the asthma control status (collected with questionnaire: Asthma Control test ACT) and the frequency of nocturnal respiratory symptoms, auscultated with LEOSound Lung sound monitor. (1 measure night)",/,,,False,0,https://drks.de/search/en/trial/DRKS00015301
+DRKS00004635,condition,SFB/TR22 - Allergic immune reaction in the lung,2014-04-23,RETROSPECTIVE,2010-02-02,,RECRUITING,1000,,Characterization of T cell marker,Characterization of immune regulation in peripheral blood mononuclear cells,,,False,0,https://drks.de/search/en/trial/DRKS00004635
+DRKS00005602,condition,Effects of telephone-based health coaching for patients with chronic conditions,2013-12-18,RETROSPECTIVE,2008-07-01,2011-12-31,COMPLETE_FOLLOW_UP_COMPLETE,2200,346,The primary outcome is the time till rehospitalisation. It will be assessed in days through the routine data of the health insurance.,"Rehospitalisation rate assessed throuh routine data; number of days in hospital
+
+Health related quality of life (SF-36), 12 months and 36 months after beginning of coaching
+
+Reduction of risk factors and risky health behaviors (exercise, nutrition, smoking, alcohol) assessed throuh questionnaire, Health Locus of Control (MHLC) 12 months and 36 months after beginning of coaching",,2025-09-11,False,1,https://drks.de/search/en/trial/DRKS00005602
+DRKS00015738,condition,Description of mechanistic processes and detection of novel biomarkers during exacerbation in children and adolescents with bronchial asthma and chronic bronchitis/Wheeze.,2018-10-31,RETROSPECTIVE,2017-12-01,,RECRUITING,300,,Clinical course 3 month after exacerbation; comparison of experimental parameters/results between acute exacerbation and clinically healthy condition,none,,,False,0,https://drks.de/search/en/trial/DRKS00015738
+DRKS00009245,condition,Guideline Implementation Study Asthma,2015-10-13,RETROSPECTIVE,2007-07-02,2008-10-31,COMPLETE_FOLLOW_UP_COMPLETE,250,318,Numbers of emergency Treatments; follow-up Phase: 3 months,"changing of knowledge (in %) before and one month after intervention assessed by questionnaire (physicians) for performance measurement
+(T0=before intervention, T1= 1 month after intervention and T2=3 months after intervention)
+
+changing of knowledge (in %) after 3 months (sustainability) assessed by questionnaire for performance measurement
+
+Changing of management meaning guideline-conformity (in %) after 1 month
+
+Changing of management meaning guideline-conformity (in %) after 3 months (sustainability)",,2024-06-21,True,2,https://drks.de/search/en/trial/DRKS00009245
+DRKS00033365,condition,Speleotherapy for Chronic Respiratory Diseases,2024-07-24,RETROSPECTIVE,2024-03-25,2025-05-25,COMPLETE_FOLLOW_UP_COMPLETE,250,233,"Asthma: Reduction of type 2 inflammation of the airways due to speleotherapy: measuring instrument: FeNO; after 3 weeks and after 2 months. 
+COPD: Increase of respiratory capacity through speleotherapy: measurement of lung function: FEV1; FEV1%/FVC, PEF (measuring device: Pneumotrac RMS) after 3 weeks and after 2 months. 
+Long Covid: increase in respiratory capacity: Measurement of lung function: MIP, FEV1%, FVC, PEF, (measuring device: Pneumotrac RMS) after 3 weeks and after 2 months.
+Increase in CO2 content in exhaled air: measurement of petCO2 (EMMA capnograph from Masimo) after 3 weeks and after 2 months.","Asthma: after 3 weeks and after 2 months.
+- Increase of respiratory capacity through speleotherapy: measurement of lung function: FEV1; FEV1%/FVC, PEF (Instrument: Pneumotrac RMSJ) 
+-Estimating the burden of disease through a standardized questionnaire: AQLQ (Asthma Quality of Life Questionaire)
+
+COPD: after 3 weeks and after 2 months.
+- Reduction of type 2 inflammation of the respiratory tract due to speleotherapy: measuring instrument: FeNO;
+- Estimation of the burden of disease by means of a standardized questionnaire: CAT (COPD Assessment Test)
+
+Long-Covid:
+- Increase in respiratory capacity: Measurement of lung function: MIP, FEV1%, FVC, PEF, (measuring device: Pneumotrac RMS from Vitalograph)
+- Reduction of disease symptoms: Patient Long Covid Syndrome Questionnaire (Median Clinic Group), Fatigue Questionnaire FAS (Fatigue Assessment Scale), 
+
+Increase in CO2 content in the blood:
+- Increasing the CO2 pressure in the blood: Measurement of pCO2 with blood gas analysis",,2026-12-04,False,1,https://drks.de/search/en/trial/DRKS00033365
+DRKS00041516,condition,Biofeedback using electrical impedance tomography during inhalation therapy for asthma bronchiale – a pilot study,2026-09-04,RETROSPECTIVE,2023-05-16,2024-04-30,COMPLETE_FOLLOW_UP_COMPLETE,60,61,Changes in lung function parameters,"visual changes in EIT Data during Inhalation, subjective benefit",,,False,2,https://drks.de/search/en/trial/DRKS00041516
+DRKS00000117,condition,Non-Eosinophilic vs. eosinophilic asthma: phenotypical characteristics and gene expression,2009-04-17,PROSPECTIVE,,,PENDING,40,,Gene expression in lymphocytes  (Affymetrix HGO 133+2.0 Arrays),"FeNO, induced sputum, exhaled breath condensate, electronic nose",,,False,0,https://drks.de/search/en/trial/DRKS00000117
+DRKS00006170,condition,Accelerometer-based measurement of physical activity: Comparison of patients with orphan lung diseases to healthy control subjects,2014-05-16,RETROSPECTIVE,2013-01-01,2017-06-01,COMPLETE_FOLLOW_UP_COMPLETE,140,171,"Parameters of physical activity (e.g. physical activity level, steps per day) using the Sensewear Armband device over a wearing period of 7 days","Parameter of questionaires (e.g. quality of life) and pulmonary function tests (e.g. FVC, FEV1) at the timepoint of the visit day",,,False,2,https://drks.de/search/en/trial/DRKS00006170
+DRKS00038317,condition,Pilot Study for a Digital Intervention on the Use of Climate-Friendly Inhalers and Improvement of Bronchial Asthma Care (CLIMATE),2025-10-31,PROSPECTIVE,2025-11-01,,RECRUITING,80,,"Feasibility of the CLIMATE Intervention (Interviews and Survey):
+Evaluation of the CLIMATE System and App
+Questions regarding facilitating / hindering factors of intervention use
+Satisfaction with the Intervention
+Quality of the intervention using the Mobile App Rating Scale (MARS) for end-users
+Usability testing using the mHealth Usability Questionnaire (G-MAUQ)","Clinical Outcomes Three Months After Intervention Start (Survey and Interview)
+Spirometry Measurement
+Peak Flow Measurement
+Symptom Survey 
+Asthma Control ACT/ACQ (Asthma Control Test/Asthma Control Questionnaire)
+Number of Exacerbations",,,False,0,https://drks.de/search/en/trial/DRKS00038317
+DRKS00020343,condition,Study to measure biomarkers of collagen breakdown in COPD,2019-12-30,PROSPECTIVE,2020-02-27,2020-10-19,COMPLETE_FOLLOW_UP_COMPLETE,120,133,Measurement of biomarkers of collagen breakdown,"Association of biomarkers with indeces of disease severity (lung function, clinical phenotype)",,,False,1,https://drks.de/search/en/trial/DRKS00020343
+DRKS00037045,condition,Prospective study to investigate the symptom profile and medication intake of patients with seasonal allergic rhinitis/rhinoconjunctivitis who are interested in allergen-specific immunotherapy.,2025-06-12,RETROSPECTIVE,2025-05-14,2025-09-09,COMPLETE_FOLLOW_UP_COMPLETE,600,479,The primary endpoint is the CSMS as a mean over the month of June 2025.,"Secondary objectives are the daily symptom score (dSS) and the daily medication score (dMS), the symptoms of eyes, nose and general allergy symptoms recorded on VAS, and an asthma score.",,2026-01-21,True,6,https://drks.de/search/en/trial/DRKS00037045
+DRKS00022094,condition,Comparison of different sample types for respiratory microbiome analysis using the ISpro technology,2020-06-12,PROSPECTIVE,2020-06-16,2021-10-21,COMPLETE_FOLLOW_UP_COMPLETE,60,60,"First part of the study: Improving the detection of airway bacteria by ISpro technology.
+
+Second part of the study:
+Demonstrate that throat-/ nose-swabs or sputum samples are a viable alternative to bronchoalveolar lavage for analyzing the airway microbiome by ISpro technology",none,,,False,0,https://drks.de/search/en/trial/DRKS00022094
+DRKS00030328,condition,"NSP (non specific pattern), a new category in lung function?",2022-09-27,PROSPECTIVE,,,PENDING,600,,The aim of the study is to investigate how often the constellation of NSP occurs in patients in a specialised lung clinic and to correlate this with diagnoses or inhalatives already used. The evaluation and data collection will be carried out retrospectively from the archived lung functions of the lung clinic in Lenglern.,"NSP occurs regularly. The proportion among larger study collectives is 5-10%. The exact size of the planned study population has yet to be identified. The findings of the lung function data are recorded with classification into established categories such as obstruction, restriction, hyperinflation. The constellation is correlated with the diagnoses with a focus on cardiopulmonary diseases. A comparison will be made with existing findings from imaging with regard to e.g. lung parenchymal changes, lung oedema or pleural effusions.",,,False,1,https://drks.de/search/en/trial/DRKS00030328
+DRKS00014048,condition,Predictors of patient satisfaction in the rehabilitation of children and adolescents - a project of the reha scientific research compound,2018-09-12,RETROSPECTIVE,2018-07-05,2021-04-28,COMPLETE_FOLLOW_UP_COMPLETE,457,349,"Number of adolescents that finish their rehabilitation treatment regularly and abandon, respectively, recorded on a patient list. This patient list will be completed for every patient at the end of the rehabilitation process.","patient satisfaction (The questionnaire includes items from the QS-Fragebogen der Deutschen Rentenversicherung - Kurzversion für Jugendliche, items from a satisfaction questionnaire of the Edelsteinklinik and own devised items and should be completed at the end of rehabilitation)",,2024-08-19,False,4,https://drks.de/search/en/trial/DRKS00014048
+DRKS00037328,secondary,German National Cohort (NAKO),2025-09-11,RETROSPECTIVE,2014-06-01,,COMPLETE_FOLLOW_UP_CONTINUING,200000,205415,"Chronic diseases of the cardiovascular system and lungs, diabetes, cancer, dementia and depression","- Cardiovascular diseases
+o Heart attack, narrowing of the coronary arteries or angina pectoris
+o Heart failure or cardiac insufficiency
+o Cardiac arrhythmia
+o Intermittent claudication or circulatory disorder in the legs, also known as intermittent claudication or arterial occlusive disease
+o High blood pressure
+o Stroke
+o Thrombosis of the deep leg veins
+- Cancer
+- Metabolic diseases
+o Diabetes mellitus 
+o Elevated blood lipids or cholesterol or triglycerides 
+o Gout or uric acid disease
+o Thyroid disease
+- Diabetes mellitus Comorbidities
+o Retinopathy, i.e. damage to the retina
+o Blindness
+o Protein in urine
+o Kidney failure or restriction of
+o Kidney function
+o Treatment with an ‘artificial kidney’, i.e.
+o Dialysis or kidney transplant
+o Nerve disorders in the legs, e.g. numbness, burning, tingling
+o Amputations of e.g. toe, foot, lower leg or
+o Thigh
+o Diabetic foot (poorly healing Ulcer)
+- Musculoskeletal disorders
+o Chronic back pain 
+o Osteoporosis 
+o Osteoarthritis or joint wear
+o Rheumatic joint diseases
+o Carpal tunnel syndrome
+- Lung diseases
+o Chronic bronchitis or COPD 
+o Bronchial asthma
+o Pulmonary emphysema
+o Pneumonia
+o Pulmonary embolism
+o Sleep apnoea
+- Allergies
+o Hay fever
+o Insect venom allergy (after being stung by a bee, wasp, bumblebee or hornet)
+o Food allergy 
+o House dust allergy 
+o Animal hair allergy 
+o Contact allergy 
+o Drug allergy 
+o Other allergies
+- Gastrointestinal or liver diseases
+o Stomach ulcer or duodenal ulcer 
+o Heartburn or reflux of stomach acid into the oesophagus
+o Chronic gastritis
+o Sprue
+o Irritable bowel syndrome
+o Inflammation of the pancreas
+o Fatty liver
+o Ulcerative colitis or Crohn's disease 
+o Gallstones 
+o Cirrhosis of the liver
+- Skin diseases
+o Neurodermatitis or atopic eczema 
+o Psoriasis
+- Kidney diseases
+o Chronic renal insufficiency
+- Neurological and psychiatric illnesses
+o Depression
+o Alzheimer's disease, dementia
+o Stroke
+o Seizure or epileptic fit 
+o Migraine 
+o Parkinson's syndrome (shaking palsy)
+o Anxiety disorder or panic attack
+o Multiple sclerosis
+- Eye diseases
+o Cataracts 
+o Glaucoma 
+o Macular degeneration
+- Infectious diseases
+o Tuberculosis 
+o Shingles 
+o HIV infection or AIDS Disease 
+o Hepatitis B 
+o Hepatitis C
+o Sars-CoV2
+- Rare diseases
+o Rheumatoid arthritis/ polyarthritis 
+o Ankylosing spondylitis 
+o Systemic lupus erythematosus 
+o Sjögren's syndrome 
+o Fibromyalgia 
+o Stones in the kidney, ureter or bladder 
+o Inflammation of one/both optic nerves 
+o Multiple sclerosis 
+o Tinnitus
+- Diseases specific to women
+o Polycystic ovary syndrome (PCO syndrome) 
+o Endometriosis
+o Uterine fibroids
+o Papillomavirus (HPV) infection of the cervix",,,False,2,https://drks.de/search/en/trial/DRKS00037328
+DRKS00031311,secondary,Real life observational study of treatment success of monoclonal antibody treatment for refractory chronic rhinosinusitis with nasal polyps.,2023-03-07,RETROSPECTIVE,2023-01-31,2023-06-01,COMPLETE_FOLLOW_UP_COMPLETE,30,33,"- Change in SNOT-22 quality of life as difference from baseline before biologic therapy 1 year after therapy initiation.
+- Change in nasal polyp score as difference from baseline before biologic therapy 1 year after initiation of therapy","Change in SNOT-22 quality of life as difference from baseline before biologic therapy 4 weeks, 3 months and 6 months after therapy initiation.
+- Change in nasal polyp score as a difference from baseline before biologic therapy 4 weeks, 3 months and 6 months after initiation of therapy
+- Change in ability to smell
+- Adverse events during therapy
+- Number of sinus surgeries during ongoing biologic therapy
+- Change of biologic due to non-response or complications
+- Number of previous surgeries
+- Demographic data (age, gender)
+- Comorbidities (bronchial asthma, ASA intolerance)",,2023-07-25,True,1,https://drks.de/search/en/trial/DRKS00031311
+DRKS00042161,primary,The Impact of Physical Training Intensity on Brain Metabolism and Brain Health in Older Adults (TROIA),2026-11-24,PROSPECTIVE,,,PENDING,105,,"Outcomes of the Sports Medicine Examination
+The following parameters will be assessed as part of the sports medicine examination: cardiorespiratory fitness (relative VO₂peak, maximum workload [W/kg] and ventilatory thresholds), functional physical performance (strength, endurance, flexibility and mobility), agility performance (time required to complete a multidirectional reaction test), and gait performance under single- and dual-task conditions (gait speed, stride length, cadence and other gait parameters). In addition, subjective physical activity levels and objectively measured daily step counts, fear of falling and anthropometric parameters will be recorded.
+Cardiopulmonary Exercise Testing Using Spiroergometry
+Cardiorespiratory fitness will be assessed by spiroergometry on a cycle ergometer. Following a brief familiarisation phase and an approximately three-minute low-intensity baseline phase, an individually tailored linear ramp protocol will be applied. The incremental exercise phase will last 10–15 minutes, ensuring a standardised physiological increase in workload. This will be followed by an approximately three-minute recovery phase.
+
+Exercise will continue until voluntary exhaustion, the onset of limiting symptoms (e.g. severe fatigue, angina pectoris or severe dyspnoea), or the occurrence of objective termination criteria (e.g. a decrease in blood pressure of more than 10 mmHg compared with baseline or an abnormal hypertensive response), in accordance with the S2k guideline Sports Medicine Preventive Examination issued by the German Society for Sports Medicine and Prevention (Deutsche Gesellschaft für Sportmedizin und Prävention e.V.). The examination will be conducted under continuous medical supervision.
+
+The sports medicine exercise test (spiroergometry) will be performed at the Occupational Medicine Outpatient Clinic of Frankfurt University Hospital. The examination will be conducted by a qualified sports scientist. Medical support will be ensured and immediately available whenever required.
+
+Before the examination, participants will undergo a medical assessment, including a resting ECG. This assessment will evaluate their medical suitability for the examination and verify the relevant inclusion and exclusion criteria. Conditions that may preclude participation include, in particular, acute infections and cardiac diseases, clinically significant resting arrhythmias, uncontrolled arterial hypertension, and exercise-related symptoms such as chest pain, dyspnoea or dizziness.
+
+During exercise, ECG and blood pressure will be monitored continuously or at intervals specified in the protocol. The test will be terminated immediately if relevant termination criteria occur, particularly a significant decrease in blood pressure, symptoms of angina pectoris, pronounced dyspnoea, dizziness or presyncope, clinically significant cardiac arrhythmias, or relevant ischaemic ECG changes. Monitoring will continue throughout the recovery phase.
+
+Heart rate will be continuously recorded using a heart rate monitor chest strap. Simultaneously, respiratory gases will be measured and analysed on a breath-by-breath basis using a face mask as part of the spiroergometric assessment. VO₂peak (peak oxygen uptake) relative to body weight will be determined as a measure of aerobic endurance capacity. In addition, maximum workload will be recorded in watts (W) and relative to body weight (W/kg), together with the ventilatory thresholds and their corresponding oxygen uptake, heart rate and workload. A resting ECG will also be recorded before the exercise test.
+
+Participants will be asked to refrain from intensive physical activity for 48 hours and from alcohol and nicotine for 24 hours before the examination. They should arrive well-rested and adequately hydrated and should avoid eating a large meal during the two hours preceding the test. Participants should nevertheless maintain adequate and habitual food intake up to that point.
+
+In accordance with the guideline mentioned above, the following contraindications apply to the spiroergometric exercise test. These will be assessed before final study enrolment on the basis of a medical history and a general physical examination (including resting ECG, blood pressure measurement, cardiac and pulmonary auscultation, and assessment of general health status) conducted by the medical study team. Relevant pre-existing conditions and current medication use (e.g. beta-blockers) will be specifically documented:
+- Acute coronary syndrome (including unstable angina pectoris; NYHA class III/IV)
+- Symptomatic severe aortic stenosis
+- Decompensated heart failure
+- Acute pulmonary embolism
+- Acute inflammatory heart disease (e.g. fever, infection or chest pain)
+- Acute aortic dissection
+- Hypertensive crisis at rest (blood pressure >180/100 mmHg)
+- Acute deep vein thrombosis of the lower extremities
+- Acute severe systemic illness
+- Severe non-cardiac disease associated with a markedly reduced life expectancy
+The following findings do not constitute absolute exclusion criteria according to the guideline but require an individual medical assessment before the exercise test is performed:
+- Second- or third-degree atrioventricular (AV) block (particularly Mobitz type II)
+- Complete left bundle branch block
+- Clinically significant ventricular arrhythmias or atrial tachyarrhythmias
+- Cardiac pacemaker or implanted cardioverter-defibrillator (ICD)
+Additional Screening Questions for Medical Assessment
+The following questions are intended to identify potential warning signs relevant to exercise testing and relevant pre-existing medical conditions. A positive response does not automatically result in exclusion from the study but will prompt a medical assessment of the participant's suitability for the exercise test.
+- Do you experience chest pain or a feeling of pressure in your chest, particularly during physical exertion?
+- Have you ever experienced syncope or near-syncope, particularly during or immediately after physical exertion?
+- Do you experience unexplained dizziness or dizziness associated with physical exertion?
+- Do you experience unexplained shortness of breath during physical exertion?
+- Do you experience palpitations or a racing heartbeat, particularly in association with dizziness or syncope?
+- Have you ever had a myocardial infarction or undergone coronary intervention (e.g. stent placement or bypass surgery)?
+- Have you ever experienced a transient ischaemic attack (TIA) or stroke, particularly within the past few months?
+- Do you currently have acute unstable or uncontrolled asthma, or severe acute respiratory symptoms?
+Functional Physical Performance Assessed Using the Everyday Fitness Test (AFT)
+In addition, the Everyday Fitness Test (Alltags-Fitness-Test, AFT) will be performed. The AFT is a scientifically validated and standardised physical performance test designed to assess functional physical fitness in adults aged 60 years and older. It comprises several test components covering different physical abilities relevant to everyday activities.
+
+Leg strength will be assessed using the Sit-to-Stand Test (standing up from a chair five times as quickly as possible). Arm and upper-body strength will be measured using the 30-second Biceps Curl Test, which assesses elbow flexion strength using dumbbells weighing 2–4 kg. Endurance will be assessed using the 2-Minute Step Test. Lower-body flexibility will be determined using the Chair Sit-and-Reach Test, while upper-body flexibility will be assessed using the Back-Scratch Test. In addition, agility and mobility will be evaluated using the Timed Up and Go Test (TUG), which involves standing up from a chair, walking a distance of three metres, turning around, returning to the chair and sitting down again.
+Gait Parameters (Speed, Stride Length and Cadence) Under Single- and Dual-Task Conditions
+Gait parameters will be assessed using a pressure-sensitive walkway under both habitual and maximum walking-speed conditions, during single- and dual-task performance. Three trials will be conducted for each condition in randomised order.
+
+During the dual-task condition, participants will be given a three-digit starting number and instructed to continuously count backwards in steps of three while walking. This procedure allows gait parameters to be assessed under simultaneous cognitive load.
+Agility Performance
+Agility will be assessed by measuring multidirectional changes in direction in response to visual light signals. Several sensors will illuminate in a randomised sequence across a predefined testing area (court). Participants will be instructed to move as quickly as possible towards each activated sensor and deactivate it. The outcome variable will be completion time (in seconds).
+Physical Activity and Additional Assessments
+Physical activity will be objectively assessed using a step counter over seven consecutive days. In addition, current and lifetime physical and sporting activity will be subjectively assessed using validated questionnaires. Fear of falling will also be measured using an appropriate validated questionnaire.
+
+Sociodemographic and socioeconomic characteristics will be recorded, including the number of years of education and the highest educational qualification obtained. Anthropometric data will also be collected.
+
+The examinations will be conducted in a standardised sequence: questionnaires will be completed first, followed by the Everyday Fitness Test (AFT), gait analysis, agility testing and, finally, spiroergometry. The total duration of the examination will be approximately two hours.
+
+These data will be collected once as part of the cross-sectional assessment.
+
+Cognitive Performance
+A comprehensive neurocognitive assessment will be conducted using the CERAD-NP+ test battery and the Stroop Test. Reaction time will additionally be measured using the Simple Reaction Time Test.
+
+The CERAD-NP assesses the following cognitive domains:
+- Memory: learning and recall of word lists
+- Language: verbal and phonemic fluency, and the Boston Naming Test
+- Visuoconstructive abilities: copying and delayed recall of figures
+The extended CERAD-NP+ version additionally assesses psychomotor processing speed and executive functions using Trail Making Tests A and B.
+
+The Stroop Test will be used to assess cognitive flexibility and inhibition through a colour-word task. 
+
+The examination will take approximately 60 minutes.
+
+These data will be collected once as part of the cross-sectional assessment.
+
+Metabolic and Structural Markers of Brain Plasticity and Cerebral Metabolism
+Metabolic and structural markers of brain plasticity and cerebral metabolism (including NAA, PCr, PEth, PCho, GPC, GPE, Pi, ATP and ADP) will be quantified in vivo using proton magnetic resonance spectroscopic imaging (¹H-MRSI) and phosphorus magnetic resonance spectroscopic imaging (³¹P-MRSI).
+
+In addition, anatomical MRI of the brain will be performed to quantify morphological markers of brain ageing and brain health, including mesial temporal structures such as the hippocampus and parahippocampus, as well as the volume of the frontal cortex.
+
+The MR examination comprises a ¹H-MRSI and a ³¹P-MRSI component, with a short break in between to change the hardware from the ¹H array coil to the dual-tuned ³¹P coil.
+
+¹H-MRS protocol
+1. Localiser (1 min)
+2. Quantitative MRS protocol for metabolite quantification (8 min)
+3. Single-voxel STEAM acquisition for quantification (0.5 min)
+4. 2D-sLASER-CSI acquisition for metabolic data (10 min)
+³¹P-MRS protocol
+1. Localiser (1 min)
+2. T1-weighted 3D MRI (MPRAGE) for co-registration with the ¹H data (4 min)
+3. 3D-FID-CSI acquisition for metabolic data (10 min)
+The entire examination, including the change of the measurement coil, which also provides an opportunity for a short break, will take approximately 40 minutes. The acquired data will subsequently be transferred from the scanner to the CoBIC high-performance computing (HPC) cluster and analysed using appropriate software packages, including FSL, jMRUI and LCModel.
+
+These data will be collected once as part of the cross-sectional assessment.","Assessment of Peripheral Biomarkers of Mitochondrial Bioenergetics, Mitochondrial Function and Biological Senescence Using Peripheral Blood Mononuclear Cells (PBMCs)
+Participants will undergo fasting blood sampling at 8:00 a.m., having fasted since 10:00 p.m. on the previous evening. A total of five 9-ml lithium-heparin blood collection tubes and one 5-ml EDTA blood collection tube will be collected at this visit.
+
+PBMCs will be isolated from the heparinised blood samples using Ficoll density-gradient centrifugation and cryopreserved according to standardised procedures. The samples will be stored in liquid nitrogen at −196 °C until analysis and transported on dry ice at −78.5 °C.
+
+The following analyses are planned and will be conducted at the Biomedical Research Centre of Justus Liebig University Giessen:
+- Apolipoprotein E (APOE) status (PCR)
+- Telomere length (PCR)
+- Telomerase activity (TRAPeze® Telomerase Detection Kit)
+- Adenosine triphosphate (ATP) levels (bioluminescence spectroscopy)
+- Citrate synthase activity (photometry)
+- Mitochondrial respiration assessed by high-resolution respirometry (Oxygraph-2k; Oroboros Instruments)
+The activities of the following mitochondrial respiratory chain complexes will be measured: complex I (CI), complexes I+II (CI+II), complex II (CII), complex III (CIII) and complex IV (CIV). This will allow the overall oxidative phosphorylation (OXPHOS) capacity to be determined and the mitochondrial health index (MHI) to be calculated from the resulting values. Basal respiration and leak respiration will also be assessed.
+
+Lactate and pyruvate levels will be measured using photometry, and the resulting lactate-to-pyruvate ratio will be calculated to assess glycolytic metabolism.
+
+These data and samples will be collected once as part of the cross-sectional assessment.",,,False,0,https://drks.de/search/en/trial/DRKS00042161
+DRKS00015329,condition,Influenza A-infection and impact on incidence and severety of asthma in children before and after occurrence of the serotype H1N1 in 2009,2018-09-27,PROSPECTIVE,,2019-04-15,COMPLETE_FOLLOW_UP_COMPLETE,120,60,"Identification of patients and proof of childhood asthma in children and adolescents <18 years suffering from influenza A infection in the years 2005-2018. 
+Retrospective evaluation of patients with proof of influenza A (H1N1 and non-H1N1) in nasopharyngeal secretions by polymerase chain reaction.
+Proof of childhood asthma by means of catamnesis, physical examination, and lung function testing with spirometry and bodyplethysmography.","Identification of patients and proof of childhood asthma in children and adolescents <18 years suffering from influenza A infection in the years 2005-2018. 
+Retrospective evaluation of patients with proof of influenza A (H1N1 only) in nasopharyngeal secretions by polymerase chain reaction.
+Proof of childhood asthma by means of catamnesis, physical examination, and lung function testing with spirometry and bodyplethysmography.",,,False,0,https://drks.de/search/en/trial/DRKS00015329
+DRKS00000632,condition,Identification of exacerbation markers in chronic inflammatory airway diseases,2011-04-04,PROSPECTIVE,,,PENDING,120,,The composition of airway secretions from healthy individuals and patients suffering from infections of the upper airways or from chronic inflammatory airway diseases is analyzed and compared.,,,,False,0,https://drks.de/search/en/trial/DRKS00000632
+DRKS00021125,condition,Evaluation of the diagnostic accuracy of FeNO in patients with suspected asthma: a prospective validation study,2020-06-24,PROSPECTIVE,,,PENDING,300,,Sensitivity and specificity of FeNO measurement at a cut-off value of 50ppb for an asthma diagnosis,"Positive predictive value (PPV) and negative predictive value (NPV) of FeNO measurement at a cut-off value of 50ppb regarding the diagnosis of asthma. Determination of PPV for an asthma diagnosis at a FeNO cut-off value of 33ppb, if the symptoms ""Allergic rhinitis"" and ""Wheezing"" are present. Additionally, the PPV at a FeNO cut-off value of 33ppb is determined regarding ICS responsiveness.",,,False,0,https://drks.de/search/en/trial/DRKS00021125
+DRKS00028182,condition,"Prospective, multi-centre, non-interventional safety trial to collect real-world data on the safety of immunotherapy with Depigoid® Katze in patients with allergic rhinitis/rhino-conjunctivitis with or without controlled asthma due to feline epithelia",2022-03-14,PROSPECTIVE,2022-05-03,2024-04-02,COMPLETE_FOLLOW_UP_COMPLETE,400,101,"- Number and severity of systemic reactions (World Allergy Organisation criteria)
+- Number and severity of local reactions 
+- Onset of systemic and/or local reaction (immediate or late phase)","- Comparison of two up-dosing regimens (Conventional up-dosing versus Quick up-dosing) with regard to the primary variables
+- Comparison of conventional up-dosing and Quick up-dosing in terms of the proportion of patients reaching the maintenance treatment phase.
+- Comparison of conventional up-dosing and Quick up-dosing with regard to the proportion of patients with local or systemic reactions.
+- Quality of life progression determined using the SF-12 questionnaire (assessment period: 1 week)",,2025-04-02,False,5,https://drks.de/search/en/trial/DRKS00028182
+DRKS00039005,secondary,"A prospective, open-label, multicentre, non-interventional study to
+collect data on the use of Grass MATA MPL 27 600 SU and
+compliance in daily clinical practice in adult grass pollen allergy-sufferers.",2026-03-19,RETROSPECTIVE,2026-03-11,,RECRUITING,1000,,The primary endpoint is compliance during the first year of treatment.,"1. Analysis of dosage and injection intervals for
+Grassmuno®
+2. Adherence to therapy in treatment year 2 and over the first two treatment years
+3. Combined symptom and medication score (CSMS) after the first and second treatment years
+4. Medication scores (dMS) after the first and second treatment years
+5. Symptom score (dSS) after the first and second treatment years
+6. Change in quality of life, assessed using the standardised questionnaire on quality of life in rhinoconjunctivitis (RQLQ(s))
+7. Change in retrospectively collected data on rhinitis, conjunctivitis and asthma symptoms (severity and frequency) compared to baseline
+8. Patient satisfaction with therapy in the first and second years of treatment
+9. Physician satisfaction with Grassmuno® therapy in the first and second years of treatment (retrospective survey for each individual patient)
+10. Type, frequency and severity of adverse drug reactions (ADRs) associated with treatment, frequency of ADRs leading to premature discontinuation of treatment",,,False,0,https://drks.de/search/en/trial/DRKS00039005
+DRKS00031656,condition,PROMchronic - Potential of PROMs and PREMs to improve care for patients with chronic diseases,2023-08-22,PROSPECTIVE,2023-10-12,,COMPLETE_FOLLOW_UP_CONTINUING,16000,2357,"(1) the response rates over time overall and per patient subgroups based on disease area, patient’s characteristics (gender, age, indication, household income, job situation, and living situation), DMP participation, and others,
+(2) representativity of responding participants over time","(1) quality of care
+(2) outcome and experience variation
+(3) impact of PRO-feedback on healthcare behavior",,,True,1,https://drks.de/search/en/trial/DRKS00031656
+DRKS00032532,condition,"Prospective, multi-centre, non-interventional study on the use, tolerability and safety of the One Strength dose escalation scheme with NOVo Helisen® hoUSe dust mites in everyday practice",2023-08-24,RETROSPECTIVE,2023-07-19,2025-01-30,COMPLETE_FOLLOW_UP_COMPLETE,1000,341,"• Administration (e.g. time, frequency, dose, injection site) of the One Strength dose escalation scheme  is assessed at every study visit ( = injections 1 - 8) in physician's routine practice.
+• The tolerability of the individual injections (injection 1-7) and the overall tolerability is evaluated using a 5-point Likert scale (Likert 1932) by the attending physicians and the patients.","Safety data on the One Strength dose escalation scheme are collected on every visit (= injections 1-8) in routine practice. Collected safety data include:
+- Number, frequency, type, intensity and time of occurrence of (serious) adverse drug reactions ((S)ADRs)
+- Frequency and intensity of systemic allergic reactions
+- Percentage of patients who reach the maintenance dose without/with dose adjustment.",,2026-02-02,True,1,https://drks.de/search/en/trial/DRKS00032532
+DRKS00039436,condition,SAliva BioMARker Profiling In Asthma Patients to PredicT ExAcerbatioN Risk,2026-02-23,PROSPECTIVE,2026-05-01,,RECRUITING,36,,"Variability of saliva IL-33 (and additional inflammatory-associated biomarkers, if funding is available) at multiple time points, and their association with asthma exacerbation.
+Association between saliva IL-33 (other inflammation-associated biomarkers, where measurement is funded) levels and clinical asthma control indicators, including Asthma Control Test (ACT), Asthma Control Questionnaire (ACQ) - 5, Asthma Quality of Life Questionnaire (AQLQ)-mini scores, pulmonary function parameters (FEV1, Diffusion capacity of the lung for carbon monoxide (DLCO), Range of respiratory resistance measurements at 5-20 Hz (R5–R20), Airway Reactance (AX)) and FeNO.
+Changes in asthma control indicators (ACT, ACQ-5, AQLQ-mini scores, FEV1, DLCO, R5–R20, AX and FeNO) following adjustments in asthma treatment.","Evaluation of the functionality and accuracy of home-based saliva collection for biomarker quantification, determined by the percentage of successful sample collection attempts, and assessment of patient acceptance measured using the Visual Analog Scale (VAS).",,,False,1,https://drks.de/search/en/trial/DRKS00039436
+DRKS00022408,condition,Assessment of the quality of routine ambulatory health care for common disorders in children and adolescents,2020-12-09,PROSPECTIVE,2021-12-01,2023-09-30,COMPLETE_FOLLOW_UP_COMPLETE,1400,1156,"Percentage of quality indicators that are adhered to across all cases studied.
+This percentage will be calculated separately for each patient file after all 1,400 patient files have been analysed, based on the formula ""number of quality indicators adhered to for the respective disorder in this file divided by the total number of disorder-specific quality indicators developed for this study"".
+Following this, the arithmetic mean of percentages of fulfilled quality indicators from all 1,400 files is calculated.","Percentage of quality indicators adhered to, stratified by disease, patient characteristics (age, gender), provider type and region (urban/rural)",,2023-03-10,True,5,https://drks.de/search/en/trial/DRKS00022408
+DRKS00029200,condition,"Inhalation devices in children with asthma
+- a patient preference study",2022-06-08,RETROSPECTIVE,2017-06-11,2018-12-28,COMPLETE_FOLLOW_UP_COMPLETE,100,80,"The planned survey was intended to examine children's preferences for different inhalers, taking into account demographic data, duration of illness and previous experience with inhalers.","Furthermore, the properties that are important for the user in relation to inhalers should be identified.",,2023-06-26,False,1,https://drks.de/search/en/trial/DRKS00029200
+DRKS00038411,condition,"Educational Intervention for Children With Chronic Diseases
+Support and Practice-Oriented Training for Teachers in Managing Chronic Conditions in the School Setting",2025-11-13,PROSPECTIVE,,,PENDING,300,,"Knowledge regarding chronic conditions and relevant legal regulations
+assessed via questionnaire before and after intervention",Attitudes toward children with chronic conditions,,,False,0,https://drks.de/search/en/trial/DRKS00038411
+DRKS00000229,condition,"Observational, double-blind, controlled and randomised follow up study as an extension of a double-blind controlled study with a parallel group design on the effect of formula feeding (IF and FOF) supplemented with a mixture of immunologically active neutral and acidic oligosaccharides in healthy term born infants during their first year of life (during MIPS 1) on the incidence of atopic diseases and infections between their 3rd year of life until the completion of their 5th year of life.
+Amd 3: around their 3rd birthday until the completion of their 7th year of life",2009-10-08,RETROSPECTIVE,2008-11-12,,COMPLETE_FOLLOW_UP_CONTINUING,667,669,"Incidence of febrile episodes and episodes of atopic diseases (atopic dermatitis, hay fever, allergic asthma, food allergy) 
+
+-Method: quarterly documentation in CRF based on continuous diary entries resp. quarterly completion of questionnaire (ISAAC oriented). SCORAD assessment on study inclusion and during a personal visit at each full year of life.
+Amd: 3: after 5th year of life half yearly questionnaire (ISAAC oriented). SCORAD at yearly personal visit, spirometry at 7 y of life.","-Symptoms of illnesses indicating a viral or bacterial infection (by diary entries)
+
+-Biochemical blood/plasma parameters of immune status, at least in a subgroup of infants (optional blood sample at age 3 and 5) 
+
+-Stool parameters  (stool sample at age 3, 4 and 5) and gut health (Questionnaire at age 3 and 5)
+
+-Anthropometric parameters (Measurement of length, weight, head circumference, triceps skinfold thickness, subscapular skinfold thickness, mid upper arm circumference, hip and waist circumference upon study entry and on each full year of life ) Amd 3: until the completion of 7 years)
+
+Amd 3:
+-biochemical blood/plasma parameters of immune status (optional blood sample at age 7)
+-stool parameters (stool sample at age 6 and 7)
+-lung funtion parameters/spirometry at age 7
+-optional buccal swab (once at age 6 or 7)",,,False,0,https://drks.de/search/en/trial/DRKS00000229
+DRKS00000620,condition,Remodelling of lung architecture,2010-11-25,RETROSPECTIVE,2003-12-11,,RECRUITING,150,,Evaluation of biomarkers and pathomechanisms in lung diseases with remodelling of the lung architecture.,"Survival, pulmonary function test parameter, cytokin levels, biomarker levels",,,False,0,https://drks.de/search/en/trial/DRKS00000620
+DRKS00003767,condition,"Demonstration Project acupuncture (for asthma), by the Technicians' Health Insurance Company and other participating health insurance companies - Health economics",2012-04-27,RETROSPECTIVE,2000-12-22,2002-12-15,COMPLETE_FOLLOW_UP_COMPLETE,892,357,"Cost per QALY gained (quality adjusted life year) after 3 months
+
+Procedure: The measurement of quality of life was performed using the SF36-questionnaire at baseline and after 3 months. Conversion into QALYs was performed using Algorithms by Brazier et al. (. Brazier J, Roberts J, Deverill M. The estimation of a preference-based measure of health from the SF-36 J Health Econ 2002 21 (2) :271-292.)",costs per group,,,False,2,https://drks.de/search/en/trial/DRKS00003767
+DRKS00021253,condition,Patient competence in allergic diseases of the atopic form: a randomised controlled trial on the effectiveness of a newly developed digital platform for people with mild to moderate allergic symptoms,2020-04-24,RETROSPECTIVE,2020-04-01,,RECRUITING,600,,"Improvement of knowledge about disease and treatment in patients with mild and moderate allergic symptoms.
+
+The target values are recorded online in both groups with standardised survey instruments and at the following measurement times:
+
+T0: at the beginning of the intervention: CARAT (asthma control); MAuI-ALL (sociodemographic data); SES6G (self-efficacy); SF-12-SOEP (health-related quality of life); WPAI+CIQ:AS (impairments) as well as knowledge questions, disease-specific and sociodemographic data.
+
+T1: Start of the 5th week after T0, ""intensive week"" with daily recording of allergic symptoms (CARAT) over five days
+
+T2: after 8 weeks: CARAT and knowledge questions
+
+T3: after 12 weeks: MAUI-ALL; SES6G; SF-12-SOEP; WPAI+CIQ:AS and knowledge questions.
+
+CARAT = The Control of Allergic Rhinitis and Asthma Test 
+
+MAuI-ALL = My allergy and me
+
+SES6G = Self-Efficacy for Managing Chronic Disease 6-Item Scale
+
+SF12 SOEP = Standard Values for Physical and Mental Health Scale Scores
+
+WPAI = Work Productivity and Activity Impairment Questionnaire","Strengthening the ability to act and self-management; strengthening the conviction of control; increasing the quality of life. 
+
+The target values are recorded online in both groups with standardised survey instruments and at the following measurement times:
+
+T0: at the beginning of the intervention: CARAT (asthma control); MAuI-ALL (sociodemographic data); SES6G (self-efficacy); SF-12-SOEP (health-related quality of life); WPAI+CIQ:AS (impairments) as well as knowledge questions, disease-specific and sociodemographic data.
+
+T1: Start of the 5th week after T0, ""intensive week"" with daily recording of allergic symptoms (CARAT) over five days
+
+T2: after 8 weeks: CARAT and knowledge questions
+
+T3: after 12 weeks: MAUI-ALL; SES6G; SF-12-SOEP; WPAI+CIQ:AS and knowledge questions.
+
+CARAT = The Control of Allergic Rhinitis and Asthma Test 
+
+MAuI-ALL = My allergy and me
+
+SES6G = Self-Efficacy for Managing Chronic Disease 6-Item Scale
+
+SF12 SOEP = Standard Values for Physical and Mental Health Scale Scores
+
+WPAI = Work Productivity and Activity Impairment Questionnaire",,,False,0,https://drks.de/search/en/trial/DRKS00021253
+DRKS00004927,condition,"Genetic, age, gender and environmental factors that modify immuno-responses and the development of allergic asthma during the school age in childhood.",2013-05-16,PROSPECTIVE,2016-01-25,2023-10-13,COMPLETE_FOLLOW_UP_COMPLETE,60,20,"WHAT: Genexpression from blood lymphocytes(Array Human Genetic)
+WHEN: one-time test",,,2023-12-13,False,1,https://drks.de/search/en/trial/DRKS00004927
+DRKS00029236,condition,Examination of physical and psychological disease burden in Long/Post-COVID syndrome and chronic respiratory disease - a comparison of patients in need of inpatient rehabilitation,2022-06-09,RETROSPECTIVE,2022-06-07,,RECRUITING,400,,Comparison of the psychological symptom burden (as measured by the SSD-12) of Long/Post-COVID patients with patients undergoing inpatient rehabilitation therapy for COPD or bronchial asthma.,"Description of the frequency of psychosomatic complaints and long-term symptoms (anxiety, depression, somatization, fatigue, and dyspnea) in patients with Long/or Post-COVID syndrome, and to evaluate risk factors.",,,False,1,https://drks.de/search/en/trial/DRKS00029236
+DRKS00027508,condition,Acute effects of a physical high intensity workout on arterial stiffness and small airways,2022-01-17,PROSPECTIVE,2022-01-25,2022-10-31,COMPLETE_FOLLOW_UP_COMPLETE,40,50,"Primary endpoint is the expected increase of pulswave-velocity 15 minutes after the workout in both groups. 
+
+Hypothesis I:
+After a workout up to their maximum physical ability subjects in both groups show an increased pulswave-velocity as a sign of blood-vessel-damage.
+
+Null-hypothesis:
+After a workout up to their maximum physical ability subjects in both groups do not show an increased pulswave-velocity.
+Physical stress up to the individuals maximum physical ability does not lead to an increased pulswave-velocity as a sign of blood-vessel-damage, neither in high-performance athletes, nor in not-high-performance athletes.","Secondary endpoints are the comparisons of both groups for parameters of peripheral and central haemodynamics, arterial stiffness and small airways in a resting situation prior to the spiroergometry and their alteration during the 30 minutes time period after the workout.
+During this time period,""Mobil-O-Graph""-measurements will be taken in a 5 minute interval, small-airways-airwave-oscillometry through ""tremoFlo"" after 5, 10, 15 and 30 minutes.
+
+Additionally the parameters of physical perfomance will be compared amongst each other.",,,False,0,https://drks.de/search/en/trial/DRKS00027508
+DRKS00003550,condition,ATP leves and P2R expression in acut lung inflammation such as ARDS und pneumonia,2012-03-13,PROSPECTIVE,2013-02-04,,RECRUITING,100,,ATP-level in BAL-fluid,P2R-expression at BALF-cells blood cells,,,False,0,https://drks.de/search/en/trial/DRKS00003550
+DRKS00032423,condition,"The Role of Asthma Training in Childhood  with Consideration of the Influencing Factors Health Literacy, Specific Understanding of the Disease, and Socioeconomic Status.",2023-08-04,PROSPECTIVE,2023-09-22,,RECRUITING,200,,"Firstly, the influence of asthma training on the development of health literacy, specific understanding of the disease, and the course of the illness in children aged between 8 and 12 years will be investigated.
+
+Specific hypotheses/outcomes:
+1) Does an asthma training lead to improved health literacy in children with asthma?
+2) Does an asthma training result in improved specific understanding of the disease in asthmatic children?
+3) Does improved health literacy lead to improved specific understanding of the disease in asthmatic children with asthma?
+4) Do improvements in health literacy and specific understanding of the disease lead to a milder symptom progression in children with asthma?
+5) Do improvements in health literacy and specific understanding of the disease lead to fewer emergency visits in children with asthma?","Secondly, the influence of socio-economic status regarding the benefits of asthma training in childhood and adolescence will be examined further.
+
+Specific questions/outcome:
+1) Does the socioeconomic status have an influence on the retention rate of information and disease understanding in children after asthma training and medical discussion?
+2) Do children with a lower socioeconomic status have a poorer retention rate after asthma training and medical discussions?
+3) Do asthma training programs improve the retention rate of disease-specific information in children with a lower socioeconomic status?
+4) Do children with a lower socioeconomic status benefit from asthma training resulting in fewer exacerbations compared to children without asthma training?
+5) Do children with a lower socioeconomic status suffer from exacerbations more frequently than children with a higher socioeconomic status?",,,False,0,https://drks.de/search/en/trial/DRKS00032423
+DRKS00027338,condition,Allergy and Placebo – Psychobiological predictors of the outcome after allergy treatment (the AllP study) – a pilot study,2021-12-01,PROSPECTIVE,2022-08-01,,RECRUITING,191,,Subjective disability due to allergic symptoms (visual analog scale (VAS)) (www.mask-air.com) 12 months after the start of the medical treatment. This outcome will be assessed via an electronic diary  (smartphone app).,"- subjective quality of life (RQLQ/S)
+- treatment expectations and previous treatment experiences (Generic Rating for Treatment pre-Experiences, Treatment Expectations, and Treatment Effects, G-EEE)
+- illness beliefs: expected personal control, expected treatment control, expected consequences of the illness (IPQ-E)
+- illness-related disability (PDI)
+- ARIA (Allergic Rhinitis and its Impact on Asthma)-criteria
+- Sinunasal symptoms (SNOT-22)
+- Asthma control test (ACT)
+- Optimism (LOT-R)
+- Depression (PHQ-9)
+- Anxiety (GAD-7)
+- Beliefs about medicine (BMQ)
+- Social support (ESSI)
+- Health status and medical variables
+- Soziodemographic factors (i.e., age, sex, education)
+- immune and inflammatory paramters 
+- medical treatment (anti-allergic medication, allergen immunotherapy)",,,False,0,https://drks.de/search/en/trial/DRKS00027338
+DRKS00022898,condition,The influence of atopic diseases on olfactory function and quality of life in childhood and adolescence,2020-09-09,PROSPECTIVE,2020-10-01,,RECRUITING,250,,"Determination of the influence of an individual or a combination of existing atopic diseases on the olfactory function in children and adolescents by taking anamnesis (ARIA; SCORAD, ACT), odor threshold and odor identification tests, ChiPso test, prick test, spirometry",Determination of the influence of an individual or a combination of existing atopic diseases on the quality of life in children and adolescents by taking ILK test,,,False,0,https://drks.de/search/en/trial/DRKS00022898
+DRKS00011644,condition,Determination of regional lung function by electrical impedance tomography in children with atopia and bronchial asthma compared to lung-healthy children,2017-02-06,RETROSPECTIVE,2010-01-19,2017-04-04,COMPLETE_FOLLOW_UP_COMPLETE,200,200,Determination of regional lung function using electricl impedance tomography before and after exercise challenge (patients with bronchial asthma and lung-healthy subjects) and after bronchodilation test (patients with bronchial asthma).,Determination of the degree of the ventilation distribution heterogeneity using new developped regional lung function parameters in patients with bronchial asthma and lung-healthy subjects.,,2026-09-18,False,1,https://drks.de/search/en/trial/DRKS00011644
+DRKS00000116,condition,Cellular and humoral mechanisms of specific immunotherapy (SIT) in respiratory type-I-allergies.,2009-04-16,RETROSPECTIVE,2005-10-31,,RECRUITING,45,,"Induction of regulatory T cells;
+Taking of blood samples before and 1, 3, 6, 12, 18, 24, 30, 36, 42, 48 months after initiation of SIT;
+Determination of allergen-specific Treg and Teff frequencies as well as quantification of cytokines and specific antibodies",,,,False,1,https://drks.de/search/en/trial/DRKS00000116
+DRKS00006542,condition,"DuoResp Spiromax® in the daily therapy of asthma and COPD. A non-interventional study of satisfaction, preference and user friendliness as well as of the clinical efficacy profile.",2014-07-30,RETROSPECTIVE,2014-07-28,2016-04-21,COMPLETE_FOLLOW_UP_COMPLETE,4000,4036,"• Evaluation of satisfaction and preference of patients who use DuoResp Spiromax® (using the ""Satisfaction With Inhalers and Preference Questionnaire"" (SWIP), at baseline and after ca. 12 weeks)
+• Collection of patient-individual handling errors of the device (using an adapted  ""Easy Low Instruction Over Time"" questionnaire (ELIOT), at baseline and after ca. 12 weeks)","• Collection of the training effort (at baseline)
+• Evaluation of the clinical effectiveness of DuoResp Spiromax® with regard to obtaining or maintenance of asthma or COPD control (using the Asthma Control Test™/COPD Assessment Test™ questionnaire, at baseline, after ca. 4 weeks and after ca. 12 weeks)
+• Documentation of the reasons for the prescription of the inhaler system DuoResp® Spiromax® and the reasons for the switch from a previous product",,,False,1,https://drks.de/search/en/trial/DRKS00006542
+DRKS00007740,condition,"Effectiveness of Pulmonary Rehabilitation in Patients with asthma (""EPRA study"") - A prospective randomized intervention study (waiting group design)",2015-05-15,PROSPECTIVE,2015-06-15,2019-02-28,COMPLETE_FOLLOW_UP_COMPLETE,503,412,"Primary Outcome = asthma control. This is measured by the Asthma Control Test (ACT; Schatz et al., 2006) at T0, T1, T2 and T3 (parallel in the IG and CG = RCT). At the measurement times T4-T8 the results of the two groups will be pooled and analyzed the sense of an observational study (1 year follow-up). 
+
+IG: T0 = baseline = rehab permission (1 month before starting with rehab), T1 = Beginning of rehabilitation, T2 = End of rehabilitation (duration 3 weeks), T3, T4, T5, T6 = 3, 6, 9 and 12 months after discharge from rehab.
+GC (passes the same rehab, but starts 4 months later). T0 = baseline, T1 = 4 months prior to rehabilitation, T2 = 3 months prior to rehabilitation, T3 = start of rehabilitation (duration 3 weeks), T4 = end of rehabilitation; T5-T8 = 3, 6, 9 and 12 months after the end of rehabilitation.","Health-related quality of life (SGRQ, AQLQ, EQ-5D-5L), symptoms: dyspnea, cough, sputum, pain (numeric rating scales), GROC-scale, physical fitness (6MWT), psychological distress by anxiety and depression (PHQ-D, GAD7, IPQR , BFI, Nijmegen questionnaire), self-management skills (HeiQ, MARS-D, BMQ), smoking (self developed questionnaire), utilization and costs of health services (FIM Lu, WAI, SPE), number of cortisone courses and / or antibiotic therapies (self developed questionnaire). Secondary endpoints are measured at T0 - T8.
+
+Abbreviations:
+Asthma Control Test (ACT)
+Saint George's Respiratory Questionnaire (SGRQ)
+Asthma Quality of Life Questionnaire (AQLQ)
+Health questionnaire EQ-5D-5L
+GROC-scale (global rating of change scale)
+Patient Health Questionnaire (PHQ) []
+Generalized Anxiety Disorder Questionnaire (GAD 7)
+Brief Fatigue Inventory (BFI)
+SPE-scale
+Work Ability Index - questionnaire (WAI) Item 1 and 4
+Health Education Impact Questionnaire (HeiQ) Item 1 and 3
+Revised Illness Perception Questionnaire (IPQ-R)
+NQ = Nijmegen Questionnaire
+FIM Lu, modification of FIMA
+Brief Medication Questionnaire (BMQ)
+Medication Adherence Report Scale (MARS)",,,False,0,https://drks.de/search/en/trial/DRKS00007740
+DRKS00000584,condition,Evaluation of a telephonebased health coaching in chronic diseases.,2011-03-23,PROSPECTIVE,2011-06-01,2014-10-31,COMPLETE_FOLLOW_UP_COMPLETE,2600,4283,The primary outcome is the time till rehospitalisation. It will be assessed in days through the routine data of the health insurance.,"rehospitalisation rate assessed throuh routine data; 
+mortality rate assessed throuh routine data; 
+life quality assessed throuh questionnaire (SF-12);
+cost effectiveness assessed throuh routine data;
+behavior change assessed throuh questionnaire (stages of change); 
+health care utilization (doctor visits, drug use, disability) assessed throuh routine data; 
+reduction of risk factors and risky health behaviors (exercise, nutrition, smoking, alcohol) assessed throuh questionnaire (alcohol: AUDIT, exercise: Freiburger Fragebogen zur körperlichehn Aktivität, questionnaire for smoking behavior, Stages of Change);
+drug and therapy adherence  assessed throuh questionnaire (MARS); 
+utilization of other services assessed throuh routine data; 
+clinical parameters assessed throuh questionnaire; 
+health economic analyses assessed throuh routine data",,2025-12-23,True,2,https://drks.de/search/en/trial/DRKS00000584
+DRKS00009621,condition,Demonstration Project acupuncture by the Technicians' Health Insurance Company and other participating health insurance companies - effectiveness of acupuncture in allergic asthma,2015-11-10,RETROSPECTIVE,2000-12-22,2002-12-15,COMPLETE_FOLLOW_UP_COMPLETE,892,409,Asthma Quality of life questionnaire-AQLQ (assessed after 3 months by paper-questionnaire),"AQLQ (assessed after 6 months by paper questionnaire)
+Quality of life-SF36 (assessed after 3 and 6 months by paper questionnaire);
+side effects (assessed after 3 months by paper questionnaire)",,,False,1,https://drks.de/search/en/trial/DRKS00009621
+DRKS00041943,condition,Qualitative Investigation of Personal Experiences of Adults with Asthma Following Buteyko Breathing Training: An Exploratory Focus Group Study,2026-10-16,RETROSPECTIVE,2018-07-10,2018-07-11,COMPLETE_FOLLOW_UP_COMPLETE,60,16,Exploration and qualitative analysis of personal experiences and perceived changes following Buteyko breathing training in adults with asthma. Particular attention will be paid to changes in asthma symptoms and additional positive or negative experiences potentially not captured by standardized assessment instruments in the preceding trial. Data will be collected once through semi-structured focus group interviews lasting 120 minutes each and analyzed using qualitative content analysis supported by MAXQDA.,no secondary outcomes,,,False,0,https://drks.de/search/en/trial/DRKS00041943
+DRKS00012518,condition,Biomarkers of inflammation / Medical RNomics,2017-07-13,RETROSPECTIVE,2009-06-29,,RECRUITING,130,,descriptive assesment of putative inflammatory markers by laboratory meassurements,/,,,False,0,https://drks.de/search/en/trial/DRKS00012518
+DRKS00038097,condition,Kneipp intervention for children in rehabilitation (KIKeR pilot) as a supplement to standard care for chronic respiratory diseases: feasibility and pilot study (WP1),2025-11-18,PROSPECTIVE,2025-11-26,,RECRUITING,20,,"What: Feasibility of the hydrotherapeutic Kneipp intervention concept in a clinical setting from the perspective of all relevant stakeholders.
+When: after completion of the expert interviews/group interviews
+How: deductive-inductive content analysis of the expert interviews (Kuckartz method, descriptive evaluation of the group interviews, survey using guided interviews (self-developed interview guide, no standardized questionnaire)","Based on the results of AP1, AP2 will pilot the Kneipp hydrotherapeutic concept in order to assess acceptance, feasibility, and adherence, while also recording quality of life, susceptibility to infection, and symptoms.",,,False,0,https://drks.de/search/en/trial/DRKS00038097
+DRKS00011309,condition,Asthma Self-Management at Work: A Mixed Methods Study,2016-12-22,PROSPECTIVE,2017-01-23,2019-10-31,COMPLETE_FOLLOW_UP_COMPLETE,200,290,This project aims at examining a) those determinants of successful asthma-self-management at work as well as b) potentially promising interventions. A mixed-methods-design will be used. The quantitative phases base on the results of preceeding qualitative phases.,/,,,False,4,https://drks.de/search/en/trial/DRKS00011309
+DRKS00028092,condition,Drug therapy in children and adolescents with severe bronchial asthma and/or severe atopic dermatitis,2022-03-08,PROSPECTIVE,2022-05-02,,RECRUITING,100,,"1) Subjective assessment of pediatric patients and their caregivers on illness experience, drug adherence, and daily life changes.
+2) Number of drug-related problems with drug administration, assessed via observation of drug demonstrations on a model.",/,,,False,0,https://drks.de/search/en/trial/DRKS00028092
+DRKS00015078,condition,Evaluation of an online self-management program for asthma patients,2018-08-01,PROSPECTIVE,,,PENDING,80,,"Primary endpoint is the asthma knowledge test (AWT) (de Vries et al., 2004). Within the intervention group it is investigated whether asthma knowledge after the online training is higher than before. Also, asthma knowledge is compared between both groups after they have attended classroom training.","Questionnaire on utilization, presentation, content, editing, strengths and weaknesses of online training",,,False,0,https://drks.de/search/en/trial/DRKS00015078
+DRKS00025314,condition,"A prospective, non-interventional, multicenter observational study on quality of life, documentation of key allergic symptoms/medication and application patterns of SLIT LAIS® cat in patients with cat allergy.",2021-05-11,RETROSPECTIVE,2021-05-07,2022-09-08,COMPLETE_FOLLOW_UP_COMPLETE,300,111,"Improvement of the quality of life (RQLQ and VAS)
+b) Improvement of the rhinitic /rhinoconjunctival symptoms by means of R-CSMS and VAS
+c) Improvement of the bronchial / asthmatic symptoms by means of AA-CSMS and VAS","• Documentation of restrictions in daily life due to cat allergy (recording of impairment of quality of life), exposure to cats (household, friends; public environment), duration of treatment; reasons for treatment, switching or discontinuing therapy.
+• Characterization patterns of the application of LAIS® cats.
+• Characterization of the allergological diagnostics performed under routine conditions.
+• Comparison of the improvement of allergic symptoms/medications in the study period with different dosage schemes and / or pharmaceutical formulations (comparison between LAIS® cat drops vs LAIS® tablets).
+• Comparison of the improvement of allergic symptoms/medications in different age groups, between mono- vs. poly-sensitized patients, in relation to BMI and gender.
+• Documentation of the tolerability of the drug; collection of long-term safety data based on ADR documentation.
+• Examination of the adherence.
+If performed in routine clinical testing: comparison of allergological diagnostics (for cat allergens) before starting therapy and accompanying during therapy as an objective parameter for symptom severity (e.g. provocation or spirometry).",,2023-09-08,True,1,https://drks.de/search/en/trial/DRKS00025314
+DRKS00029539,condition,Collective of unvaccinated - chronic diseases,2022-07-14,PROSPECTIVE,2022-08-01,,INVITE_ONLY,940,,"Any atopic disease, asthma.",Prevalence of vaccine-preventable infections,,,False,0,https://drks.de/search/en/trial/DRKS00029539
+DRKS00014688,secondary,Evaluation of Biomarkers for the Assessment of Disease Activity of Eosinophilic Esophagitis (EoE) in Children,2018-07-12,PROSPECTIVE,,,PENDING,100,,"- Identification ot the most effective treatment branch as assessed by histological criteria for disease remission
+- Identification of biomarkers and their applicability in childhood to reduce the frequency of gastroscopies for follow up","- Identification of tolerance mechanisms to predict the optimal time for reintroduction ot the eliminated food allergen
+- Applicability of allergological skin tests (sensitivity, specificity, positive and negative predictive value) in childhood EoE (Eosinophilic Esophagitis)
+- Evaluation whether a susccessful tratment of EoE has an iompact on improving pulmonary obstruction (bronchial asthma) in affected children",,,False,0,https://drks.de/search/en/trial/DRKS00014688
+DRKS00000596,condition,Acceptance and manageability of a shortform of guidelines for asthma care - view of GPs engaged in peer review groups and GPs who use other kinds of further trainig,2010-11-16,RETROSPECTIVE,2010-11-03,2014-03-03,COMPLETE_FOLLOW_UP_COMPLETE,20,9,"Our first objective is to find out the needs of GPs with regard to a athma care guideline which is easy to handle in dailiy practice. Secondly, a concept of change will be developed containig a catalogue of suggestions concerning content and form of the present guideline.",,,,False,0,https://drks.de/search/en/trial/DRKS00000596
+DRKS00005668,condition,Hen's Egg Allergy Prevention Study,2014-01-28,RETROSPECTIVE,2008-06-04,,COMPLETE_FOLLOW_UP_CONTINUING,800,527,Sensitization to hen's egg protein at the age of 12 months will be determined through measurement of hen's egg-specific serum IgE (ImmunoCAP FEIA) at 12 months of age.,IgE-mediated hen's egg allergy at the age of 1 year confirmed by double blind placebo controlled oral hen's egg challenge in all children with hen's egg-specific IgE levels >0.35 kU/l (see primary endpoint).,,,False,0,https://drks.de/search/en/trial/DRKS00005668
+DRKS00023843,condition,"Investigation of the role of cytokines, chemokines and their receptors in the inflammatory process in asthma patients",2020-12-17,RETROSPECTIVE,2020-10-01,,COMPLETE_FOLLOW_UP_COMPLETE,80,,"The aim of this study is to have a better understanding of the regulatory role of cytokines, chemokines and their receptors in Asthma. They are often overexpressed in allergic Asthma. In cell culture Experiments PBMC are treated with different Stimuli and their gene Expression will be analyzed.",The data from this study should be used to gain new approaches and targets for Asthma therapy.,,2023-07-04,False,2,https://drks.de/search/en/trial/DRKS00023843
+DRKS00029677,condition,"Infants’ immunizations, their timing and the risk of allergic diseases (INITIAL) – an observational prospective cohort study",2022-08-03,PROSPECTIVE,2023-09-11,,RECRUITING,4500,,"The following five primary endpoints are equal at five years of age (U9) and are assessed by physician-confirmed parental statements (repeating questionnaires) of lifetime prevalence:
+(a.) any atopy (asthma, hay fever, atopic dermatitis, food allergy).
+b.) asthma 
+c.) hay fever
+d.) eczema = atopic dermatitis
+e.) food allergy","Secondary outcome measures are descriptive and exploratory. They include 
+- Other atopy such as contact dermatitis, and other allergens, (e.g. house dust or animal hair).
+- Other measuring points at one year of age (U6) and three years of age (U7a).
+- Intensity of advice is analyzed individually and aggregated in the form of an a priori defined sum score weighted by the following aspects:
+- Self-informed whether book or internet (2), 
+- information provided by the physician during the preventive care (2), 
+- during the vaccination appointment (1) 
+- or as a separate appointment (3) 
+- and no consultation at all (0). 
+- Information transfer desired and received is exploratory.",,,False,1,https://drks.de/search/en/trial/DRKS00029677
+DRKS00017316,condition,Analysis of the care situation with regard to the specific immunotherapy in cases of allergic respiratory diseases.,2019-05-21,PROSPECTIVE,2019-06-06,2020-12-31,COMPLETE_FOLLOW_UP_COMPLETE,3092,2505,by questionnaire and routine data: existing of a deficent care situation regarding AIT,by questionnaire and routine data: patient characteristics which correlates with a deficient care situation regarding AIT; health related quality of life; cost of illness,,,False,0,https://drks.de/search/en/trial/DRKS00017316
+DRKS00037803,condition,Facilitators and barriers to participation in (digital) outpatient lung sports.,2025-09-01,PROSPECTIVE,2025-09-01,,RECRUITING,200,,"motivation (BREQ-3, Marland et al., 2004) and barriers (Fragebogen zu Barrieren und Barrierenmanagement nach Krämer & Fuchs, 2010) to participation in outpatient lung sport","- Shortness of breath (mMRC)
+- Physical activity in everyday life  (BSA-Fragebogen, Fuchs et al., 2015)
+- Disease-specific self-efficacy (CSES-Dkurz, Müller et al., 2017)
+- Disease-specific fears (Keil et al., 2014)
+- Quality of life (WHO-5)",,,False,0,https://drks.de/search/en/trial/DRKS00037803
+DRKS00023528,secondary,Influence of nasal highflow-therapy on oxygenation index compared with lowflowoxygen-therapy in patients with comunitiy aquired pneumonia on peripheral ward,2020-12-14,PROSPECTIVE,2021-04-26,,RECRUITING,34,,oxygenation index d 3 after study enrollment,"- sociodemographic data
+o gender
+o year of birth
+- Patient data 
+o height
+o weight
+o BMI
+- risc factors
+o CRB-65-Score
+o Q-SOFA-Score 
+o smoking
+o dysphagia
+- pulmonary disease
+o emphysema
+o COPD
+o Asthma
+o ILD
+- immunosuppression
+o drug induced iimmunosuppression
+o habituell immunosuppression
+- lungfunction
+o FVC (absolute/% normal)
+o FEV1/VC
+o FEV1 (absolute/% normal)
+
+
+- symptomas
+o dyspnoea Borgscala (1-10)
+--time of recruiting, day 1,2 3 and before discharge
+- pO2/pCO2, pH 
+-- at time of admission, day 1,2,3 and before discharge, furthermore 1-2 h after changing of therapy
+
+- therapy
+o Highflow:
+ rate (l/min)
+ fiO2
+ temperature (°C)
+ utilisation (h)
+o lowflow
+ application form
+ l/min
+- hospitilisation data
+o ICU
+o time of Ventilation
+o length of stay
+o mortality
+- microbiologic data
+
+concomitant diseases",,,False,0,https://drks.de/search/en/trial/DRKS00023528
+DRKS00003535,condition,The effectiveness of a comprehensive lifestyle modification programme for asthma patients (ETHICO study): a randomized controlled trial,2012-02-10,RETROSPECTIVE,2009-05-01,2010-03-15,COMPLETE_FOLLOW_UP_COMPLETE,72,27,"1. Asthma quality of life (AQLQ): 
+A higher score indicated better quality of life with a minimal important difference of 0.5≤MID being considered a clinically significant change in asthma quality of life. 
+
+2. Asthma control (ACQ, ACT): 
+ACQ - A well-controlled asthma = a mean score of 0.75≤ACQ. Uncontrolled asthma= a mean score of ACQ≤1.5. 
+ACT - Well-controlled = a total score of 20≤. Poorly controlled asthma = a total score of ≤15. 
+
+Outcomes (No. 1-2 ) are measured at baseline, at the end of the eight-week programme and a 4-month follow-up.","1. General burden of asthma symptoms (Visual analogue scale – VAS): A lower score indicated lower burden of asthma symptoms. 
+2. Rescue medication reduction: reliever use 
+3. Lung function: peak expiratory flow (PEFR), forced expiratory volume (FEV1), forced vital capacity (FVC), and FEV1/FVC ratio 
+4. Perceived Stress Scale (PSS): A lower score indicated lower stress level. 
+5. The psychopathology profile (Symptom Check-list-90 - SCL-90): A lower score indicated psychopatology symptoms. 
+6. Subjective Quality of Life (SQUALA): A lower score indicated better quality of life. 
+7. Self-esteem scale (RSES): A lower score indicated a higher self-esteem. 
+8. Positive attitudes towards life subscale of the Berner Questionnaire for Well-being (BFW): A lower score indicated more positive attitudes. 
+9. Spirituality: Personal meaning profile (PMP), Ecospirituality subscale of the Prague spiritual questionnaire (PSQ): A lower score indicated higher spirituality. 
+10. Health care utilisation (scheduled and unscheduled primary care consultations, emergency visits, intensive care unit, hospital admissions, severe asthma exacerbations) 
+11. Common cold episodes (a sore throat, cough, sneezing, runny and stuffed nose, and/or systemic symptoms) 
+
+Outcomes (No. 1-11) are measured at baseline, at the end of the eight-week programme and a 4-month follow-up. Rescue medication use is recorded daily in patients’ diaries (data were cross-checked by data retrieval from the outpatient database of patient medication records). Medication, health care service use and common cold episodes were collected using a patient questionnaire and were cross-checked by data retrieval from the outpatient database of patient medication records.",,,False,0,https://drks.de/search/en/trial/DRKS00003535
+DRKS00012661,condition,Safety and efficacy of the treatment with the beecura beehive air therapy system BCS-IH16,2018-04-30,PROSPECTIVE,2018-05-03,2018-05-16,COMPLETE_FOLLOW_UP_COMPLETE,30,30,"Efficacy, measured by FEV1 (%). The efficacy is considered as verified when the FEV1 has improved by 6 % after the inhalation of the beehive air. Measuring time points: before study start and after beehive air therapy. The efficacy will be measured by a questionnaire (SF-36) and evaluation by the patient.","Safety, measured by:  1) occurences of allergic reactions or anaphylactic shock during or immediately after inhalation of the beehive air 2) dyspnoea during the inhalation of the beehive air or deterioration of FEV1 immediately after the beehive air inhalation.",,,False,0,https://drks.de/search/en/trial/DRKS00012661
+DRKS00028805,condition,Implementation of an online education program for asthma patients in general practice,2022-04-22,PROSPECTIVE,2022-07-21,2024-03-02,COMPLETE_FOLLOW_UP_COMPLETE,100,108,"The primary endpoint is the difference in the number of correctly answered questions in the Asthma Knowledge Test (AWT, 56 items) (de Vries et al. 2004) between intervention and control groups after the online training program/conventional classroom training (2 weeks after study inclusion and 12 weeks after study inclusion, respectively).","- Difference in the number of correctly answered questions in the asthma knowledge test (AWT, 56 items) between intervention and control groups 1) 3 months after the completion of the online training program/3 months after participation in the conventional classroom training and 2) at the end of the study (6-month follow-up) 
+- Difference in the total sum score obtained in the asthma control test (ACT, 5 items) (Nathan et al. 2004) between intervention and control groups 1) 3 months after the completion of the online training program/3 months after participation in the conventional classroom training, and 2) at the end of the study (6-month follow-up). 
+- Difference in the frequency of unplanned emergency treatments due to respiratory problems (inpatient and outpatient treatments for asthma, respectively) between intervention and control groups after 6 months 
+- Investigation of the relationship between patient-autonomy (Autonomy-Preference-Index, 14 items) (Ende et al. 1989) and asthma knowledge. 
+- Investigation of the relationship between attitudes towards asthma medication (8 items) and asthma-knowledge",,2025-09-15,False,1,https://drks.de/search/en/trial/DRKS00028805
+DRKS00026740,condition,WheezeScan - a multicenter randomized controlled trial on the impact of a digital wheeze detector on asthma and wheeze control in pre-school children,2021-10-29,PROSPECTIVE,2021-11-08,,COMPLETE_FOLLOW_UP_CONTINUING,164,167,"The primary hypothesis of the study is, that the control of preschool wheezing can be improved using a digital wheeze detector in a home care setting for wheezing children aged 4 to 72 months. The primary outcome is the score of validated TRACK questionnaire after 3 months compared to baseline.","The secondary hypotheses (SH) are, that the use of a digital wheeze detector will…
+SH1	…improve parental self-efficacy in the management of wheezing and/or asthma 
+SH2	…improve the parental quality of life 
+SH3	…improve the child´s quality of life 
+SH4	...affect the use of reliever and anti-inflammatory medication
+SH5	…be easy for parents without the need of specific educational training modules. 
+
+Secondary outcomes (SO) of the present study are:
+SO1:	Parental Asthma Management Self-Efficacy Score (PAMSES) after 3 months
+SO2: Pediatric Asthma Caregiver's Quality of Life Questionnaire after 3 months
+SO3: TNO-AZL Preschool Children Quality of Life after three months
+SO4: frequency of reliever medication use recorded in the e-diary during three months
+SO5:	Usability questionnaire after three months of use",,,False,2,https://drks.de/search/en/trial/DRKS00026740
+DRKS00010987,condition,Regional lung function measurement with electrical impedance tomograpy in non-invasive ventilated patient with acute exacerbation of bronchial asthma or COPD,2016-08-22,PROSPECTIVE,,,RECRUITING,50,,Measurement of ventilation and the expiratory time constant by EIT in acute exacerbation.,Correlation of blood gases with ventilation in EIT. Correlation of volume curves of the ventilator and EIT signals.,,,False,0,https://drks.de/search/en/trial/DRKS00010987
+DRKS00004931,condition,"""Medical Vulnerability"": Impact of hospital room cooling on vulnerable patients with lung disease during periods of extreme weather (UCaHS)",2013-04-26,PROSPECTIVE,2014-06-01,,RECRUITING,300,,Total length of hospital stay (days),"1. Score COPD Assessment Test (CAT)
+2. Score Modified British Medical Research Council Questionnaire for Dyspnoea (mMRC)
+3. Body weight
+4. Body temperature
+5. Oxygen saturation
+6. Heart rate
+7. Blood pressure
+8. Fluid intake
+9. Step count (measurement of daily activity)",,,False,0,https://drks.de/search/en/trial/DRKS00004931
+DRKS00011586,condition,Characterization of the Sensitization Spectrum towards frequent and rare inhalation allergens in patients with severe asthma with special emphasis on regional differences,2017-01-16,PROSPECTIVE,2017-04-04,2020-10-30,COMPLETE_FOLLOW_UP_COMPLETE,1500,1016,Characterization of the sensitization spectrum against frequent and rare inhalation allergens on a representative sample of 1500 patients with severe bronchial asthma,"- Differences in regional sensitization
+- Dependence of eosinophilia on IgE-mediated sensitization
+- Verifying the hypothesis that in patients with severe hypereosinophilic asthma, there is often no evidence of allergy",,2023-06-23,False,1,https://drks.de/search/en/trial/DRKS00011586
+DRKS00031843,condition,Can inpatient pulmonary rehabilitation improve asthma self-management at work? A randomized controlled trial in individuals with asthma,2023-10-17,PROSPECTIVE,2024-01-08,2025-06-30,COMPLETE_FOLLOW_UP_COMPLETE,180,188,"T1 (rehabilitation start, before intervention) - T2 ( rehabilitation end, after intervention): behavioural intention regarding the implementation of adequate asthma self-management,
+T1 (rehabilitation start, before intervention)- T3 (3-month follow-up): asthma self-management at work 
+(items self-constructed during preliminary work)","T1 - T2 - T3: knowledge of asthma-self-management at work (self-constructed), job-related self-efficacy regarding the implementation of adequate asthma self-management (self-constructed), number of sick days (self-constructed), number of exacerbations (self-constructed), asthma control (Asthma Control Test), asthma-related quality of life (The Marks Asthma Quality of Life Questionnaire,), subjective employment prognosis (Scale Measuring the Subjective Prognosis of Gainful Employment)",,,False,5,https://drks.de/search/en/trial/DRKS00031843
+DRKS00024818,condition,Rhineland-Palatinate takes a deep breath! Telemedicine for healthy lungs,2021-03-19,RETROSPECTIVE,2017-10-27,2019-05-20,COMPLETE_FOLLOW_UP_COMPLETE,120,120,"At baseline, perform AQLQ, ACT, adherence ( requirement: 4 weeks 2x/day, then 1x/day); after three months, perform AQLQ, ACT, adherence (review requirement).",/,,,False,0,https://drks.de/search/en/trial/DRKS00024818
+DRKS00041485,condition,“Window of Opportunity” – Evaluation of the Appropriateness of Inhaler Prescribing and Patients’ Competence in Inhaler Use in Acute Geriatric Care,2026-08-31,PROSPECTIVE,2026-09-13,,RECRUITING,100,,"Proportion of patients with potentially inappropriate inhaled therapy
+
+Inhaled therapy will be classified as potentially inappropriate if at least one of the following criteria is met:
+
+- absent or non-comprehensible indication;
+- no documented or currently demonstrable obstructive ventilatory disorder;
+- clinically relevant errors during observed inhaler use;
+- insufficient inspiratory flow for the respective inhaler device;
+- insufficient physical, cognitive, or coordinative ability to use the inhaler correctly; or
+- a discrepancy between the documented diagnosis and the functional findings obtained.
+
+The outcome will be assessed dichotomously as “appropriate” or “potentially inappropriate”.
+
+Screening, informed consent, study enrolment, assessment, and data collection will be conducted within 72 hours of admission to acute geriatric care or inpatient rehabilitation. The modified Medical Research Council (mMRC) dyspnoea scale will additionally be assessed at patient discharge. Recommendations for treatment modifications will be documented based on the respective discharge letters.
+
+The following data will be collected: patient characteristics, medication history, mMRC score, Comprehensive Geriatric Assessment data, laboratory parameters (NT-proBNP and blood eosinophil count), diagnostic assessment including review of medical records and discharge letters regarding previous diagnoses and the indication for inhaled therapy according to GOLD recommendations, In-Check DIAL measurement and observed inhaler technique assessment, handgrip strength measurement (three attempts, best value recorded), and bedside spirometry (flow-volume curve, FEV1, and FVC).","- Proportion of patients with relevant diagnostic discrepancies, particularly in cases of respiratory symptoms that may have been incorrectly attributed to a non-cardiac cause.
+- Proportion of patients with elevated NT-proBNP levels without a known diagnosis of heart failure, in relation to pulmonary findings.
+- Association between inspiratory flow measured using the In-Check DIAL and the quality and/or feasibility of spirometry.
+- Proportion of patients for whom the study findings indicate a potential recommendation for treatment modification, including deprescribing, switching the inhaler device, use of a spacer, or inhaler technique training.
+- Proportion of patients for whom a corresponding treatment recommendation is documented in the medical discharge letter.
+- Association between patient-related and device-specific factors and the need for potential treatment modification.
+- Association between medication regimen complexity and inhaler use errors.
+- Assessment and analysis of factors contributing to incorrect inhaler use.",,,False,1,https://drks.de/search/en/trial/DRKS00041485
+DRKS00014028,condition,"Epidemiological study on the chances of prevention, early detection and optimized therapy of chronic diseases in the elderly population",2018-02-14,RETROSPECTIVE,2000-07-01,,COMPLETE_FOLLOW_UP_CONTINUING,9961,9940,"The aim is to improve the prevention, early detection and treatment of chronic diseases in later adulthood, such as cardiovascular diseases, diabetes and cancer.","Determination of the frequency of the following diseases: Malignant Neoplasms, Arrhythmias, arthritis, asthma, hypertension, COPD, dementia, depression, diabetes mellitus, dyslipidemia, gastroesophageal reflux disease, gallstones, frailty, joint replacement, gout, cataract, glaucoma, heliobacter pylori infection, heart attack, heart failure, incontinence, coronary heart disease, pneumonia, gastric ulcer, Parkinson's disease, mortality, kidney stones, kidney failure, constipation, osteoporosis, peripheral arterial occlusive disease, stroke, fracture of the femoral neck, dizziness, duodenal ulcer.
+The statistical distribution of the frequency of these diseases allows conclusions to be drawn about possible causes and risk factors. In future, this will contribute to the early detection or even prevention of such diseases.",,2018-02-14,False,1,https://drks.de/search/en/trial/DRKS00014028
+DRKS00011539,condition,"""MOABIT"" - Mechanism of Action in Bronchial Thermoplasty; A prospective single center study with a modified protocol in the endoscopic treatment of patients with severe bronchial asthma",2017-01-03,RETROSPECTIVE,2016-12-07,2017-03-23,COMPLETE_FOLLOW_UP_COMPLETE,6,7,Reduction of airway smooth muscles in both the upper lobes 8 weeks after treatment of the main bronchi. Measurement by rEBUS and biopsy.,"Pulmonary function test (Bodyplethysmography), Quality of Life (AQLQ), paraclinical parameters  (Diff-BB, FeNO, BAL) before and 12 weeks after Bronchial Thermoplasty",,,False,0,https://drks.de/search/en/trial/DRKS00011539
+DRKS00004301,condition,Illness and treatment representations and collaboration in chronic illness management: A parent-adolescent-dyad approach,2012-08-20,PROSPECTIVE,2012-10-01,2015-06-30,COMPLETE_FOLLOW_UP_COMPLETE,450,330,concerning main study: development of theoretically and empirically approved questionnaires assessing illness and treatment representations and collaboration in chronic illness management of adolescents suffering from asthma and their parents,concerning pre-study: detection of characteristics and specifics of the target sample that have to be considered in questionnaires development that is based on English-language instruments or instruments used in adult populations,,,False,5,https://drks.de/search/en/trial/DRKS00004301

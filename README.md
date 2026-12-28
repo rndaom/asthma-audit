@@ -1,6 +1,6 @@
 # Asthma research integrity audit
 
-[Coverage and queue](COVERAGE.md) · [Trial results](research/registries/README.md) · [Publication notices](research/notices/REPORT.md) · [Vitamin D reviews](research/clinical/vitamin-d/report.md) · [Supplement inventory](research/supplements/README.md)
+[Coverage and queue](COVERAGE.md) · [Trial results](research/registries/README.md) · [Publication notices](research/notices/REPORT.md) · [Vitamin D reviews](research/clinical/vitamin-d/report.md) · [Supplement inventory](research/supplements/README.md) · [Review criteria](PROTOCOL.md)
 
 The goal is to examine every discoverable asthma research record, record which checks were possible and document each unresolved limit. The initial inventory uses records indexed through 28 December 2026. Newly discovered sources and later updates get separate counts. A search result, a substantive review and a finding are three different things.
 

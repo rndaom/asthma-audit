@@ -1,0 +1,116 @@
+CTIS,event,locator,event_key,detail,URL
+2024-514228-18-00,temporaryHaltList,1,TH-80613,Study management related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-514228-18-00
+2023-503693-20-01,urgentSafetyMeasures,1,US-75379,SUSAR,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,correctiveMeasures,1,CM-IT-0001,6,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,1,Austria,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,2,Lithuania,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,3,Czechia,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,4,Spain,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,5,Germany,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,6,Hungary,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,7,Italy,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,8,France,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-503693-20-01,trialEvents,9,Croatia,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503693-20-01
+2023-509243-27-00,trialEvents,6,Slovenia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-509243-27-00
+2025-521709-42-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521709-42-00
+2023-504648-33-00,trialEvents,1,Czechia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-504648-33-00
+2023-504648-33-00,trialEvents,2,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-504648-33-00
+2025-521736-10-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521736-10-00
+2023-510458-18-00,trialEvents,1,Denmark,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-510458-18-00
+2025-524463-20-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-524463-20-00
+2022-501344-14-00,trialEvents,1,France,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501344-14-00
+2022-501344-14-00,trialEvents,2,Germany,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501344-14-00
+2022-501344-14-00,trialEvents,3,Italy,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501344-14-00
+2022-501344-14-00,trialEvents,4,Spain,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501344-14-00
+2022-501344-14-00,trialEvents,5,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501344-14-00
+2023-505786-88-00,seriousBreaches,1,SB-43515,Data reliability or robustness,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-505786-88-00
+2023-504331-41-00,correctiveMeasures,1,CM-IT-0001,6,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-504331-41-00
+2022-502854-16-00,temporaryHaltList,1,TH-14435,Safety related (clinical or pre-clinical results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,temporaryHaltList,2,TH-14437,Sponsor decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,temporaryHaltList,3,TH-14439,Safety related (clinical or pre-clinical results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,temporaryHaltList,4,TH-16135,Safety related (clinical or pre-clinical results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,trialEvents,1,Bulgaria,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,trialEvents,2,Czechia,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2022-502854-16-00,trialEvents,3,Poland,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502854-16-00
+2023-503385-24-00,unexpectedEvents,1,UE-130794,,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503385-24-00
+2023-503385-24-00,trialEvents,1,Hungary,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503385-24-00
+2023-503385-24-00,trialEvents,3,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-503385-24-00
+2024-513959-33-00,trialEvents,2,Denmark,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-513959-33-00
+2024-513959-33-00,trialEvents,7,Romania,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-513959-33-00
+2024-513959-33-00,trialEvents,9,Sweden,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-513959-33-00
+2024-510810-33-00,trialEvents,1,Bulgaria,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,2,Romania,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,3,Poland,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,4,Czechia,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,5,Germany,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,9,Italy,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2024-510810-33-00,trialEvents,10,Spain,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-510810-33-00
+2022-502208-64-00,trialEvents,1,Bulgaria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,2,Czechia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,3,Germany,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,4,Hungary,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,5,Italy,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,6,Latvia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,7,Lithuania,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,8,Spain,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,9,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2022-502208-64-00,trialEvents,10,Romania,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-502208-64-00
+2025-522896-27-00,temporaryHaltList,1,TH-135288,Sponsor decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-522896-27-00
+2025-522896-27-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-522896-27-00
+2025-522896-27-00,trialEvents,2,Denmark,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-522896-27-00
+2025-521391-58-00,trialEvents,5,Sweden,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521391-58-00
+2024-514525-34-00,seriousBreaches,1,SB-102939,Data reliability or robustness,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-514525-34-00
+2022-501899-26-00,trialEvents,1,Austria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501899-26-00
+2022-501899-26-00,trialEvents,2,Czechia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501899-26-00
+2025-524289-56-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-524289-56-00
+2023-507665-25-00,trialEvents,1,Bulgaria,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507665-25-00
+2023-507665-25-00,trialEvents,2,Romania,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507665-25-00
+2023-507665-25-00,trialEvents,3,Poland,Safety Related (Clinical or Pre-Clinical Results),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507665-25-00
+2023-504942-75-01,trialEvents,6,Austria,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-504942-75-01
+2022-501029-19-00,trialEvents,1,France,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2022-501029-19-00
+2024-513916-84-00,temporaryHaltList,1,TH-28440,Sponsor decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-513916-84-00
+2024-513916-84-00,trialEvents,1,Germany,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-513916-84-00
+2026-526100-73-00,correctiveMeasures,1,CM-ES-0001,4,https://euclinicaltrials.eu/ctis-public-api/retrieve/2026-526100-73-00
+2024-515162-13-00,trialEvents,1,Bulgaria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,2,France,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,3,Germany,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,4,Ireland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,5,Italy,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,6,Spain,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-515162-13-00,trialEvents,7,Norway,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515162-13-00
+2024-511220-14-00,trialEvents,1,Bulgaria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-511220-14-00
+2024-511220-14-00,trialEvents,2,Germany,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-511220-14-00
+2024-511220-14-00,trialEvents,3,Romania,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-511220-14-00
+2024-511220-14-00,trialEvents,4,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-511220-14-00
+2025-521456-35-00,unexpectedEvents,1,UE-157181,,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,1,Bulgaria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,2,Czechia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,3,Germany,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,4,Hungary,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,5,Latvia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,6,Romania,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,7,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2025-521456-35-00,trialEvents,8,Slovakia,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2025-521456-35-00
+2024-516164-28-00,trialEvents,1,Germany,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-516164-28-00
+2024-516815-26-00,trialEvents,10,Netherlands,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-516815-26-00
+2023-506000-50-00,trialEvents,7,Netherlands,Investigator / Site related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-506000-50-00
+2023-508300-37-00,trialEvents,1,Netherlands,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508300-37-00
+2024-515418-41-00,seriousBreaches,1,SB-92974,Data reliability or robustness,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515418-41-00
+2024-515418-41-00,trialEvents,1,Italy,"Feasibility (recruitment issues, etc)",https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-515418-41-00
+2023-507987-38-00,trialEvents,2,Hungary,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507987-38-00
+2023-507987-38-00,trialEvents,3,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507987-38-00
+2023-507987-38-00,trialEvents,4,Bulgaria,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507987-38-00
+2023-507987-38-00,trialEvents,5,Italy,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-507987-38-00
+2024-514809-67-00,trialEvents,1,Spain,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-514809-67-00
+2024-514809-67-00,trialEvents,2,Poland,Sponsor Decision,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-514809-67-00
+2023-509833-38-00,temporaryHaltList,1,TH-33374,Feasibility (recruitment issues etc.),https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-509833-38-00
+2023-508520-36-00,seriousBreaches,1,SB-77313,"Subject rights, Subject safety, Data reliability or robustness",https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,seriousBreaches,2,SB-130938,Regulatory,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,1,Bulgaria,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,2,Czechia,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,3,Germany,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,4,Lithuania,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,5,Romania,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,6,Poland,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2023-508520-36-00,trialEvents,7,Slovakia,Study Related,https://euclinicaltrials.eu/ctis-public-api/retrieve/2023-508520-36-00
+2024-517014-15-00,urgentSafetyMeasures,1,US-83510,OTHER,https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-517014-15-00
