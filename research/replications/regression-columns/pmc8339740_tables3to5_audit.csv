@@ -1,0 +1,46 @@
+table_num,outcome,model,variable,beta_printed,se_printed,p_printed,stat_literal_beta_over_se,p_literal_z,p_literal_t_n167,p_literal_t_n93,literal_overlap_z,literal_overlap_t_n167,literal_overlap_t_n93,se_recovered_ln,stat_from_ln_se,p_ln_se_z_envelope,ln_se_overlap_z,ln_se_overlap_t_n167,ln_se_overlap_t_n93,assessment
+3,post-BD FVC (%),univariate,Age,-0.17,1.06,0.01,-0.160377,0.872584,0.872780,0.872939,false,false,false,0.058269,-2.9175,"[0.001081, 0.008791]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Sex,-2.74,12.37,0.28,-0.221504,0.824700,0.824974,0.825197,false,false,false,2.515274,-1.0893,"[0.275, 0.277]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Statin,-5.43,16.16,0.05,-0.336015,0.736860,0.737287,0.737633,false,false,false,2.782539,-1.9515,"[0.05076, 0.05124]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Allergy,-0.02,11.01,0.99,-0.001817,0.998551,0.998553,0.998555,false,false,false,2.398804,-0.0083,"[0.9917, 0.995]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Apo A,0.00,1.01,0.69,0.000000,1.000000,1.000000,1.000000,false,false,false,0.009950,0.0000,"[0.3161, 1]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Apo B,-0.07,1.05,0.15,-0.066667,0.946847,0.946928,0.946993,false,false,false,0.048790,-1.4347,"[0.0884, 0.2247]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Ex-smoker,-0.67,220.37,0.90,-0.003040,0.997574,0.997578,0.997581,false,false,false,5.395308,-0.1242,"[0.9004, 0.9019]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Current smoker,-2.79,1.582.717.20,0.85,-0.000002,0.999999,0.999999,0.999999,false,false,false,14.274654,-0.1955,"[0.8448, 0.8453]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Dyslipidemia,-5.12,18.31,0.08,-0.279629,0.779762,0.780113,0.780397,false,false,false,2.907447,-1.7610,"[0.07792, 0.07856]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,PFT-proven asthma,2.00,10.49,0.40,0.190658,0.848794,0.849028,0.849218,false,false,false,2.350422,0.8509,"[0.3935, 0.3961]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),univariate,Allergic rhinitis,4.6,9.53,0.04,0.482686,0.629319,0.629958,0.630478,false,false,false,2.254445,2.0404,"[0.03911, 0.04362]",true,true,true,consistent_with_exp_SE
+3,post-BD FVC (%),multivariate,Age,-0.13,0.07,0.06,-1.857143,0.063291,0.065073,0.066525,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+3,post-BD FVC (%),multivariate,Statin,-1.75,3.78,0.64,-0.462963,0.643391,0.644001,0.644496,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+3,post-BD FVC (%),multivariate,Dyslipidemia,-2.24,3.83,0.56,-0.584856,0.558644,0.559443,0.560092,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+3,post-BD FVC (%),multivariate,Allergic rhinitis,2.09,2.46,0.40,0.849593,0.395551,0.396782,0.397781,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+4,post-BD FEV1 (%),univariate,Age,-0.15,1.08,0.05,-0.138889,0.889538,0.889707,0.889845,false,false,false,0.076961,-1.9490,"[0.03209, 0.0755]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Sex,-5.10,19.70,0.09,-0.258883,0.795725,0.796048,0.796310,false,false,false,2.980619,-1.7111,"[0.08674, 0.08741]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Statin,-4.15,28.32,0.22,-0.146540,0.883495,0.883674,0.883820,false,false,false,3.343568,-1.2412,"[0.214, 0.2151]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Allergy,5.83,16.90,0.04,0.344970,0.730117,0.730556,0.730913,false,false,false,2.827314,2.0620,"[0.03902, 0.03939]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Apo A,-0.01,1.01,0.51,-0.009901,0.992100,0.992112,0.992122,false,false,false,0.009950,-1.0050,"[0.002634, 0.737]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Apo B,-0.12,1.06,0.06,-0.113208,0.909866,0.910004,0.910115,false,false,false,0.058269,-2.0594,"[0.01956, 0.06783]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Ex-smoker,-8.23,439.40,0.18,-0.018730,0.985056,0.985079,0.985097,false,false,false,6.085410,-1.3524,"[0.176, 0.1765]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Current smoker,-15.98,"9,825,279.63",0.33,-0.000002,0.999999,0.999999,0.999999,false,false,false,16.100469,-0.9925,"[0.3208, 0.3211]",false,false,false,inconsistent
+4,post-BD FEV1 (%),univariate,Dyslipidemia,-2.18,33.11,0.54,-0.065841,0.947504,0.947584,0.947649,false,false,false,3.499835,-0.6229,"[0.5324, 0.5343]",false,true,true,inconsistent
+4,post-BD FEV1 (%),univariate,PFT-proven asthma,-4.15,16.25,0.14,-0.255385,0.798426,0.798744,0.799002,false,false,false,2.788093,-1.4885,"[0.1361, 0.1371]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),univariate,Allergic rhinitis,3.03,15.12,0.27,0.200397,0.841170,0.841417,0.841617,false,false,false,2.716018,1.1156,"[0.2637, 0.2654]",true,true,true,consistent_with_exp_SE
+4,post-BD FEV1 (%),multivariate,Age,-0.18,0.08,0.03,-2.250000,0.024449,0.025771,0.026859,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+4,post-BD FEV1 (%),multivariate,Sex,-3.57,3.31,0.28,-1.078550,0.280788,0.282363,0.283639,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+4,post-BD FEV1 (%),multivariate,Allergy,6.40,3.07,0.04,2.084691,0.037097,0.038637,0.039899,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+4,post-BD FEV1 (%),multivariate,Apo B,-0.11,0.06,0.10,-1.833333,0.066753,0.068555,0.070022,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+5,log (FeNO),univariate,Age,-0.004,1.01,0.46,-0.003960,0.996840,0.996845,0.996849,false,false,false,0.009950,-0.4020,"[0.3669, 0.8141]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Sex,0.05,1.23,0.80,0.040650,0.967575,0.967624,0.967664,false,false,false,0.207014,0.2415,"[0.7864, 0.8312]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Statin,-0.15,1.36,0.62,-0.110294,0.912176,0.912310,0.912419,false,false,false,0.307485,-0.4878,"[0.6099, 0.6412]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Allergy,-0.27,1.23,0.21,-0.219512,0.826251,0.826522,0.826743,false,false,false,0.207014,-1.3043,"[0.1754, 0.2093]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Apo A,0.00,1.00,0.90,0.000000,1.000000,1.000000,1.000000,false,false,false,0.000000,inf (SE_printed=1.00),"[0, 1]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Apo B,0.01,1.00,0.02,0.010000,0.992021,0.992033,0.992043,false,false,false,0.000000,inf (SE_printed=1.00),"[0, 0.3161]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Ex-smoker,0.54,1.36,0.08,0.397059,0.691324,0.691837,0.692254,false,false,false,0.307485,1.7562,"[0.07282, 0.08554]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Current smoker,-1.12,2.11,0.14,-0.530806,0.595553,0.596267,0.596847,false,false,false,0.746688,-1.5000,"[0.1307, 0.1366]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Dyslipidemia,-0.15,1.38,0.64,-0.108696,0.913444,0.913576,0.913683,false,false,false,0.322083,-0.4657,"[0.6265, 0.6562]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,PFT-proven asthma,0.74,1.20,<0.001,0.616667,0.537455,0.538305,0.538994,false,false,false,0.182322,4.0588,"[2.89e-05, 8.099e-05]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),univariate,Allergic rhinitis,0.14,1.22,0.50,0.114754,0.908640,0.908780,0.908893,false,false,false,0.198851,0.7040,"[0.4565, 0.5059]",true,true,true,consistent_with_exp_SE
+5,log (FeNO),multivariate,Apo B,0.02,0.01,0.001,2.000000,0.045500,0.047141,0.048482,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+5,log (FeNO),multivariate,Ex-smoker,0.49,0.25,0.06,1.960000,0.049996,0.051680,0.053055,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+5,log (FeNO),multivariate,Current smoker,-1.74,0.62,0.01,-2.806452,0.005009,0.005612,0.006127,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent
+5,log (FeNO),multivariate,PFT-proven asthma,0.60,0.21,0.01,2.857143,0.004275,0.004825,0.005297,true,true,true,n/a,n/a,n/a,n/a,n/a,n/a,raw_SE_consistent

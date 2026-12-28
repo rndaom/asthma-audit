@@ -1,0 +1,121 @@
+{
+  "checked_date": "2026-12-28",
+  "scope": "direct_asthma observational biomarker/prognostic studies (not treatment trials)",
+  "pmc8339740": {
+    "pmcid": "PMC8339740",
+    "version": "1",
+    "pmid": "34422348",
+    "doi": "10.21037/jtd-20-3314",
+    "year": 2021,
+    "journal": "Journal of Thoracic Disease",
+    "title": "The association between serum apolipoprotein B and fractional exhaled nitric oxide in bronchial asthma patients",
+    "xml_sha256": "3de9c8aa2e6eaa7b35ae55072fa1734e4132c5b2f4382e9297ff97e51c931952",
+    "xml_bytes": 135048,
+    "n_total": 167,
+    "n_pft_proven_asthma": 93,
+    "pubmed_checked_date": "2026-12-28",
+    "pubmed_notices": [],
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339740/",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34422348/",
+    "doi_url": "https://doi.org/10.21037/jtd-20-3314",
+    "xml_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8339740.1/PMC8339740.1.xml",
+    "reference_rows_with_1_00": [
+      {
+        "table": 3,
+        "outcome": "post-BD FVC (%)",
+        "variable": "Smoking: Never (ref.)",
+        "printed_se": "1.00"
+      },
+      {
+        "table": 4,
+        "outcome": "post-BD FEV1 (%)",
+        "variable": "Smoking: Never (ref.)",
+        "printed_se": "1.00"
+      },
+      {
+        "table": 5,
+        "outcome": "log (FeNO)",
+        "variable": "Smoking: Never (ref.)",
+        "printed_se": "1.00"
+      }
+    ],
+    "footnotes": {
+      "3": "R2 = 0.07, P = 0.04. Footnote calls model 'logistic regression'; Methods states 'Multiple linear regression'.",
+      "4": "R2 = 0.11, P = 0.02. Footnote calls model 'logistic regression'; Methods states 'Multiple linear regression'.",
+      "5": "R2 = 0.46, P < 0.001. Footnote calls model 'logistic regression'; Methods states 'Multiple linear regression'."
+    },
+    "prose_discrepancies": [
+      "Results prose states Apo B multivariate P<0.001 for log(FeNO); Table 5 prints P=0.001.",
+      "Results prose states PFT-proven asthma univariate P<0.01 for log(FeNO); Table 5 prints P<0.001.",
+      "Methods specifies 'Multiple linear regression' (with R2=0.07, 0.11, 0.46), whereas all three table footnotes state 'logistic regression'."
+    ],
+    "audit_summary": {
+      "rows_written": 45,
+      "univariate_nonref_total": 33,
+      "univariate_literal_z_contradicts_p": 33,
+      "univariate_ln_se_overlap_z": 31,
+      "univariate_ln_se_overlap_t_n167": 32,
+      "univariate_ln_se_overlap_t_n93": 32,
+      "multivariate_total": 12,
+      "multivariate_raw_se_overlap_z": 12,
+      "multivariate_raw_se_overlap_t_n167": 12,
+      "multivariate_raw_se_overlap_t_n93": 12,
+      "reference_1_00_rows": 3,
+      "csv_file": "pmc8339740_tables3to5_audit.csv"
+    }
+  },
+  "pmc7027329": {
+    "pmcid": "PMC7027329",
+    "version": "1",
+    "pmid": "32104286",
+    "doi": "10.3892/etm.2020.8414",
+    "year": 2020,
+    "journal": "Experimental and Therapeutic Medicine",
+    "title": "Expression of lncRNA MEG3 in asthma with different phenotypes and its relationship with course of disease",
+    "xml_sha256": "5b9788dc60c15806c55ef942687d221b11a2e4d46a559acbc8d245d384aa5b11",
+    "xml_bytes": 88015,
+    "n_recurrence": 42,
+    "n_non_recurrence": 77,
+    "n_total": 119,
+    "pubmed_checked_date": "2026-12-28",
+    "pubmed_notices": [],
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7027329/",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32104286/",
+    "doi_url": "https://doi.org/10.3892/etm.2020.8414",
+    "xml_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7027329.1/PMC7027329.1.xml",
+    "notes": [
+      "Table III BMI and Sex rows list identical counts (23/19 vs 45/32; chi2=0.150, P=0.698).",
+      "Table III Inflammatory phenotype sums to 44 (recurrence) and 75 (non-recurrence) vs header n=42 and n=77.",
+      "Results prose states SPSS Forward: LR was used and omits Smoking from non-independent narrative, while Table V lists all 7 predictors."
+    ],
+    "audit_summary": {
+      "rows_written": 7,
+      "exp_b_mismatch_count": 7,
+      "wald_mismatch_count": 7,
+      "p_mismatch_df1_count": 6,
+      "negative_or_ci_count": 2,
+      "exp_b_outside_own_ci_count": 1,
+      "ci_vs_p_conflict_count": 2,
+      "table3_living_env_chi2_p": {
+        "chi2": 0.184,
+        "p": 0.668
+      },
+      "table3_meg3_crude": {
+        "or": 0.121,
+        "ln_or": -2.113,
+        "se_ln_or": 0.476
+      },
+      "table3_course_crude": {
+        "or": 3.744,
+        "se_ln_or": 0.404
+      },
+      "table3_pheno_sums": {
+        "recurrence_sum": 44,
+        "non_recurrence_sum": 75,
+        "chi2": 9.698,
+        "p": 0.0213
+      },
+      "csv_file": "pmc7027329_table5_audit.csv"
+    }
+  }
+}
