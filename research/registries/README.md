@@ -9,7 +9,7 @@ Snapshot checked 28 December 2026 UTC. Start with [dispositions.csv](disposition
 | Asthma condition | 5,347 | 1,042 | 2,159 | 9,634 | 8,083 |
 | Additional primary or secondary outcome mentioning asthma | 249 | 33 | 109 | 732 | 512 |
 
-The condition cohort includes 3,849 interventional studies, 1,495 observational studies and three expanded access records. A separate title search outside that cohort returned zero. The outcome supplement includes other diseases. A flag in a general health, allergy or safety outcome need not bear on asthma treatment.
+The condition cohort includes 3,849 interventional studies, 1,495 observational studies and three expanded access records. A separate title search outside that cohort returned zero. The [wider context review](context/README.md) covers another 1,945 free-text matches, including 18 other-outcome records. The outcome supplement includes other diseases. A flag in a general health, allergy or safety outcome need not bear on asthma treatment.
 
 Of 2,387 completed interventional records in the main cohort with primary completion recorded before 2025, 845 had posted results. Among the other 1,542, the identifier and reference search found possible publication links for 578 and none for 964. A targeted search of the ten largest in the latter group recovered seven probable or direct reports. [Recovery and submission history](unlinked/README.md) shows why search failure does not establish nonpublication. Across all completion years, 459 of 2,683 completed interventional records were first submitted to this registry after the recorded primary completion day or month. Dates were insufficient in 148. Other registries may precede US registration. These counts do not measure legal compliance.
 
