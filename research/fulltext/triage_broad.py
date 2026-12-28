@@ -2,9 +2,11 @@
 """Offline triage utility for flagged records exported from broad full-text scans.
 
 Assigns every row in candidates.csv to exactly one mutually exclusive tier:
-- tier1_title_or_explicit_asthma: broad index match == "title" OR non-empty mentions
-- tier2_broad_high_signal_flags: remaining rows with method in (intervals, regression, t_pairs)
-- tier3_broad_incidental_or_low_signal: all remaining rows
+- tier1_title_abstract_keyword_table: broad index match == "title" OR mentions
+  tokens intersect {"title", "abstract", "keyword", "table"}
+- tier2_body_high_signal: remaining rows with "body" in mentions tokens AND
+  method in {"intervals", "regression", "t_pairs"}
+- tier3_incidental_or_reference_only: all remaining rows
 """
 
 import argparse
@@ -16,10 +18,11 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 HIGH_SIGNAL_METHODS = {"intervals", "regression", "t_pairs"}
+TIER1_MENTION_TOKENS = {"title", "abstract", "keyword", "table"}
 
-TIER1 = "tier1_title_or_explicit_asthma"
-TIER2 = "tier2_broad_high_signal_flags"
-TIER3 = "tier3_broad_incidental_or_low_signal"
+TIER1 = "tier1_title_abstract_keyword_table"
+TIER2 = "tier2_body_high_signal"
+TIER3 = "tier3_incidental_or_reference_only"
 
 OUT_COLUMNS = [
     "pmcid",
@@ -81,16 +84,17 @@ def load_versions(versions_csv):
 
 def assign_tier(broad_match, mentions, method):
     m_low = (broad_match or "").strip().lower()
-    ment = (mentions or "").strip()
+    tokens = {tok.strip().lower() for tok in (mentions or "").split("|") if tok.strip()}
     meth = (method or "").strip().lower()
 
     if m_low == "title":
         return TIER1, "broad_match_title"
-    if ment:
-        return TIER1, "explicit_asthma_mentions"
-    if meth in HIGH_SIGNAL_METHODS:
-        return TIER2, f"high_signal_method_{meth}"
-    return TIER3, "incidental_or_low_signal"
+    t1_hits = sorted(tokens & TIER1_MENTION_TOKENS)
+    if t1_hits:
+        return TIER1, "mentions_" + "_".join(t1_hits)
+    if "body" in tokens and meth in HIGH_SIGNAL_METHODS:
+        return TIER2, f"body_high_signal_{meth}"
+    return TIER3, "incidental_or_reference_only"
 
 
 def triage_broad(in_dir, broad_index_dir, versions_csv, out_csv, summary_json=None):
@@ -186,8 +190,9 @@ def run_self_test():
             "pmcid,version,shard,mentions\n"
             "PMC1,1,0000,\n"
             "PMC2,1,0000,abstract|table\n"
-            "PMC3,1,0025,\n"
-            "PMC4,1,0025,\n",
+            "PMC3,1,0025,body\n"
+            "PMC4,1,0025,body\n"
+            "PMC5,1,0025,reference\n",
             encoding="utf-8",
         )
         (in_dir / "candidates.csv").write_text(
@@ -195,7 +200,8 @@ def run_self_test():
             "PMC1,1,1,2,3,aggregate_counts,fraction_percent,10|20|60.0,\n"
             "PMC2,1,2,1,2,aggregate_counts,fraction_percent,5|10|40.0,\n"
             "PMC3,1,3,4,5,intervals,ci_outside,1.2|1.5|2.0,\n"
-            "PMC4,1,4,1,1,aggregate_counts,fraction_percent,1|10|15.0,\n",
+            "PMC4,1,4,1,1,aggregate_counts,fraction_percent,1|10|15.0,\n"
+            "PMC5,1,5,1,1,regression,coef_outside,0.1|0.2|0.5,\n",
             encoding="utf-8",
         )
         (b_dir / "index-0000.csv").write_text(
@@ -203,7 +209,8 @@ def run_self_test():
             "PMC,PMC1,PMC1,title\n"
             "PMC,PMC2,PMC2,other\n"
             "PMC,PMC3,PMC3,other\n"
-            "PMC,PMC4,PMC4,other\n",
+            "PMC,PMC4,PMC4,other\n"
+            "PMC,PMC5,PMC5,other\n",
             encoding="utf-8",
         )
         versions_csv = td / "versions.csv"
@@ -212,20 +219,22 @@ def run_self_test():
             "PMC1,,Y,1|2\n"
             "PMC2,,Y,1\n"
             "PMC3,,Y,1\n"
-            "PMC4,,Y,1\n",
+            "PMC4,,Y,1\n"
+            "PMC5,,Y,1\n",
             encoding="utf-8",
         )
         out_csv = td / "triage.csv"
         summary = triage_broad(in_dir, b_dir, versions_csv, out_csv)
         assert summary["closure_verified"] is True
-        assert summary["output_rows"] == 4
-        assert summary["by_tier"] == {TIER1: 2, TIER2: 1, TIER3: 1}, summary["by_tier"]
+        assert summary["output_rows"] == 5
+        assert summary["by_tier"] == {TIER1: 2, TIER2: 1, TIER3: 2}, summary["by_tier"]
         with open(out_csv, newline="", encoding="utf-8") as f:
             rows = {r["pmcid"]: r for r in csv.DictReader(f)}
         assert rows["PMC1"]["tier"] == TIER1 and rows["PMC1"]["versions_available"] == "1|2"
-        assert rows["PMC2"]["tier"] == TIER1 and rows["PMC2"]["tier_reason"] == "explicit_asthma_mentions"
-        assert rows["PMC3"]["tier"] == TIER2
+        assert rows["PMC2"]["tier"] == TIER1 and rows["PMC2"]["tier_reason"] == "mentions_abstract_table"
+        assert rows["PMC3"]["tier"] == TIER2 and rows["PMC3"]["tier_reason"] == "body_high_signal_intervals"
         assert rows["PMC4"]["tier"] == TIER3
+        assert rows["PMC5"]["tier"] == TIER3
     print("Self-test passed.")
 
 
