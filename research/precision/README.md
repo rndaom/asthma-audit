@@ -46,3 +46,13 @@ The [preprint](https://doi.org/10.21203/rs.3.rs-4182358/v1) indexed as [PPR87690
 - [Socioeconomic position and asthma](https://pubmed.ncbi.nlm.nih.gov/25537562/). The abstract gives a pooled unadjusted association, 1.38 (1.37–1.39). Study weights and individual sample sizes would be needed to verify the interval.
 - [Preterm delivery and subsequent asthma](https://pubmed.ncbi.nlm.nih.gov/17030233/). The fixed-effect estimate is 1.074 (1.072–1.075), while the reported random-effects interval is much wider. The abstract reports substantial heterogeneity. These are different models, and the discrepancy alone does not identify a decimal error.
 - [Asthma and obesity during pregnancy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12152584/). The preterm birth estimate is a pooled adjusted OR from two studies, 1.26 (1.25–1.27). The number of studies cannot substitute for the number of people. The numerical identity with the vaping study does not link the studies.
+
+## Remaining records in the first six exports
+
+The initial ten checks cover eleven records because the electronic cigarette paper has a separate correction. The remaining 22 estimates from 12 records are covered in three follow-ups. The follow-ups also examine related outcomes in their tables.
+
+- [Six estimates in respiratory and population studies](42759155.md) include a small survey subgroup with a strikingly narrow interval.
+- [Seven estimates in four studies](37734964.md) led to a separate discrepancy in a Spanish study. The use of aggregate data leaves the reason uncertain.
+- [Nine estimates in four abstracts](27002979.md) include a previously flagged asthma survey, a continuous exposure and non-asthma outcomes.
+
+A screen of a printed interval cannot recover the variance estimator, sampling weights or program used to fit a regression. An unresolved flag calls for the original analysis details.
