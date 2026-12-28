@@ -1,0 +1,11 @@
+subset,total,in_both,direct_only,broad_only,neither
+all,154080,132158,2,21850,70
+retracted,83,80,0,3,0
+retraction_notice,0,0,0,0,0
+linked_retraction,83,80,0,3,0
+concern,0,0,0,0,0
+trial,13170,12234,1,934,1
+exercise,2407,1986,0,421,0
+occupational,763,705,0,58,0
+descendant_only,3106,2434,0,604,68
+distinct_linked_notices,82,49,0,1,32

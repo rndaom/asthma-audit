@@ -2,7 +2,13 @@
 
 On 2026-12-28 UTC the [PubMed asthma heading](https://pubmed.ncbi.nlm.nih.gov/?term=Asthma%5BMeSH+Terms%5D) returned 154,080 distinct PMIDs. The [MeSH tree](https://meshb.nlm.nih.gov/record/ui?name=Asthma) includes exercise-induced and occupational asthma. Without expansion the parent heading would miss 3,106 records found only through narrower headings. Indexing may be incomplete, delayed, or incidental to the main research question.
 
-## Frozen comparison
+## Comparison after both cursors finished
+
+The [complete comparison](counts-complete.csv) uses the [final shard list and hashes](inputs-complete.csv). Of 154,080 PubMed records indexed under the asthma heading, 132,158 matched both search lists, two matched only the direct list, 21,850 matched only the broad list and 70 matched neither. The [gap list](gaps-complete.csv) retains all 21,920 outside the direct list with their broad-search status. Of the 70 absent from both, 68 were indexed only under a narrower heading. One was indexed as a trial, a [pediatric wheezing study](https://pubmed.ncbi.nlm.nih.gov/14557840/) indexed under status asthmaticus.
+
+All 83 retracted articles in this subject search appeared in at least one list. Of the 82 distinct notices linked from those articles, 32 were absent from both searches. A notice missing from the search inventory may already have been checked through a reference or publication link.
+
+## Earlier comparison through 0275
 
 The direct inventory contained 223,698 records including 203,394 distinct MED identifiers. Broad shards 0000 through 0275 contained 299,986 records including 285,160 distinct MED identifiers. [Input hashes](inputs-0275.csv) freeze these files. Only MED IDs were compared to PMIDs. Another source, DOI or version may already represent the same work. The PubMed query used no date cutoff. Europe PMC used a first-index-date cutoff of 2026-12-28. These are separate live indexes.
 
