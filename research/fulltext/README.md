@@ -25,3 +25,16 @@ Positions count from one in the XML. The individual methods describe merged cell
 From the project root, run `python -B -m unittest discover -s research/fulltext`. Use `python -B research/fulltext/collect.py direct --limit 2500` for the first 2,500 documents on a fresh checkout. The limit counts new requests, so omit it to finish or resume. Then run `python -B research/fulltext/export.py direct --upto 2500` for the corresponding snapshot. Omit the export cutoff to include all completed entries. To extend to the broad index, substitute `broad --last 0375` for `direct` in both commands, using the final fully indexed segment available.
 
 The local line-oriented files retain results and checksums only. A lock prevents two collectors appending together. An incomplete final line stops a restart for review. The export verifies identifier order, method coverage, t-test calculations and flag structure. Live versions and availability can change. No error rate for the wider literature can be inferred from these checks.
+
+## Source reviews
+
+For the first 5,000 retrievals, 4,759 documents were parsed and 241 were identified as case reports and set aside. Just 1,087 documents supplied at least one eligible comparison. The [first review](review-0000/README.md) and [second review](review-2500/README.md) cover all 116 flags across 40 articles. Of these, 60 flags in 28 articles concern inconsistent printed values under the stated interpretations. Of those 28 articles, 18 were classified as directly asthma related. These counts include minor discrepancies and repeated tests of the same result. Another 39 flags arose from table layout or the choice of test, 12 have plausible explanations such as rounding or different denominators, and five remain unresolved.
+
+From the repository root, the following checks compare the assessments with their source file hashes, table positions, methods and values.
+
+```sh
+python -B research/fulltext/verify_reviews.py direct 0 2500 review-0000
+python -B research/fulltext/verify_reviews.py direct 2500 5000 review-2500
+```
+
+The article type field records the XML tag when collected. The first 5,769 direct files predate this field. A blank means the tag is unknown. The checks for case reports ran throughout. Before resuming, the collector now checks the whole saved sequence against the requested inventory.

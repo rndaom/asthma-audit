@@ -16,7 +16,7 @@ RULES = {
     'scales': {'paired_sd_pattern','correlation_range','p_range'},
 }
 HEADER = ('pmcid version shard utc sha256 status attempts tables mentions '
-          'aggregate_counts intervals regression scales t_pairs flags t_flags errors').split()
+          'aggregate_counts intervals regression scales t_pairs flags t_flags errors article_type').split()
 DETAIL = 'pmcid version table row col method rule numbers qualifier'.split()
 
 
@@ -88,7 +88,8 @@ def export(scope, upto, last, out):
             index.writerow(key+[f"{r['part']:04}",r['date'],r.get('sha256',''),r['status'],
                                  '|'.join(r['attempts']),r.get('tables',''),'|'.join(r.get('mentions',[])),
                                  *(counts.get(k,'') for k in RULES),len(pairs) if 'pairs' in r else '',
-                                 len(evidence),matches,'|'.join(k+'='+v for k,v in sorted(errors.items()))])
+                                 len(evidence),matches,'|'.join(k+'='+v for k,v in sorted(errors.items())),
+                                 r.get('article_type','')])
             for f in evidence:
                 detail.writerow(key+[f['table'],f['row'],f['col'],f['method'],f['rule'],
                                      '|'.join(map(str,f['numbers'])),f.get('detail','')])

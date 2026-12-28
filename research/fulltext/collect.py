@@ -95,6 +95,9 @@ def analyze(pmc, raw):
         return {'status':'missing_id' if not ids else 'id_conflict'}
     n = len(root.findall('.//table-wrap'))
     data = dict(status='parsed', tables=n, mentions=relevance(root), checks={}, flags=[])
+    kind = root.get('article-type','')
+    if re.fullmatch('[a-zA-Z0-9_.-]{1,64}',kind):
+        data['article_type'] = kind
     if not n:
         return data
     if CASE.search(content(root.findall('./front/article-meta/title-group'))) or root.get('article-type')=='case-report':
@@ -203,8 +206,13 @@ def run(args):
             source.seek(-1, 2)
             if source.read(1) != b'\n':
                 raise RuntimeError('Incomplete final record; preserve and inspect before resuming')
-    done = {r['pmcid'] for r in records(path)}
-    jobs = ((k, p, 1) for k,p in candidates(args.scope, args.last) if k not in done)
+    done = set()
+    order = candidates(args.scope, args.last)
+    for r in records(path):
+        if next(order, None) != (r['pmcid'], r['part']) or r['version'] != 1:
+            raise RuntimeError('Resume inventory differs from completed records')
+        done.add(r['pmcid'])
+    jobs = ((k, p, 1) for k,p in order)
     jobs = islice(jobs, args.limit)
     pace = Pace(args.rate)
     failed = 0

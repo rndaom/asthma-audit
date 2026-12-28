@@ -31,6 +31,12 @@ class Integration(unittest.TestCase):
         self.assertFalse(row['flags'])
         self.assertNotIn('pairs',row)
 
+    def test_journal_tag_is_separate_from_mentions(self):
+        data = article('<body/>').replace(b'<article>', b'<article article-type="correction">')
+        row = collect.analyze('PMC90210', data)
+        self.assertEqual(row['article_type'], 'correction')
+        self.assertEqual(row['mentions'], [])
+
     def test_unsafe_fields(self):
         flag = dict(table=1,row=2,col=1,rule='interval',numbers=[1.2])
         for invalid in (dict(detail='text from an article'),dict(text='extra'),
