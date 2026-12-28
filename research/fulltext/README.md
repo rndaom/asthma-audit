@@ -12,6 +12,7 @@ The files table preserves each response date, article hash for readable response
 
 ## Tests and interpretation
 
+- [Repeated table numbers](repeated/README.md) compare normalized values across articles and distinguish corrections, co-publications and cited earlier tables.
 - [Counts and percentages](counts-method.md) include explicit fractions and selected mutually exclusive groups.
 - [Intervals](intervals-method.md) compare printed estimates, interval limits and selected probability statements.
 - [Regression](regression-method.md) checks coefficients against ratios, test statistics and normal approximations.

@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 
 import aggregate_counts
 import intervals
+import patterns
 import regression
 import scales
 
@@ -98,12 +99,15 @@ def analyze(pmc, raw):
     kind = root.get('article-type','')
     if re.fullmatch('[a-zA-Z0-9_.-]{1,64}',kind):
         data['article_type'] = kind
+    excluded = CASE.search(content(root.findall('./front/article-meta/title-group'))) or kind=='case-report'
+    too_long = n and len(root.findall('.//tr')) > 50000
+    data['patterns'] = patterns.scan(root,not (excluded or too_long))
     if not n:
         return data
-    if CASE.search(content(root.findall('./front/article-meta/title-group'))) or root.get('article-type')=='case-report':
+    if excluded:
         data['status'] = 'case_report_skipped'
         return data
-    if len(root.findall('.//tr')) > 50000:
+    if too_long:
         data['status'] = 'row_limit'
         return data
     pairs = []
@@ -247,8 +251,8 @@ if __name__ == '__main__':
     parser.add_argument('--last', type=int, default=275)
     parser.add_argument('--limit', type=int)
     parser.add_argument('--rate', type=float, default=2)
-    parser.add_argument('--workers', type=int, default=3, choices=range(1,7))
+    parser.add_argument('--workers', type=int, default=3, choices=range(1,10))
     args = parser.parse_args()
-    if not 0 < args.rate <= 5:
-        parser.error('Use a positive request rate of at most five per second')
+    if not 0 < args.rate <= 8:
+        parser.error('Use a positive request rate of at most eight per second')
     run(args)
