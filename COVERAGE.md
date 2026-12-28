@@ -5,9 +5,9 @@ Latest direct search page received 2026-12-28 19:40:12 UTC. The inventory record
 | Search | Distinct identifiers | Initial hits | Repeated rows | Cursor exhausted |
 |---|---:|---:|---:|---|
 | Direct | 223,698 | 223,698 | 0 | yes |
-| Broad | 499,965 | 733,096 | 35 | no |
+| Broad | 599,943 | 733,096 | 57 | no |
 
-The two searches overlap on 165,545 source and identifier pairs. There are **558,118 unique records** across these two inventories. Preprints and journal versions can still describe the same study.
+The two searches overlap on 195,948 source and identifier pairs. There are **627,693 unique records** across these two inventories. Preprints and journal versions can still describe the same study.
 
 ## What the direct search covered
 
