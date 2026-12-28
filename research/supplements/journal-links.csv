@@ -1,4 +1,18 @@
 record,relationship,other,direction
+MED:15663793,Erratum in,MED:16026619,direct
+MED:18500509,Retraction in,MED:19424682,direct
+MED:19424682,Retraction of,MED:18500509,direct
+MED:19436703,Erratum in,MED:30192748,direct
+MED:19881507,Erratum in,MED:32884131,direct
+MED:20161852,Retraction in,MED:25483454,direct
+MED:21217922,Erratum in,MED:21966611,direct
+MED:21490744,Retraction in,MED:27818799,direct
+MED:21966295,Retraction in,MED:26435720,direct
+MED:21966611,Erratum for,MED:21217922,direct
+MED:22200784,Retraction in,MED:37594132,direct
+MED:22409829,Retraction in,MED:22423606,direct
+MED:22423606,Retraction of,MED:22409829,direct
+MED:22429515,Erratum in,MED:34625037,direct
 MED:23028483,Erratum in,MED:29294486,direct
 MED:23029172,Erratum in,MED:29220837,direct
 MED:23029172,Retraction in,MED:27159607,direct
@@ -8,6 +22,7 @@ MED:23251336,Expression of concern in,MED:39423182,direct
 MED:23388195,Erratum in,MED:23427201,direct
 MED:23667726,Retraction in,MED:24678401,direct
 MED:23696838,Erratum in,MED:29020050,direct
+MED:23776767,Erratum in,MED:23776812,direct
 MED:23853752,Retraction in,MED:25392122,direct
 MED:23956714,Erratum in,MED:28757860,direct
 MED:24465433,Erratum in,MED:25837646,direct
@@ -163,6 +178,10 @@ MED:28932386,Erratum for,MED:26862389,direct
 MED:28936430,Erratum for,MED:28484690,direct
 MED:28944907,Retraction in,MED:40576132,direct
 MED:28982831,Erratum in,MED:29275356,direct
+MED:29011140,Erratum for,MED:29011279,direct
+MED:29011279,Erratum in,MED:29011140,direct
+MED:29012798,Erratum in,MED:29012876,direct
+MED:29012876,Erratum for,MED:29012798,direct
 MED:29017524,Erratum in,MED:29207992,direct
 MED:29062494,Erratum in,MED:29082925,direct
 MED:29066918,Erratum in,MED:40040927,direct
