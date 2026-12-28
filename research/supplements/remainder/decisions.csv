@@ -1,0 +1,447 @@
+item,pmcid,key,bytes,context,decision,reason
+1,PMC12216878,PMC12216878.1/41598_2025_7482_MOESM1_ESM.xlsx,21858,cached,unopened,"generic attachment label, aggregation not established"
+2,PMC12216878,PMC12216878.1/41598_2025_7482_MOESM2_ESM.xlsx,102931,cached,unopened,"generic attachment label, aggregation not established"
+3,PMC12216878,PMC12216878.1/41598_2025_7482_MOESM3_ESM.xlsx,41699,cached,unopened,"generic attachment label, aggregation not established"
+4,PMC12216959,PMC12216959.1/41467_2025_61114_MOESM4_ESM.xlsx,3874601,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+5,PMC12217132,PMC12217132.1/41598_2025_7184_MOESM2_ESM.xlsx,349426841,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+6,PMC12217821,PMC12217821.1/41065_2025_490_MOESM2_ESM.xlsx,95522,linked,unopened,"generic attachment label, aggregation not established"
+7,PMC12217821,PMC12217821.1/41065_2025_490_MOESM3_ESM.xlsx,9821,linked,unopened,"generic attachment label, aggregation not established"
+8,PMC12219857,PMC12219857.1/41598_2025_7275_MOESM1_ESM.xlsx,32511,cached,unopened,"generic attachment label, aggregation not established"
+9,PMC12225870,PMC12225870.1/pone.0325488.s004.xlsx,19831,cached,eligible,extracted systematic review results
+10,PMC12226835,PMC12226835.1/12890_2025_3779_MOESM1_ESM.xlsx,45315,linked,unopened,mixed clinical summaries and genetic instrument data
+11,PMC12228337,PMC12228337.1/12890_2025_3771_MOESM1_ESM.xls,200704,cached,unopened,"generic attachment label, aggregation not established"
+12,PMC12241600,PMC12241600.1/41598_2025_9979_MOESM3_ESM.xlsx,1001609,linked,unopened,"generic attachment label, aggregation not established"
+13,PMC12267179,PMC12267179.1/Table1.xlsx,15892,linked,unopened,filename without a descriptive caption
+14,PMC12267179,PMC12267179.1/Table2.xls,584192,linked,unopened,filename without a descriptive caption
+15,PMC12267265,PMC12267265.1/Table1.xlsx,10252,cached,unopened,filename without a descriptive caption
+16,PMC12271466,PMC12271466.1/41525_2025_510_MOESM2_ESM.xlsx,53524,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+17,PMC12288900,PMC12288900.1/jciinsight-10-187018-s210.xlsx,661654,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+18,PMC12305933,PMC12305933.1/12989_2025_625_MOESM1_ESM.xlsx,10317994,linked,unopened,experimental or molecular material outside scope
+19,PMC12314037,PMC12314037.1/43856_2025_1041_MOESM4_ESM.xlsx,124902,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+20,PMC12314037,PMC12314037.1/43856_2025_1041_MOESM5_ESM.xlsx,150532,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+22,PMC12318808,PMC12318808.1/aair-17-447-s001.xls,24576,cached,unopened,"subject treatment or dose profiles, aggregate unit unclear"
+25,PMC12329996,PMC12329996.1/12920_2025_2196_MOESM1_ESM.xlsx,541703,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+26,PMC12341131,PMC12341131.1/12888_2025_7245_MOESM1_ESM.xlsx,47491,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+27,PMC12350687,PMC12350687.1/41598_2025_13531_MOESM1_ESM.xlsx,16867,linked,unopened,"generic attachment label, aggregation not established"
+28,PMC12352899,PMC12352899.1/jci-135-187372-s173.xlsx,181054,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+29,PMC12366925,PMC12366925.1/medi-104-e44023-s001.xlsx,233864,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+30,PMC12370696,PMC12370696.1/Table1.xlsx,72333,linked,unopened,filename without a descriptive caption
+31,PMC12370696,PMC12370696.1/Table2.xlsx,10601,linked,unopened,filename without a descriptive caption
+32,PMC12397299,PMC12397299.1/42003_2025_8753_MOESM3_ESM.xlsx,65975,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+33,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM1_ESM.xlsx,25324,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+34,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM2_ESM.xlsx,16072,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+35,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM3_ESM.xlsx,17206,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+36,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM4_ESM.xlsx,17227,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+37,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM5_ESM.xlsx,16059,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+38,PMC12400603,PMC12400603.1/12931_2025_3345_MOESM6_ESM.xlsx,25271,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+39,PMC12401238,PMC12401238.1/medi-104-e44077-s001.xlsx,5154500,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+40,PMC12405457,PMC12405457.1/41467_2025_63629_MOESM3_ESM.xlsx,129661,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+41,PMC12405457,PMC12405457.1/41467_2025_63629_MOESM4_ESM.xlsx,55958,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+42,PMC12405457,PMC12405457.1/41467_2025_63629_MOESM5_ESM.xlsx,1053635,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+43,PMC12405605,PMC12405605.1/PAI-36-e70191-s001.xlsx,47383,cached,unopened,"generic attachment label, aggregation not established"
+44,PMC12444166,PMC12444166.1/mmc2.xlsx,38629,cached,unopened,"generic attachment label, aggregation not established"
+45,PMC12450882,PMC12450882.1/DataSheet1.xlsx,50930,linked,unopened,filename without a descriptive caption
+46,PMC12450882,PMC12450882.1/DataSheet2.xlsx,287241,linked,unopened,filename without a descriptive caption
+47,PMC12450882,PMC12450882.1/DataSheet3.xlsx,1476324,linked,unopened,filename without a descriptive caption
+48,PMC12450882,PMC12450882.1/DataSheet4.xlsx,2636164,linked,unopened,filename without a descriptive caption
+49,PMC12450882,PMC12450882.1/DataSheet5.xlsx,2529901,linked,unopened,filename without a descriptive caption
+50,PMC12450882,PMC12450882.1/DataSheet6.xlsx,355174,linked,unopened,filename without a descriptive caption
+51,PMC12450882,PMC12450882.1/DataSheet7.xlsx,740281,linked,unopened,filename without a descriptive caption
+52,PMC12450882,PMC12450882.1/DataSheet8.xlsx,806104,linked,unopened,filename without a descriptive caption
+53,PMC12462004,PMC12462004.1/12888_2025_7338_MOESM1_ESM.xlsx,15899,cached,unopened,"generic attachment label, aggregation not established"
+54,PMC12462004,PMC12462004.1/12888_2025_7338_MOESM2_ESM.xlsx,10464,cached,unopened,"generic attachment label, aggregation not established"
+55,PMC12495669,PMC12495669.1/13148_2025_1965_MOESM1_ESM.xlsx,600944,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+56,PMC12515863,PMC12515863.1/Table2.xlsx,12952,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+57,PMC12528806,PMC12528806.1/BRB3-15-e71001-s001.xlsx,115942,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+58,PMC12537159,PMC12537159.1/medi-104-e45362-s001.xlsx,41033,linked,unopened,filename without a descriptive caption
+59,PMC12537927,PMC12537927.1/41467_2025_64302_MOESM4_ESM.xlsx,22580576,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+60,PMC12542048,PMC12542048.1/13148_2025_1979_MOESM2_ESM.xlsx,33371,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+61,PMC12552902,PMC12552902.1/mmc1.xlsx,64425,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+62,PMC12584347,PMC12584347.1/12931_2025_3371_MOESM2_ESM.xlsx,64799,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+63,PMC12603121,PMC12603121.1/41467_2025_64847_MOESM3_ESM.xlsx,619434,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+64,PMC12627652,PMC12627652.1/42003_2025_8979_MOESM3_ESM.xlsx,31813,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+65,PMC12645851,PMC12645851.1/KGMI_A_2576658_SM0840.xlsx,50641,linked,unopened,"generic attachment label, aggregation not established"
+66,PMC12645851,PMC12645851.1/KGMI_A_2576658_SM0841.xlsx,42388,linked,unopened,"generic attachment label, aggregation not established"
+67,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM10_ESM.xlsx,10421,cached,unopened,aggregate study but file numbering does not identify table content
+68,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM11_ESM.xlsx,10433,cached,unopened,aggregate study but file numbering does not identify table content
+69,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM4_ESM.xlsx,29601,cached,unopened,aggregate study but file numbering does not identify table content
+70,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM5_ESM.xlsx,32365,cached,unopened,aggregate study but file numbering does not identify table content
+71,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM6_ESM.xlsx,31736,cached,unopened,aggregate study but file numbering does not identify table content
+72,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM7_ESM.xlsx,31962,cached,unopened,aggregate study but file numbering does not identify table content
+73,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM8_ESM.xlsx,10846,cached,unopened,aggregate study but file numbering does not identify table content
+74,PMC12659066,PMC12659066.1/12890_2025_4022_MOESM9_ESM.xlsx,10439,cached,unopened,aggregate study but file numbering does not identify table content
+77,PMC12683743,PMC12683743.1/aair-17-709-s001.xls,40448,cached,unopened,"questionnaire item definitions, no result table"
+87,PMC12708139,PMC12708139.1/medi-104-e46718-s001.xlsx,1910232,no exact XML filename,unopened,filename not verified in article supplement links
+88,PMC12722935,PMC12722935.1/Datasheet1.xlsx,33212,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+89,PMC12723882,PMC12723882.1/13073_2025_1570_MOESM1_ESM.xlsx,150856,linked,unopened,laboratory or specimen-oriented attachment outside scope
+90,PMC12737862,PMC12737862.1/ee9-10-e443-s001.xlsx,60524,cached,unopened,filename without a descriptive caption
+91,PMC12758758,PMC12758758.1/pone.0338126.s001.xlsx,59872,cached,unopened,"underlying dataset, no summary-only guarantee"
+92,PMC12763921,PMC12763921.1/12890_2025_4042_MOESM3_ESM.xlsx,57336,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+93,PMC12767510,PMC12767510.1/NIHMS2124786-supplement-1.xlsx,60524,cached,unopened,"generic attachment label, aggregation not established"
+94,PMC12773682,PMC12773682.1/ALL-81-130-s001.xlsx,14303,cached,unopened,laboratory or specimen-oriented attachment outside scope
+95,PMC12773682,PMC12773682.1/ALL-81-130-s002.xlsx,64050,cached,unopened,laboratory or specimen-oriented attachment outside scope
+96,PMC12773682,PMC12773682.1/ALL-81-130-s003.xlsx,51686,cached,unopened,laboratory or specimen-oriented attachment outside scope
+97,PMC12773682,PMC12773682.1/ALL-81-130-s004.xlsx,26568,cached,unopened,laboratory or specimen-oriented attachment outside scope
+100,PMC12773682,PMC12773682.1/ALL-81-130-s008.xlsx,19837,cached,unopened,laboratory or specimen-oriented attachment outside scope
+101,PMC12773682,PMC12773682.1/ALL-81-130-s009.xlsx,14429,cached,unopened,laboratory or specimen-oriented attachment outside scope
+102,PMC12773682,PMC12773682.1/ALL-81-130-s010.xlsx,14345,cached,unopened,laboratory or specimen-oriented attachment outside scope
+103,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM10_ESM.xlsx,268388,linked,unopened,"generic attachment label, aggregation not established"
+104,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM11_ESM.xls,54784,linked,unopened,"generic attachment label, aggregation not established"
+105,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM12_ESM.xls,247296,linked,unopened,"generic attachment label, aggregation not established"
+106,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM5_ESM.xls,188416,linked,unopened,"generic attachment label, aggregation not established"
+107,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM6_ESM.xls,676352,linked,unopened,"generic attachment label, aggregation not established"
+108,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM7_ESM.xlsx,31567,linked,unopened,"generic attachment label, aggregation not established"
+109,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM8_ESM.xlsx,10694,linked,unopened,"generic attachment label, aggregation not established"
+110,PMC12802203,PMC12802203.1/12931_2025_3433_MOESM9_ESM.xlsx,271060,linked,unopened,"generic attachment label, aggregation not established"
+111,PMC12804807,PMC12804807.1/41598_2025_31533_MOESM1_ESM.xlsx,547446,linked,unopened,"generic attachment label, aggregation not established"
+112,PMC12812725,PMC12812725.1/Table_1.xlsx,10592,cached,unopened,"checklists or search methods, no outcome estimate"
+113,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM3_ESM.xlsx,53370,linked,unopened,"generic attachment label, aggregation not established"
+114,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM4_ESM.xlsx,27349,linked,unopened,"generic attachment label, aggregation not established"
+115,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM5_ESM.xlsx,64868,linked,unopened,"generic attachment label, aggregation not established"
+116,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM6_ESM.xlsx,784777,linked,unopened,"generic attachment label, aggregation not established"
+117,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM7_ESM.xlsx,751746,linked,unopened,"generic attachment label, aggregation not established"
+118,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM8_ESM.xlsx,27922,linked,unopened,"generic attachment label, aggregation not established"
+119,PMC12815949,PMC12815949.1/41467_2025_67436_MOESM9_ESM.xlsx,27680,linked,unopened,"generic attachment label, aggregation not established"
+120,PMC12820719,PMC12820719.1/HSR2-9-e71674-s001.xlsx,2395602,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+121,PMC12847772,PMC12847772.1/41467_2025_67769_MOESM4_ESM.xlsx,315100,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+122,PMC12852425,PMC12852425.1/SupplementaryFile1.xlsx,10437,linked,unopened,case report with individual test results
+123,PMC12854457,PMC12854457.1/pone.0340728.s001.csv,368396,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+124,PMC12865170,PMC12865170.1/aair-18-67-s004.xls,33792,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+125,PMC12865170,PMC12865170.1/aair-18-67-s005.xls,32768,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+126,PMC12865170,PMC12865170.1/aair-18-67-s006.xls,32256,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+127,PMC12865170,PMC12865170.1/aair-18-67-s007.xls,29696,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+128,PMC12865170,PMC12865170.1/aair-18-67-s008.xls,29184,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+129,PMC12865170,PMC12865170.1/aair-18-67-s009.xls,53760,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+130,PMC12865170,PMC12865170.1/aair-18-67-s010.xls,45056,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+131,PMC12865170,PMC12865170.1/aair-18-67-s011.xls,31232,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+132,PMC12865170,PMC12865170.1/aair-18-67-s012.xls,81920,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+133,PMC12865170,PMC12865170.1/aair-18-67-s013.xls,54272,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+134,PMC12865170,PMC12865170.1/aair-18-67-s014.xls,83456,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+135,PMC12865170,PMC12865170.1/aair-18-67-s015.xls,109056,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+136,PMC12865170,PMC12865170.1/aair-18-67-s016.xls,32256,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+137,PMC12865170,PMC12865170.1/aair-18-67-s017.xls,30720,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+138,PMC12865170,PMC12865170.1/aair-18-67-s018.xls,34816,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+139,PMC12865170,PMC12865170.1/aair-18-67-s019.xls,46080,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+140,PMC12865170,PMC12865170.1/aair-18-67-s020.xls,30208,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+141,PMC12865170,PMC12865170.1/aair-18-67-s021.xls,29696,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+142,PMC12865170,PMC12865170.1/aair-18-67-s022.xls,32256,linked,unopened,"clinical and laboratory measurements, no verified separation"
+143,PMC12865170,PMC12865170.1/aair-18-67-s023.xls,30720,linked,unopened,"clinical and laboratory measurements, no verified separation"
+144,PMC12865170,PMC12865170.1/aair-18-67-s024.xls,31744,linked,unopened,"clinical and laboratory measurements, no verified separation"
+145,PMC12865170,PMC12865170.1/aair-18-67-s025.xls,31232,linked,unopened,"clinical and laboratory measurements, no verified separation"
+146,PMC12865170,PMC12865170.1/aair-18-67-s026.xls,33280,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+147,PMC12865170,PMC12865170.1/aair-18-67-s027.xls,33792,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+148,PMC12865170,PMC12865170.1/aair-18-67-s028.xls,33792,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+149,PMC12865170,PMC12865170.1/aair-18-67-s029.xls,33280,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+150,PMC12865174,PMC12865174.1/aair-18-39-s001.xls,33792,cached,unopened,"subject treatment or dose profiles, aggregate unit unclear"
+151,PMC12865174,PMC12865174.1/aair-18-39-s002.xls,29696,cached,unopened,"subject treatment or dose profiles, aggregate unit unclear"
+153,PMC12868147,PMC12868147.1/Table1.xlsx,16978,cached,unopened,laboratory or specimen-oriented attachment outside scope
+154,PMC12868147,PMC12868147.1/Table2.xlsx,17945,cached,unopened,filename without a descriptive caption
+155,PMC12869918,PMC12869918.1/12931_2025_3452_MOESM1_ESM.xlsx,67655,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+156,PMC12869918,PMC12869918.1/12931_2025_3452_MOESM2_ESM.xlsx,109266,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+157,PMC12869918,PMC12869918.1/12931_2025_3452_MOESM3_ESM.xlsx,196237,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+158,PMC12869918,PMC12869918.1/12931_2025_3452_MOESM4_ESM.xlsx,2603502,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+159,PMC12876672,PMC12876672.1/mmc1.xlsx,659115,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+160,PMC12885742,PMC12885742.1/medi-105-e47467-s001.xlsx,42891,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+161,PMC12886539,PMC12886539.1/mmc3.csv,994,linked,unopened,"experimental, assay or molecular data outside scope"
+162,PMC12886539,PMC12886539.1/mmc4.csv,12695,linked,unopened,"experimental, assay or molecular data outside scope"
+163,PMC12890530,PMC12890530.1/jciinsight-10-197711-s173.xlsx,827065,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+164,PMC12891460,PMC12891460.1/41598_2026_35962_MOESM1_ESM.xlsx,14144,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+165,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM1_ESM.xlsx,11652,linked,unopened,"generic attachment label, aggregation not established"
+166,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM3_ESM.xlsx,4588749,linked,unopened,"generic attachment label, aggregation not established"
+167,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM4_ESM.xlsx,15000,linked,unopened,"generic attachment label, aggregation not established"
+168,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM5_ESM.xlsx,53144,linked,unopened,"generic attachment label, aggregation not established"
+169,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM6_ESM.xlsx,12107,linked,unopened,"generic attachment label, aggregation not established"
+170,PMC12894910,PMC12894910.1/41598_2026_38766_MOESM7_ESM.xlsx,64325,linked,unopened,"generic attachment label, aggregation not established"
+171,PMC12904444,PMC12904444.1/pone.0342015.s002.xlsx,17755,linked,eligible,aggregate regression collinearity
+172,PMC12909167,PMC12909167.1/DataSheet2.xlsx,815932,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+173,PMC12910895,PMC12910895.1/12916_2026_4646_MOESM2_ESM.xlsx,132800,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+174,PMC12954565,PMC12954565.1/ALL-81-635-s003.xlsx,17039,cached,unopened,"species reference list, no outcome estimates"
+175,PMC12975362,PMC12975362.1/mmc2.xlsx,1976481,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+180,PMC12982840,PMC12982840.1/sj-xlsx-1-dhj-10.1177_20552076261428193.xlsx,42975,cached,unopened,insufficient summary-only description
+181,PMC12982840,PMC12982840.1/sj-xlsx-2-dhj-10.1177_20552076261428193.xlsx,44068,cached,unopened,insufficient summary-only description
+182,PMC12983186,PMC12983186.1/NIHMS2145478-supplement-Supplemental_Tables.xlsx,17731379,linked,unopened,"generic attachment label, aggregation not established"
+183,PMC13030891,PMC13030891.1/elife-101988-supp1.xlsx,8807717,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+184,PMC13035143,PMC13035143.1/pone.0346165.s001.xlsx,24637,linked,unopened,experimental or molecular material outside scope
+185,PMC13035143,PMC13035143.1/pone.0346165.s002.xlsx,96476,linked,unopened,experimental or molecular material outside scope
+186,PMC13035143,PMC13035143.1/pone.0346165.s003.xlsx,11384,linked,unopened,experimental or molecular material outside scope
+187,PMC13035143,PMC13035143.1/pone.0346165.s004.xlsx,9938,linked,unopened,experimental or molecular material outside scope
+188,PMC13037044,PMC13037044.1/12944_2026_2907_MOESM1_ESM.csv,117276,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+189,PMC13037044,PMC13037044.1/12944_2026_2907_MOESM2_ESM.csv,21179,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+190,PMC13039030,PMC13039030.1/Table_2.xlsx,146596,cached,unopened,filename without a descriptive caption
+193,PMC13048489,PMC13048489.1/pone.0346250.s004.xlsx,8995,linked,unopened,experimental or molecular material outside scope
+194,PMC13048489,PMC13048489.1/pone.0346250.s005.xlsx,10453,linked,unopened,experimental or molecular material outside scope
+195,PMC13048489,PMC13048489.1/pone.0346250.s006.xlsx,9264,linked,unopened,experimental or molecular material outside scope
+196,PMC13048489,PMC13048489.1/pone.0346250.s010.xlsx,8777,linked,unopened,experimental or molecular material outside scope
+197,PMC13048489,PMC13048489.1/pone.0346250.s011.xlsx,9991,linked,unopened,experimental or molecular material outside scope
+198,PMC13048489,PMC13048489.1/pone.0346250.s012.xlsx,9711,linked,unopened,experimental or molecular material outside scope
+199,PMC13048489,PMC13048489.1/pone.0346250.s013.xlsx,18711,linked,unopened,experimental or molecular material outside scope
+201,PMC13062313,PMC13062313.1/Data_Sheet_1.xlsx,68915,cached,unopened,"ecological study with unlabelled data sheets, role unclear"
+202,PMC13062313,PMC13062313.1/Data_Sheet_2.xlsx,731652,cached,unopened,"ecological study with unlabelled data sheets, role unclear"
+203,PMC13062313,PMC13062313.1/Data_Sheet_3.csv,13112,cached,unopened,"ecological study with unlabelled data sheets, role unclear"
+204,PMC13062313,PMC13062313.1/Data_Sheet_4.csv,29928,cached,unopened,"ecological study with unlabelled data sheets, role unclear"
+205,PMC13062313,PMC13062313.1/Data_Sheet_5.csv,1393374,cached,unopened,"ecological study with unlabelled data sheets, role unclear"
+206,PMC13079820,PMC13079820.1/41598_2026_38149_MOESM4_ESM.xls,30208,cached,unopened,"generic attachment label, aggregation not established"
+207,PMC13107791,PMC13107791.1/12887_2026_6685_MOESM1_ESM.xlsx,51294,linked,unopened,"family data, participant-level content possible"
+208,PMC13107791,PMC13107791.1/12887_2026_6685_MOESM2_ESM.xlsx,68680,linked,unopened,"experimental, assay or molecular data outside scope"
+209,PMC13124003,PMC13124003.1/pone.0343757.s001.xlsx,27383,cached,unopened,"individual, survey or analysis data"
+210,PMC13130807,PMC13130807.1/12962_2026_742_MOESM1_ESM.xlsx,42262,cached,unopened,"generic attachment label, aggregation not established"
+211,PMC13135394,PMC13135394.1/jciinsight-11-198712-s274.xlsx,62716,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+212,PMC13140575,PMC13140575.1/JCMM-30-e71102-s004.xlsx,2604605,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+213,PMC13147455,PMC13147455.1/supplemental_tables_bbag209.xlsx,42912,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+214,PMC13185048,PMC13185048.1/bmjresp-13-1-s002.xlsx,1808291,linked,unopened,insufficient summary-only description
+215,PMC13194404,PMC13194404.1/Table1.xlsx,10342,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+216,PMC13200984,PMC13200984.1/medi-105-e48878-s001.xlsx,10192,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+217,PMC13200984,PMC13200984.1/medi-105-e48878-s002.xlsx,12064,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+218,PMC13200984,PMC13200984.1/medi-105-e48878-s003.xlsx,12599,cached,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+219,PMC13216767,PMC13216767.1/Table3.xlsx,22956,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+220,PMC13217705,PMC13217705.1/12931_2026_3562_MOESM1_ESM.xlsx,4435252,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+221,PMC13221001,PMC13221001.1/pgph.0006563.s002.xlsx,40749,cached,unopened,"individual, survey or analysis data"
+222,PMC13223327,PMC13223327.1/41598_2026_46319_MOESM1_ESM.xlsx,13255,cached,unopened,"generic attachment label, aggregation not established"
+223,PMC13225779,PMC13225779.1/Table1.xlsx,1126668,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+224,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM11_ESM.xlsx,20424,linked,unopened,experimental or molecular material outside scope
+225,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM12_ESM.xlsx,18980,linked,unopened,experimental or molecular material outside scope
+226,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM13_ESM.xlsx,25007,linked,unopened,experimental or molecular material outside scope
+227,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM15_ESM.xlsx,20126,linked,unopened,experimental or molecular material outside scope
+228,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM16_ESM.xlsx,17261,linked,unopened,experimental or molecular material outside scope
+229,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM17_ESM.xlsx,22274,linked,unopened,experimental or molecular material outside scope
+230,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM18_ESM.xlsx,22500,linked,unopened,experimental or molecular material outside scope
+231,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM19_ESM.xlsx,26345,linked,unopened,experimental or molecular material outside scope
+232,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM20_ESM.xlsx,27256,linked,unopened,experimental or molecular material outside scope
+233,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM22_ESM.xlsx,20394,linked,unopened,experimental or molecular material outside scope
+234,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM3_ESM.xlsx,22719,linked,unopened,experimental or molecular material outside scope
+235,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM4_ESM.xlsx,21583,linked,unopened,experimental or molecular material outside scope
+236,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM5_ESM.xlsx,20376,linked,unopened,experimental or molecular material outside scope
+237,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM6_ESM.xlsx,16040,linked,unopened,experimental or molecular material outside scope
+238,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM7_ESM.xlsx,23449,linked,unopened,experimental or molecular material outside scope
+239,PMC13226057,PMC13226057.1/41590_2026_2509_MOESM9_ESM.xlsx,26299,linked,unopened,experimental or molecular material outside scope
+241,PMC13226872,PMC13226872.1/aair-18-391-s003.xls,109056,linked,unopened,experimental or molecular material outside scope
+242,PMC13226872,PMC13226872.1/aair-18-391-s004.xls,27648,linked,unopened,experimental or molecular material outside scope
+243,PMC13226872,PMC13226872.1/aair-18-391-s005.xls,28160,linked,unopened,experimental or molecular material outside scope
+244,PMC13226872,PMC13226872.1/aair-18-391-s006.xls,30208,linked,unopened,experimental or molecular material outside scope
+245,PMC13226872,PMC13226872.1/aair-18-391-s007.xls,31744,linked,unopened,experimental or molecular material outside scope
+248,PMC13234604,PMC13234604.1/mmc7.xls,188416,linked,unopened,"generic attachment label, aggregation not established"
+249,PMC13238009,PMC13238009.1/12940_2026_1298_MOESM2_ESM.xlsx,228036,cached,unopened,"generic attachment label, aggregation not established"
+250,PMC13241987,PMC13241987.1/mmc1.xlsx,357864,linked,unopened,"generic attachment label, aggregation not established"
+251,PMC13241987,PMC13241987.1/mmc2.xlsx,12086,linked,unopened,"generic attachment label, aggregation not established"
+252,PMC13246610,PMC13246610.1/Table1.xlsx,14874,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+253,PMC13246610,PMC13246610.1/Table2.xlsx,23540,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+254,PMC13262214,PMC13262214.1/12931_2026_3620_MOESM10_ESM.xlsx,9456,cached,eligible,pollution regression or correlation summary
+256,PMC13262214,PMC13262214.1/12931_2026_3620_MOESM12_ESM.xlsx,9659,cached,eligible,pollution regression or correlation summary
+257,PMC13262214,PMC13262214.1/12931_2026_3620_MOESM1_ESM.xlsx,9489,cached,eligible,pollution regression or correlation summary
+261,PMC13262214,PMC13262214.1/12931_2026_3620_MOESM5_ESM.xlsx,11189,cached,eligible,pollution regression or correlation summary
+264,PMC13262214,PMC13262214.1/12931_2026_3620_MOESM8_ESM.xlsx,12142,cached,eligible,pollution regression or correlation summary
+266,PMC13266435,PMC13266435.1/01158-2025.SUPPLEMENT.xlsx,27391,cached,unopened,insufficient summary-only description
+267,PMC13268605,PMC13268605.1/Table1.xlsx,19100,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+268,PMC13272086,PMC13272086.1/DataSheet1.csv,393576,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+269,PMC13272086,PMC13272086.1/DataSheet10.csv,20697,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+270,PMC13272086,PMC13272086.1/DataSheet11.csv,20274,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+271,PMC13272086,PMC13272086.1/DataSheet2.csv,540,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+272,PMC13272086,PMC13272086.1/DataSheet3.csv,196210,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+273,PMC13272086,PMC13272086.1/DataSheet4.csv,43650,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+274,PMC13272086,PMC13272086.1/DataSheet5.csv,124310,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+275,PMC13272086,PMC13272086.1/DataSheet6.csv,955,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+276,PMC13272086,PMC13272086.1/DataSheet7.csv,3667,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+277,PMC13272086,PMC13272086.1/DataSheet8.csv,2774,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+278,PMC13272086,PMC13272086.1/DataSheet9.csv,1698683,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+279,PMC13272086,PMC13272086.1/Table1.xlsx,12900,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+280,PMC13272939,PMC13272939.1/Table10.xls,465,linked,unopened,filename without a descriptive caption
+281,PMC13272939,PMC13272939.1/Table11.xlsx,375624,linked,unopened,filename without a descriptive caption
+282,PMC13272939,PMC13272939.1/Table3.xlsx,3259525,linked,unopened,filename without a descriptive caption
+283,PMC13272939,PMC13272939.1/Table4.xlsx,7421,linked,unopened,filename without a descriptive caption
+284,PMC13272939,PMC13272939.1/Table5.xlsx,6520,linked,unopened,filename without a descriptive caption
+285,PMC13272939,PMC13272939.1/Table6.xlsx,880437,linked,unopened,filename without a descriptive caption
+286,PMC13272939,PMC13272939.1/Table7.xlsx,13660846,linked,unopened,filename without a descriptive caption
+287,PMC13272939,PMC13272939.1/Table8.xlsx,1419675,linked,unopened,filename without a descriptive caption
+288,PMC13272939,PMC13272939.1/Table9.xlsx,511081,linked,unopened,filename without a descriptive caption
+289,PMC13278420,PMC13278420.1/pone.0351933.s003.xlsx,109016,cached,unopened,"individual, survey or analysis data"
+290,PMC13282775,PMC13282775.1/ijbsv22p6115s2.xlsx,44043,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+291,PMC13282775,PMC13282775.1/ijbsv22p6115s3.xlsx,46052,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+292,PMC13295507,PMC13295507.1/12967_2026_8516_MOESM2_ESM.xlsx,11863140,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+293,PMC13295507,PMC13295507.1/12967_2026_8516_MOESM3_ESM.xlsx,1871492,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+294,PMC13295507,PMC13295507.1/12967_2026_8516_MOESM4_ESM.xlsx,73741,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+295,PMC13320470,PMC13320470.1/mmc1.xlsx,1447537,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+296,PMC13320470,PMC13320470.1/mmc2.xlsx,54849,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+297,PMC13330746,PMC13330746.1/peerj-14-21372-s003.xlsx,12170,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+298,PMC13330746,PMC13330746.1/peerj-14-21372-s004.xlsx,16495,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+299,PMC13330746,PMC13330746.1/peerj-14-21372-s006.xlsx,47982,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+300,PMC13330746,PMC13330746.1/peerj-14-21372-s007.xlsx,20950,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+301,PMC13330746,PMC13330746.1/peerj-14-21372-s008.xlsx,12215,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+302,PMC13330746,PMC13330746.1/peerj-14-21372-s009.xls,22016,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+303,PMC13338015,PMC13338015.1/41598_2026_43292_MOESM1_ESM.xlsx,31141,cached,unopened,"generic attachment label, aggregation not established"
+304,PMC13338015,PMC13338015.1/41598_2026_43292_MOESM2_ESM.xlsx,101102,cached,unopened,"generic attachment label, aggregation not established"
+305,PMC13338015,PMC13338015.1/41598_2026_43292_MOESM3_ESM.xlsx,738324,cached,unopened,"generic attachment label, aggregation not established"
+306,PMC13340961,PMC13340961.1/PTR-40-4309-s002.xlsx,10448,linked,unopened,experimental or molecular material outside scope
+307,PMC13340961,PMC13340961.1/PTR-40-4309-s007.xlsx,12375,linked,unopened,experimental or molecular material outside scope
+308,PMC13365522,PMC13365522.1/41598_2026_51718_MOESM1_ESM.xlsx,1535864,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+309,PMC13385167,PMC13385167.1/Supplementaryfile5.xlsx,1241315,linked,unopened,no secure match to a named aggregate table
+310,PMC13385167,PMC13385167.1/Supplementaryfile6.xlsx,1158309,linked,unopened,no secure match to a named aggregate table
+311,PMC13385167,PMC13385167.1/Supplementaryfile7.xlsx,26690,linked,unopened,no secure match to a named aggregate table
+312,PMC13385167,PMC13385167.1/Supplementaryfile8.xlsx,65023,linked,unopened,no secure match to a named aggregate table
+313,PMC13385167,PMC13385167.1/Supplementaryfile9.xlsx,17483,linked,unopened,no secure match to a named aggregate table
+314,PMC13389491,PMC13389491.1/41467_2026_73684_MOESM7_ESM.xlsx,3893886,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+315,PMC13396635,PMC13396635.1/43856_2026_1646_MOESM4_ESM.xlsx,11873,linked,unopened,"generic attachment label, aggregation not established"
+316,PMC13399323,PMC13399323.1/pone.0354597.s007.xlsx,41292,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+317,PMC13433291,PMC13433291.1/Table1.xlsx,297583,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+318,PMC13437389,PMC13437389.1/SupplementaryFile3.xlsx,25057,linked,unopened,filename without a descriptive caption
+319,PMC13446096,PMC13446096.1/mmc2.xlsx,1987651,linked,unopened,"experimental, assay or molecular data outside scope"
+320,PMC13446096,PMC13446096.1/mmc3.xlsx,41989,linked,unopened,"experimental, assay or molecular data outside scope"
+321,PMC13446096,PMC13446096.1/mmc4.xlsx,419369,linked,unopened,"experimental, assay or molecular data outside scope"
+322,PMC13446096,PMC13446096.1/mmc5.xlsx,23340,linked,unopened,"experimental, assay or molecular data outside scope"
+323,PMC13454191,PMC13454191.1/41467_2026_74860_MOESM4_ESM.xlsx,21880,cached,unopened,"underlying dataset, no summary-only guarantee"
+324,PMC13473153,PMC13473153.1/Table_1.xlsx,34789,cached,unopened,filename without a descriptive caption
+325,PMC13481230,PMC13481230.1/Table1.xlsx,11310,cached,unopened,"checklists or search methods, no outcome estimate"
+326,PMC13481230,PMC13481230.1/Table2.xlsx,10187,cached,unopened,"checklists or search methods, no outcome estimate"
+327,PMC13481230,PMC13481230.1/Table3.xlsx,10282,cached,eligible,trial-level overview
+328,PMC13481230,PMC13481230.1/Table6.xlsx,12753,cached,unopened,no explicit match from review text to table numbering
+329,PMC13481230,PMC13481230.1/Table7.xlsx,10761,cached,unopened,no explicit match from review text to table numbering
+330,PMC13481230,PMC13481230.1/Table8.xlsx,11570,cached,unopened,no explicit match from review text to table numbering
+331,PMC13491430,PMC13491430.1/Table1.xlsx,10781,linked,eligible,publication-level bibliometrics
+332,PMC13491430,PMC13491430.1/Table2.xlsx,10807,linked,eligible,publication-level bibliometrics
+333,PMC13491430,PMC13491430.1/Table3.xlsx,12212,linked,eligible,publication-level bibliometrics
+334,PMC13491430,PMC13491430.1/Table4.xlsx,21808,linked,eligible,publication-level bibliometrics
+335,PMC13491430,PMC13491430.1/Table5.xlsx,65664,linked,eligible,publication-level bibliometrics
+336,PMC13491430,PMC13491430.1/Table6.xlsx,13690,linked,eligible,publication-level bibliometrics
+337,PMC13491845,PMC13491845.1/12890_2026_4579_MOESM2_ESM.xlsx,12390,cached,unopened,"generic attachment label, aggregation not established"
+338,PMC13500801,PMC13500801.1/CRJ-20-e70227-s004.xlsx,11407,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+339,PMC13500801,PMC13500801.1/CRJ-20-e70227-s005.xlsx,11333,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+340,PMC13500801,PMC13500801.1/CRJ-20-e70227-s011.xlsx,13594,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+341,PMC13500801,PMC13500801.1/CRJ-20-e70227-s012.xlsx,1852682,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+342,PMC13502186,PMC13502186.1/jciinsight-11-202442-s097.xlsx,15400,linked,unopened,"generic attachment label, aggregation not established"
+343,PMC13502186,PMC13502186.1/jciinsight-11-202442-s098.xlsx,91687,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+344,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s002.xlsx,124066,linked,unopened,"experimental, assay or molecular data outside scope"
+345,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s003.xlsx,16126,linked,unopened,"experimental, assay or molecular data outside scope"
+346,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s004.xlsx,11537,linked,unopened,"experimental, assay or molecular data outside scope"
+347,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s005.xlsx,1955287,linked,unopened,"experimental, assay or molecular data outside scope"
+348,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s006.csv,12348,linked,unopened,"experimental, assay or molecular data outside scope"
+349,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s008.csv,571068,linked,unopened,"experimental, assay or molecular data outside scope"
+350,PMC13509420,PMC13509420.1/JIMR-2026-5310284-s012.xls,45568,linked,unopened,"experimental, assay or molecular data outside scope"
+351,PMC13513769,PMC13513769.1/supplementary_table_s1_elag007.xlsx,10546,linked,unopened,insufficient summary-only description
+352,PMC13513769,PMC13513769.1/supplementary_table_s2_elag007.xlsx,16201,linked,unopened,insufficient summary-only description
+353,PMC13513769,PMC13513769.1/supplementary_table_s3_elag007.xlsx,18143,linked,unopened,insufficient summary-only description
+354,PMC13520393,PMC13520393.1/12931_2026_3709_MOESM1_ESM.xlsx,191273,linked,unopened,"experimental, assay or molecular data outside scope"
+355,PMC13520393,PMC13520393.1/12931_2026_3709_MOESM2_ESM.xlsx,11454,linked,unopened,"experimental, assay or molecular data outside scope"
+356,PMC13520393,PMC13520393.1/12931_2026_3709_MOESM4_ESM.xlsx,10231,linked,unopened,"experimental, assay or molecular data outside scope"
+357,PMC13522487,PMC13522487.1/41467_2026_76948_MOESM6_ESM.xlsx,213887,no exact XML filename,unopened,filename not verified in article supplement links
+358,PMC13528033,PMC13528033.1/13072_2026_685_MOESM2_ESM.csv,4229,no exact XML filename,unopened,filename not verified in article supplement links
+359,PMC13528033,PMC13528033.1/13072_2026_685_MOESM3_ESM.csv,27355,no exact XML filename,unopened,filename not verified in article supplement links
+360,PMC13528033,PMC13528033.1/13072_2026_685_MOESM4_ESM.csv,9941,no exact XML filename,unopened,filename not verified in article supplement links
+361,PMC13528033,PMC13528033.1/13072_2026_685_MOESM5_ESM.csv,4690,no exact XML filename,unopened,filename not verified in article supplement links
+362,PMC13528033,PMC13528033.1/13072_2026_685_MOESM6_ESM.xlsx,11852,no exact XML filename,unopened,filename not verified in article supplement links
+363,PMC13529134,PMC13529134.1/medi-105-e50471-s001.xlsx,65100,linked,unopened,filename without a descriptive caption
+364,PMC13529134,PMC13529134.1/medi-105-e50471-s002.xlsx,12097,linked,unopened,filename without a descriptive caption
+365,PMC13529134,PMC13529134.1/medi-105-e50471-s003.xlsx,10245,linked,unopened,filename without a descriptive caption
+366,PMC13529134,PMC13529134.1/medi-105-e50471-s004.xlsx,9915,linked,unopened,filename without a descriptive caption
+367,PMC13529134,PMC13529134.1/medi-105-e50471-s005.xlsx,9854,linked,unopened,filename without a descriptive caption
+368,PMC13529134,PMC13529134.1/medi-105-e50471-s006.xlsx,37041,linked,unopened,filename without a descriptive caption
+369,PMC13529134,PMC13529134.1/medi-105-e50471-s007.xlsx,26891,linked,unopened,filename without a descriptive caption
+370,PMC13529134,PMC13529134.1/medi-105-e50471-s008.xlsx,11272,linked,unopened,filename without a descriptive caption
+371,PMC13529134,PMC13529134.1/medi-105-e50471-s009.xlsx,16635,linked,unopened,filename without a descriptive caption
+372,PMC13529134,PMC13529134.1/medi-105-e50471-s010.xlsx,11362,linked,unopened,filename without a descriptive caption
+373,PMC13531276,PMC13531276.1/00327-2026.SUPPLEMENT.xlsx,391903,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+374,PMC13531310,PMC13531310.1/01444-2025.TABLES1.xlsx,19314,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+375,PMC13531310,PMC13531310.1/01444-2025.TABLES10.xlsx,18322,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+376,PMC13531310,PMC13531310.1/01444-2025.TABLES11.xlsx,18742,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+377,PMC13531310,PMC13531310.1/01444-2025.TABLES12.xlsx,19193,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+378,PMC13531310,PMC13531310.1/01444-2025.TABLES13.xlsx,3150978,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+379,PMC13531310,PMC13531310.1/01444-2025.TABLES2.xlsx,1479573,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+380,PMC13531310,PMC13531310.1/01444-2025.TABLES3.xlsx,1474491,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+381,PMC13531310,PMC13531310.1/01444-2025.TABLES4.xlsx,18123,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+382,PMC13531310,PMC13531310.1/01444-2025.TABLES5.xlsx,3650000,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+383,PMC13531310,PMC13531310.1/01444-2025.TABLES6.xlsx,77440,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+384,PMC13531310,PMC13531310.1/01444-2025.TABLES7.xlsx,42484,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+385,PMC13531310,PMC13531310.1/01444-2025.TABLES8.xlsx,172610,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+386,PMC13531310,PMC13531310.1/01444-2025.TABLES9.xlsx,20760,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+387,PMC13542643,PMC13542643.1/Table_1.xlsx,53567,cached,unopened,filename without a descriptive caption
+388,PMC13543985,PMC13543985.1/mmc1.xlsx,52685,cached,unopened,"generic attachment label, aggregation not established"
+389,PMC13569631,PMC13569631.1/ALL-81-3261-s001.xlsx,3206600,cached,unopened,insufficient summary-only description
+390,PMC13569631,PMC13569631.1/ALL-81-3261-s002.xlsx,116412,cached,unopened,insufficient summary-only description
+391,PMC13569631,PMC13569631.1/ALL-81-3261-s004.xlsx,140245,cached,unopened,insufficient summary-only description
+392,PMC13569631,PMC13569631.1/ALL-81-3261-s005.xlsx,29107,cached,unopened,insufficient summary-only description
+393,PMC13569660,PMC13569660.1/ALL-81-3197-s001.xlsx,15471,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+394,PMC13584290,PMC13584290.1/12931_2026_3781_MOESM3_ESM.xlsx,14278,linked,unopened,"generic attachment label, aggregation not established"
+395,PMC13593263,PMC13593263.1/medi-104-e44720-s001.xls,392192,no exact XML filename,unopened,filename not verified in article supplement links
+396,PMC13597448,PMC13597448.1/Supplementaryfile2.xlsx,10629,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+397,PMC13599159,PMC13599159.1/13148_2026_2145_MOESM2_ESM.xlsx,876506,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+398,PMC13599194,PMC13599194.1/12889_2026_28253_MOESM1_ESM.xlsx,12041,cached,unopened,"generic attachment label, aggregation not established"
+399,PMC13599194,PMC13599194.1/12889_2026_28253_MOESM2_ESM.xlsx,10578,cached,unopened,"generic attachment label, aggregation not established"
+400,PMC13599194,PMC13599194.1/12889_2026_28253_MOESM4_ESM.xlsx,10494,cached,unopened,"generic attachment label, aggregation not established"
+401,PMC13616850,PMC13616850.1/11306_2026_2540_MOESM3_ESM.csv,49516,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+402,PMC13616850,PMC13616850.1/11306_2026_2540_MOESM5_ESM.csv,19736,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+403,PMC13616850,PMC13616850.1/11306_2026_2540_MOESM6_ESM.csv,10735,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+404,PMC13623882,PMC13623882.1/41533_2026_530_MOESM1_ESM.xlsx,19055,cached,eligible,geographic burden or forecast diagnostics
+405,PMC13623882,PMC13623882.1/41533_2026_530_MOESM2_ESM.xlsx,74125,cached,eligible,geographic burden or forecast diagnostics
+406,PMC13623882,PMC13623882.1/41533_2026_530_MOESM3_ESM.xlsx,173868,cached,eligible,geographic burden or forecast diagnostics
+407,PMC13623882,PMC13623882.1/41533_2026_530_MOESM4_ESM.xlsx,39841,cached,eligible,geographic burden or forecast diagnostics
+408,PMC13623882,PMC13623882.1/41533_2026_530_MOESM5_ESM.xlsx,81245,cached,eligible,geographic burden or forecast diagnostics
+409,PMC13623882,PMC13623882.1/41533_2026_530_MOESM6_ESM.xlsx,13344,cached,eligible,geographic burden or forecast diagnostics
+410,PMC13623882,PMC13623882.1/41533_2026_530_MOESM7_ESM.xlsx,10698,cached,eligible,geographic burden or forecast diagnostics
+411,PMC13623882,PMC13623882.1/41533_2026_530_MOESM8_ESM.xlsx,62116,cached,eligible,geographic burden or forecast diagnostics
+412,PMC13626779,PMC13626779.1/mmc2.xlsx,85278,cached,unopened,mixed registry summaries and genetic analyses
+413,PMC13639026,PMC13639026.1/41467_2026_77355_MOESM3_ESM.xlsx,51402,linked,unopened,"generic attachment label, aggregation not established"
+414,PMC13642246,PMC13642246.1/41467_2026_77256_MOESM3_ESM.xlsx,32514,linked,unopened,"generic attachment label, aggregation not established"
+415,PMC13642246,PMC13642246.1/41467_2026_77256_MOESM6_ESM.xlsx,448274,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+416,PMC13646873,PMC13646873.1/ALL-81-3533-s003.xlsx,13606572,linked,unopened,"experimental, assay or molecular data outside scope"
+417,PMC13655240,PMC13655240.1/Table1.xlsx,88944,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+418,PMC13655397,PMC13655397.1/aair-18-702-s001.xls,31232,linked,unopened,"experimental, assay or molecular data outside scope"
+419,PMC13655406,PMC13655406.1/aair-18-652-s002.xls,33792,linked,unopened,"experimental, assay or molecular data outside scope"
+420,PMC13655406,PMC13655406.1/aair-18-652-s003.xls,29184,linked,unopened,"experimental, assay or molecular data outside scope"
+421,PMC13655406,PMC13655406.1/aair-18-652-s004.xls,37376,linked,unopened,"experimental, assay or molecular data outside scope"
+422,PMC13655406,PMC13655406.1/aair-18-652-s005.xls,31232,linked,unopened,"experimental, assay or molecular data outside scope"
+423,PMC13655408,PMC13655408.1/aair-18-721-s001.xls,29696,cached,eligible,aggregate regression collinearity
+424,PMC13655408,PMC13655408.1/aair-18-721-s002.xls,29184,cached,eligible,aggregate regression collinearity
+425,PMC13655408,PMC13655408.1/aair-18-721-s003.xls,29184,cached,eligible,aggregate regression collinearity
+427,PMC13655410,PMC13655410.1/aair-18-681-s001.xls,29696,linked,unopened,"experimental, assay or molecular data outside scope"
+428,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s001.xlsx,48315,cached,eligible,"population rates, weights, cutoffs or projections"
+430,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s003.xlsx,14506,cached,eligible,"population rates, weights, cutoffs or projections"
+431,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s004.xlsx,92134,cached,eligible,"population rates, weights, cutoffs or projections"
+433,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s006.xlsx,10937,cached,eligible,"population rates, weights, cutoffs or projections"
+434,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s007.xlsx,37414,cached,eligible,"population rates, weights, cutoffs or projections"
+435,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s008.xlsx,11005,cached,eligible,"population rates, weights, cutoffs or projections"
+436,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s009.xlsx,67137,cached,eligible,"population rates, weights, cutoffs or projections"
+437,PMC13656726,PMC13656726.1/KJM2-9999-e70298-s010.xlsx,136494,cached,eligible,"population rates, weights, cutoffs or projections"
+439,PMC13673906,PMC13673906.1/12917_2026_5761_MOESM1_ESM.xlsx,721927,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+440,PMC13716200,PMC13716200.1/pone.0361651.s001.xlsx,57912,cached,unopened,"underlying dataset, no summary-only guarantee"
+441,PMC13728259,PMC13728259.1/kjpp-30-6-617-supple2.xlsx,130566,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+442,PMC13733011,PMC13733011.1/13062_2026_1015_MOESM1_ESM.xlsx,58079,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+443,PMC13740847,PMC13740847.1/mmc2.xlsx,342595,linked,unopened,"generic attachment label, aggregation not established"
+444,PMC13796305,PMC13796305.1/Supplementaryfile1.xlsx,12880,linked,unopened,filename without a descriptive caption
+445,PMC13796305,PMC13796305.1/Supplementaryfile3.xlsx,146839,linked,unopened,filename without a descriptive caption
+446,PMC13796305,PMC13796305.1/Supplementaryfile4.xlsx,26390,linked,unopened,filename without a descriptive caption
+448,PMC13819696,PMC13819696.1/jci-136-200067-s037.xlsx,1751327,linked,unopened,"dataset or underlying values, no aggregate-only guarantee"
+449,PMC13822543,PMC13822543.1/spectrum.02334-26-s0002.xlsx,4837933,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+450,PMC13824147,PMC13824147.1/Datasheet1.csv,7958,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+451,PMC13824147,PMC13824147.1/Datasheet2.csv,6597,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+452,PMC13824147,PMC13824147.1/Datasheet3.csv,352,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+453,PMC13824147,PMC13824147.1/Datasheet4.csv,8551,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+454,PMC13824147,PMC13824147.1/Datasheet5.csv,24839,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+455,PMC13824147,PMC13824147.1/Datasheet6.csv,1441361,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+456,PMC13824147,PMC13824147.1/Datasheet7.csv,89650,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+457,PMC13831635,PMC13831635.1/Datasheet1.xlsx,14314,cached,unopened,no secure match to a named aggregate table
+458,PMC13831635,PMC13831635.1/Datasheet2.xlsx,10893,cached,unopened,no secure match to a named aggregate table
+459,PMC13835972,PMC13835972.1/12890_2026_4722_MOESM2_ESM.xlsx,11644,cached,eligible,study quality scores
+460,PMC13844275,PMC13844275.1/aair-18-968-s002.xls,33792,linked,unopened,"clinical and laboratory measurements, no verified separation"
+461,PMC13844275,PMC13844275.1/aair-18-968-s003.xls,31232,linked,unopened,"clinical and laboratory measurements, no verified separation"
+462,PMC13844275,PMC13844275.1/aair-18-968-s004.xls,30208,linked,unopened,"clinical and laboratory measurements, no verified separation"
+463,PMC13844275,PMC13844275.1/aair-18-968-s005.xls,29696,linked,unopened,"clinical and laboratory measurements, no verified separation"
+464,PMC13844275,PMC13844275.1/aair-18-968-s006.xls,43008,linked,unopened,"clinical and laboratory measurements, no verified separation"
+470,PMC13844284,PMC13844284.1/aair-18-833-s001.xls,34304,cached,eligible,"population rates, weights, cutoffs or projections"
+471,PMC13844284,PMC13844284.1/aair-18-833-s002.xls,55296,cached,eligible,"population rates, weights, cutoffs or projections"
+472,PMC13844284,PMC13844284.1/aair-18-833-s003.xls,83968,cached,eligible,"population rates, weights, cutoffs or projections"
+473,PMC13844284,PMC13844284.1/aair-18-833-s004.xls,159232,cached,eligible,"population rates, weights, cutoffs or projections"
+474,PMC13844284,PMC13844284.1/aair-18-833-s005.xls,1202176,cached,eligible,"population rates, weights, cutoffs or projections"
+475,PMC13844284,PMC13844284.1/aair-18-833-s006.xls,107520,cached,eligible,"population rates, weights, cutoffs or projections"
+476,PMC13850003,PMC13850003.1/12964_2026_3205_MOESM1_ESM.xls,21592902,linked,unopened,"generic attachment label, aggregation not established"
+477,PMC13855044,PMC13855044.1/pone.0364367.s007.xlsx,12647,linked,unopened,insufficient summary-only description
+478,PMC13855778,PMC13855778.1/Table2.xlsx,39817,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+479,PMC13865852,PMC13865852.1/00235-2026.SUPPLEMENT.xlsx,81399,cached,unopened,insufficient summary-only description
+480,PMC13876062,PMC13876062.1/12890_2026_4738_MOESM4_ESM.xlsx,12188,cached,unopened,"generic attachment label, aggregation not established"
+481,PMC13878846,PMC13878846.1/12890_2026_4670_MOESM2_ESM.xls,62976,cached,unopened,mixed clinical and biomarker comparisons in one workbook
+482,PMC13878930,PMC13878930.1/12967_2026_9033_MOESM1_ESM.xlsx,2747932,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+483,PMC13891186,PMC13891186.1/12931_2026_3939_MOESM9_ESM.xlsx,54566083,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+484,PMC4526529,PMC4526529.1/pone.0133604.s001.xlsx,319174,cached,unopened,"underlying dataset, no summary-only guarantee"
+485,PMC4996540,PMC4996540.1/supp_3.5.e267_Supplementary_Table_e-3_051616.xls,40448,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+486,PMC4996540,PMC4996540.1/supp_3.5.e267_Supplementary_Table_e-4_051616.xls,42496,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+487,PMC4996540,PMC4996540.1/supp_3.5.e267_Supplementary_Table_e-5_051616.xls,37376,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+488,PMC4996540,PMC4996540.1/supp_3.5.e267_Supplementary_Table_e-6_051616.xls,37376,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+489,PMC4996540,PMC4996540.1/supp_3.5.e267_Supplementary_Table_e-7_051616.xls,45056,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
+490,PMC5891998,PMC5891998.1/13059_2018_1423_MOESM1_ESM.xlsx,5870183,linked,unopened,"molecular, experimental or genetic context, no eligible clinical summary identified"
