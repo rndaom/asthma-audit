@@ -1,0 +1,20 @@
+{
+  "above": 18,
+  "abstracts": 185293,
+  "below": 10,
+  "ci_abstracts": 19250,
+  "compatible": 2584,
+  "estimates_by_family": {
+    "change": 89,
+    "coefficient": 673,
+    "correlation": 69,
+    "difference": 1808
+  },
+  "flagged_records": 44,
+  "matched_estimates": 2639,
+  "matched_records": 1274,
+  "pages": 225,
+  "records": 223698,
+  "reversed": 27,
+  "unique": 223698
+}

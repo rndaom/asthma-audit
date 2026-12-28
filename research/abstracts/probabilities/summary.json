@@ -1,0 +1,23 @@
+{
+  "abstracts": 185293,
+  "checked_F": 64,
+  "checked_chi2": 86,
+  "checked_t": 48,
+  "df_excluded": 20,
+  "df_pattern": 218,
+  "flags_df_mismatch": 38,
+  "flags_empty_tail": 83,
+  "flags_p_outside": 66,
+  "flags_percent_ci_outside": 1,
+  "flags_r_ci_outside": 2,
+  "flags_r_outside": 30,
+  "fraction_ci": 58,
+  "p": 114075,
+  "pages": 225,
+  "patent_abstracts_excluded": 12014,
+  "percent_ci": 247,
+  "r": 8389,
+  "r_ci": 69,
+  "records": 223698,
+  "records_flagged": 152
+}

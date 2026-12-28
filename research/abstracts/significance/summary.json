@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "abstracts": 185293,
+    "context_excluded_records": 783,
+    "eligible_records": 2141,
+    "flagged_ids": 19,
+    "flagged_pairs": 26,
+    "flagged_prior_ids": 0,
+    "flagged_prior_pairs": 0,
+    "pages": 225,
+    "paired_records": 2924,
+    "pairs": 7030,
+    "prior_flagged_ids": 80,
+    "records": 223698
+  },
+  "pair_results": {
+    "boundary_or_indeterminate": 176,
+    "context_excluded": 2017,
+    "excludes_one_high_p": 5,
+    "includes_one_low_p": 21,
+    "invalid_or_unordered": 42,
+    "same_side": 4769
+  }
+}

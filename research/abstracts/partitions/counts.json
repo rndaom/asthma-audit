@@ -1,0 +1,12 @@
+{
+  "sha256": "7c1ebbf0ebce365a4d4cb98841af90e2503fe98bfd852b8b69d3b00cf831a00d",
+  "totals": {
+    "abstracts": 185213,
+    "interval_exclusions": 80,
+    "records": 223698,
+    "records_matched": 848,
+    "records_with_unequal_sets": 88,
+    "sets": 906,
+    "unequal_sets": 92
+  }
+}
