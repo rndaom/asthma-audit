@@ -2,6 +2,12 @@
 
 This is a metadata screen of open-access records in the [direct asthma inventory](../../data/README.md). It lists object names, file sizes and dates without retrieving article text, opening supplements, reading worksheet cells or collecting patient records. It does not evaluate research integrity or imply that a file contains usable data.
 
+## Which spreadsheets were tested?
+
+The checkpoint labeled 6,000 adds to a pilot of 563 unique article identifiers. At that point 6,562 identifiers had a listing and one returned an empty prefix. A listing can include many files. The first 1,792 spreadsheet or delimited-text file keys were divided among [the initial 100](content/), [another 490](content-next/), [642 additional keys](batch4000/README.md) and [560 further keys](batch6000/README.md). These numbers describe inventory coverage.
+
+In the last two batches, 103 selected aggregate files were opened. The first pass recorded checks in 69, found no eligible comparison in 32 and could not fully read two. Run `python -B research/supplements/batch_coverage.py` from the project root to reconcile the individual decisions, file sizes, tests and flags against the current inventory. Inspect the [pregnancy cohort comparison](../replications/pregnancy/README.md) for an example of how the article and the supplements were checked together.
+
 ## Method and audit trail
 
 Each record with `open_access=Y` gets a row in [article-status.csv](article-status.csv). The key is the source and ID from the input index, for example `MED:41557720`. Each distinct valid PMCID gets one [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/) prefix listing, including all returned versions and continuation pages. The query is [ListObjectsV2 with a version-delimited PMCID prefix](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12818737.). Replace the numeric identifier and retain the period. Listings are live. Each check date is UTC.

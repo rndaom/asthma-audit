@@ -1,0 +1,13 @@
+item,pmcid,rule,cell,severity,detail
+229,PMC7984952,static_parse,R0C0,parse_limit,ValueError: Unsupported continued strings
+356,PMC8569023,interval_bounds,R11C5,major,0.35 (1.03-1.76)
+356,PMC8569023,ci_p_wald,R19C3,major,1.89 (0.57-6.21) reported_p=< 0.001 vs wald_p=0.2961
+516,PMC9523419,formatting_typo,R7C4,minor,double_hyphen: 1.29 (0.81--2.06)
+516,PMC9523419,fraction_pct,R14C3,major,338/906 (36.2) (338/906=37.31%)
+520,PMC9523419,fraction_pct,R14C3,major,9/419 (2.3) (9/419=2.15%)
+355,PMC8569023,sum_check,R3C5,major,P1_BRC_sev: sum=142 vs header=141
+355,PMC8569023,sum_check,R3C5,major,P1_BRC_mpr: sum=142 vs header=141
+356,PMC8569023,ci_p_wald,R11C5,major,"0.35 (1.03-1.76) outside CI; wald_p(0.35)=1.58e-14 vs reported p=0.027; geom_mean=1.346, wald_p(1.35)=0.0281"
+516,PMC9523419,crude_2x2_or,R15C4,major,Early_persistent: rep=2.52 (1.62-3.92) vs crude_2x2_woolf(338/906)=2.407 (1.549-3.741) vs crude_2x2_woolf(328/906)=2.524 (1.624-3.924)
+516,PMC9523419,crude_2x2_or,R16C4,major,Early_remitting: rep=1.71 (1.20-2.45) vs crude_2x2_woolf(338/906)=1.634 (1.145-2.331) vs crude_2x2_woolf(328/906)=1.713 (1.200-2.445)
+516,PMC9523419,crude_2x2_or,R17C4,major,Late_onset: rep=1.88 (1.22-2.90) vs crude_2x2_woolf(338/906)=1.795 (1.165-2.767) vs crude_2x2_woolf(328/906)=1.882 (1.221-2.902)
