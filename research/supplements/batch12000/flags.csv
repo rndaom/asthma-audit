@@ -1,0 +1,28 @@
+item,pmcid,rule,cell,severity,detail
+36,PMC10186125,eq5d_sd_bounds,R4C6,high,"19–39 NC Female: printed 0.97 ± 0.54 (SD=0.54; adjacent M=0.03, F=0.54, T=0.04); consistent with a decimal-place/digit typo"
+36,PMC10186125,eq5d_sd_bounds,R9C10,high,"Total HC Total: printed 0.96 ± 0.8 (SD=0.8; adjacent M=0.07, F=0.09, T=0.8); consistent with a decimal-place/digit typo"
+37,PMC10186125,continuous_p_sd,R23C3:C5,moderate,"Duration of cough (mon): 34.6±5.2 (n=137) vs 54.1±13.7 (n=63), printed P=0.107; assuming SD gives Student P=3.81e-33, Welch P=7.80e-17; if SE instead of SD, t=1.33, P=0.185 (skew/non-parametric test also possible)"
+37,PMC10186125,missing_footnote_match,R11C3:C4,minor,"Asthma: printed 8 (5.8) and 14 (22.6); implied denominators d1=[137], d2=[62] (missing 1) vs footnote missing=0 (omitted from footnote *)"
+37,PMC10186125,npct_format,R36C4,note,Bronchial provocation test (+) (col 4): printed bare numeric '0.0' rather than n (%)
+71,PMC10359642,footnote_label,R30C1,note,"abbreviation footnote defines 'IL-5, interleukin-8' (mislabeled for interleukin-5)"
+82,PMC10442585,footnote_n_match,R21C1,minor,footnote reports n = 71 vs Others total n = 14 (repeats table header total)
+83,PMC10442585,footnote_n_match,R7C1,minor,footnote reports n = 29 vs Others total n = 2 (repeats table header total)
+84,PMC10442585,pct_check,R4C9,high,Female: printed 2.6% vs 2/2=100.00% (diff=-97.40 pp)
+296,PMC8563101,gm_ratio_consistency,R14C6,moderate,"SCCA2 Healthy vs. BA: printed 1.5 vs 10^|-0.07|=1.17 (diff=+0.33, ratio=1.28x)"
+296,PMC8563101,gm_ratio_consistency,R15C6,moderate,"SCCA2 Healthy vs. AR: printed 1.3 vs 10^|-0.02|=1.05 (diff=+0.25, ratio=1.24x)"
+296,PMC8563101,gm_ratio_consistency,R16C6,moderate,"SCCA2 Healthy vs. AD 1: printed 2.1 vs 10^|-0.24|=1.74 (diff=+0.36, ratio=1.21x)"
+296,PMC8563101,gm_ratio_consistency,R17C6,high,"SCCA2 Healthy vs. AD 2: printed 34.4 vs 10^|-1.38|=23.99 (diff=+10.41, ratio=1.43x)"
+296,PMC8563101,gm_ratio_consistency,R18C6,moderate,"SCCA2 BA vs. AR: printed 1.0 vs 10^|0.05|=1.12 (diff=-0.12, ratio=0.89x)"
+296,PMC8563101,gm_ratio_consistency,R19C6,moderate,"SCCA2 BA vs. AD 1: printed 2.0 vs 10^|-0.18|=1.51 (diff=+0.49, ratio=1.32x)"
+296,PMC8563101,gm_ratio_consistency,R20C6,high,"SCCA2 BA vs. AD 2: printed 31.2 vs 10^|-1.32|=20.89 (diff=+10.31, ratio=1.49x)"
+296,PMC8563101,gm_ratio_consistency,R21C6,moderate,"SCCA2 AR vs. AD 1: printed 2.1 vs 10^|-0.23|=1.70 (diff=+0.40, ratio=1.24x)"
+296,PMC8563101,gm_ratio_consistency,R22C6,high,"SCCA2 AR vs. AD 2: printed 33.2 vs 10^|-1.36|=22.91 (diff=+10.29, ratio=1.45x)"
+296,PMC8563101,gm_ratio_consistency,R23C6,high,"SCCA2 AD 1 vs. AD 2: printed 20.0 vs 10^|-1.14|=13.80 (diff=+6.20, ratio=1.45x)"
+296,PMC8563101,gm_ratio_transitivity,R16C6,minor,SCCA2 Healthy->BA->AD 1: C6 implied product=3.00 vs direct=2.10 (ratio=1.43x)
+296,PMC8563101,gm_ratio_transitivity,R17C6,minor,SCCA2 Healthy->BA->AD 2: C6 implied product=46.80 vs direct=34.40 (ratio=1.36x)
+296,PMC8563101,gm_ratio_transitivity,R16C6,minor,SCCA2 Healthy->AR->AD 1: C6 implied product=2.73 vs direct=2.10 (ratio=1.30x)
+296,PMC8563101,gm_ratio_transitivity,R17C6,minor,SCCA2 Healthy->AR->AD 2: C6 implied product=43.16 vs direct=34.40 (ratio=1.25x)
+296,PMC8563101,gm_ratio_transitivity,R17C6,minor,SCCA2 Healthy->AD 1->AD 2: C6 implied product=42.00 vs direct=34.40 (ratio=1.22x)
+296,PMC8563101,gm_ratio_transitivity,R20C6,minor,SCCA2 BA->AD 1->AD 2: C6 implied product=40.00 vs direct=31.20 (ratio=1.28x)
+296,PMC8563101,gm_ratio_transitivity,R22C6,minor,SCCA2 AR->AD 1->AD 2: C6 implied product=42.00 vs direct=33.20 (ratio=1.27x)
+585,PMC9880296,hr_log_ci_symmetry,R35C8,moderate,printed 1.56 (1.52–1.58): rounding box lo*hi max=2.4171 vs est^2 min=2.4180; symmetric upper bound=1.601 (check adjacent model columns)
