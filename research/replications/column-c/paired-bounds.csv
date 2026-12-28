@@ -1,0 +1,15 @@
+Table,Outcome,Arm,Pre mean,Pre SD,Post mean,Post SD,Reported t,Lowest possible abs(t),Highest possible abs(t),Outside rounding bounds
+6,CD3+,Combination,44.6,6.34,67.4,4.65,-8.25,16.637568,109.896251,True
+6,CD3+,Control,44.7,7.32,58.8,5.63,-2.67,8.709229,68.145274,True
+6,CD4+,Combination,29.8,5.56,42.8,5.06,-9.78,9.783925,215.541993,False
+6,CD4+,Control,28.3,5.25,38.9,7.48,-8.96,6.644718,38.85863,False
+6,CD8+,Combination,33.2,5.21,25.6,4.89,10.6,5.980903,200.25608,False
+6,CD8+,Control,32.7,6.18,28.5,5.12,9.78,2.922658,33.016865,False
+7,IgA,Combination,1.26,0.34,1.84,0.65,-7.23,4.595487,15.855774,False
+7,IgA,Control,1.27,0.32,1.48,0.63,-9.67,1.679637,5.912322,True
+7,IgM,Combination,9.08,1.56,11.8,1.06,-6.98,8.16955,45.658705,True
+7,IgM,Control,9.03,1.25,10.9,1.48,-9.56,5.34051,70.544755,False
+8,Thickness,Combination,2.16,0.46,0.84,0.65,8.26,9.429962,59.571127,True
+8,Thickness,Control,2.27,0.22,1.98,0.43,7.64,3.420352,12.093387,False
+8,Area,Combination,7.08,0.56,3.28,1.26,10.98,16.697244,44.517684,True
+8,Area,Control,7.03,0.25,4.39,1.68,11.56,10.929762,15.045763,False

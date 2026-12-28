@@ -1,0 +1,5 @@
+Outcome,Arm,Mean,SD,Table 2 obvious responders,Maximum zeros with sample SD,Maximum zeros with population SD,Minimum sample SD if responders are zeros
+Cough,Combination,0.56,0.54,38,31,31,0.663544
+Cough,Control,0.97,0.47,30,12,12,0.900369
+Nighttime,Combination,1.03,0.25,38,3,3,1.225464
+Nighttime,Control,2.89,0.98,30,6,6,2.691777

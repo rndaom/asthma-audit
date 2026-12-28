@@ -1,0 +1,9 @@
+46 printed pairs match archived HTML.
+df 64 128 failures 45 failures liberal tolerance 43 allowed one-sided too? False
+Maximum discrepancy between numerical integral and exact recurrence 3.179700946986941e-11
+Any compatible p anywhere for 9 test statistics
+df 64 128 failures 45 failures liberal tolerance 42 allowed one-sided too? True
+Maximum discrepancy between numerical integral and exact recurrence 3.179700946986941e-11
+Any compatible p anywhere for 9 test statistics
+df 30 200 failures 42 failures liberal tolerance 41 allowed one-sided too? True
+Any compatible p anywhere for 11 test statistics

@@ -1,0 +1,5 @@
+Table 2 reported chi-square 9.562, p=0.001
+Binary Pearson chi-square, df=1, p 2.1311475409836067 0.14433266686733806
+Two-sided Fisher exact p 0.2734989124657773
+Three-category Pearson chi-square, df=2, p 3.2374727668845313 0.198148925218179
+Reported t outside rounding bounds 30 of 32, including 16 of 16 after treatment
