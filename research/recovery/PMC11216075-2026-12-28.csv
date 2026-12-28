@@ -1,0 +1,5 @@
+pmcid,current_version,doi,current_license,current_retracted,url,result,sha256,tables,pairs,flags
+PMC11216075,PMC11216075.319,10.1002/ppul.26918,CC BY-NC,False,https://pmc-oa-opendata.s3.amazonaws.com/PMC11216075.1/PMC11216075.1.xml,HTTP_404,,,,
+PMC11216075,PMC11216075.319,10.1002/ppul.26918,CC BY-NC,False,https://pmc-oa-opendata.s3.amazonaws.com/PMC11216075.2/PMC11216075.2.xml,HTTP_404,,,,
+PMC11216075,PMC11216075.319,10.1002/ppul.26918,CC BY-NC,False,https://pmc-oa-opendata.s3.amazonaws.com/PMC11216075.319/PMC11216075.319.xml,parsed,53d26c658b8aaeacc5564d07b27731ff2e879819a19f86c4300c0555f29b6ee0,0,0,0
+PMC11216075,PMC11216075.319,10.1002/ppul.26918,CC BY-NC,False,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11216075/fullTextXML,parsed,a9f0aa7eb3a70f7f919c573580288bbb9a78a0a8f66c009ffadb28688cd24a6a,0,0,0
