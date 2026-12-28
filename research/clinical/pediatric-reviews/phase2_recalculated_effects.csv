@@ -1,0 +1,21 @@
+pmcid,locator,scenario,estimator,k_studies,total_n,estimate,ci_low,ci_high,I2,p_value,notes
+PMC7607222,Fig 3(a),Predose FEV1 change (L) (as-printed SE-as-SD),FE,2,546,-0.0300,-0.0337,-0.0263,0.0%,1.421e-56,"tau2=0.0000; Z=15.85; prints [-0.03, -0.03]"
+PMC7607222,Fig 3(a),Predose FEV1 change (L) (diagnostic independent-arm SE),FE,2,546,-0.0300,-0.0748,0.0148,0.0%,0.1897,tau2=0.0000; treats printed SD entries as independent arm SEs
+PMC7607222,Fig 3(a),Predose FEV1 change (L) (adjusted contrasts: Emeryk 95.35% CI + Ploszczuk predose),FE,2,532,-0.0233,-0.0568,0.0102,0.0%,0.1722,"tau2=0.0000; Emeryk -0.031 (-0.093, 0.031) n=102/99 PP; Ploszczuk predose -0.02 (-0.06, 0.02) n=166/165 EU CTR"
+PMC7607222,Fig 3(b),2h post-dose FEV1 change (L) (as-printed SE-as-SD),DL,2,546,-0.0081,-0.0247,0.0086,91.4%,0.3428,"tau2=0.0001; I2=91%; printed [-0.02, 0.01]"
+PMC7607222,Fig 3(b),2h post-dose FEV1 change (L) (adjusted contrasts: Emeryk + Ploszczuk 2h post-dose),FE,2,532,-0.0040,-0.0390,0.0310,0.0%,0.8222,"tau2=0.0000; Emeryk -0.017 (-0.089, 0.055); Ploszczuk 2h post-dose 0.00 (-0.04, 0.04)"
+PMC7607222,Fig 3(c),"PEFR change (L/min) (as-printed, primary SEs uncertain)",DL,2,546,1.6173,0.1967,3.0378,74.2%,0.02565,"tau2=0.7905; printed 1.62 [0.20, 3.04], Z=2.23, P=0.03"
+PMC7607222,Fig 3(c),PEFR exploratory: Ploszczuk Fig 7 SEs (3.69/3.71) only,DL,2,546,0.8211,-0.4137,2.0559,0.0%,0.1925,tau2=0.0000; uncertain: Emeryk Fig 6 does not report change-score SEs 4.43/4.78
+PMC7607222,Fig 3(c),PEFR exploratory: all four entries treated as SE,DL,2,546,1.7222,-6.0306,9.4749,0.0%,0.6633,tau2=0.0000; uncertain exploratory bound; model contrasts needed
+PMC7607222,Fig 5(a),2h FVC change (L) (as-printed SE-as-SD),FE,2,546,-0.0039,-0.0136,0.0058,0.0%,0.4299,tau2=0.0000; Emeryk wt=96.7%; already inconclusive
+PMC7607222,Fig 5(a),2h FVC change (L) (diagnostic SE + Ploszczuk T2 n=146/153),FE,2,510,-0.0017,-0.0509,0.0474,0.0%,0.9457,"tau2=0.0000; Ploszczuk Table 2 SD 0.2417/0.2544, n=146/153"
+PMC12519440,Fig 4H (Huang subset),Huang 2018 naive 3 entries sharing placebo (n=105),DL,3,217,-0.2217,-0.4889,0.0456,0.0%,0.1041,tau2=0.0000; triple-counted placebo
+PMC12519440,Fig 4H (Huang subset),Huang 2018 combined single entry (112 vs 35),Cohen_d,1,147,-0.2392,-0.6198,0.1413,0.0%,0.2179,tau2=0.0000; properly combined per Cochrane Table 6.5.a
+PMC12812725,Fig 4C,"PEF as-printed 3 studies (MD, mixed units)",DL,3,381,21.0121,-29.3994,71.4236,98.8%,0.414,"tau2=1933.3650; matches printed 21.01 [-29.40, 71.42], I2=99%"
+PMC12812725,Fig 4C,PEF L/min only (drop Xia 2022 75.48 vs 70.65),DL,2,289,28.8680,-56.8429,114.5788,98.0%,0.5092,tau2=3747.5942; homogeneous units; opposite directions
+PMC12812725,Fig 4C,PEF 3 studies on SMD scale,DL,3,381,0.8162,-0.5908,2.2232,97.5%,0.2555,tau2=1.5068; unit-invariant check
+PMC10696880,Fig 4A,Cough symptom score (6 studies),DL,6,585,-0.3334,-0.6701,0.0034,92.0%,0.05234,"tau2=0.1605; matches printed -0.33 [-0.67, 0.00], I2=92%"
+PMC10696880,Fig 4A,Cough symptom score (6 studies),REML-HKSJ,6,585,-0.3361,-0.7212,0.0489,,0.07481,tau2=0.1180; HKSJ uncertainty check
+PMC12384798,Fig 5,Hospitalization (all 8: 2 IV + 6 neb),DL-HKSJ,8,1987,0.7933,0.6545,0.9614,,0.02475,"tau2=0.0241; matches printed 0.79 [0.67, 0.94], I2=69%"
+PMC12384798,Fig 5,"Hospitalization (nebulized only, 6 studies)",DL-HKSJ,6,1926,0.8424,0.6836,1.0381,,0.08863,tau2=0.0177; excludes IV Ciarallo 1996/2000
+PMC8898822,Fig 2,"Asthma/wheeze (11 datasets, Berman split)",DL,11,3676,0.9058,0.7210,1.1379,27.6%,0.3953,"tau2=0.0370; matches printed OR=0.91 [0.72, 1.14], I2=28%"

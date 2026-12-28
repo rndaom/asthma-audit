@@ -1,0 +1,37 @@
+pmcid,locator,scenario,estimator,k_studies,total_n,estimate,ci_low,ci_high,I2,p_value,notes
+PMC10698450,Table 2,Response rate (binary),reported_table2,2,130,0.9692,0.9077,,,0.001,chi2=9.562 printed
+PMC10698450,Table 2,Response rate (binary),pearson_chi2_df1,2,130,0.9692,0.9077,,,0.14433266686733806,chi2=2.1311
+PMC10698450,Table 2,Response rate (binary),yates_chi2_df1,2,130,0.9692,0.9077,,,0.2735675558998416,chi2=1.1988
+PMC10698450,Table 2,Response rate (binary),fisher_exact_2sided,2,130,0.9692,0.9077,,,0.2734989124657773,exact hypergeometric
+PMC10698450,Table 2,Response rate (3-cat),pearson_chi2_df2,2,130,0.9692,0.9077,,,0.198148925218179,chi2=3.2375
+PMC6122559,Table I,Total effective rate,printed_t_test,2,56,0.9285,0.6785,,,0.4912794337282265,"printed P<0.05, t=0.693"
+PMC6122559,Table I,Total effective rate,pearson_chi2_df1,2,56,0.9285,0.6785,,,0.018550143984988474,chi2=5.5434 (label likely swapped)
+PMC6122559,Table I,Total effective rate,fisher_exact_2sided,2,56,0.9285,0.6785,,,0.040291267048770535,exact hypergeometric
+PMC8223044,Figure 1,"As-printed Fig 1 (15 studies, digitized CIs)",DL,15,,-0.0908,-0.6583,0.4767,96.1%,0.7539,"tau2=1.1466; matches printed Overall SMD=-0.09 (-0.66, 0.48), I2=96.1%"
+PMC8223044,Figure 1,"As-printed Fig 1 (15 studies, digitized CIs)",REML,15,,0.2034,-1.3721,1.7788,96.1%,0.8002,"tau2=9.5405; matches printed Overall SMD=-0.09 (-0.66, 0.48), I2=96.1%"
+PMC8223044,Figure 1,"As-printed Fig 1 (15 studies, digitized CIs)",REML-HKSJ,15,,0.2034,-1.6059,2.0127,96.1%,0.813,"tau2=9.5405; truncated HKSJ df=14; matches printed Overall SMD=-0.09 (-0.66, 0.48), I2=96.1%"
+PMC8223044,Figure 1,"As-printed Fig 1 (15 studies, digitized CIs)",FE,15,,-0.2210,-0.3263,-0.1158,96.1%,3.844e-05,"tau2=0.0000; matches printed Overall SMD=-0.09 (-0.66, 0.48), I2=96.1%"
+PMC8223044,Figure 1,"Fix Bilan sign/mag + drop Andino (14 studies, Kakarash kept)",DL,14,,-0.6284,-1.0485,-0.2083,93.3%,0.00337,tau2=0.5807; fixes Table 1 vs Fig 1 Bilan (+1.87 -> -0.531) and drops Andino (+11.48)
+PMC8223044,Figure 1,"Fix Bilan sign/mag + drop Andino (14 studies, Kakarash kept)",REML,14,,-0.6609,-1.3446,0.0229,93.3%,0.05817,tau2=1.6396; fixes Table 1 vs Fig 1 Bilan (+1.87 -> -0.531) and drops Andino (+11.48)
+PMC8223044,Figure 1,"Fix Bilan sign/mag + drop Andino (14 studies, Kakarash kept)",REML-HKSJ,14,,-0.6609,-1.4358,0.1140,93.3%,0.08832,tau2=1.6396; truncated HKSJ df=13; fixes Table 1 vs Fig 1 Bilan (+1.87 -> -0.531) and drops Andino (+11.48)
+PMC8223044,Figure 1,"Fix Bilan sign/mag + drop Andino (14 studies, Kakarash kept)",FE,14,,-0.3729,-0.4771,-0.2687,93.3%,2.301e-12,tau2=0.0000; fixes Table 1 vs Fig 1 Bilan (+1.87 -> -0.531) and drops Andino (+11.48)
+PMC8223044,Figure 1,Fix Bilan + drop Andino + fix el-Kholy n=22 & Uysalol n=73/75 (14 studies),DL,14,,-0.6254,-1.0369,-0.2140,93.2%,0.002889,tau2=0.5541; corrects primary-abstract denominators for el-Kholy and Uysalol
+PMC8223044,Figure 1,Fix Bilan + drop Andino + fix el-Kholy n=22 & Uysalol n=73/75 (14 studies),REML,14,,-0.6622,-1.3470,0.0226,93.2%,0.05804,tau2=1.6440; corrects primary-abstract denominators for el-Kholy and Uysalol
+PMC8223044,Figure 1,Fix Bilan + drop Andino + fix el-Kholy n=22 & Uysalol n=73/75 (14 studies),REML-HKSJ,14,,-0.6622,-1.4382,0.1137,93.2%,0.08813,tau2=1.6440; truncated HKSJ df=13; corrects primary-abstract denominators for el-Kholy and Uysalol
+PMC8223044,Figure 1,Fix Bilan + drop Andino + fix el-Kholy n=22 & Uysalol n=73/75 (14 studies),FE,14,,-0.3597,-0.4622,-0.2573,93.2%,5.95e-12,tau2=0.0000; corrects primary-abstract denominators for el-Kholy and Uysalol
+PMC8223044,Figure 1,Corrected 14 minus Ariaee (adults 10-50 yr) (13 studies),DL,13,,-0.6248,-1.0615,-0.1881,93.7%,0.005042,tau2=0.5826; strictly pediatric sample after removing mixed-age Ariaee
+PMC8223044,Figure 1,Corrected 14 minus Ariaee (adults 10-50 yr) (13 studies),REML,13,,-0.6641,-1.4072,0.0789,93.7%,0.07982,tau2=1.8035; strictly pediatric sample after removing mixed-age Ariaee
+PMC8223044,Figure 1,Corrected 14 minus Ariaee (adults 10-50 yr) (13 studies),REML-HKSJ,13,,-0.6641,-1.5114,0.1832,93.7%,0.1134,tau2=1.8035; truncated HKSJ df=12; strictly pediatric sample after removing mixed-age Ariaee
+PMC8223044,Figure 1,Corrected 14 minus Ariaee (adults 10-50 yr) (13 studies),FE,13,,-0.3463,-0.4510,-0.2416,93.7%,8.928e-11,tau2=0.0000; strictly pediatric sample after removing mixed-age Ariaee
+PMC8223044,Figure 1,Corrected 13 minus outliers Soliman (-4.87) & Wagdy (+1.19) & unverified Kakarash (10 studies),DL,10,,-0.3300,-0.5660,-0.0940,74.9%,0.006138,tau2=0.1003; sensitivity excluding extreme outliers and missing-SD Kakarash
+PMC8223044,Figure 1,Corrected 13 minus outliers Soliman (-4.87) & Wagdy (+1.19) & unverified Kakarash (10 studies),REML,10,,-0.3367,-0.5965,-0.0768,74.9%,0.0111,tau2=0.1300; sensitivity excluding extreme outliers and missing-SD Kakarash
+PMC8223044,Figure 1,Corrected 13 minus outliers Soliman (-4.87) & Wagdy (+1.19) & unverified Kakarash (10 studies),REML-HKSJ,10,,-0.3367,-0.6596,-0.0138,74.9%,0.04269,tau2=0.1300; truncated HKSJ df=9; sensitivity excluding extreme outliers and missing-SD Kakarash
+PMC8223044,Figure 1,Corrected 13 minus outliers Soliman (-4.87) & Wagdy (+1.19) & unverified Kakarash (10 studies),FE,10,,-0.2529,-0.3632,-0.1425,74.9%,7.07e-06,tau2=0.0000; sensitivity excluding extreme outliers and missing-SD Kakarash
+PMC8223044,Figure 1,Leave-out Soliman only from Corrected 13 (12 studies),DL,12,,-0.3356,-0.6481,-0.0231,87.4%,0.03529,tau2=0.2533; sensitivity checking influence of Soliman (-4.87)
+PMC8223044,Figure 1,Leave-out Soliman only from Corrected 13 (12 studies),REML,12,,-0.3371,-0.7268,0.0525,87.4%,0.08995,tau2=0.4215; sensitivity checking influence of Soliman (-4.87)
+PMC8223044,Figure 1,Leave-out Soliman only from Corrected 13 (12 studies),REML-HKSJ,12,,-0.3371,-0.7874,0.1132,87.4%,0.1276,tau2=0.4215; truncated HKSJ df=11; sensitivity checking influence of Soliman (-4.87)
+PMC8223044,Figure 1,Leave-out Soliman only from Corrected 13 (12 studies),FE,12,,-0.2814,-0.3868,-0.1760,87.4%,1.686e-07,tau2=0.0000; sensitivity checking influence of Soliman (-4.87)
+PMC8223044,Figure 2,Hair Zn as-printed (3 studies),DL,3,,-2.3171,-4.1244,-0.5098,95.6%,0.01197,"printed -2.32 (-4.12, -0.51), I2=95.6%"
+PMC8223044,Figure 2,Hair Zn drop Di Toro + fix el-Kholy n=22 (2 studies),DL,2,172,-0.9099,-1.4971,-0.3226,60.9%,0.002392,tau2=0.1148
+PMC8223044,Figure 2,Hair Zn drop Di Toro + fix el-Kholy n=22 (2 studies),REML,2,172,-0.9099,-1.4971,-0.3226,60.9%,0.002392,tau2=0.1148
+PMC8223044,Figure 2,Hair Zn drop Di Toro + fix el-Kholy n=22 (2 studies),FE,2,172,-0.8053,-1.1173,-0.4932,60.9%,4.226e-07,tau2=0.0000
