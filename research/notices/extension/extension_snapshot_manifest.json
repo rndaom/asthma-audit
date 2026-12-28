@@ -1,0 +1,114 @@
+{
+  "checked_date": "2026-12-28",
+  "parameters": {
+    "direct_from": "0100",
+    "direct_to": "0150",
+    "broad_from": "0125",
+    "broad_to": "0175",
+    "out_dir": "research/notices/extension"
+  },
+  "baseline_frozen_notice_keys": 1009,
+  "feeds": {
+    "direct": {
+      "summary_json": {
+        "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+        "first_total": 223698,
+        "last_total": 223698,
+        "unique_records": 200000,
+        "cursor_exhausted": false,
+        "latest_page_utc": "2026-12-28T19:36:12.016228+00:00",
+        "counts": {
+          "abstract": 91418,
+          "extracted": 27967,
+          "flags": 97,
+          "notices": 906,
+          "other": 1417,
+          "title": 107165
+        }
+      },
+      "selected_shards": [
+        {
+          "path": "data/direct/index-0100.csv",
+          "rows": 25000,
+          "notice_flag_1_rows": 65,
+          "sha256": "725290b49f2c2c1ab8ac013d413cd6227341ed97e3530a30f37e6426e26ba1bf"
+        },
+        {
+          "path": "data/direct/index-0125.csv",
+          "rows": 25000,
+          "notice_flag_1_rows": 30,
+          "sha256": "db75d9e24406bad2ef2c3050c0df6454427dfaf2cbed7aba91e39972f30cbcc7"
+        },
+        {
+          "path": "data/direct/index-0150.csv",
+          "rows": 25000,
+          "notice_flag_1_rows": 36,
+          "sha256": "1ec68c6f2fc8fb61d3a63351684f8ec402ea2b129d5cf21ff7a55045d56ad72b"
+        }
+      ],
+      "selected_raw_rows": 75000,
+      "selected_unique_records": 75000,
+      "selected_unique_notice_flag_1": 131
+    },
+    "broad": {
+      "summary_json": {
+        "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+        "first_total": 733096,
+        "last_total": 733096,
+        "unique_records": 226989,
+        "cursor_exhausted": false,
+        "latest_page_utc": "2026-12-28T19:36:14.515279+00:00",
+        "counts": {
+          "extracted": 0,
+          "flags": 0,
+          "notices": 1205,
+          "other": 173398,
+          "title": 53591
+        }
+      },
+      "selected_shards": [
+        {
+          "path": "data/broad/index-0125.csv",
+          "rows": 25000,
+          "notice_flag_1_rows": 126,
+          "sha256": "2f89e5715d41f0c5c001cd8fc3f9cba43df9ce13b89cd6298a3f0aa8741d0ba9"
+        },
+        {
+          "path": "data/broad/index-0150.csv",
+          "rows": 24995,
+          "notice_flag_1_rows": 98,
+          "sha256": "c3e0c3f63b9d508dc567eef752972eea822941cedc6db216ddabdef944e631e3"
+        },
+        {
+          "path": "data/broad/index-0175.csv",
+          "rows": 24997,
+          "notice_flag_1_rows": 119,
+          "sha256": "fad770258fadd0ce3d03fbe0c9cc4c630ff786e81d131d4cc81c0eaf065d0f6e"
+        }
+      ],
+      "selected_raw_rows": 74992,
+      "selected_unique_records": 74992,
+      "selected_unique_notice_flag_1": 343
+    }
+  },
+  "screen_counts": {
+    "direct_unique_notice_1": 131,
+    "broad_unique_notice_1": 343,
+    "union_unique_notice_1": 468,
+    "already_covered": 191,
+    "already_covered_by_reason": {
+      "master_direct": 175,
+      "master_linked": 4,
+      "reconciliation_frozen": 12
+    },
+    "truly_new_total": 277,
+    "truly_new_in_direct": 77,
+    "truly_new_broad_only": 200,
+    "truly_new_by_source": {
+      "MED": 235,
+      "PAT": 2,
+      "PMC": 38,
+      "PPR": 2
+    }
+  }
+}
