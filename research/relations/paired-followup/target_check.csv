@@ -1,0 +1,5 @@
+notice,candidate,pubmed_link,crossref_link,article_number_in_title,notice_authors,candidate_authors,exact_matches,same_ordered_list,crossref_url
+37524574,36030690,True,True,False,8,6,0,False,https://api.crossref.org/works/10.1016/j.intimp.2023.110640
+37524574,35247778,False,False,True,8,8,8,True,https://api.crossref.org/works/10.1016/j.intimp.2023.110640
+37544812,36030690,False,False,False,8,6,0,False,https://api.crossref.org/works/10.1016/j.intimp.2023.110702
+37544812,35247778,True,True,True,8,8,8,True,https://api.crossref.org/works/10.1016/j.intimp.2023.110702

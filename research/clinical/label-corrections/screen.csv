@@ -1,0 +1,7 @@
+pmid,query,hits,matching_ids_if_filtered
+28719697,CITES:28719697_MED,153,
+28719697,"CITES:28719697_MED AND (""1 puff daily"")",1,MED/29067403
+28719697,"CITES:28719697_MED AND (""2 inhalations once daily"")",1,MED/29067403
+40691008,CITES:40691008_MED,9,
+40691008,"CITES:40691008_MED AND (""leukotriene receptor agonist"" OR ""leucotriene receptor agonist"")",0,
+40691008,"CITES:40691008_MED AND (""leukotriene receptor antagonist"" OR ""leucotriene receptor antagonist"")",0,

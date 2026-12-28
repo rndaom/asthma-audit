@@ -1,0 +1,95 @@
+notice,initial,final,result,second,second_result
+40825604,https://doi.org/10.1136/bmj.r1735,https://www.bmj.com/lookup/doi/10.1136/bmj.r1735,HTTP 403,,
+42753763,https://doi.org/10.1016/s0140-6736(26)01874-x,https://linkinghub.elsevier.com/retrieve/pii/S014067362601874X,HTTP 200 redirect page,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01874-X/fulltext,HTTP 403
+16481587,https://doi.org/10.1165/ajrcmb.34.3.383,https://academic.oup.com/ajrcmb/article/34/3/383/8500493,HTTP 403,,
+16734626,https://doi.org/10.1111/j.1365-2249.2006.03124.x,https://academic.oup.com/cei/article/144/3/552/6458982,HTTP 403,,
+34625139,https://doi.org/10.1016/j.jaci.2021.07.004,https://linkinghub.elsevier.com/retrieve/pii/S0091674921011027,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(21)01102-7/fulltext,HTTP 403
+18028101,https://doi.org/10.1111/j.1365-2222.2007.02881.x,https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2222.2007.02881.x,HTTP 403,,
+41201424,https://doi.org/10.1016/j.jaci.2025.10.021,https://linkinghub.elsevier.com/retrieve/pii/S009167492501111X,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(25)01111-X/fulltext,HTTP 403
+30809859,https://doi.org/10.1111/all.13631,https://onlinelibrary.wiley.com/doi/10.1111/all.13631,HTTP 403,,
+29268999,https://doi.org/10.1016/j.annemergmed.2017.11.023,https://linkinghub.elsevier.com/retrieve/pii/S0196064417319169,HTTP 200 redirect page,https://www.annemergmed.com/article/S0196-0644(17)31916-9/fulltext,HTTP 403
+26181654,https://pubmed.ncbi.nlm.nih.gov/26181654/,https://pubmed.ncbi.nlm.nih.gov/26181654/,HTTP 203,,
+31477216,https://doi.org/10.1016/j.anai.2019.07.011,https://linkinghub.elsevier.com/retrieve/pii/S1081120619305113,HTTP 200 redirect page,https://www.annallergy.org/article/S1081-1206(19)30511-3/fulltext,HTTP 403
+33561933,https://doi.org/10.1016/j.jaci.2015.02.001,https://linkinghub.elsevier.com/retrieve/pii/S0091674915001074,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(15)00107-4/fulltext,HTTP 403
+26081264,https://doi.org/10.1111/all.12649,https://onlinelibrary.wiley.com/doi/10.1111/all.12649,HTTP 403,,
+27387361,https://doi.org/10.1111/all.12936,https://onlinelibrary.wiley.com/doi/10.1111/all.12936,HTTP 403,,
+26377055,https://doi.org/10.3109/02770903.2015.1093738,https://www.tandfonline.com/doi/full/10.3109/02770903.2015.1093738,HTTP 403,,
+27111274,https://doi.org/10.1111/all.12863,http://doi.wiley.com/10.1111/all.12863,HTTP 403,,
+26787635,https://pubmed.ncbi.nlm.nih.gov/26787635/,https://pubmed.ncbi.nlm.nih.gov/26787635/,HTTP 203,,
+26914212,https://doi.org/10.1159/000444155,https://karger.com/article/doi/10.1159/000444155,HTTP 403,,
+28211220,https://doi.org/10.1111/ped.13227,https://onlinelibrary.wiley.com/doi/10.1111/ped.13227,HTTP 403,,
+28001345,https://doi.org/10.1002/ppul.23652,http://doi.wiley.com/10.1002/ppul.23652,HTTP 403,,
+29508707,https://doi.org/10.1016/s2213-2600(18)30073-0,https://linkinghub.elsevier.com/retrieve/pii/S2213260018300730,HTTP 200 redirect page,https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(18)30073-0/fulltext,HTTP 403
+27931278,https://doi.org/10.2500/aap.2016.37.0802,http://www.ingentaconnect.com/content/10.2500/aap.2016.37.0802,HTTP 403,,
+28129032,https://doi.org/10.1080/02770903.2017.1280346,https://www.tandfonline.com/doi/full/10.1080/02770903.2017.1280346,HTTP 403,,
+28129033,https://doi.org/10.1080/02770903.2017.1280348,https://www.tandfonline.com/doi/full/10.1080/02770903.2017.1280348,HTTP 403,,
+28905455,https://doi.org/10.1111/all.13230,https://onlinelibrary.wiley.com/doi/10.1111/all.13230,HTTP 403,,
+29122171,https://doi.org/10.1016/j.jaip.2017.09.012,https://linkinghub.elsevier.com/retrieve/pii/S2213219817307377,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(17)30737-7/fulltext,HTTP 403
+28234043,https://doi.org/10.2500/aap.2017.38.0117,http://www.ingentaconnect.com/content/10.2500/aap.2017.38.0117,HTTP 403,,
+28215112,https://doi.org/10.1080/14740338.2017.1293334,https://www.tandfonline.com/doi/full/10.1080/14740338.2017.1293334,HTTP 403,,
+35934683,https://doi.org/10.1016/j.jaci.2022.05.013,https://linkinghub.elsevier.com/retrieve/pii/S0091674922007515,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(22)00751-5/fulltext,HTTP 403
+28562178,https://doi.org/10.1080/02770903.2017.1329264,https://www.tandfonline.com/doi/full/10.1080/02770903.2017.1329264,HTTP 403,,
+30859668,https://doi.org/10.1111/sms.13401,https://onlinelibrary.wiley.com/doi/10.1111/sms.13401,HTTP 403,,
+30912687,https://doi.org/10.1080/02770903.2019.1594011,https://www.tandfonline.com/doi/full/10.1080/02770903.2019.1594011,HTTP 403,,
+30527065,https://doi.org/10.1016/j.jaci.2018.10.004,https://linkinghub.elsevier.com/retrieve/pii/S0091674918314398,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(18)31439-8/fulltext,HTTP 403
+28947518,https://doi.org/10.2146/cor170006,https://academic.oup.com/ajhp/article/74/19/1520/5102635,HTTP 403,,
+29856328,https://doi.org/10.1016/s2213-2600(18)30208-x,https://linkinghub.elsevier.com/retrieve/pii/S221326001830208X,HTTP 200 redirect page,https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(18)30208-X/fulltext,HTTP 403
+29747979,https://doi.org/10.1016/j.jaip.2018.02.016,https://linkinghub.elsevier.com/retrieve/pii/S2213219818301156,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(18)30115-6/fulltext,HTTP 403
+30409251,https://doi.org/10.1016/j.jaci.2018.09.003,https://linkinghub.elsevier.com/retrieve/pii/S0091674918313496,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(18)31349-6/fulltext,HTTP 403
+30219175,https://doi.org/10.1016/j.anai.2018.07.023,https://linkinghub.elsevier.com/retrieve/pii/S1081120618305866,HTTP 200 redirect page,https://www.annallergy.org/article/S1081-1206(18)30586-6/fulltext,HTTP 403
+30095402,https://doi.org/10.2500/aap.2018.39.4152,http://www.ingentaconnect.com/content/10.2500/aap.2018.39.4152,HTTP 403,,
+33965095,https://doi.org/10.1016/j.jaci.2021.01.019,https://linkinghub.elsevier.com/retrieve/pii/S0091674921001639,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(21)00163-9/fulltext,HTTP 403
+37028900,https://doi.org/10.1016/j.jaci.2023.02.001,https://linkinghub.elsevier.com/retrieve/pii/S0091674923001458,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(23)00145-8/fulltext,HTTP 403
+30961400,https://doi.org/10.1080/15412555.2018.1526364,https://www.tandfonline.com/doi/full/10.1080/15412555.2018.1526364,HTTP 403,,
+30832890,https://doi.org/10.1016/j.jaip.2019.01.004,https://linkinghub.elsevier.com/retrieve/pii/S2213219819300509,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(19)30050-9/fulltext,HTTP 403
+31176383,https://doi.org/10.1016/j.jaci.2019.04.010,https://linkinghub.elsevier.com/retrieve/pii/S0091674919305433,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(19)30543-3/fulltext,HTTP 403
+30873726,https://doi.org/10.1111/resp.13515,https://onlinelibrary.wiley.com/doi/10.1111/resp.13515,HTTP 403,,
+31703765,https://doi.org/10.1016/j.jaci.2019.08.025,https://linkinghub.elsevier.com/retrieve/pii/S0091674919311182,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(19)31118-2/fulltext,HTTP 403
+32289212,https://doi.org/10.1002/ppul.24731,https://onlinelibrary.wiley.com/doi/10.1002/ppul.24731,HTTP 403,,
+32330376,https://doi.org/10.1111/bcpt.13400,https://onlinelibrary.wiley.com/doi/10.1111/bcpt.13400,HTTP 403,,
+31587796,https://doi.org/10.1016/j.jaci.2019.07.027,https://linkinghub.elsevier.com/retrieve/pii/S0091674919309765,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(19)30976-5/fulltext,HTTP 403
+31151869,https://doi.org/10.1016/s2352-4642(19)30162-2,https://linkinghub.elsevier.com/retrieve/pii/S2352464219301622,HTTP 200 redirect page,https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(19)30162-2/fulltext,HTTP 403
+31586539,https://doi.org/10.1016/j.anai.2019.08.008,https://linkinghub.elsevier.com/retrieve/pii/S1081120619305848,HTTP 200 redirect page,https://www.annallergy.org/article/S1081-1206(19)30584-8/fulltext,HTTP 403
+31833126,https://doi.org/10.1111/cea.13526,https://onlinelibrary.wiley.com/doi/10.1111/cea.13526,HTTP 403,,
+32145871,https://doi.org/10.1016/j.jaci.2019.12.005,https://linkinghub.elsevier.com/retrieve/pii/S0091674919317075,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(19)31707-5/fulltext,HTTP 403
+35667752,https://doi.org/10.1016/j.jaci.2022.04.016,https://linkinghub.elsevier.com/retrieve/pii/S0091674922005541,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(22)00554-1/fulltext,HTTP 403
+35396083,https://doi.org/10.1016/j.jaci.2022.01.018,https://linkinghub.elsevier.com/retrieve/pii/S0091674922000884,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(22)00088-4/fulltext,HTTP 403
+34366101,https://doi.org/10.1016/j.jaip.2021.06.001,https://linkinghub.elsevier.com/retrieve/pii/S2213219821006504,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(21)00650-4/fulltext,HTTP 403
+32578363,https://doi.org/10.1111/ped.14313,https://onlinelibrary.wiley.com/doi/10.1111/ped.14313,HTTP 403,,
+32771136,https://doi.org/10.1016/j.jaci.2020.06.005,https://linkinghub.elsevier.com/retrieve/pii/S0091674920308319,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(20)30831-9/fulltext,HTTP 403
+32389283,https://doi.org/10.1016/j.jaip.2020.02.026,https://linkinghub.elsevier.com/retrieve/pii/S2213219820301872,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(20)30187-2/fulltext,HTTP 403
+33812766,https://doi.org/10.1016/j.rmr.2021.03.007,https://linkinghub.elsevier.com/retrieve/pii/S0761842521001728,HTTP 200 redirect page,https://www.sciencedirect.com/science/article/pii/S0761842521001728,HTTP 403
+33429720,https://doi.org/10.1016/j.jaip.2020.10.039,https://linkinghub.elsevier.com/retrieve/pii/S2213219820311934,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(20)31193-4/fulltext,HTTP 403
+33218455,https://doi.org/10.1016/j.anai.2020.09.014,https://linkinghub.elsevier.com/retrieve/pii/S1081120620310371,HTTP 200 redirect page,https://www.annallergy.org/article/S1081-1206(20)31037-1/fulltext,HTTP 403
+35249638,https://doi.org/10.1016/j.jaci.2021.12.757,https://linkinghub.elsevier.com/retrieve/pii/S009167492102580X,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(21)02580-X/fulltext,HTTP 403
+37164579,https://doi.org/10.1016/j.chest.2023.03.020,https://linkinghub.elsevier.com/retrieve/pii/S0012369223004373,HTTP 200 redirect page,https://journal.chestnet.org/article/S0012-3692(23)00437-3/fulltext,HTTP 403
+38453297,https://doi.org/10.1016/j.jaci.2023.12.016,https://linkinghub.elsevier.com/retrieve/pii/S0091674923025502,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(23)02550-2/fulltext,HTTP 403
+34112496,https://doi.org/10.1016/j.jaip.2021.04.004,https://linkinghub.elsevier.com/retrieve/pii/S2213219821004293,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(21)00429-3/fulltext,HTTP 403
+34749956,https://doi.org/10.1016/j.jaip.2021.09.005,https://linkinghub.elsevier.com/retrieve/pii/S2213219821009843,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(21)00984-3/fulltext,HTTP 403
+33594932,https://doi.org/10.1080/10826084.2021.1884373,https://www.tandfonline.com/doi/full/10.1080/10826084.2021.1884373,HTTP 403,,
+34029380,https://doi.org/10.1111/bph.15483,https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bph.15483,HTTP 403,,
+34749955,https://doi.org/10.1016/j.jaip.2021.09.006,https://linkinghub.elsevier.com/retrieve/pii/S2213219821009855,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(21)00985-5/fulltext,HTTP 403
+35525569,https://doi.org/10.1016/j.jaci.2022.03.005,https://linkinghub.elsevier.com/retrieve/pii/S0091674922003426,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(22)00342-6/fulltext,HTTP 403
+34627545,https://doi.org/10.1016/j.jaip.2021.07.041,https://linkinghub.elsevier.com/retrieve/pii/S2213219821008825,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(21)00882-5/fulltext,HTTP 403
+34288756,https://doi.org/10.12968/bjon.2021.30.14.851,https://www.magonlinelibrary.com/doi/10.12968/bjon.2021.30.14.851,HTTP 403,,
+35060241,https://doi.org/10.1111/jpc.15800,https://onlinelibrary.wiley.com/doi/10.1111/jpc.15800,HTTP 403,,
+38453298,https://doi.org/10.1016/j.jaci.2024.01.006,https://linkinghub.elsevier.com/retrieve/pii/S0091674924000393,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(24)00039-3/fulltext,HTTP 403
+35688511,https://doi.org/10.1016/j.jaip.2022.05.001,https://linkinghub.elsevier.com/retrieve/pii/S2213219822004809,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(22)00480-9/fulltext,HTTP 403
+37334952,https://doi.org/10.1159/000530537,https://karger.com/article/doi/10.1159/000530537,HTTP 403,,
+35913493,https://doi.org/10.1001/jamapediatrics.2022.2518,https://jamanetwork.com/journals/jamapediatrics/fullarticle/2794917,HTTP 403,,
+37524574,https://doi.org/10.1016/j.intimp.2023.110640,https://linkinghub.elsevier.com/retrieve/pii/S1567576923009657,HTTP 200 redirect page,https://www.sciencedirect.com/science/article/pii/S1567576923009657,HTTP 403
+37030933,https://doi.org/10.1016/j.jaip.2023.03.001,https://linkinghub.elsevier.com/retrieve/pii/S2213219823002416,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(23)00241-6/fulltext,HTTP 403
+38065652,https://doi.org/10.1016/j.jaip.2023.10.033,https://linkinghub.elsevier.com/retrieve/pii/S2213219823011522,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(23)01152-2/fulltext,HTTP 403
+36746167,https://doi.org/10.1016/s2213-2600(23)00046-2,https://linkinghub.elsevier.com/retrieve/pii/S2213260023000462,HTTP 200 redirect page,https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(23)00046-2/fulltext,HTTP 403
+38065651,https://doi.org/10.1016/j.jaip.2023.10.032,https://linkinghub.elsevier.com/retrieve/pii/S2213219823011509,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(23)01150-9/fulltext,HTTP 403
+38986639,https://doi.org/10.1016/j.chest.2024.05.002,https://linkinghub.elsevier.com/retrieve/pii/S0012369224006664,HTTP 200 redirect page,https://journal.chestnet.org/article/S0012-3692(24)00666-4/fulltext,HTTP 403
+38972704,https://doi.org/10.1016/j.jaip.2024.06.007,https://linkinghub.elsevier.com/retrieve/pii/S2213219824006305,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(24)00630-5/fulltext,HTTP 403
+39368827,https://doi.org/10.1016/j.jaci.2024.07.010,https://linkinghub.elsevier.com/retrieve/pii/S0091674924007395,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(24)00739-5/fulltext,HTTP 403
+40266170,https://doi.org/10.1016/j.jaci.2025.04.014,https://linkinghub.elsevier.com/retrieve/pii/S0091674925004543,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(25)00454-3/fulltext,HTTP 403
+41786388,https://doi.org/10.1016/j.jaip.2026.01.017,https://linkinghub.elsevier.com/retrieve/pii/S2213219826000541,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(26)00054-1/fulltext,HTTP 403
+42678327,https://doi.org/10.1016/j.jaci.2026.08.006,https://linkinghub.elsevier.com/retrieve/pii/S0091674926005749,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(26)00574-9/fulltext,HTTP 403
+42012425,https://doi.org/10.1016/j.jaci.2026.04.004,https://linkinghub.elsevier.com/retrieve/pii/S0091674926002605,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(26)00260-5/fulltext,HTTP 403
+40780752,https://doi.org/10.1016/j.jaip.2025.07.001,https://linkinghub.elsevier.com/retrieve/pii/S2213219825006324,HTTP 200 redirect page,https://www.jaci-inpractice.org/article/S2213-2198(25)00632-4/fulltext,HTTP 403
+41549473,https://doi.org/10.5694/mja2.70137,https://onlinelibrary.wiley.com/doi/10.5694/mja2.70137,HTTP 403,,
+42429725,https://doi.org/10.1016/j.jaci.2026.06.014,https://linkinghub.elsevier.com/retrieve/pii/S0091674926004495,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(26)00449-5/fulltext,HTTP 403
+43222013,https://doi.org/10.1016/j.jaci.2026.11.015,https://linkinghub.elsevier.com/retrieve/pii/S0091674926008845,HTTP 200 redirect page,https://www.jacionline.org/article/S0091-6749(26)00884-5/fulltext,HTTP 403

@@ -1,0 +1,15 @@
+notice,status,source,assessment
+40825604,drug_class_label,https://www.bmj.com/content/390/bmj.r1735?tab=article-alert,The asthma guidance summary infographic incorrectly called a receptor antagonist an agonist. The notice addresses the label and gives no dose change.
+37334952,patient_privacy,https://karger.com/iaa/article/184/6/624/835709/Erratum-Anti-Ascaris-IgE-as-a-Risk-Factor-for,Supplementary tables 1 to 5 contained potentially identifiable patient information. The notice reports removal of that information and replacement of those tables.
+28947518,death_count_and_doi,https://academic.oup.com/ajhp/article/74/19/1520/5103321,The journal corrected the 2015 pediatric asthma death count on page 1391 to 219. The DOI deposited in PubMed leads to a poster announcement.
+16481587,author_name,https://academic.oup.com/ajrcmb/article/34/3/383/8500493,Author middle initial added to the Gob-5 paper.
+16734626,title_term,https://academic.oup.com/cei/article-abstract/144/3/552/6458982,The title used leptin in place of lectin in the name of the mannan-binding protein.
+26914212,author_name,https://karger.com/iaa/article-pdf/168/3/218/2967748/000444155.pdf,Author surname spelling corrected in the adult omalizumab study.
+35913493,author_name,https://jamanetwork.com/journals/jamapediatrics/fullarticle/2794917,Name corrected in byline and contribution statement.
+42753763,ungraded,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01874-X/fulltext,CARE trial linkage verified. Journal landing page HTTP 403. Public searches for notice DOI and study name did not establish the corrected detail.
+26181654,ungraded,https://www.mp.pl/paim/issue/article/2924/,Publisher record matches 2015 issue 6 pages 482–483. Journal PDF returned a 307 redirect loop. Legacy PDF HTTP 403.
+26787635,ungraded,https://www.mp.pl/paim/issue/article/3226/,Publisher record matches 2015 issue 12 page 954. Journal PDF returned a 307 redirect loop. Legacy PDF HTTP 403.
+18028101,ungraded,https://pubmed.ncbi.nlm.nih.gov/18028101/,Title indicates a methods correction across several articles. No exact change verified.
+37524574,ungraded,https://api.crossref.org/works/10.1016/j.intimp.2023.110640,Target conflict. Both bibliographic links point to asthma but the title and eight authors match a rheumatoid arthritis paper. Full notice content unverified.
+37164579,ungraded,https://pubmed.ncbi.nlm.nih.gov/37164579/,Title cites 2022 but volume 159 issue 2 pages 496–506 of the linked article are from 2021. No substantive edit verified.
+33812766,ungraded,https://api.crossref.org/works/10.1016/j.rmr.2021.03.007,Notice title concerns an award. The publisher links an asthma paper but the correction text is unverified.
