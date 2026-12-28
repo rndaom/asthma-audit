@@ -42,6 +42,8 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 ## Additional checks
 
+- The [never-smoker analysis](research/replications/tyg/README.md) tests whether one study’s event counts and hazard ratios can describe the same groups. The [correction pairs](research/relations/paired/README.md) and [erratum references without IDs](research/relations/unkeyed/README.md) distinguish confirmed links from search leads.
+
 - [Clinical reviews and guidelines](research/clinical/README.md) include an independent [zinc sensitivity analysis](research/clinical/zinc-sensitivity/report.md). Its conclusions depend on which studies and uncertainty methods are used.
 - The [international trial index](research/registries/international/README.md) links 9,763 WHO representatives to national records. The 4,923 matching WHO rows refer to 4,918 distinct US IDs after aliases are merged.
 - [Notice reconciliation](research/notices/reconciliation/RECONCILIATION_REPORT.md) separates corrections, false matches and missing data. An [article-side check](research/relations/README.md) found further journal warnings, including one for an [infant feeding study included in a 2024 meta-analysis](research/enforcement/formula.md). The [citation follow-up](research/notices/downstream/DOWNSTREAM_REPORT.md) distinguishes references from affirmative use. A bibliography entry cannot tell us what the authors believed.
