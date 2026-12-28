@@ -1,0 +1,121 @@
+screen,reason,source,id,doi,year,language,title_style,visible_term,vernacular_field,vernacular_term,notice,source_url
+priority,notice-personal-name,MED,42549135,10.1183/23120541.51577-2025,2026,eng,unmarked,asma,absent,,Published Erratum|correction,https://europepmc.org/article/MED/42549135
+asthma,asthma-conference,PMC,PMC12806607,,,eng,unmarked,asma,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12806607/
+asthma,asthma-conference,PMC,PMC12806669,,,eng,unmarked,asma,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12806669/
+asthma,asthma-fact-sheet,MED,35951847,,1994,eng,unmarked,asma,unavailable,,,https://europepmc.org/article/MED/35951847
+asthma,asthma-report-overlap,PMC,PMC12806674,10.5327/2237-9622.2025.v34s1.122,,eng,unmarked,asma,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12806674/
+asthma,asthma-report-overlap,PMC,PMC12806676,10.5327/2237-9622.2025.v34s1.227,,eng,unmarked,asma,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12806676/
+asthma,asthma-title,MED,40401770,,2025,swe,unmarked,astma,present,astma,,https://europepmc.org/article/MED/40401770
+asthma,asthma-title,PMC,PMC7148847,,2011,fra,unmarked,asthme,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7148847/
+asthma,asthma-title,PMC,PMC7711611,,2020,nld,unmarked,astma,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7711611/
+asthma,asthma-title,PMC,PMC8111404,,2021,fra,unmarked,asthme,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8111404/
+asthma,asthma-title,PMC,PMC9126030,,2022,fra,unmarked,asthme,outside MED,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC9126030/
+asthma,asthma-vernacular,MED,21163397,10.1016/j.rmr.2010.10.002,2010,fre,bracketed,not visible,present,asthme,,https://europepmc.org/article/MED/21163397
+asthma,asthma-vernacular,MED,25735671,10.17992/lbl.2015.03.16,2015,ice,bracketed,not visible,present,astma,,https://europepmc.org/article/MED/25735671
+other,adherence-instrument,MED,41877857,10.2147/ppa.s603658,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/41877857
+other,aerospace-association,MED,11211048,,2001,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/11211048
+other,aerospace-association,MED,14620485,,2003,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/14620485
+other,aerospace-association,MED,1741728,,1991,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/1741728
+other,aerospace-association,MED,23617027,,2013,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/23617027
+other,aerospace-association,MED,24479266,10.3357/asem.3906.2014,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/24479266
+other,aerospace-association,MED,24490290,,2013,rus,bracketed,asma,absent,,,https://europepmc.org/article/MED/24490290
+other,aerospace-association,MED,24783630,,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/24783630
+other,aerospace-association,MED,24919395,,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/24919395
+other,aerospace-association,MED,25329956,,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25329956
+other,aerospace-association,MED,25479273,,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25479273
+other,aerospace-association,MED,25565525,10.3357/amhp.01pp.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25565525
+other,aerospace-association,MED,25945477,,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25945477
+other,aerospace-association,MED,25945478,,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25945478
+other,aerospace-association,MED,25945549,10.3357/amhp.04pp.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25945549
+other,aerospace-association,MED,25945668,10.3357/amhp.4225.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25945668
+other,aerospace-association,MED,26099131,10.3357/amhp.4223.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26099131
+other,aerospace-association,MED,26099132,10.3357/amhp.4221.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26099132
+other,aerospace-association,MED,26102148,10.3357/amhp.4222.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26102148
+other,aerospace-association,MED,26102149,10.3357/amhp.4224.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26102149
+other,aerospace-association,MED,26607586,,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26607586
+other,aerospace-association,MED,26607587,,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26607587
+other,aerospace-association,MED,26607803,,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26607803
+other,aerospace-association,MED,26630046,10.3357/amhp.12pp.2015,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26630046
+other,aerospace-association,MED,26735226,10.3357/amhp.01pp.2016,2016,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26735226
+other,aerospace-association,MED,27634601,10.3357/amhp.08pp.2016,2016,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/27634601
+other,aerospace-association,MED,27662344,10.3357/amhp.10pp.2016,2016,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/27662344
+other,aerospace-association,MED,28095949,10.3357/amhp.2pp.2017,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28095949
+other,aerospace-association,MED,28323581,10.3357/amhp.12pp.2016,2016,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28323581
+other,aerospace-association,MED,28539158,,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28539158
+other,aerospace-association,MED,28641692,,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28641692
+other,aerospace-association,MED,29789098,,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/29789098
+other,aerospace-association,MED,30020051,10.3357/amhp.8pp.2018,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30020051
+other,aerospace-association,MED,30020067,,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30020067
+other,aerospace-association,MED,30126508,10.3357/amhp.9pp.2018,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30126508
+other,aerospace-association,MED,30219111,10.3357/amhp.8910pp.2018,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30219111
+other,aerospace-association,MED,30352645,10.3357/amhp.8911pp.2018,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30352645
+other,aerospace-association,MED,30487020,10.3357/amhp.12pp.2018,2018,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30487020
+other,aerospace-association,MED,30579370,10.3357/amhp.901pp.2019,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30579370
+other,aerospace-association,MED,30670114,10.3357/amhp.902pp.2019,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30670114
+other,aerospace-association,MED,30880663,10.3357/amhp.903pp.2019,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30880663
+other,aerospace-association,MED,30880673,,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30880673
+other,aerospace-association,MED,30880674,,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30880674
+other,aerospace-association,MED,30922421,10.3357/amhp.904pp.2019,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/30922421
+other,aerospace-association,MED,31023401,10.3357/amhp.905pp.2019,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/31023401
+other,aerospace-association,MED,31101150,,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/31101150
+other,aerospace-association,MED,34686251,,2021,eng,unmarked,asma,unavailable,,,https://europepmc.org/article/MED/34686251
+other,aerospace-association,MED,34686252,,2021,eng,unmarked,asma,unavailable,,,https://europepmc.org/article/MED/34686252
+other,aerospace-association,MED,35337414,,2022,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/35337414
+other,aerospace-association,MED,35337415,,2022,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/35337415
+other,aerospace-association,MED,38176045,10.3357/amhp.9412pp.2023,2023,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/38176045
+other,aerospace-association,MED,38356123,,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/38356123
+other,aerospace-association,MED,38486314,10.3357/amhp.954pp.2024,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/38486314
+other,aerospace-association,MED,39075692,,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/39075692
+other,aerospace-association,MED,39075699,,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/39075699
+other,aerospace-association,MED,39960395,10.3357/amhp.pp9602.2025,2025,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/39960395
+other,aerospace-association,MED,40029348,10.3357/amhp.963pp.2025,2025,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/40029348
+other,aerospace-association,MED,40925627,10.3357/amhp.969pp.2025,2025,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/40925627
+other,aerospace-association,MED,41592729,10.3357/amhp.9702pp.2026,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/41592729
+other,aerospace-association,MED,41698664,10.3357/amhp.9703pp.2026,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/41698664
+other,aerospace-association,MED,43172927,10.3357/amhp.pp9711.2026,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/43172927
+other,aerospace-association,MED,43180195,10.3357/amhp.pp9709.2026,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/43180195
+other,aerospace-association,MED,9056037,,1997,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/9056037
+other,antibody,MED,22206849,10.1016/j.clinre.2011.10.012,2012,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/22206849
+other,antibody,MED,26273437,10.1002/ccr3.57,2015,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/26273437
+other,antibody,MED,28337446,10.1155/2017/2456916,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28337446
+other,antibody,MED,42015972,10.1155/crgm/3494971,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/42015972
+other,cardiac,MED,13377603,,1956,rus,bracketed,not visible,present,astmy,,https://europepmc.org/article/MED/13377603
+other,cardiac,MED,14123226,,1963,rus,bracketed,not visible,present,astmy,,https://europepmc.org/article/MED/14123226
+other,chemistry,MED,22717977,10.2967/jnumed.111.102236,2012,eng,unmarked,not visible,absent,,,https://europepmc.org/article/MED/22717977
+other,chemistry,MED,22993874,,2004,eng,unmarked,asma,unavailable,,,https://europepmc.org/article/MED/22993874
+other,chemistry,MED,24273448,10.1002/ejic.201200599,2012,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/24273448
+other,chemistry,MED,25177379,10.1007/s13139-014-0270-8,2014,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/25177379
+other,chemistry,MED,37375385,10.3390/molecules28124830,2023,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/37375385
+other,hay-fever,MED,13060900,,1953,und,bracketed,not visible,present,asma,,https://europepmc.org/article/MED/13060900
+other,hay-fever,MED,13068904,,1953,und,bracketed,not visible,present,,,https://europepmc.org/article/MED/13068904
+other,marker,MED,28533055,10.1016/j.clbc.2017.04.007,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/28533055
+other,marker,MED,29033846,10.3389/fphys.2017.00739,2017,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/29033846
+other,marker,MED,34052675,10.1016/j.acthis.2021.151731,2021,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/34052675
+other,microbial-protein,MED,19346309,10.1128/jb.01592-08,2009,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/19346309
+other,microbial-protein,MED,31607262,10.1186/s12860-019-0226-z,2019,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/31607262
+other,microbial-protein,MED,37455811,10.1177/25152564231185931,2023,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/37455811
+other,microbial-protein,MED,38305166,10.1128/msphere.00677-23,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/38305166
+other,microbial-protein,MED,40970438,10.1002/pro.70227,2025,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/40970438
+other,microbial-protein,MED,42699000,10.1177/25152564261484576,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/42699000
+other,microbial-protein,MED,7476172,10.1111/j.1365-2958.1995.tb02439.x,1995,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/7476172
+other,microbial-protein,MED,8866482,10.1111/j.1365-2958.1996.tb02568.x,1996,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/8866482
+other,microbial-protein,PPR,PPR1082559,10.1101/2025.09.09.675180,2025,unknown,unmarked,asma,outside MED,,,https://europepmc.org/article/PPR/PPR1082559
+other,morphometry,MED,10194638,10.1046/j.1365-2605.1999.00148.x,1999,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/10194638
+other,morphometry,MED,10732059,10.1016/s0093-691x(98)00069-7,1998,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/10732059
+other,morphometry,MED,16727794,10.1016/0093-691x(95)00286-h,1995,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/16727794
+other,morphometry,MED,7539416,10.1002/j.1939-4640.1995.tb01736.x,1995,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/7539416
+other,personal-name,MED,11811201,10.1353/rah.2001.0066,2001,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/11811201
+other,personal-name,MED,33213983,10.1016/j.tim.2020.10.006,2021,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/33213983
+other,personal-name,MED,36800750,,2023,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/36800750
+other,personal-name,MED,36800751,,2023,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/36800751
+other,personal-name,MED,38245240,10.1016/s0140-6736(24)00090-4,2024,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/38245240
+other,personal-name,MED,42779441,10.1002/jcph.70279,2026,eng,unmarked,asma,absent,,,https://europepmc.org/article/MED/42779441
+uncertain,title-conflict,MED,13186314,,1954,und,bracketed,not visible,present,asma|asma brônquica,,https://europepmc.org/article/MED/13186314
+uncertain,title-conflict,MED,2593742,,1989,swe,bracketed,not visible,present,astma,,https://europepmc.org/article/MED/2593742
+uncertain,wheezing-uncertain,MED,27097575,10.7499/j.issn.1008-8830.2016.04.007,2016,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/27097575
+uncertain,wheezing-uncertain,MED,27655539,10.7499/j.issn.1008-8830.2016.09.009,2016,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/27655539
+uncertain,wheezing-uncertain,MED,27817771,10.7499/j.issn.1008-8830.2016.11.007,2016,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/27817771
+uncertain,wheezing-uncertain,MED,27974117,10.7499/j.issn.1008-8830.2016.12.011,2016,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/27974117
+uncertain,wheezing-uncertain,MED,27974118,10.7499/j.issn.1008-8830.2016.12.012,2016,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/27974118
+uncertain,wheezing-uncertain,MED,32933630,10.7499/j.issn.1008-8830.2003278,2020,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/32933630
+uncertain,wheezing-uncertain,MED,34020730,10.7499/j.issn.1008-8830.2011106,2021,chi,bracketed,not visible,absent,,,https://europepmc.org/article/MED/34020730
