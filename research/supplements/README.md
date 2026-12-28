@@ -8,6 +8,8 @@ The checkpoint labeled 6,000 adds to a pilot of 563 unique article identifiers. 
 
 In the last two batches, 103 selected aggregate files were opened. The first pass recorded checks in 69, found no eligible comparison in 32 and could not fully read two. Run `python -B research/supplements/batch_coverage.py` from the project root to reconcile the individual decisions, file sizes, tests and flags against the current inventory. Inspect the [pregnancy cohort comparison](../replications/pregnancy/README.md) for an example of how the article and the supplements were checked together.
 
+The [follow-up on 32 files](null-checks/README.md) applied tests to 30 more workbooks. Two files are qualitative or reference tables with no applicable test. A [separate reader](../replications/korean-supplements/biff8_continued_note.md) recovered the two files with split text records. The combined review includes substantive and minor discrepancies, conditional checks and files without an applicable test. The [mortality and allergy comparison](../replications/korean-supplements/README.md) checks the interpretation of selected findings against the main articles.
+
 ## Method and audit trail
 
 Each record with `open_access=Y` gets a row in [article-status.csv](article-status.csv). The key is the source and ID from the input index, for example `MED:41557720`. Each distinct valid PMCID gets one [PMC Cloud Service](https://pmc.ncbi.nlm.nih.gov/tools/cloud/) prefix listing, including all returned versions and continuation pages. The query is [ListObjectsV2 with a version-delimited PMCID prefix](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12818737.). Replace the numeric identifier and retain the period. Listings are live. Each check date is UTC.
