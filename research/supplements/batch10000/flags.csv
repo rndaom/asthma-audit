@@ -1,0 +1,9 @@
+item,pmcid,rule,cell,severity,detail
+202,PMC11450442,hr_ci_log_symmetry,R11C5,moderate,"Juvenile idiopathic arthritis: aHR=1.235 [1.084,1.452] log_asym=1.24x (dl=0.1304, du=0.1619; sym upper=1.407; Cox CI may be mildly asymmetric if sparse)"
+202,PMC11450442,incidence_rate,R22C3,high,Polymyositis/dermatomyositis (exposed): 40/49.1=0.815 vs printed 0.29 (diff=-0.525); 0.29 matches unexposed row 14/49.2=0.285
+202,PMC11450442,incidence_rate,R22C4,high,Polymyositis/dermatomyositis (unexposed): 14/49.2=0.285 vs printed 0.75 (diff=+0.465); 0.75 matches SLE unexposed R21C4 directly above (37/49.1=0.75)
+202,PMC11450442,hr_ci_log_symmetry,R24C5,moderate,"Sjögren’s syndrome: aHR=1.668 [0.982,2.333] log_asym=1.58x (dl=0.5298, du=0.3355; sym upper=2.833; Cox CI may be mildly asymmetric if sparse)"
+202,PMC11450442,incidence_rate,R53C3,high,IgA nephropathy (exposed): 443/48.7=9.097 vs printed 9.82 (diff=+0.723)
+353,PMC11982636,count_pct,R5C4,minor,H1 antihistamine: 28/74=37.84% vs printed 38.4% (diff=+0.56pp); matches denominator 73 (1 missing response undisclosed in header n=74)
+353,PMC11982636,count_pct,R7C3,high,"Leukotriene antagonist: 10/48=20.83% vs printed 10.8% (diff=-10.03pp); 10/48=20.83%, consistent with digit typo 10.8 for 20.8"
+353,PMC11982636,count_pct,R9C4,minor,None: 45/74=60.81% vs printed 61.6% (diff=+0.79pp); matches denominator 73 (1 missing response undisclosed in header n=74)
