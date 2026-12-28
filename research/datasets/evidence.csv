@@ -1,0 +1,14 @@
+dataset_doi,paper_doi,check,source,locator,disposition
+10.6084/m9.figshare.5241058,10.1159/000053705,erratum,https://karger.com/iaa/article-pdf/157/2/212/2963277/000335957.pdf#page=1,Erratum at bottom of page 212,Journal identifies earlier publication of the material. Link PMID 10903223 to PMID 11306963 before pooling.
+10.6084/m9.figshare.5241907,10.1159/000442668,erratum,https://pubmed.ncbi.nlm.nih.gov/26914212/,ErratumFor note,Author spelling only.
+10.6084/m9.figshare.3159679,10.3109/02770903.2016.1161049,withdrawal,https://api.datacite.org/dois/10.6084/m9.figshare.3159679,titles,Withdrawal of treatment. No publication status signal from this term.
+10.6084/m9.figshare.c.3901270_d2,10.1186/s12890-017-0471-x,erratum,https://doi.org/10.1186/s12890-017-0502-7,Correction opening paragraph,Three author name spellings.
+10.6084/m9.figshare.20364919,10.1186/s12873-022-00691-9,erratum,https://doi.org/10.1186/s12873-022-00700-x,Correction opening paragraph,Author affiliation.
+10.17632/8s8mtg6m4y.1,10.1016/j.biopha.2019.108786,erratum,https://pubmed.ncbi.nlm.nih.gov/33243598/,ErratumFor citation,Notice verified. Scope unresolved from index. Check full corrigendum DOI 10.1016/j.biopha.2020.111018 before using results.
+10.6084/m9.figshare.6045353,10.1590/0004-282x20180010,erratum,https://doi.org/10.1590/0004-282x20180010err,Author lists before and after,Author spelling.
+10.6084/m9.figshare.26993683,10.1186/s12967-024-05100-2,erratum,https://doi.org/10.1186/s12967-024-05139-1,Publisher correction opening paragraph,Corresponding author designation.
+10.6084/m9.figshare.26409957,10.1186/s12950-024-00399-6,erratum,https://doi.org/10.1186/s12950-024-00401-1,Correction opening paragraph,Typesetting of author names in PDF.
+10.7910/dvn/u39chc,10.3389/fphar.2022.767917,reverse link,https://pmc.ncbi.nlm.nih.gov/articles/PMC8885990/,Data availability statement,Article explicitly cites Harvard Dataverse dataset.
+10.7910/dvn/y7bvqy,10.1111/evj.14414,reverse link,https://pmc.ncbi.nlm.nih.gov/articles/PMC11982436/,Data availability statement,Article explicitly cites Harvard Dataverse dataset. Equine study.
+10.6084/m9.figshare.23273319,10.1186/s12864-023-09400-7,reference timing,https://api.figshare.com/v2/articles/23273319,resource_doi,Parent article identified independently of the references.
+10.6084/m9.figshare.23273319,10.1080/21655979.2021.1996315,reference timing,https://pmc.ncbi.nlm.nih.gov/articles/PMC11633127/,Notice publication date and original DOI,Referenced article retracted in February 2024 after the June 2023 deposit.
