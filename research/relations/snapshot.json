@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "access_N": 158205,
+    "access_Y": 41795,
+    "records_with_links": 19355
+  },
+  "cursor_exhausted": false,
+  "first_page_utc": "2026-12-28T18:55:19.821226+00:00",
+  "first_total": 223698,
+  "inputs_sha256": {
+    "research/notices/master_notices_audit.csv": "9ef925570281c86467f8c2693eebede211827f013a9eb505f4e2293c33443993",
+    "research/notices/reconciliation/notice_zero_master_audit.csv": "35ed618976961db6dce1847b8ac6364000b0256e5cf0485d276e008a305f6d65",
+    "research/notices/reconciliation/reconciliation_master.csv": "30ca282d1e83677f5e30189817c6841eccaae8e7626d755c43bcfc89fd09ba06",
+    "research/registries/publication-notices.csv": "a4b2d210d7c35dbe58801830ac246e90eec3b3755e41fb151d0a23ec6dbf804d",
+    "scripts/inventory.py": "35ed540e3d577ce2e70936157bf8bcc7fceb928d870968935e70b9b666b5459a",
+    "scripts/screen.py": "1e53cb5034a55395f27f6594ce9c2c51216f3ef9cfc38b5076d9fa6a6ddc543a"
+  },
+  "last_page_utc": "2026-12-28T19:36:12.016228+00:00",
+  "last_total": 223698,
+  "missing_link_id": 1032,
+  "page_count": 200,
+  "pairs": {
+    "concern": 14,
+    "erratum": 1184,
+    "reprint": 23,
+    "republication": 4,
+    "retraction": 146,
+    "retraction_republication": 1,
+    "update": 350
+  },
+  "query": "TITLE_ABS:asthma* AND FIRST_IDATE:[1000-01-01 TO 2026-12-28]",
+  "uncompressed_pages_sha256": "75d23e0cf3e9adee78ea7df901a229c9a892decb2788fafeed512bf8becf2823",
+  "unique": 200000,
+  "withdrawal_updates": 5
+}

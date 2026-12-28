@@ -1,0 +1,6 @@
+event,target,linked_record,cached_link_from,target_oa,target_flag,linked_oa,linked_flag,target_history,linked_history,target_url,linked_url
+update,MED:12137648,MED:21735389,linked|target,N,0,N,1,EXT-096,EXT-088,https://europepmc.org/article/MED/12137648,https://europepmc.org/article/MED/21735389
+update,MED:12137717,MED:17636737,linked|target,N,0,N,1,,,https://europepmc.org/article/MED/12137717,https://europepmc.org/article/MED/17636737
+update,MED:17443554,MED:20927739,linked|target,N,0,N,1,EXT-090,,https://europepmc.org/article/MED/17443554,https://europepmc.org/article/MED/20927739
+update,MED:19160185,MED:24155047,linked|target,N,0,N,1,EXT-087*|EXT-089,EXT-087,https://europepmc.org/article/MED/19160185,https://europepmc.org/article/MED/24155047
+update,MED:28293923,MED:28542713,linked|target,N,0,N,1,EXT-086|NZ-007,DIR-U026,https://europepmc.org/article/MED/28293923,https://europepmc.org/article/MED/28542713

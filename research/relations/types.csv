@@ -1,0 +1,23 @@
+relation,count,event,carrying_record
+Associated dataset,5,excluded,
+Associated publication,4,excluded,
+Comment in,11081,excluded,
+Comment on,5733,excluded,
+Erratum for,457,erratum,linked
+Erratum in,2194,erratum,target
+Expression of concern for,6,concern,linked
+Expression of concern in,14,concern,target
+Original report in,11,excluded,
+Preprint in,1567,excluded,
+Preprint of,1623,excluded,
+Reprint in,22,reprint,target
+Reprint of,23,reprint,linked
+Republished from,5,republication,linked
+Republished in,4,republication,target
+Retractedand republished from,1,retraction_republication,linked
+Retractedand republished in,1,retraction_republication,target
+Retraction in,151,retraction,target
+Retraction of,66,retraction,linked
+Summary for patients in,21,excluded,
+Update in,204,update,target
+Update of,338,update,linked
