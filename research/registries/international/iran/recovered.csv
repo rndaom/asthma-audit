@@ -1,0 +1,8 @@
+IRCTID,NCT,PMID,link_basis,review,URL
+IRCT201209302695N4,,33628717,explicit Methods,ACT matches and FeNO hierarchy varies by section,https://pubmed.ncbi.nlm.nih.gov/33628717/
+IRCT201408052695N6,,28210282,probable by drug and ACT values,Methods instead cites propolis identifier IRCT201209302695N4,https://pubmed.ncbi.nlm.nih.gov/28210282/
+IRCT201108042695N3,,32411260,explicit Methods,Cough and ACT replace named primary endpoints in abstract,https://pubmed.ncbi.nlm.nih.gov/32411260/
+IRCT138804222118N1,,24250478,probable by intervention and numeric match,15-minute results agree,https://pubmed.ncbi.nlm.nih.gov/24250478/
+IRCT2017012132081N2,,30509713,probable by sample composition and design,HSP70 and spirometry report,https://pubmed.ncbi.nlm.nih.gov/30509713/
+,NCT01867281,26083948,probable by dose schedule duration biomarkers and center,34 reported vs 32 registry,https://pubmed.ncbi.nlm.nih.gov/26083948/
+,NCT02153411,29724395,probable by acronym period and design,7236 eligible vs 7294 enrollment,https://pubmed.ncbi.nlm.nih.gov/29724395/

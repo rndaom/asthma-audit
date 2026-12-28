@@ -1,0 +1,44 @@
+PMID,note
+42403892,Diagnostic allergy test. Abstract gives 910 patients and 610 per protocol.
+34660639,Rhinitis outcome. Abstract randomized 56 plus 56 despite registry case series target 30. Asthma-specific effect unavailable.
+35525480,Pharmacokinetic outcome in healthy volunteers despite registry condition asthma.
+36949482,Mechanistic publication. No direct clinical treatment comparison inferred.
+36569143,Diagnostic study. Abstract gives 155 recruited and 140 evaluated. Do not combine with PMID 40205578 without checking cohorts.
+33436467,Primary care comparison. No asthma-specific trial effect established.
+34765487,Prospective protocol planning at least 205 children. Target aligns.
+37139393,Inhaler instruction. Abstract arm counts 280 plus 151 equal 431. Truncated target in export prevents exact reconciliation.
+38655350,Immunotherapy safety. Abstract gives 101 children versus target 100. One above target.
+39617097,Surgical cohort. Abstract 83 baseline and 71 at 12 years versus target 85.
+38642917,Inhaler technique observational study. Abstract 680 enrolled versus target 400.
+43118640,Rhinitis. Abstract 70 randomized and 57 completing. No direct asthma-specific benefit inferred.
+40781710,Inhaler technique study. Abstract 141 children. Zero target fields uninformative.
+38009785,Qualitative interviews. Abstract 15 mothers recruited. No clinical treatment effect.
+40755911,Ventilator liberation pilot. No asthma-specific treatment effect established.
+42039184,Allergic rhinitis immunotherapy. Abstract 211 randomized versus target 200.
+37164474,Online reviews study. No asthma-specific trial outcome established.
+37488740,Allergen clustering. Shared code with PMID 40487796. Independence unresolved.
+40487796,Atopic study. Shared code with PMID 37488740. Independence unresolved.
+39040637,Observational childhood asthma risk. Abstract 3227 and 1206 singletons. Not randomized.
+42121121,Diagnostic breath sounds. Abstract 50 asthmatic children. Registry lists 30 CVA plus 30 asthma and 30 controls.
+40995889,Immunotherapy for rhinitis. Abstract 75 plus 93 equals 168 versus 78 plus 78 target.
+42473420,Asthma and COPD diagnostic study. ID in PubMed keywords.
+40754266,Preschool diagnostic study. Abstract gives 264 plus external 55 versus 68 and 111 target categories.
+41620621,Mechanistic work. Shared code with PMID 41715159. Independence unresolved.
+41715159,Diagnostic work. Shared code with PMID 41620621. Independence unresolved.
+43199939,Severe asthma observational registry report. Abstract 614 versus broad target 50000. May be an interim subset.
+28460633,Atopic dermatitis report. Do not treat as asthma results.
+29150070,Observational pediatric study. Abstract 30 controls. Shared ID with PMID 32834826.
+32834826,Observational pediatric study. Abstract 33 controls. Shared ID with PMID 29150070.
+28458637,Imaging study. Abstract 60 controls and 17 asthma patients completing treatment. Shared ID with PMID 29892237.
+29892237,Imaging study. Abstract 18 plus 24 plus 57 equals 99. Shared ID with PMID 28458637.
+28947029,Severe asthma observational linkage. No clinical treatment comparison inferred.
+30209751,Diagnostic study. Abstract 309 plus 496 equals 805. Zero target fields uninformative.
+25578181,Observational linkage. Abstract 103 asthma patients versus 45 asthma and 45 healthy target.
+35405358,Allergen study. Abstract 10 subjects. May be a subset of broader registry cohort.
+28778200,Observational biomarker linkage. No clinical treatment comparison inferred.
+29580282,Observational overlap study. Abstract 423 subjects in six clinics.
+38499061,Prospective analysis. Abstract 52 severe and 104 nonsevere asthma versus target 20 and 20.
+36096782,Survey. Abstract recruited 2088 across 20 clinics versus three groups of 1500 targeted.
+27133712,Shared ID with PMID 30511684 and 30937140. Do not infer independent populations.
+30511684,Animal report. Exclude as human treatment evidence.
+30937140,Shared ID with PMID 30511684 and 27133712. Do not infer independent populations.

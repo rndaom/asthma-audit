@@ -1,0 +1,35 @@
+PMID,assessment,abstract_or_full_text_locator
+21941089,peripheral,Hepatitis B vaccine study
+28427550,ACT reported,Abstract within-group improvement but between-group p=.261
+29103416,peripheral,Skin prick response
+29515802,hierarchy differs,Methods primary failure vs ReBEC FEV1 and ACT. See CLINICAL.md
+29579763,primary reported,Abstract good control days 84 vs 30 p=.18
+30053060,self-management reported,Abstract discusses early flare management and hospital use
+30563816,protocol,First results expected in 2019
+31347411,partial timepoint match,Abstract identifies visits in first three months. Registry also specifies six months
+32187315,inhalation technique reported,Results 29 participants
+32308779,symptom and medication endpoint reported,Results 12-month combined score
+33184024,primary reported,Abstract time to first exacerbation. 303 included vs target 300
+33258213,endpoint emphasis,Table 2 both dyspnea scales reported. See CLINICAL.md
+33479040,primary reported,Abstract cACT difference 2.1 matches. See CLINICAL.md
+33653354,qualitative companion,Same trial as PMID 33479040
+33819615,primary reported,Abstract time to loss of control
+35064334,association reported,Abstract dyslipidemia and respiratory resistance. Retrospective registration
+35506757,peripheral,Vertebroplasty and respiratory function
+35508008,noninferiority concern,Clinical improvement outcomes reported. See CLINICAL.md
+36085002,peripheral,Cardiac arrest
+37604125,protocol,Cough-variant asthma study description
+38004056,peripheral,Skin colonization
+39574100,peripheral,Tooth eruption
+39694823,primary reported,All three ED outcomes in abstract. See CLINICAL.md
+39953492,protocol,Future-tense efficacy and economic analysis
+40089702,scale discrepancy,Tables 3 to 6. See CLINICAL.md
+40476634,association paper,Adherence and technique in abstract. Primary control endpoint linkage unresolved
+40770769,protocol,Planned cluster randomization and hospitalization outcomes
+41253413,protocol sample discrepancy,Sample size section. See CLINICAL.md
+41672576,unit ambiguity,Abstract specific airway volume +0.16 mL/L at FRC but CI 0.01 to 0.31 marked percent despite 27% relative change. Check units before pooling
+41778060,protocol,Planned adjunctive acupuncture trial
+42266405,protocol,Planned acupuncture trial
+42415810,protocol,Planned pediatric rhinitis study including asthma scales
+42461825,protocol,Planned Ethiopian pharmacist intervention
+43105100,protocol,Outcomes not yet reported in abstract

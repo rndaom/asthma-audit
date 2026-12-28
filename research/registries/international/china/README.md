@@ -1,0 +1,34 @@
+# ChiCTR and ITMCTR asthma screen
+
+Reviewed 28 December 2026. [Outcome checks and article tables](FINDINGS.md) include a reversed risk ratio in PMID 24341820, a downstream meta-analysis that used the correct event counts, incompatible subgroup labels, and a registration number shared by asthma and coronary disease reports. These are reporting questions. The public records cannot establish intent or whether participants overlapped.
+
+## Coverage
+
+[WHO search details](../who/README.md) describe the regular ICTRP form query `asthma`. [registrations.csv](registrations.csv) contains all 569 ChiCTR and 100 ITMCTR representatives in the 9,763-row export. WHO grouped 11,676 records. The 669 rows are neither a count of independent populations nor all trials conducted in China. Use WHO_row to recover titles and study types from [the inventory](../who/inventory.csv). The scope field points to 611 condition hits, 32 public titles, one scientific title, one primary outcome and 24 other-field hits. Mixed conditions and incidental references remain. Only 347 rows have the exact type “Interventional study”. WHO flags 473 prospective and 196 retrospective. The results flag is blank for every row. These fields alone cannot establish completion, disclosure or legal obligations.
+
+[bridges.csv](bridges.csv) contains 30 ChiCTR–ITMCTR pairs from secondary IDs, mapping ChiMCTR prefixes to ITMCTR. All have the same registration date, 28 the same normalized title, 17 the same normalized primary text and 13 the same normalized target. Sorting semicolon-delimited entries before comparison increases agreement to 30 primary fields and 27 targets. This is a text check only. Normalization discards punctuation and non-Latin characters, so it can conceal differences. Of the three remaining targets, ChiCTR2200055367 and ITMCTR2200005511 both show 66 per arm with different labels. ChiCTR2100050969 lists two groups of 1,000 while ITMCTR2100005288 shows one of 1,000. ChiCTR1900024616 gives 36 per arm and ITMCTR1900002478 gives 76. The [protocol and statistical plan](FINDINGS.md#study-planning-checks) support 36.
+
+[missing-bridges.csv](missing-bridges.csv) checks the 13 additional secondary codes absent from the representative list. Seven ChiCTR pages yielded matching structured WHO IDs. Five ITMCTR lookups and ChiCTR2000037725 lacked a structured ID. Prefix conversion itself may fail. An absent representative can be a grouped record.
+
+## ClinicalTrials.gov
+
+The [5,596-row comparator](../../inventory.csv), [secondary codes](../secondary-ids.csv), explicit NCT fields and normalized public titles gave one direct code link and two additional title links, representing two US studies. Unmatched records may still have US equivalents under different names.
+
+* [ChiCTR2100048636](https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2100048636) and [ITMCTR2200005741](https://trialsearch.who.int/Trial2.aspx?TrialID=ITMCTR2200005741) share a title, registration on 12 July 2021, enrolment on 1 January 2022, 82 per arm and overall response rate. [NCT05459805](https://clinicaltrials.gov/study/NCT05459805) lists the ChiCTR code, 164 participants, March 2022 start, first submission on 6 July 2022 and cough symptom score response at weeks 8 and 32. US submission follows start, but the earlier registration matters. Specificity differs across records.
+* [ITMCTR2026000805](https://trialsearch.who.int/Trial2.aspx?TrialID=ITMCTR2026000805) and [NCT07383883](https://clinicaltrials.gov/study/NCT07383883) share a normalized title, Shanghai Children’s Medical Center, 1 February 2026 start and target 1,000. This is a probable match. The WHO entry registered 30 March 2026 lists asthma clinical stage as primary and pulmonary function indices as secondary. The US record first submitted 14 December 2025 lists a pulmonary association as primary. Registry versions and definitions need reconciliation before inferring a change. No US results were posted at review.
+
+## Publication links and unresolved records
+
+[pubmed.csv](pubmed.csv) records 68 matches from PubMed ESearch using unquoted OR batches of up to 60 ChiCTR codes or ChiMCTR variants of ITMCTR codes. Search totals were checked against returned IDs. EFetch article XML was checked for normalized code substrings across all fields, which can include references. [papers.csv](papers.csv) merges these with [native ITMCTR searches](../who/pubmed.csv), [paper codes](../paper-ids.csv) and [reverse search](../reverse-papers.csv). There are 95 code–PMID pairs across 94 PMIDs. The 72 pairs matching this export cover 57 ChiCTR and four ITMCTR representatives. All 72 have screening notes, ranging from title-only review to full article checks. Some concern protocols, indexing or unrelated disease reports. One more registration has a paper via a paired ID only. The remaining 607 have no direct hit in these searches. Identifier-free papers, spelling variants, local-language journals and unindexed outcomes may be missed.
+
+[outside.csv](outside.csv) checks 23 other paper codes by individual WHO URL. Nineteen yielded structured IDs, often for other conditions. Four remain unresolved. Keep the two possible substitutions separate from direct matches.
+
+* [PMID 22237273](https://pubmed.ncbi.nlm.nih.gov/22237273/) prints ChiCTR-TNRC-10001292. [ChiCTR-OCH-11001292](https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-OCH-11001292) matches the summer acupoint therapy topic and July 2008 start. Its 4 × 1,838 = 7,352 already includes all four groups. The abstract targets 7,400 and says follow-up finished December 2010, before the 8 April 2011 registration.
+* [PMID 37689703](https://pubmed.ncbi.nlm.nih.gov/37689703/) prints ChiCTRcRRC-17011738. [ChiCTR-RRC-17011738](https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR-RRC-17011738) concerns preschool FeNO but targets 86. The paper reports 197 children with chronic cough, 90 with cough variant asthma and 107 without. Related populations and spelling alone cannot confirm identity.
+* ChiCTR-DDT-13003728 and ChiCTR2400089625 lack a confirmed match.
+
+The four ChiCTR project detail requests at https://www.chictr.org.cn/showproj.html?proj= with values 122700, 254757, 316029 and 126510 timed out at 20 seconds. Native amendment histories remain unverified. PubMed requests encountering rate limits were retried with delays. This screen did not independently search every Chinese journal or agency dossier.
+
+## Reproduction
+
+Run from this directory with Python 3 and the linked parent files present. Run `python reverse.py` for PubMed retrieval, `python audit.py` for the crosswalk, `python calculations.py` for the numerical checks and `python outside.py` for WHO detail lookups. Network responses are cached in scratch. The saved pubmed.csv supports offline crosswalk reconstruction. Manual notes are in [review.csv](review.csv) and audit.py. Live records and indexing can change.

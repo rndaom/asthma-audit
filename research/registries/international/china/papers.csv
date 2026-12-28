@@ -1,0 +1,96 @@
+identifier,PMID,source,in_WHO_export,disposition,URL
+ChiCTR1800014899,42403892,pubmed.csv,True,Diagnostic allergy test. Abstract gives 910 patients and 610 per protocol.,https://pubmed.ncbi.nlm.nih.gov/42403892/
+ChiCTR1800016726,31241192,paper-ids.csv|pubmed.csv|reverse-papers.csv,True,"Abstract, 152 children, exacerbation frequency primary",https://pubmed.ncbi.nlm.nih.gov/31241192/
+ChiCTR1800017162,34612663,pubmed.csv,True,"Asthma report cites ChiCTR1800017162, 57 assigned and 55 retained",https://pubmed.ncbi.nlm.nih.gov/34612663/
+ChiCTR1800017162,35343796,pubmed.csv,True,"Coronary study shares asthma ID, do not pool",https://pubmed.ncbi.nlm.nih.gov/35343796/
+CHICTR1800019173,36728571,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/36728571/
+ChiCTR1800019706,33894543,pubmed.csv|reverse-papers.csv,True,"Abstract, 112 dyads, caregiver scores and unscheduled visits",https://pubmed.ncbi.nlm.nih.gov/33894543/
+ChiCTR1900020590,34660639,pubmed.csv,True,Rhinitis outcome. Abstract randomized 56 plus 56 despite registry case series target 30. Asthma-specific effect unavailable.,https://pubmed.ncbi.nlm.nih.gov/34660639/
+ChiCTR1900021899,35525480,pubmed.csv|reverse-papers.csv,True,Pharmacokinetic outcome in healthy volunteers despite registry condition asthma.,https://pubmed.ncbi.nlm.nih.gov/35525480/
+ChiCTR1900024616,32727619,pubmed.csv|reverse-papers.csv,True,"Protocol, FEV1 primary",https://pubmed.ncbi.nlm.nih.gov/32727619/
+ChiCTR1900024616,36539844,pubmed.csv|reverse-papers.csv,True,"Statistical plan, FEV1 primary",https://pubmed.ncbi.nlm.nih.gov/36539844/
+CHICTR1900024643,34784563,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/34784563/
+ChiCTR1900024688,32727603,pubmed.csv|reverse-papers.csv,True,"Protocol, allergic rhinitis in asthmatic children",https://pubmed.ncbi.nlm.nih.gov/32727603/
+CHICTR1900024707,34560863,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/34560863/
+ChiCTR1900026757,33148308,pubmed.csv|reverse-papers.csv,True,"Protocol, exacerbations primary, target 72",https://pubmed.ncbi.nlm.nih.gov/33148308/
+ChiCTR1900026757,34524953,pubmed.csv|reverse-papers.csv,True,"Outcomes, 22 enrolled and 20 followed, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/34524953/
+ChiCTR1900027125,36949482,pubmed.csv|reverse-papers.csv,True,Mechanistic publication. No direct clinical treatment comparison inferred.,https://pubmed.ncbi.nlm.nih.gov/36949482/
+ChiCTR1900027284,33407788,pubmed.csv|reverse-papers.csv,True,"Protocol, acupuncture, AQLQ",https://pubmed.ncbi.nlm.nih.gov/33407788/
+ChiCTR1900027478,32410641,pubmed.csv|reverse-papers.csv,True,"Protocol, acupuncture, AQLQ",https://pubmed.ncbi.nlm.nih.gov/32410641/
+ChiCTR2000029065,36569143,pubmed.csv|reverse-papers.csv,True,Diagnostic study. Abstract gives 155 recruited and 140 evaluated. Do not combine with PMID 40205578 without checking cohorts.,https://pubmed.ncbi.nlm.nih.gov/36569143/
+ChiCTR2000029065,40205578,pubmed.csv,True,Ethics text matches part II only,https://pubmed.ncbi.nlm.nih.gov/40205578/
+ChiCTR2000032773,33436467,pubmed.csv,True,Primary care comparison. No asthma-specific trial effect established.,https://pubmed.ncbi.nlm.nih.gov/33436467/
+ChiCTR2000039583,34765487,pubmed.csv|reverse-papers.csv,True,Prospective protocol planning at least 205 children. Target aligns.,https://pubmed.ncbi.nlm.nih.gov/34765487/
+CHICTR2000039959,37403800,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/37403800/
+ChiCTR2100043592,37139393,pubmed.csv|reverse-papers.csv,True,Inhaler instruction. Abstract arm counts 280 plus 151 equal 431. Truncated target in export prevents exact reconciliation.,https://pubmed.ncbi.nlm.nih.gov/37139393/
+ChiCTR2100044079,36910483,pubmed.csv|reverse-papers.csv,True,"Primary definition and attrition, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/36910483/
+ChiCTR2100045283,34795951,pubmed.csv|reverse-papers.csv,True,"Protocol, diagnostic validation",https://pubmed.ncbi.nlm.nih.gov/34795951/
+ChiCTR2100046343,39368543,pubmed.csv|reverse-papers.csv,True,"Abstract, 61 omalizumab patients, CT emphasis",https://pubmed.ncbi.nlm.nih.gov/39368543/
+ChiCTR2100050311,38655350,pubmed.csv|reverse-papers.csv,True,Immunotherapy safety. Abstract gives 101 children versus target 100. One above target.,https://pubmed.ncbi.nlm.nih.gov/38655350/
+CHICTR2100050355,36324462,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/36324462/
+ChiCTR2100050583,39617097,pubmed.csv|reverse-papers.csv,True,Surgical cohort. Abstract 83 baseline and 71 at 12 years versus target 85.,https://pubmed.ncbi.nlm.nih.gov/39617097/
+ChiCTR2100052527,38642917,pubmed.csv|reverse-papers.csv,True,Inhaler technique observational study. Abstract 680 enrolled versus target 400.,https://pubmed.ncbi.nlm.nih.gov/38642917/
+ChiCTR2100053121,43118640,pubmed.csv,True,Rhinitis. Abstract 70 randomized and 57 completing. No direct asthma-specific benefit inferred.,https://pubmed.ncbi.nlm.nih.gov/43118640/
+ChiCTR2200056579,40781710,pubmed.csv|reverse-papers.csv,True,Inhaler technique study. Abstract 141 children. Zero target fields uninformative.,https://pubmed.ncbi.nlm.nih.gov/40781710/
+ChiCTR2200056746,38009785,pubmed.csv,True,Qualitative interviews. Abstract 15 mothers recruited. No clinical treatment effect.,https://pubmed.ncbi.nlm.nih.gov/38009785/
+ChiCTR2200060033,40755911,pubmed.csv,True,Ventilator liberation pilot. No asthma-specific treatment effect established.,https://pubmed.ncbi.nlm.nih.gov/40755911/
+ChiCTR2200060194,42039184,pubmed.csv|reverse-papers.csv,True,Allergic rhinitis immunotherapy. Abstract 211 randomized versus target 200.,https://pubmed.ncbi.nlm.nih.gov/42039184/
+ChiCTR2200062975,37164474,pubmed.csv,True,Online reviews study. No asthma-specific trial outcome established.,https://pubmed.ncbi.nlm.nih.gov/37164474/
+CHICTR2200064801,40681682,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/40681682/
+ChiCTR2300067700,37488740,pubmed.csv,True,Allergen clustering. Shared code with PMID 40487796. Independence unresolved.,https://pubmed.ncbi.nlm.nih.gov/37488740/
+ChiCTR2300067700,40487796,pubmed.csv,True,Atopic study. Shared code with PMID 37488740. Independence unresolved.,https://pubmed.ncbi.nlm.nih.gov/40487796/
+ChiCTR2300069906,39040637,pubmed.csv|reverse-papers.csv,True,Observational childhood asthma risk. Abstract 3227 and 1206 singletons. Not randomized.,https://pubmed.ncbi.nlm.nih.gov/39040637/
+CHICTR2300073758,40276330,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/40276330/
+ChiCTR2300077717,42121121,pubmed.csv|reverse-papers.csv,True,Diagnostic breath sounds. Abstract 50 asthmatic children. Registry lists 30 CVA plus 30 asthma and 30 controls.,https://pubmed.ncbi.nlm.nih.gov/42121121/
+ChiCTR2300078642,40995889,pubmed.csv|reverse-papers.csv,True,Immunotherapy for rhinitis. Abstract 75 plus 93 equals 168 versus 78 plus 78 target.,https://pubmed.ncbi.nlm.nih.gov/40995889/
+CHICTR2400079808,43180436,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/43180436/
+CHICTR2400082024,41686245,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/41686245/
+ChiCTR2400082672,42473420,pubmed.csv,True,Asthma and COPD diagnostic study. ID in PubMed keywords.,https://pubmed.ncbi.nlm.nih.gov/42473420/
+CHICTR2400085568,42681080,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/42681080/
+CHICTR2400089625,40261129,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/40261129/
+CHICTR2400093107,41121106,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/41121106/
+CHICTR2400094130,41686245,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/41686245/
+ChiCTR2400094311,40498281,pubmed.csv|reverse-papers.csv,True,"Abstract, 156 randomized, FEV1 reported",https://pubmed.ncbi.nlm.nih.gov/40498281/
+ChiCTR2400094626,40754266,pubmed.csv,True,Preschool diagnostic study. Abstract gives 264 plus external 55 versus 68 and 111 target categories.,https://pubmed.ncbi.nlm.nih.gov/40754266/
+ChiCTR2500097233,40547124,pubmed.csv|reverse-papers.csv,True,"Protocol, child education",https://pubmed.ncbi.nlm.nih.gov/40547124/
+ChiCTR2500104677,41620621,pubmed.csv|reverse-papers.csv,True,Mechanistic work. Shared code with PMID 41715159. Independence unresolved.,https://pubmed.ncbi.nlm.nih.gov/41620621/
+ChiCTR2500104677,41715159,pubmed.csv|reverse-papers.csv,True,Diagnostic work. Shared code with PMID 41620621. Independence unresolved.,https://pubmed.ncbi.nlm.nih.gov/41715159/
+CHICTR2500110394,42401898,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/42401898/
+CHICTR2500111125,42907121,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/42907121/
+ChiCTR2500111740,43199939,pubmed.csv|reverse-papers.csv,True,Severe asthma observational registry report. Abstract 614 versus broad target 50000. May be an interim subset.,https://pubmed.ncbi.nlm.nih.gov/43199939/
+CHICTR2500112034,42039776,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/42039776/
+ChiCTR2600121928,43008069,pubmed.csv|reverse-papers.csv,True,"Abstract, 24 benralizumab patients, remission emphasis",https://pubmed.ncbi.nlm.nih.gov/43008069/
+ChiCTR-BOC-16010279,28460633,pubmed.csv,True,Atopic dermatitis report. Do not treat as asthma results.,https://pubmed.ncbi.nlm.nih.gov/28460633/
+CHICTRBON16010179,29337030,paper-ids.csv,False,"Index only, rhinosinusitis, also NCT02110654",https://pubmed.ncbi.nlm.nih.gov/29337030/
+ChiCTR-COC-15006080,29150070,pubmed.csv|reverse-papers.csv,True,Observational pediatric study. Abstract 30 controls. Shared ID with PMID 32834826.,https://pubmed.ncbi.nlm.nih.gov/29150070/
+ChiCTR-COC-15006080,32834826,pubmed.csv|reverse-papers.csv,True,Observational pediatric study. Abstract 33 controls. Shared ID with PMID 29150070.,https://pubmed.ncbi.nlm.nih.gov/32834826/
+ChiCTR-COC-15007442,28458637,pubmed.csv|reverse-papers.csv,True,Imaging study. Abstract 60 controls and 17 asthma patients completing treatment. Shared ID with PMID 29892237.,https://pubmed.ncbi.nlm.nih.gov/28458637/
+ChiCTR-COC-15007442,29892237,pubmed.csv|reverse-papers.csv,True,Imaging study. Abstract 18 plus 24 plus 57 equals 99. Shared ID with PMID 28458637.,https://pubmed.ncbi.nlm.nih.gov/29892237/
+ChiCTR-CPC-15006555,28947029,pubmed.csv,True,Severe asthma observational linkage. No clinical treatment comparison inferred.,https://pubmed.ncbi.nlm.nih.gov/28947029/
+CHICTRCRRC17011738,37689703,reverse-papers.csv,False,"Spelling differs from ChiCTR-RRC-17011738, verify by topic",https://pubmed.ncbi.nlm.nih.gov/37689703/
+CHICTRDDT13003728,34087025,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/34087025/
+ChiCTR-DDT-14004976,30209751,pubmed.csv|reverse-papers.csv,True,Diagnostic study. Abstract 309 plus 496 equals 805. Zero target fields uninformative.,https://pubmed.ncbi.nlm.nih.gov/30209751/
+ChiCTR-IOR-16009148,30606237,pubmed.csv|reverse-papers.csv,True,"Protocol, cough VAS primary",https://pubmed.ncbi.nlm.nih.gov/30606237/
+ChiCTR-IPC-16008730,28050193,pubmed.csv|reverse-papers.csv,True,"Outcome hierarchy, demographics, p and quartile checks, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/28050193/
+CHICTRIPR15006847,35774519,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/35774519/
+ChiCTR-IPR-16008106,29755346,pubmed.csv|reverse-papers.csv,True,"Flow and secondary p values, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/29755346/
+ChiCTR-OCC-13003316,25578181,pubmed.csv|reverse-papers.csv,True,Observational linkage. Abstract 103 asthma patients versus 45 asthma and 45 healthy target.,https://pubmed.ncbi.nlm.nih.gov/25578181/
+ChiCTR-OOC-15006207,35405358,pubmed.csv|reverse-papers.csv,True,Allergen study. Abstract 10 subjects. May be a subset of broader registry cohort.,https://pubmed.ncbi.nlm.nih.gov/35405358/
+ChiCTR-OOC-15006221,28778200,pubmed.csv|reverse-papers.csv,True,Observational biomarker linkage. No clinical treatment comparison inferred.,https://pubmed.ncbi.nlm.nih.gov/28778200/
+ChiCTR-OOC-16009221,29580282,pubmed.csv|reverse-papers.csv,True,Observational overlap study. Abstract 423 subjects in six clinics.,https://pubmed.ncbi.nlm.nih.gov/29580282/
+ChiCTR-OOC-16009529,38499061,pubmed.csv|reverse-papers.csv,True,Prospective analysis. Abstract 52 severe and 104 nonsevere asthma versus target 20 and 20.,https://pubmed.ncbi.nlm.nih.gov/38499061/
+CHICTRPOC17010431,40604630,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/40604630/
+ChiCTR-POC-17011646,36096782,pubmed.csv|reverse-papers.csv,True,Survey. Abstract recruited 2088 across 20 clinics versus three groups of 1500 targeted.,https://pubmed.ncbi.nlm.nih.gov/36096782/
+ChiCTR-PRC-09000529,28740537,pubmed.csv|reverse-papers.csv,True,Paper primary outcomes and group totals checked,https://pubmed.ncbi.nlm.nih.gov/28740537/
+ChiCTR-RCC-13003634,27133712,pubmed.csv,True,Shared ID with PMID 30511684 and 30937140. Do not infer independent populations.,https://pubmed.ncbi.nlm.nih.gov/27133712/
+ChiCTR-RCC-13003634,30511684,pubmed.csv|reverse-papers.csv,True,Animal report. Exclude as human treatment evidence.,https://pubmed.ncbi.nlm.nih.gov/30511684/
+ChiCTR-RCC-13003634,30937140,pubmed.csv|reverse-papers.csv,True,Shared ID with PMID 30511684 and 27133712. Do not infer independent populations.,https://pubmed.ncbi.nlm.nih.gov/30937140/
+CHICTRROC17013496,38631029,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/38631029/
+CHICTRTNRC10001292,22237273,reverse-papers.csv,False,outside export or unresolved spelling,https://pubmed.ncbi.nlm.nih.gov/22237273/
+ChiCTR-TRC-09000599,21156079,pubmed.csv|reverse-papers.csv,True,"Protocol, no efficacy inference",https://pubmed.ncbi.nlm.nih.gov/21156079/
+ChiCTR-TRC-12002534,24341820,pubmed.csv|reverse-papers.csv,True,"Table 3 reversed RR, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/24341820/
+ChiCTR-TRC-12002534,25189222,pubmed.csv|reverse-papers.csv,True,"Table 3 RR aligns, independence uncertain, see FINDINGS",https://pubmed.ncbi.nlm.nih.gov/25189222/
+ITMCTR2024000587,43105100,who/pubmed.csv,True,protocol title only,https://pubmed.ncbi.nlm.nih.gov/43105100/
+ITMCTR2025000435,41778060,who/pubmed.csv,True,protocol title only,https://pubmed.ncbi.nlm.nih.gov/41778060/
+ITMCTR2025000737,42266405,who/pubmed.csv,True,protocol title only,https://pubmed.ncbi.nlm.nih.gov/42266405/
+ITMCTR2025001712,42415810,who/pubmed.csv,True,protocol title only,https://pubmed.ncbi.nlm.nih.gov/42415810/

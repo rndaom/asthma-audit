@@ -23,7 +23,7 @@ Checked 28 December 2026 UTC. The most material issues were an equivalence claim
 
 The abstract reports PP rates and concludes equivalence. The full article provides both intervals, but its general statement that the interval stayed inside the margin holds only for PP. The ITT interval allows a larger benefit for P043, not evidence of worse control. A nonsignificant difference cannot establish two-sided equivalence. The article does not clearly give a joint success rule. PP excluded 8/128 vs 16/128. Missing outcomes, imputation and different fits could contribute. Methods describes Poisson regression, Table 2 specifies Poisson for PP and negative binomial for ITT. Their contributions cannot be disentangled from aggregate estimates.
 
-US submission on 3 April 2023 followed completion on 15 January 2023. The article also cites IRCT20150303021315N20. A direct ID search restricted to IRCT and WHO trial search did not establish its prospective analysis plan. Late US registration alone cannot establish lack of earlier registration elsewhere.
+US submission on 3 April 2023 followed completion on 15 January 2023. The [initial Iranian registration](https://en.irct.ir/trial/48770?revision=146006) on 6 August 2020 preceded actual recruitment on 19 November 2020. Neither the public entry nor the update establishes which population takes priority for equivalence. See the [Iranian review](../international/iran/README.md).
 
 ## Omalizumab in non-atopic asthma changed the reported outcome hierarchy
 

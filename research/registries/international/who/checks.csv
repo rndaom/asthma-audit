@@ -1,0 +1,20 @@
+ID,paper,locator,benchmark,value,reported,interpretation
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 3–4,control follow-up percentage,23.07692,23.1,"78 retained, Table 1"
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 3–4,"difference in differences, percentage points",18.9347,18.8,Crude change on available observations
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 3–4,crude final risk ratio,2.03292,6.305,Reported additive coefficient is not a risk ratio
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 3–4,"worst-case control of available baseline cohort, net change pp",-8.82353,,"All missing controls favorable, missing intervention unfavorable"
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 3–4,"best-case control of available baseline cohort, net change pp",35.29412,,Opposite attrition assignment
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 5–6,control follow-up percentage,3.84615,2.7,"78 retained, Table 1"
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 5–6,"difference in differences, percentage points",22.33395,23.6,Crude change on available observations
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 5–6,crude final risk ratio,7.06173,13.338,Reported additive coefficient is not a risk ratio
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 5–6,"worst-case control of available baseline cohort, net change pp",-5.88235,,"All missing controls favorable, missing intervention unfavorable"
+PACTR202407741896902,https://pmc.ncbi.nlm.nih.gov/articles/PMC11910835/,Tables 5–6,"best-case control of available baseline cohort, net change pp",38.23529,,Opposite attrition assignment
+PACTR202502547023775,https://pmc.ncbi.nlm.nih.gov/articles/PMC12636877/,Sample size,expected completers,934.2,1142,10% loss
+PACTR202502547023775,https://pmc.ncbi.nlm.nih.gov/articles/PMC12636877/,Sample size,target after simple inflation,1141.8,1142,Likely planning arithmetic
+PACTR202502547023775,https://pmc.ncbi.nlm.nih.gov/articles/PMC12636877/,Sample size,minimum enrollments for 1038 expected completers,1154,,At 90% retention
+KCT0006374,https://pmc.ncbi.nlm.nih.gov/articles/PMC12117481/,Figure 2,"six months event free under homogeneous constant rate, %",56.34362,73,"Illustration of unequal observation windows, not an effect estimate"
+KCT0006374,https://pmc.ncbi.nlm.nih.gov/articles/PMC12117481/,Figure 2,"event free at six months, %",73.01587,73,Reconstructed denominator
+KCT0006374,https://pmc.ncbi.nlm.nih.gov/articles/PMC12117481/,Figure 4,FEV1 difference mL,1014,1000,"Rounded discussion value, 28 contributors"
+TCTR20201214001,https://pubmed.ncbi.nlm.nih.gov/39694823/,"Results, ED stay",Wald two-sided p,0.01609,0.016,Normal approximation from 95% CI
+TCTR20230712002,https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1308390/full,"Methods sample size, Results",expected minimum n,385,385,385 was the planned precision floor. Actual 682.
+TCTR20261012004,https://pmc.ncbi.nlm.nih.gov/articles/PMC13191843/,"Methods sample size, Results",analysis vs target,-9,,186 invited

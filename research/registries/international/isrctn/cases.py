@@ -1,0 +1,30 @@
+from audit import writer
+from math import erfc,sqrt
+
+out=writer('checks','ISRCTN NCT source_IDs locator calculation result assessment papers registry')
+def add(ident,nct,pmids,locator,calc,val,comment):
+  out.writerow(['ISRCTN'+ident,nct,pmids,locator,calc,val,comment,' | '.join('https://pubmed.ncbi.nlm.nih.gov/'+n+'/' for n in pmids.split()),'https://www.isrctn.com/pdf/ISRCTN'+ident])
+add('03556343','NCT01526161','23380178','NIHR Ch 3 Fig 1 and Executive summary Results','166 registered + 63 randomized, 38/63 retained at 48 weeks',f'{166+63}, {38/63:.1%}','229 equals sum of overlapping groups. CT actual enrollment and completed status unresolved.')
+add('26944158','NCT03698630','22909281 26460983','Irish results PDF Characteristics and Table 3','250 - 1 - 4, then subtract 14 + 2 + 3 repeated enrollments',f'{250-1-4}, {245-14-2-3}','Resolved presentation count. Upper confidence limit excluding repeats 0.36 below margin 1.')
+add('95472706','','30157917 41986161','Registry pp 3–5 and publication abstract Results','1 - 185/275 practices, 1 - 6207/10945 patients',f'{1-185/275:.1%}, {1-6207/10945:.1%}','12 month composite aligns. Linkage losses limit interpretation.')
+add('67875351','','31585544 35101183','Registry p 5 previous and current, Findings','123/255 - 129/251, crude OR 123*122/(132*129)',f'{123/255-129/251:.2%}, {123*122/(132*129):.3f}','Definition amendment disclosed. Adjusted odds ratio 0.88 agrees to rounding.')
+add('15441965','','27737713 29504499 30520413','Protocol and two results abstracts','420/933 - 484/938, 933+938',f'{420/933-484/938:.2%}, {933+938}','Same cohort, adjusted HR 0.81 and p 0.002 in both reports.')
+add('81456894','','24144222 24429155','Abstract Results and Findings','4.72 - 4.95, absolute adjusted 0.25 / clinical threshold 0.5',f'{4.72-4.95:.2f}, {0.25/0.5:.0%}','Direction reversal in summaries consistent with subtraction order. Different clinical emphasis.')
+add('04417063','','24429154 24731521','Abstract Findings and Results','406+339+364, 394+332+358, 357+296+323',f'{406+339+364}, {394+332+358}, {357+296+323}','Both admission odds ratios match. Endpoint denominators differ.')
+add('99132811','','21542741 21554855','Journal abstract Results and NIHR Tables 7, 21, 30, 44','0.35-0.30 and 0.32-0.30',f'{0.35-0.30:.2f}, {0.32-0.30:.2f}','Two-year lower limits miss equivalence margins. Publication acknowledges this.')
+z=(49/118-36/123)/sqrt((85/241)*(156/241)*(1/118+1/123))
+add('69543196','','28282501','Measurements and main results','36/123 - 49/118, two-sided pooled proportion z test, 284-241',f'{36/123-49/118:.2%}, p={erfc(z/sqrt(2)):.4f}, {284-241}','p near printed 0.047. Binary attendance, hazard and annual rate are distinct.')
+add('46346208','NCT03058497','26743812 31232684','Protocol and Results abstracts','489 - 249, 119 + 121, mean rate ratio 1.39 / 1.48',f'{489-249}, {119+121}, {1.39/1.48:.3f}','Adjusted 0.92 (0.66–1.27) plausible. Peak flow spread labeled SD resembles SE.')
+add('58726678','NCT00170248','25670755','Registry p 4 and abstract Results','46.2 - 54.7 per 100 patient-years, medication ratio 0.93 - 0.69',f'{46.2-54.7:.2f}, {0.93-0.69:.2f}','Table 4 GEE explains raw contrast gaps. Subgroup estimate conflicts with CI and p.')
+add('29399269','','27298211','Abstract Results and full Results dropout paragraph','39/99 and 64/117 compared with 39/103 and 64/103',f'{39/99:.2%}, {64/117:.2%} vs {39/103:.2%}, {64/103:.2%}','Published 37.8 and 62.2 closer to shares of completers. Arm-specific rates differ.')
+add('88318003','','23732638 28944752 29248433','Abstract Results and Findings','Adjusted AQLQ differences 0.28 - 0.24',f'{0.28-0.24:.2f}','Reproduces direct contrast 0.04 in both publications.')
+add('46018181','','19590019','Results','(18/197)/(29/203) and (12/56)/(19/38)',f'{(18/197)/(29/203):.2f}, {(12/56)/(19/38):.2f}','Primary p=.11 vs inhaler starters p=.004. Subset contains 94/400.')
+add('03000938','','24041259 28005003 28110382 29678962','Results','3641 + 4549 over 12179 in economic analysis',f'{8190/12179:.1%}','Clinical trial and HTA report same September OR 1.09 with CI 0.96–1.25.')
+add('46960773','NCT05018598','','EU report pp 7, 12, 14–15','157+161 randomized, 156+160 treated, 13/92 vs 8/78, 0.088 - 0.145 L',f'{157+161}, {156+160}, {13/92:.2%} vs {8/78:.2%}, {0.088-0.145:.3f}','Reported 14.3% may use 91 observed. Primary OR 1.227 (0.418–3.606) p=.709. Extension not analyzed.')
+se=(8.6+10.3)/3.92
+add('58726678','NCT00170248','25670755','Table 4, in control at first visit, final row','Midpoint (-10.3+8.6)/2 and normal p from printed -0.08 vs midpoint',f'-0.85, p={erfc(.08/se/sqrt(2)):.3f} vs {erfc(.85/se/sqrt(2)):.3f}','Reported p=.86 supports midpoint under symmetric Wald assumption. Both null.')
+add('15124178','','38635834','Registry Primary and Secondary outcomes, Methods and Fig 2','191/216 phase 1, 173/216 phase 2',f'{191/216:.1%}, {173/216:.1%}','Urinary measure retained. Predictive analyses given broader primary language, GETE registered secondary.')
+add('48562837','','30945478','Registry primary, Results abstract','38.08-35.33 vs 35.51-36.66, and admission 20/49 vs 12/47',f'{38.08-35.33:.2f} vs {35.51-36.66:.2f}, {20/49:.1%} vs {12/47:.1%}','Likely link by design. 40.5% incompatible with 49 if all included. Abstract tests levels at 60 minutes.')
+add('70810039','','39608583','WHO primary and abstract Results','(2.33 - 1.23)/3.92 and 1.78 / SE',f'{1.10/3.92:.3f}, {1.78*3.92/1.10:.2f}','PD10 reported week 12. Large estimated z agrees with p<.001. No US ID needed.')
+add('73873157','','','Registry pp 4–5 and sponsor summary pp 5–6','5/30 - 3/30',f'{(5-3)/30:.2%}','Sponsor summary covers related effects only, all adverse events and severity unresolved.')
+add('07270894','NCT00978315','25724847','WHO primary vs secondary, GB E.5.1, abstract Results','Severe exacerbation CI and URI CI include unity',str(0.69<1<1.53 and 0.64<1<1.16),'Exacerbation secondary in ISRCTN feed vs co-primary in EU, CT and journal. Both null.')

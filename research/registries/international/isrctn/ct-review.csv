@@ -1,0 +1,30 @@
+ISRCTN,NCT,status,evidence,registry,CT
+ISRCTN03556343,NCT01526161,linked,"CT secondary identifier, MASCOT. See checks.csv.",https://www.isrctn.com/ISRCTN03556343,https://clinicaltrials.gov/study/NCT01526161
+ISRCTN07270894,NCT00978315,linked,Explicit WHO secondary identifier and title. See EU protocol E.5.1.,https://www.isrctn.com/ISRCTN07270894,https://clinicaltrials.gov/study/NCT00978315
+ISRCTN07270894,NCT02571660,reject,PMID 25724847 adult London trial predates pediatric CT trial beginning November 2015.,https://www.isrctn.com/ISRCTN07270894,https://clinicaltrials.gov/study/NCT02571660
+ISRCTN10376144,NCT06419400,linked,Accurx text message study. See ../../unlinked/README.md.,https://www.isrctn.com/ISRCTN10376144,https://clinicaltrials.gov/study/NCT06419400
+ISRCTN12352714,NCT00962299,reject,PMID 19336497 predates 2010 CT start. Different trial.,https://www.isrctn.com/ISRCTN12352714,https://clinicaltrials.gov/study/NCT00962299
+ISRCTN12455871,NCT05764343,reject,PMIDs 35121633 and 35932889 precede November 2022 CT start.,https://www.isrctn.com/ISRCTN12455871,https://clinicaltrials.gov/study/NCT05764343
+ISRCTN14254740,NCT00329784,reject,EAT and LEAP combined in PMID 36521802. Distinct trials.,https://www.isrctn.com/ISRCTN14254740,https://clinicaltrials.gov/study/NCT00329784
+ISRCTN14530971,NCT07273500,probable,"Same 14 primary measures, start day and 72 participants. Both registered after start.",https://www.isrctn.com/ISRCTN14530971,https://clinicaltrials.gov/study/NCT07273500
+ISRCTN15115094,NCT05398198,probable,"Specific GSK compound, design, title and June 2022 start. Target 68 vs CT actual 48.",https://www.isrctn.com/ISRCTN15115094,https://clinicaltrials.gov/study/NCT05398198
+ISRCTN15513131,NCT01470755,reject,"PMID 27836009 phase IV protocol indexed to UK study, CT phase II French GOLDEN ended 2014.",https://www.isrctn.com/ISRCTN15513131,https://clinicaltrials.gov/study/NCT01470755
+ISRCTN17142179,NCT06264674,linked,Explicit ISRCTN domain plus eight-digit ID in CT.,https://www.isrctn.com/ISRCTN17142179,https://clinicaltrials.gov/study/NCT06264674
+ISRCTN21576805,NCT07059767,linked,ETH47-201 in both records. UK deferred detail.,https://www.isrctn.com/ISRCTN21576805,https://clinicaltrials.gov/study/NCT07059767
+ISRCTN23560818,NCT01635361,linked,PMID 24289059 and three follow-ups co-indexed. New Medicine Service.,https://www.isrctn.com/ISRCTN23560818,https://clinicaltrials.gov/study/NCT01635361
+ISRCTN26944158,NCT03698630,linked,CT secondary identifier and shared EudraCT number.,https://www.isrctn.com/ISRCTN26944158,https://clinicaltrials.gov/study/NCT03698630
+ISRCTN37115189,NCT00306163,linked,"WHO directly names NCT00306163, protocol BY9010/NL101.",https://www.isrctn.com/ISRCTN37115189,https://clinicaltrials.gov/study/NCT00306163
+ISRCTN37687716,NCT01561612,linked,PROBIT cohort. PMID 23471837. Multiple follow-ups.,https://www.isrctn.com/ISRCTN37687716,https://clinicaltrials.gov/study/NCT01561612
+ISRCTN46346208,NCT03058497,linked,LASER. Same start month and title. 240 randomized.,https://www.isrctn.com/ISRCTN46346208,https://clinicaltrials.gov/study/NCT03058497
+ISRCTN46960773,NCT05018598,linked,WHO secondary identifiers NCT and EudraCT. EU results.,https://www.isrctn.com/ISRCTN46960773,https://clinicaltrials.gov/study/NCT05018598
+ISRCTN49849003,NCT00655616,probable,"Distinctive Arg/Arg-16 title and Dundee institution. Enrollment differs, target 120 vs CT actual 64.",https://www.isrctn.com/ISRCTN49849003,https://clinicaltrials.gov/study/NCT00655616
+ISRCTN54378178,NCT00200928,linked,WHO directly names NCT00200928.,https://www.isrctn.com/ISRCTN54378178,https://clinicaltrials.gov/study/NCT00200928
+ISRCTN58726678,NCT00170248,linked,ISRCTN used as CT organization ID. Quebec study.,https://www.isrctn.com/ISRCTN58726678,https://clinicaltrials.gov/study/NCT00170248
+ISRCTN60465402,NCT04504838,linked,WHO lists CT identifier directly. Short CT secondary ID alone insufficient.,https://www.isrctn.com/ISRCTN60465402,https://clinicaltrials.gov/study/NCT04504838
+ISRCTN79864465,NCT03511482,reject,PMID 19620163 predates 2019 CT start by a decade.,https://www.isrctn.com/ISRCTN79864465,https://clinicaltrials.gov/study/NCT03511482
+ISRCTN80109258,NCT01134835,linked,WHO directly names NCT01134835.,https://www.isrctn.com/ISRCTN80109258,https://clinicaltrials.gov/study/NCT01134835
+ISRCTN81456894,NCT02112305,reject,MAGNETIC UK 508 precedes Thai trial of 40. Different comparators.,https://www.isrctn.com/ISRCTN81456894,https://clinicaltrials.gov/study/NCT02112305
+ISRCTN88318003,NCT05593315,reject,"PMID 29248433 predates 2023 trial. BREATHE enrolled 655, CT 40.",https://www.isrctn.com/ISRCTN88318003,https://clinicaltrials.gov/study/NCT05593315
+ISRCTN90016959,NCT01113437,probable,"Same title, King’s College London and target 40 in registry mirror. Start months differ.",https://www.isrctn.com/ISRCTN90016959,https://clinicaltrials.gov/study/NCT01113437
+ISRCTN90986892,NCT02977078,linked,WHO secondary ID and PMID 35257874 match. Registry target differs.,https://www.isrctn.com/ISRCTN90986892,https://clinicaltrials.gov/study/NCT02977078
+ISRCTN99085436,NCT05613803,probable,"Same title, October 2023 and week 24 ACQ-6. Target 98 vs CT actual 18.",https://www.isrctn.com/ISRCTN99085436,https://clinicaltrials.gov/study/NCT05613803

@@ -1,0 +1,5 @@
+comparison,ratio,log_SE,normal_two_sided_p,lower95,upper95
+EU time to first from interval,0.645,0.368872,0.234529,0.313018,1.329077
+EU count from interval,0.5754,0.186215,0.002997,0.399449,0.828856
+EU count using paper event totals ordinary Poisson,0.5754,0.333809,0.097781,0.299106,1.106914
+Paper crude affected participant ratio,0.642807,0.362711,0.223089,0.315744,1.308659

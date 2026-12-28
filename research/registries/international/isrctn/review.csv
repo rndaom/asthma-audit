@@ -1,0 +1,59 @@
+ISRCTN,category,PMID,abstract_assessment
+ISRCTN00815962,outcome,19643002,Yoga group lung function changes. Within-group significance does not test a between-arm contrast.
+ISRCTN03000938,outcome,24041259|28005003|28110382|29678962,September unscheduled contacts OR 1.09 in both reports. August prescription collection differs.
+ISRCTN03556343,outcome,23380178,Early closure. See checks.csv and report on 166 registered vs 63 randomized.
+ISRCTN04417063,outcome,24429154|24731521,"3Mg dual outcomes. Two reports, matched estimates."
+ISRCTN08067387,outcome,17496226,"Exacerbations 0.33 vs 0.42 per year, p=.43, relative difference approximately -21%."
+ISRCTN11295269,feasibility,34468325,App retention 59/122 = 48.4%.
+ISRCTN11633371,outcome,22644646,"Pediatric quality of life advantage at 3 months absent at month 12, difference -0.05."
+ISRCTN11676160,diagnosis,39296585|39461867|41877332,"118 definitive classifications of 140 enrolled, 70/118 = 59.3% asthma. Separate qualitative and protocol links."
+ISRCTN12109108,protocol,39174059,TREAT study design only in retrieved linkage.
+ISRCTN13912429,outcome,22054336|22054337,Parent-reported quality of life at 12 months and separate costing report.
+ISRCTN14900082,mechanistic,28235887,Cough interaction study. No treatment inference.
+ISRCTN15441965,outcome,27737713|29504499|30520413,FAST. Matched exacerbation estimates.
+ISRCTN15448074,feasibility,37013577|37957778|39300749|41860818|41965800,"IMP2ART implementation studies and pilot. 12 practices in pilot, one control withdrawal."
+ISRCTN15698435,feasibility,31722952|36538606,88 recruited vs 80 intended. The hypertension material in PMID 36538606 cannot be treated as asthma efficacy data.
+ISRCTN15790308,outcome,20843313|24626147,Detection protocol and trial. No multilevel ITT difference in measured outcomes.
+ISRCTN16018011,protocol,40604619|41997611,"Two descriptions of pediatric education or detection, no effect estimate retained."
+ISRCTN16755478,mechanistic,42974632,"Experimental cohort, no clinical treatment inference."
+ISRCTN17409338,design,26578109,"Integrated service delivery study rationale, no direct effect retained."
+ISRCTN18019775,protocol,41918019,Correct URL identifier but ISCTRN spelling in abstract. Concurrent India identifier.
+ISRCTN18912042,feasibility,24021033|27931242,10 vs 8 intended practices but 48 vs 80 intended participants.
+ISRCTN26232583,outcome,20194353,"131/230 = 57% contributed episodes, distinguish repeat episodes and participants."
+ISRCTN26944158,outcome,22909281|26460983,Irish trial. Day 4 PRAM and repeated enrollments reconciled.
+ISRCTN29399269,outcome,27298211,"103 completed, denominators in abstract conflict with percentages."
+ISRCTN31849868,protocol,41023717,Pediatric spirometry management design.
+ISRCTN31998214,outcome,22449144,"ACT response study, 45 analyzed per group."
+ISRCTN38734433,outcome,43172896,"Asthma and COPD combined, adjusted disease control OR 1.41, CI 1.01–1.98."
+ISRCTN45684820,outcome,19793085,Primary care avoidance advice trial. Comparative follow-up results present.
+ISRCTN46018181,outcome,19590019,All randomized versus post-randomization inhaler starters. See checks.csv.
+ISRCTN46346208,outcome,26743812|31232684,LASER. Primary count and outcome match CT.
+ISRCTN48047493,mechanistic,25351474,"Late-phase response, not a clinical attack endpoint."
+ISRCTN48853858,outcome,28151459,Spirometric changes at weeks 6 and 12. Avoid equating within-arm change to treatment effect.
+ISRCTN50872816,outcome,22747899,"90 randomized, nitric oxide monitoring trial reports null comparison."
+ISRCTN52212323,feasibility,34448986,"116 completed primary follow-up, 73 + 43."
+ISRCTN53955042,outcome,23902670,"91 participants, 45 + 46, action plans."
+ISRCTN54432221,diagnosis,21868466,"91 participants, asthma misclassification and weight loss."
+ISRCTN60408425,outcome,23849625,Dry powder study reports noninferiority at 12 weeks. Margin verification unresolved.
+ISRCTN61674768,outcome,29957279,"Day 4 morning peak flow 349.73 vs 313.56 L/min, difference 36.17."
+ISRCTN63308372,outcome,12079502,"Childhood bedding trial with null monthly flow comparison, distinct from 69543196."
+ISRCTN63833842,outcome,22157137,Peer education and quality of life in adolescents.
+ISRCTN67875351,outcome,31585544|35101183|35679443|38802171,RAACENO. Definition amendment documented. Clinical and cost papers share 252/506.
+ISRCTN69543196,outcome,28282501,Hospital visits and oral steroid outcomes differ.
+ISRCTN72438848,outcome,25896873|28438152,"Protocol targets 360 pharmacists and 1800 patients vs 283 and 1263 enrolled, respectively."
+ISRCTN72673620,cohort,18356563|20167852|25962900|30320550,"Manchester longitudinal cohort, multiple repeated analyses."
+ISRCTN75169762,outcome,19264686,"50-week severe exacerbations mean 2.0 vs 3.4, reported RR .57, rounded crude ratio .59."
+ISRCTN78297040,feasibility,38546733,"High-flow oxygen, recruitment interruption reported."
+ISRCTN78556552,feasibility,24884722|27173807,"Pilot with 51 randomized, 25 intervention."
+ISRCTN79864465,outcome,19620163|20537124|22096523|24028826,"Internet self-management clinical, adherence, economic and 30-month follow-up papers."
+ISRCTN79930571,mechanistic,30660644,Twelve completed. No clinical treatment inference.
+ISRCTN81456894,outcome,24144222|24429155|28010731,MAGNETIC. Opposite direction of subtraction and different emphasis.
+ISRCTN82986307,outcome,25939030,No significant main effects in writing trial.
+ISRCTN87128530,feasibility,36127355,59/70 = 84.3% retained at month 6.
+ISRCTN87679686,outcome,38684084,"411 randomized, 262 modified ITT and 152 per protocol. Week 8 attrition 259/411 = 63.0%."
+ISRCTN88136485,protocol,24670079,Atopic dermatitis trial. Asthma is contextual.
+ISRCTN88318003,outcome,23732638|28944752|29248433,BREATHE. Two reports match adjusted quality of life contrasts.
+ISRCTN89151172,mechanistic,32239706,Acute spirometry after exposure. No long-term effect comparison.
+ISRCTN95472706,outcome,30157917|41986161,ARRISA-UK. Missing linkage and composite outcome.
+ISRCTN96143888,protocol,27009149,Pulmonary rehabilitation feasibility design.
+ISRCTN99132811,outcome,20446755|20550224|21542741|21554855,"Two comparisons and economic reports, both 2-year margins missed."
