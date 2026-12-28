@@ -1,0 +1,1420 @@
+source,id,position,measure,estimate,lower,upper,check
+MED,12675120,1,odds ratio,3.75,1.00,14.06,in_range_or_rounding
+MED,12675120,2,odds ratio,4.06,0.91,18.10,in_range_or_rounding
+MED,12672309,1,hazard ratio,0.56,0.45,0.71,in_range_or_rounding
+MED,12669897,1,OR,4.8,1.3,17.1,in_range_or_rounding
+MED,12669897,2,OR,4.6,1.1,19.9,in_range_or_rounding
+MED,12662002,1,RR,1.16,0.99,1.37,in_range_or_rounding
+MED,12649233,1,relative risk,1.6,1.2,2.2,in_range_or_rounding
+MED,12645835,1,OR,3.00,1.64,5.50,in_range_or_rounding
+MED,12645834,1,RR,2.0,1.5,2.6,in_range_or_rounding
+MED,12642835,1,relative risk,0.46,0.22,0.95,in_range_or_rounding
+MED,12642829,1,OR,0.64,0.43,0.94,in_range_or_rounding
+MED,12642829,2,OR,0.73,0.55,0.97,in_range_or_rounding
+MED,12632437,1,OR,2.3,1.2,4.6,in_range_or_rounding
+MED,12628893,1,odds ratio,1.07,0.46,2.48,in_range_or_rounding
+MED,12615582,1,OR,12.1,5.4,27.0,in_range_or_rounding
+MED,12612298,1,OR,0.31,0.14,0.72,in_range_or_rounding
+MED,12612274,1,odds ratio,9.76,2.85,33.46,in_range_or_rounding
+MED,12699208,1,OR,0.18,0.11,0.29,in_range_or_rounding
+MED,12699208,2,OR,0.42,0.24,0.75,in_range_or_rounding
+MED,12699208,3,OR,0.54,0.34,0.84,in_range_or_rounding
+MED,12603711,1,OR,0.50,0.23,1.07,in_range_or_rounding
+MED,12587963,1,OR,0.69,0.47,1.04,in_range_or_rounding
+MED,12587963,2,OR,0.75,0.56,1.01,in_range_or_rounding
+MED,12563090,1,OR,15.8,7.5,33.5,in_range_or_rounding
+MED,12563090,2,odds ratio,1.6,1.002,2.50,in_range_or_rounding
+MED,12563090,3,odds ratio,3.0,1.5,6.0,in_range_or_rounding
+MED,12738598,1,adjusted odds ratio,0.5,0.3,0.9,in_range_or_rounding
+MED,12738598,2,adjusted odds ratio,0.6,0.2,1.8,in_range_or_rounding
+MED,18629290,1,OR,0.39,0.15,0.99,in_range_or_rounding
+MED,18629290,2,OR,2.52,0.98,6.57,in_range_or_rounding
+MED,12701840,1,OR,3.7,1.7,8.4,in_range_or_rounding
+MED,12701840,2,OR,0.78,0.48,1.26,in_range_or_rounding
+MED,14626330,1,relative risk,1.80,1.19,2.72,in_range_or_rounding
+MED,12600222,1,incidence rate ratio,8.7,5.2,14.4,in_range_or_rounding
+MED,12600222,2,incidence rate ratio,8.5,5.2,13.7,in_range_or_rounding
+MED,12600222,3,incidence rate ratio,2.7,1.2,5.4,in_range_or_rounding
+MED,14583987,1,RR,0.62,0.38,1.00,in_range_or_rounding
+MED,14583987,2,RR,0.63,0.47,0.85,in_range_or_rounding
+MED,14583987,3,RR,0.54,0.36,0.81,in_range_or_rounding
+MED,14583951,1,OR,2.2,1.3,3.7,in_range_or_rounding
+MED,14583951,2,OR,2.7,1.1,6.4,in_range_or_rounding
+MED,14583951,3,OR,0.3,0.2,0.5,in_range_or_rounding
+MED,14583951,4,OR,0.4,0.2,0.8,in_range_or_rounding
+MED,14583951,5,OR,0.2,0.0,8.2,in_range_or_rounding
+MED,14583951,6,OR,0.2,0.0,8.2,in_range_or_rounding
+MED,14583951,7,OR,0.5,0.2,1.4,in_range_or_rounding
+MED,14583951,8,OR,0.4,0.1,1.2,in_range_or_rounding
+MED,14583926,1,RR,0.68,0.5,0.9,in_range_or_rounding
+MED,14583926,2,RR,0.64,0.5,0.9,in_range_or_rounding
+MED,14583926,3,OR,0.81,0.5,1.3,in_range_or_rounding
+MED,12573264,1,odds ratio,1.85,1.05,3.25,in_range_or_rounding
+MED,12562466,1,relative risk,1.31,1.16,1.47,in_range_or_rounding
+MED,12563574,1,OR,0.2,0.1,0.7,in_range_or_rounding
+MED,14561050,1,adjusted odds ratio,2.5,1.1,6.1,in_range_or_rounding
+MED,12535399,1,relative risk,0.64,0.50,0.82,in_range_or_rounding
+MED,12535399,2,relative risk,0.82,0.73,0.94,in_range_or_rounding
+MED,12535399,3,relative risk,0.68,0.56,0.81,in_range_or_rounding
+MED,12535399,4,relative risk,0.79,0.67,0.93,in_range_or_rounding
+MED,12532108,1,adjusted odds ratio,1.01,0.61,1.67,in_range_or_rounding
+MED,12532108,2,adjusted odds ratio,1.67,1.35,2.07,in_range_or_rounding
+MED,12532107,1,odds ratio,2.6,1.1,6.2,in_range_or_rounding
+MED,12532098,1,odds ratio,4.14,1.02,16.77,in_range_or_rounding
+MED,12515681,1,OR,1.83,1.32,2.53,in_range_or_rounding
+MED,12515681,2,OR,1.46,1.14,1.88,in_range_or_rounding
+MED,14529105,1,OR,1.346,1.228,1.475,in_range_or_rounding
+MED,12503980,1,OR,7.37,6.39,8.50,in_range_or_rounding
+MED,12505572,1,OR,1.2,0.8,1.9,in_range_or_rounding
+MED,12505572,2,OR,9.9,1.0,100,in_range_or_rounding
+MED,12500044,1,aRR,2.5,1.2,5.5,in_range_or_rounding
+MED,12974551,1,OR,1.23,0.88,1.73,in_range_or_rounding
+MED,12974551,2,OR,1.44,1.10,1.88,in_range_or_rounding
+MED,12974551,3,OR,1.37,1.06,1.76,in_range_or_rounding
+MED,12974550,1,odds ratio,1.82,1.67,1.98,in_range_or_rounding
+MED,12917972,1,OR,2.50,2.00,3.13,in_range_or_rounding
+MED,12917972,2,OR,0.46,0.35,0.61,in_range_or_rounding
+MED,12917972,3,OR,0.46,0.36,0.59,in_range_or_rounding
+MED,12917930,1,OR,0.30,0.16,0.57,in_range_or_rounding
+MED,12917930,2,OR,0.21,0.08,0.53,in_range_or_rounding
+MED,12917930,3,OR,0.45,0.18,1.12,in_range_or_rounding
+MED,12917905,1,Relative Risk,0.44,0.30,0.63,in_range_or_rounding
+MED,12804441,1,OR,7.00,2.98,16.45,in_range_or_rounding
+MED,12804441,2,OR,0.19,0.07,0.55,in_range_or_rounding
+MED,12804426,1,OR,2.97,1.69,5.22,in_range_or_rounding
+MED,12804426,2,OR,5.22,2.53,10.74,in_range_or_rounding
+MED,12537592,1,OR,3.38,1.02,11.27,in_range_or_rounding
+MED,12537592,2,OR,6.52,1.26,53.80,in_range_or_rounding
+MED,12537592,3,OR,3.96,0.85,18.48,in_range_or_rounding
+MED,12537592,4,OR,2.59,0.87,7.69,in_range_or_rounding
+MED,12540729,1,IRR,1.62,1.02,2.59,in_range_or_rounding
+MED,12540729,2,IRR,1.06,1.02,1.10,in_range_or_rounding
+MED,12517359,1,OR,1.9,1.1,3.3,in_range_or_rounding
+MED,12517359,2,OR,1.3,0.6,2.7,in_range_or_rounding
+MED,12492617,1,odds ratio,1.02,0.64,1.63,in_range_or_rounding
+MED,12492617,2,odds ratio,1.70,1.04,2.76,in_range_or_rounding
+MED,12475839,1,OR,6.5,4.3,9.9,in_range_or_rounding
+MED,12475839,2,OR,3.7,2.5,5.3,in_range_or_rounding
+MED,12475839,3,OR,5.0,3.2,7.8,in_range_or_rounding
+MED,12475839,4,OR,4.5,2.8,7.2,in_range_or_rounding
+MED,12475839,5,OR,3.1,2.4,4.0,in_range_or_rounding
+MED,12464046,1,OR,0.3,0.2,0.7,in_range_or_rounding
+MED,12464046,2,OR,0.2,0.1,0.8,in_range_or_rounding
+MED,12464046,3,OR,0.4,0.1,1.0,in_range_or_rounding
+MED,12464046,4,OR,0.4,0.2,0.8,in_range_or_rounding
+MED,12464046,5,OR,0.4,0.2,0.8,in_range_or_rounding
+MED,12464046,6,OR,0.2,0.1,0.9,in_range_or_rounding
+MED,12464040,1,OR,0.28,0.07,1.15,in_range_or_rounding
+MED,12464040,2,OR,0.33,0.09,1.20,in_range_or_rounding
+MED,12464040,3,OR,5.43,1.60,18.46,in_range_or_rounding
+MED,12464040,4,OR,0.10,0.02,0.47,in_range_or_rounding
+MED,12460818,1,RR,1.49,1.18,1.88,in_range_or_rounding
+MED,12460818,2,RR,2.15,1.34,3.46,in_range_or_rounding
+MED,12460818,3,RR,2.06,1.31,3.24,in_range_or_rounding
+MED,12456544,1,adjusted odds ratio,2.89,1.3,6.4,in_range_or_rounding
+MED,12446273,1,OR,0.3,0.1,0.8,in_range_or_rounding
+MED,12446273,2,OR,0.3,0.1,0.7,in_range_or_rounding
+MED,12446273,3,OR,0.3,0.1,0.9,in_range_or_rounding
+MED,12549774,1,OR,2.90,1.1,7.5,in_range_or_rounding
+MED,12441327,1,OR,0.25,0.14,0.45,in_range_or_rounding
+MED,12437400,1,RR,3.35,1.75,6.39,in_range_or_rounding
+MED,12437400,2,RR,2.04,1.04,3.98,in_range_or_rounding
+MED,12437392,1,OR,3.81,2.99,4.86,in_range_or_rounding
+MED,12437392,2,OR,1.04,1.02,1.07,in_range_or_rounding
+MED,12437392,3,OR,2.52,1.85,4.43,in_range_or_rounding
+MED,12437392,4,OR,3.40,2.35,4.93,in_range_or_rounding
+MED,12419771,1,OR,1.4,1.1,1.9,in_range_or_rounding
+MED,12419771,2,OR,1.5,1.1,1.9,in_range_or_rounding
+MED,12419771,3,OR,2.3,1.5,3.5,in_range_or_rounding
+MED,12419771,4,OR,1.8,1.1,2.9,in_range_or_rounding
+MED,12419771,5,OR,1.8,1.0,3.2,in_range_or_rounding
+MED,12419771,6,OR,1.5,1.0,2.3,in_range_or_rounding
+MED,12419771,7,OR,1.8,1.2,2.8,in_range_or_rounding
+MED,12417882,1,relative risk,1.52,1.07,2.14,in_range_or_rounding
+MED,12403881,1,OR,3.4,1.1,10.3,in_range_or_rounding
+MED,12403881,2,OR,12.2,1.5,102,in_range_or_rounding
+MED,12403876,1,OR,0.92,0.90,0.95,in_range_or_rounding
+MED,12403876,2,OR,0.76,0.60,0.98,in_range_or_rounding
+MED,12403876,3,OR,0.89,0.84,0.94,in_range_or_rounding
+MED,12403876,4,OR,0.91,0.85,0.97,in_range_or_rounding
+MED,12403876,5,OR,1.02,0.97,1.09,in_range_or_rounding
+MED,12391388,1,OR,0.33,0.15,0.77,in_range_or_rounding
+MED,12390918,1,OR,5.8,1.4,25.2,in_range_or_rounding
+MED,12390918,2,OR,5.3,1.1,25.5,in_range_or_rounding
+MED,12442952,1,OR,13.9,1.1,181.4,in_range_or_rounding
+MED,12431192,1,OR,0.61,0.39,0.95,in_range_or_rounding
+MED,12431192,2,OR,0.76,0.61,0.94,in_range_or_rounding
+MED,12431192,3,OR,0.76,0.61,0.94,in_range_or_rounding
+MED,12431192,4,OR,0.56,0.38,0.82,in_range_or_rounding
+MED,12412670,1,HR,0.48,0.31,0.73,in_range_or_rounding
+MED,12377850,1,OR,2.10,1.31,3.36,in_range_or_rounding
+MED,12377850,2,OR,1.80,1.32,2.46,in_range_or_rounding
+MED,12377842,1,OR,1.98,0.5,8.2,in_range_or_rounding
+MED,12361448,1,hazard ratio,2.3,1.6,3.2,in_range_or_rounding
+MED,12361448,2,hazard ratio,1.8,1.0,3.0,in_range_or_rounding
+MED,12361448,3,hazard ratio,2.1,1.0,4.3,in_range_or_rounding
+MED,12361448,4,hazard ratio,1.6,1.4,1.98,in_range_or_rounding
+MED,12359648,1,odds ratio,1.89,1.13,3.18,in_range_or_rounding
+MED,12354270,1,OR,3.2,1.2,8.4,in_range_or_rounding
+MED,12354270,2,OR,0.5,0.2,0.91,in_range_or_rounding
+MED,12354270,3,OR,6.6,2.3,18.7,in_range_or_rounding
+MED,12350190,1,odds ratio,2.16,1.76,2.63,in_range_or_rounding
+MED,12324673,1,OR,2.6,1.5,5.3,in_range_or_rounding
+MED,12324673,2,OR,2.0,1.2,3.5,in_range_or_rounding
+MED,12324673,3,OR,1.5,0.9,2.7,in_range_or_rounding
+MED,12324673,4,OR,0.5,0.3,1.0,in_range_or_rounding
+MED,12476538,1,OR,7.63,1.5,39.6,in_range_or_rounding
+MED,12476538,2,OR,3.18,1.1,8.9,in_range_or_rounding
+MED,12476538,3,OR,6.63,2.5,17.8,in_range_or_rounding
+MED,12476538,4,OR,3.86,1.4,10.7,in_range_or_rounding
+MED,12476538,5,OR,3.58,1.3,9.6,in_range_or_rounding
+MED,12476538,6,OR,2.76,1.0,7.9,in_range_or_rounding
+MED,12476538,7,OR,0.38,0.2,0.9,in_range_or_rounding
+MED,12476538,8,OR,0.25,0.1,0.8,in_range_or_rounding
+MED,12410323,1,odds ratio,0.21,0.05,0.89,in_range_or_rounding
+MED,12376064,1,OR,0.52,0.29,0.92,in_range_or_rounding
+MED,12358342,1,OR,1.4,1.0,1.9,in_range_or_rounding
+MED,12358342,2,OR,1.7,1.3,2.3,in_range_or_rounding
+MED,12232953,1,OR,1.30,1.11,1.52,in_range_or_rounding
+MED,12232953,2,OR,1.33,1.13,1.55,in_range_or_rounding
+MED,12232953,3,OR,2.09,1.23,3.57,in_range_or_rounding
+MED,12232953,4,OR,1.99,1.14,3.47,in_range_or_rounding
+MED,12231492,1,HR,1.68,1.51,1.87,in_range_or_rounding
+MED,12231492,2,HR,1.17,1.06,1.29,in_range_or_rounding
+MED,12231492,3,HR,1.56,1.22,2.01,in_range_or_rounding
+MED,12226059,1,OR,1.90,1.16,3.11,in_range_or_rounding
+MED,12226059,2,OR,1.51,0.99,2.32,in_range_or_rounding
+MED,12226059,3,OR,3.07,1.56,6.06,in_range_or_rounding
+MED,12226059,4,OR,2.06,1.07,3.97,in_range_or_rounding
+MED,12226059,5,OR,2.12,1.25,3.58,in_range_or_rounding
+MED,12217992,1,odds ratio,0.41,0.27,0.61,in_range_or_rounding
+MED,12209083,1,adjusted odds ratio,0.27,0.18,0.41,in_range_or_rounding
+MED,12204866,1,odds ratio,2.033,1.379,2.998,in_range_or_rounding
+MED,12203845,1,OR,4.16,1.32,13.13,in_range_or_rounding
+MED,12197793,1,RR,1.41,1.08,1.72,in_range_or_rounding
+MED,12197793,2,RR,1.37,0.48,3.71,in_range_or_rounding
+MED,12197793,3,RR,0.86,0.49,1.40,in_range_or_rounding
+MED,12197791,1,odds ratio,0.5,0.2,1.6,in_range_or_rounding
+MED,12197791,2,odds ratio,0.7,0.4,1.3,in_range_or_rounding
+MED,12197984,1,OR,10.95,6.31,19.0,in_range_or_rounding
+MED,12197984,2,OR,3.92,2.31,6.65,in_range_or_rounding
+MED,12197984,3,OR,10.05,5.29,19.08,in_range_or_rounding
+MED,12197984,4,OR,2.59,1.33,5.04,in_range_or_rounding
+MED,12197984,5,OR,0.41,0.24,0.71,in_range_or_rounding
+MED,12169181,1,OR,8.6,1.6,161,in_range_or_rounding
+MED,12169181,2,OR,25.6,2.2,1378,in_range_or_rounding
+MED,12397571,1,OR,1.72,0.72,4.09,in_range_or_rounding
+MED,12364914,1,OR,3.20,1.55,6,in_range_or_rounding
+MED,12364914,2,OR,3.89,1.62,9.36,in_range_or_rounding
+MED,12364914,3,OR,3.06,1.62,5.76,in_range_or_rounding
+MED,12364914,4,OR,2.32,1.24,3.88,in_range_or_rounding
+MED,12364914,5,OR,2.19,1.24,3.88,in_range_or_rounding
+MED,12236561,1,OR,1.80,1.01,3.36,in_range_or_rounding
+MED,12236561,2,OR,2.31,1.20,4.42,in_range_or_rounding
+MED,12236561,3,OR,1.73,1.01,3.20,in_range_or_rounding
+MED,12195846,1,OR,5.4,4.0,7.2,in_range_or_rounding
+MED,12195846,2,OR,9.1,5.3,15.4,in_range_or_rounding
+MED,12195846,3,OR,1.5,1.1,2.1,in_range_or_rounding
+MED,12193354,1,odds ratio,2.34,1.56,3.52,in_range_or_rounding
+MED,12190366,1,adjusted odds ratio,0.23,0.09,0.60,in_range_or_rounding
+MED,12190366,2,adjusted odds ratio,0.33,0.13,0.83,in_range_or_rounding
+MED,12186820,1,OR,1.6,1.0,2.5,in_range_or_rounding
+MED,12186820,2,OR,1.7,1.1,2.8,in_range_or_rounding
+MED,12186820,3,OR,1.6,1.1,2.4,in_range_or_rounding
+MED,12186820,4,OR,1.8,1.3,2.5,in_range_or_rounding
+MED,12186820,5,OR,2.1,1.3,3.3,in_range_or_rounding
+MED,12186820,6,OR,2.2,1.4,3.4,in_range_or_rounding
+MED,12186820,7,OR,3.7,1.9,7.3,in_range_or_rounding
+MED,12181624,1,odds ratio,8.85,4.21,18.60,in_range_or_rounding
+MED,12171810,1,odds ratio,2.7,1.1,6.8,in_range_or_rounding
+MED,12162630,1,OR,2.56,1.27,5.16,in_range_or_rounding
+MED,12149528,1,OR,1.63,0.93,2.86,in_range_or_rounding
+MED,12149528,2,OR,1.90,1.09,3.30,in_range_or_rounding
+MED,12149527,1,RR,51.6,7.9,345,in_range_or_rounding
+MED,12149527,2,RR,16.2,2.6,101,in_range_or_rounding
+MED,12149527,3,RR,0.4,0.2,1.0,in_range_or_rounding
+MED,12140492,1,odds ratio,0.30,0.16,0.57,in_range_or_rounding
+MED,12397422,1,OR,3.6,1.55,8.57,in_range_or_rounding
+MED,12141729,1,RR,0.2,0.09,0.45,in_range_or_rounding
+MED,12141729,2,RR,0.34,0.2,0.58,in_range_or_rounding
+MED,12141729,3,RR,0.41,0.17,0.99,in_range_or_rounding
+MED,12141720,1,odds ratio,0.68,0.60,0.77,in_range_or_rounding
+MED,12135400,1,OR,0.87,0.79,0.96,in_range_or_rounding
+MED,12135400,2,OR,0.82,0.70,0.96,in_range_or_rounding
+MED,12135400,3,OR,0.59,0.33,1.04,in_range_or_rounding
+MED,12123402,1,RR,0.55,0.44,0.69,in_range_or_rounding
+MED,12123402,2,RR,0.52,0.39,0.68,in_range_or_rounding
+MED,12123402,3,RR,0.51,0.34,0.76,in_range_or_rounding
+MED,12123402,4,RR,0.67,0.47,0.94,in_range_or_rounding
+MED,12114352,1,relative risk,0.68,0.33,1.38,in_range_or_rounding
+MED,12110834,1,odds ratio,2.83,1.22,6.55,in_range_or_rounding
+MED,12110825,1,OR,2.4,1.2,4.6,in_range_or_rounding
+MED,12110825,2,OR,1.7,0.9,3.2,in_range_or_rounding
+MED,12110825,3,OR,2.6,1.2,5.6,in_range_or_rounding
+MED,12110824,1,OR,2.0,1.2,3.6,in_range_or_rounding
+MED,12110824,2,OR,2.2,1.4,3.4,in_range_or_rounding
+MED,12110824,3,OR,1.7,1.1,2.6,in_range_or_rounding
+MED,12110822,1,odds ratio,1.28,1.01,1.62,in_range_or_rounding
+MED,12110822,2,odds ratio,1.35,1.00,1.82,in_range_or_rounding
+MED,12110816,1,adjusted odds ratio,7.1,2.79,17.95,in_range_or_rounding
+MED,12106617,1,OR,2.9,1.0,8.1,in_range_or_rounding
+MED,12106617,2,OR,2.4,1.0,5.7,in_range_or_rounding
+MED,12106617,3,OR,3.1,1.4,6.7,in_range_or_rounding
+MED,12100053,1,OR,1.9,1.3,2.9,in_range_or_rounding
+MED,12100049,1,OR,0.25,0.10,0.63,in_range_or_rounding
+MED,12100049,2,OR,0.61,0.45,0.84,in_range_or_rounding
+MED,12100049,3,OR,0.47,0.21,1.02,in_range_or_rounding
+MED,12096199,1,OR,7.0,1.8,27.7,in_range_or_rounding
+MED,12096199,2,OR,10.0,2.6,37.9,in_range_or_rounding
+MED,12096197,1,OR,2.4,1.18,4.86,in_range_or_rounding
+MED,12096197,2,OR,3.19,1.52,6.68,in_range_or_rounding
+MED,12096197,3,OR,2.96,1.48,5.89,in_range_or_rounding
+MED,12096197,4,OR,3.97,1.87,8.41,in_range_or_rounding
+MED,12096197,5,OR,3.27,1.65,6.47,in_range_or_rounding
+MED,12096197,6,OR,2.80,1.38,5.70,in_range_or_rounding
+MED,12096197,7,OR,3.39,1.57,7.29,in_range_or_rounding
+MED,12096197,8,OR,1.20,1.02,1.42,in_range_or_rounding
+MED,12096197,9,OR,2.20,1.02,4.72,in_range_or_rounding
+MED,12090884,1,OR,1.50,1.24,1.81,in_range_or_rounding
+MED,12090884,2,OR,1.94,1.38,2.72,in_range_or_rounding
+MED,12090884,3,OR,2.66,2.35,3.00,in_range_or_rounding
+MED,12089117,1,OR,1.04,1.00,1.08,in_range_or_rounding
+MED,12089117,2,OR,1.04,1.01,1.07,in_range_or_rounding
+MED,12089117,3,OR,1.09,1.02,1.16,in_range_or_rounding
+MED,19570253,1,OR,3.9,1.9,8.2,in_range_or_rounding
+MED,12146846,1,HR,2.02,1.17,3.50,in_range_or_rounding
+MED,12146846,2,HR,2.16,1.17,3.98,in_range_or_rounding
+MED,12146846,3,HR,0.42,0.22,0.83,in_range_or_rounding
+MED,12089089,1,relative risk,0.61,0.36,1.05,in_range_or_rounding
+MED,12065341,1,odds ratio,1.00,0.66,1.52,in_range_or_rounding
+MED,12038888,1,OR,1.7,1.2,2.4,in_range_or_rounding
+MED,12038888,2,OR,2.2,1.3,3.8,in_range_or_rounding
+MED,12038888,3,OR,0.6,0.4,0.8,in_range_or_rounding
+MED,12038888,4,OR,0.4,0.2,0.8,in_range_or_rounding
+MED,12038888,5,OR,0.5,0.4,0.7,in_range_or_rounding
+MED,12038888,6,OR,0.5,0.4,0.8,in_range_or_rounding
+MED,12038888,7,OR,0.5,0.4,0.7,in_range_or_rounding
+MED,12164324,1,OR,9.33,2.84,30.7,in_range_or_rounding
+MED,12164324,2,OR,2.08,0.78,5.50,in_range_or_rounding
+MED,12164324,3,OR,3.67,0.77,17.5,in_range_or_rounding
+MED,12107994,1,OR,1.02,1.0,1.05,in_range_or_rounding
+MED,12107994,2,OR,1.71,1.32,2.22,in_range_or_rounding
+MED,12107994,3,OR,1.62,1.28,2.05,in_range_or_rounding
+MED,12051782,1,OR,1.20,1.03,1.41,in_range_or_rounding
+MED,12030731,1,OR,1.36,1.00,1.85,in_range_or_rounding
+MED,12027073,1,adjusted odds ratio,5.1,1.4,18.9,in_range_or_rounding
+MED,11979441,1,OR,0.67,0.52,0.86,in_range_or_rounding
+MED,11979441,2,OR,0.49,0.35,0.69,in_range_or_rounding
+MED,11979441,3,OR,0.59,0.38,0.92,in_range_or_rounding
+MED,11979441,4,OR,0.24,0.14,0.42,in_range_or_rounding
+MED,11979441,5,OR,0.63,0.43,0.92,in_range_or_rounding
+MED,11979441,6,OR,0.44,0.27,0.70,in_range_or_rounding
+MED,12003761,1,odds ratio,1.54,1.01,2.32,in_range_or_rounding
+MED,11994713,1,odds ratio,0.23,0.05,1.13,in_range_or_rounding
+MED,11994700,1,OR,0.74,0.57,0.96,in_range_or_rounding
+MED,11994700,2,OR,1.39,1.05,1.84,in_range_or_rounding
+MED,11994700,3,OR,1.88,1.47,2.41,in_range_or_rounding
+MED,11991882,1,odds ratio,4.25,1.11,16.2,in_range_or_rounding
+MED,11978912,1,OR,0.37,0.18,0.77,in_range_or_rounding
+MED,11978912,2,OR,29.85,2.46,362.5,in_range_or_rounding
+MED,11978682,1,odds ratio,0.49,0.24,1.00,in_range_or_rounding
+MED,11964930,1,RR,1.7,1.2,2.4,in_range_or_rounding
+MED,11964930,2,RR,1.6,1.0,2.5,in_range_or_rounding
+MED,11964930,3,RR,1.4,1.0,2.0,in_range_or_rounding
+MED,12019588,1,incidence rate ratio,2.3,1.6,5.8,in_range_or_rounding
+MED,12000483,1,OR,1.90,1.04,3.16,in_range_or_rounding
+MED,12000483,2,OR,3.15,1.75,5.68,in_range_or_rounding
+MED,12000483,3,OR,2.52,1.02,6.20,in_range_or_rounding
+MED,12000480,1,OR,3.1,1.1,8.4,in_range_or_rounding
+MED,11999000,1,OR,1.16,1.02,1.30,in_range_or_rounding
+MED,11999000,2,OR,1.32,1.03,1.70,in_range_or_rounding
+MED,11999000,3,OR,1.48,1.02,2.16,in_range_or_rounding
+MED,11999000,4,OR,1.26,1.0,1.59,in_range_or_rounding
+MED,11980822,1,OR,1.41,1.09,1.82,in_range_or_rounding
+MED,11941313,1,RR,0.9,0.78,1.11,in_range_or_rounding
+MED,11941313,2,RR,0.7,0.57,0.99,in_range_or_rounding
+MED,11941313,3,RR,0.5,0.23,1.05,in_range_or_rounding
+MED,11934721,1,odds ratio,0.11,0.01,1.04,in_range_or_rounding
+MED,11927838,1,OR,4.53,1.76,11.6,in_range_or_rounding
+MED,11927838,2,OR,3.12,1.11,8.78,in_range_or_rounding
+MED,11927838,3,OR,4.20,1.51,11.6,in_range_or_rounding
+MED,11923549,1,OR,0.36,0.20,0.68,in_range_or_rounding
+MED,11940065,1,OR,8.6,2.8,27.1,in_range_or_rounding
+MED,11940065,2,OR,1.6,1.0,2.5,in_range_or_rounding
+MED,11940065,3,OR,2.1,1.0,4.6,in_range_or_rounding
+MED,11936526,1,OR,1.62,1.34,1.96,in_range_or_rounding
+MED,11897281,1,odds ratio,1.15,0.71,1.87,in_range_or_rounding
+MED,11897985,1,crude odds ratio,4.13,2.88,5.92,in_range_or_rounding
+MED,11897985,2,adjusted odds ratio,3.21,2.19,4.71,in_range_or_rounding
+MED,11882481,1,relative risk,1.24,1.05,1.45,in_range_or_rounding
+MED,11876667,1,OR,2.0,1.0,4.1,in_range_or_rounding
+MED,11876667,2,OR,2.5,1.1,5.5,in_range_or_rounding
+MED,11874814,1,OR,1.5,1.0,2.2,in_range_or_rounding
+MED,11874814,2,OR,1.5,1.2,1.9,in_range_or_rounding
+MED,12000500,1,RR,1.71,1.53,1.90,in_range_or_rounding
+MED,12000500,2,RR,1.39,1.31,1.47,in_range_or_rounding
+MED,12000500,3,RR,1.48,1.39,1.58,in_range_or_rounding
+MED,11929491,1,OR,1.72,1.10,2.69,in_range_or_rounding
+MED,11929491,2,OR,1.52,1.09,2.16,in_range_or_rounding
+MED,11929491,3,OR,1.75,1.15,2.77,in_range_or_rounding
+MED,11929490,1,OR,0.796,0.408,1.554,in_range_or_rounding
+MED,11929490,2,OR,0.642,0.369,1.118,in_range_or_rounding
+MED,11929490,3,OR,0.693,0.430,1.115,in_range_or_rounding
+MED,11929483,1,OR,1.05,1.01,1.09,in_range_or_rounding
+MED,11908931,1,OR,1.43,1.03,1.99,in_range_or_rounding
+MED,11871366,1,OR,2.53,1.07,5.97,in_range_or_rounding
+MED,11835950,1,RR,0.79,0.73,0.86,in_range_or_rounding
+MED,11828037,1,OR,2.8,1.5,5.1,in_range_or_rounding
+MED,11828037,2,OR,2.0,1.02,4.13,in_range_or_rounding
+MED,11828037,3,OR,4.3,1.3,15.0,in_range_or_rounding
+MED,11828037,4,OR,1.9,1.01,3.60,in_range_or_rounding
+MED,11828037,5,OR,1.9,1.1,2.8,in_range_or_rounding
+MED,11821241,1,odds ratio,1.1,0.3,3.6,in_range_or_rounding
+MED,11817918,1,adjusted odds ratio,1.117,1.005,1.241,in_range_or_rounding
+MED,11818321,1,RR,1.6,1.3,1.9,in_range_or_rounding
+MED,11818321,2,RR,1.4,1.1,1.9,in_range_or_rounding
+MED,11818315,1,PR,2.51,1.22,5.17,in_range_or_rounding
+MED,11818315,2,PR,4.38,1.98,9.66,in_range_or_rounding
+MED,11818315,3,PR,3.87,1.76,8.52,in_range_or_rounding
+MED,11818315,4,PR,3.57,1.48,8.77,in_range_or_rounding
+MED,11818315,5,PR,0.97,0.96,0.99,in_range_or_rounding
+MED,11814376,1,RR,1.01,0.95,1.06,in_range_or_rounding
+MED,11814376,2,RR,1.08,1.01,1.14,in_range_or_rounding
+MED,11814376,3,RR,1.07,1.00,1.14,in_range_or_rounding
+MED,11814376,4,RR,1.44,1.11,1.81,in_range_or_rounding
+MED,14741939,1,OR,7.5,2.2,25.2,in_range_or_rounding
+MED,14741939,2,OR,2.3,1.6,3.2,in_range_or_rounding
+MED,14741939,3,OR,7.3,3.4,15.5,in_range_or_rounding
+MED,14741939,4,OR,1.7,1.0,3.2,in_range_or_rounding
+MED,14741939,5,OR,36.6,20.6,65.0,in_range_or_rounding
+MED,14741939,6,OR,26.1,17.0,40.1,in_range_or_rounding
+MED,14741939,7,OR,7.2,4.3,12.3,in_range_or_rounding
+MED,12632911,1,OR,6.1,3.78,10.16,in_range_or_rounding
+MED,12632911,2,OR,5.17,2.27,11.76,in_range_or_rounding
+MED,12632911,3,OR,4.36,2.35,8.13,in_range_or_rounding
+MED,12632911,4,OR,4.00,3.12,8.01,in_range_or_rounding
+MED,12632911,5,OR,3.86,2.18,6.82,in_range_or_rounding
+MED,12632911,6,OR,2.58,1.50,4.45,in_range_or_rounding
+MED,12632911,7,OR,2.71,0.88,8.31,in_range_or_rounding
+MED,12632911,8,OR,2.28,1.25,4.14,in_range_or_rounding
+MED,12632911,9,OR,2.96,1.38,6.34,in_range_or_rounding
+MED,12632911,10,OR,3.17,1.60,6.27,in_range_or_rounding
+MED,12632911,11,OR,1.85,1.22,2.79,in_range_or_rounding
+MED,12463312,1,aOR,0.79,0.63,0.99,in_range_or_rounding
+MED,12463312,2,aOR,0.60,0.40,0.89,in_range_or_rounding
+MED,12463312,3,aOR,0.38,0.12,1.24,in_range_or_rounding
+MED,12076400,1,odds ratio,0.44,0.26,0.74,in_range_or_rounding
+MED,12070893,1,RR,3.14,1.77,5.58,in_range_or_rounding
+MED,11998549,1,RR,1.3,1.1,1.5,in_range_or_rounding
+MED,11998549,2,RR,0.5,0.2,1.2,in_range_or_rounding
+MED,11896460,1,OR,3.16,1.04,9.66,in_range_or_rounding
+MED,11905483,1,OR,2.1,1.4,3.2,in_range_or_rounding
+MED,11905483,2,OR,2.8,1.2,6.5,in_range_or_rounding
+MED,11905483,3,OR,2.6,1.5,4.6,in_range_or_rounding
+MED,11905483,4,OR,1.4,1.1,1.7,in_range_or_rounding
+MED,11874160,1,OR,5.65,2.05,15.53,in_range_or_rounding
+MED,11869675,1,Odds Ratio,2.8,1.3,6.3,in_range_or_rounding
+MED,11869674,1,RR,1.30,1.05,1.61,in_range_or_rounding
+MED,11869674,2,RR,0.30,0.16,0.81,in_range_or_rounding
+MED,11869653,1,RR,0.56,0.35,0.89,in_range_or_rounding
+MED,11869636,1,OR,0.77,0.54,1.10,in_range_or_rounding
+MED,11869636,2,Odds Ratio,2.16,1.42,3.28,in_range_or_rounding
+MED,11869625,1,RR,0.67,0.49,0.91,in_range_or_rounding
+MED,11869625,2,RR,1.0,0.75,1.33,in_range_or_rounding
+MED,11843333,1,RR,2.47,1.68,3.64,in_range_or_rounding
+MED,11843333,2,RR,2.19,1.69,2.85,in_range_or_rounding
+MED,11805584,1,adjusted incidence rate ratio,1.0,0.7,1.3,in_range_or_rounding
+MED,11799364,1,HR,3.13,2.75,3.57,in_range_or_rounding
+MED,11799364,2,HR,1.48,1.31,1.68,in_range_or_rounding
+MED,11799364,3,HR,2.12,1.68,2.66,in_range_or_rounding
+MED,11796442,1,OR,3.27,2.15,4.97,in_range_or_rounding
+MED,11796442,2,OR,3.44,1.75,6.75,in_range_or_rounding
+MED,11796442,3,OR,8.70,3.07,24.55,in_range_or_rounding
+MED,11796442,4,OR,2.09,1.52,2.85,in_range_or_rounding
+MED,11796442,5,OR,16.95,6.76,42.48,in_range_or_rounding
+MED,11790654,1,RR,1.7,1.4,2.2,in_range_or_rounding
+MED,11790654,2,RR,1.4,1.1,1.8,in_range_or_rounding
+MED,11790652,1,OR,3.4,2.5,4.7,in_range_or_rounding
+MED,11843995,1,OR,1.44,1.01,2.08,in_range_or_rounding
+MED,11824986,1,OR,0.59,0.37,0.93,in_range_or_rounding
+MED,11824986,2,OR,0.3,0.12,0.74,in_range_or_rounding
+MED,11784622,1,odds ratio,1.28,1.02,1.60,in_range_or_rounding
+MED,11784622,2,odds ratio,1.90,0.90,2.88,in_range_or_rounding
+MED,11751183,1,OR,1.08,1.00,1.16,in_range_or_rounding
+MED,11742270,1,relative risk,1.4,1.1,1.7,in_range_or_rounding
+MED,11742270,2,relative risk,1.6,1.3,1.9,in_range_or_rounding
+MED,11742270,3,relative risk,1.7,1.4,2.1,in_range_or_rounding
+MED,11742270,4,relative risk,1.5,1.2,1.9,in_range_or_rounding
+MED,11739339,1,OR,1.9,1.1,3.3,in_range_or_rounding
+MED,11739339,2,OR,4.3,1.5,12.8,in_range_or_rounding
+MED,11739339,3,OR,7.3,2.9,18.3,in_range_or_rounding
+MED,11737039,1,OR,1.81,0.88,3.71,in_range_or_rounding
+MED,11737033,1,OR,1.5,1.2,1.9,in_range_or_rounding
+MED,11737033,2,OR,1.2,1.0,1.4,in_range_or_rounding
+MED,11737033,3,OR,1.5,1.2,1.9,in_range_or_rounding
+MED,11737033,4,OR,1.0,0.6,1.6,in_range_or_rounding
+MED,11737033,5,OR,0.8,0.7,1.0,in_range_or_rounding
+MED,14647823,1,OR,3.33,1.03,11.17,in_range_or_rounding
+MED,14647823,2,OR,9.26,2.59,33.4,in_range_or_rounding
+MED,14647823,3,OR,3.93,1.05,14.67,in_range_or_rounding
+MED,14647823,4,OR,3.74,1.18,11.8,in_range_or_rounding
+MED,11958547,1,odds ratio,3.71,1.10,12.56,in_range_or_rounding
+MED,11958547,2,odds ratio,2.28,1.20,4.31,in_range_or_rounding
+MED,11753585,1,OR,0.55,0.41,0.74,in_range_or_rounding
+MED,11753585,2,OR,0.66,0.52,0.87,in_range_or_rounding
+MED,11761200,1,OR,2.0,1.14,3.58,in_range_or_rounding
+MED,11761200,2,OR,0.35,0.20,0.61,in_range_or_rounding
+MED,11761200,3,OR,29.0,6.86,122.24,in_range_or_rounding
+MED,11761200,4,OR,2.6,1.28,5.14,in_range_or_rounding
+MED,11761200,5,OR,0.24,0.10,0.57,in_range_or_rounding
+MED,11716206,1,OR,0.61,0.61,0.91,in_range_or_rounding
+MED,11716206,2,OR,0.96,0.77,1.20,in_range_or_rounding
+MED,11705561,1,odds ratio,0.48,0.24,0.93,in_range_or_rounding
+MED,11700245,1,OR,0.59,0.41,0.83,in_range_or_rounding
+MED,11700245,2,OR,2.63,1.62,4.29,in_range_or_rounding
+MED,11696042,1,odds ratio,0.51,0.24,1.1,in_range_or_rounding
+MED,11696042,2,adjusted odds ratio,0.37,0.15,0.92,in_range_or_rounding
+MED,11692114,1,OR,0.50,0.28,0.88,in_range_or_rounding
+MED,11692114,2,OR,1.69,1.25,2.28,in_range_or_rounding
+MED,11692114,3,OR,1.73,1.28,2.33,in_range_or_rounding
+MED,11692114,4,OR,2.37,1.40,4.03,in_range_or_rounding
+MED,11692114,5,OR,1.60,1.10,2.30,in_range_or_rounding
+MED,11692099,1,OR,2.5,1.9,3.2,in_range_or_rounding
+MED,11692099,2,OR,1.3,1.0,1.7,in_range_or_rounding
+MED,11692099,3,OR,1.9,1.3,2.8,in_range_or_rounding
+MED,11692099,4,OR,1.6,1.2,2.2,in_range_or_rounding
+MED,11692099,5,OR,2.1,1.5,2.8,in_range_or_rounding
+MED,11692096,1,HR,1.9,1.3,2.9,in_range_or_rounding
+MED,11692095,1,odds ratio,0.3,0.03,1.7,in_range_or_rounding
+MED,11692095,2,odds ratio,10.7,2.1,55.1,in_range_or_rounding
+MED,11692093,1,odds ratio,10.12,3.81,26.88,in_range_or_rounding
+MED,11692093,2,odds ratio,15.56,5.78,41.83,in_range_or_rounding
+MED,11641506,1,OR,1.77,1.44,2.19,in_range_or_rounding
+MED,11869494,1,OR,0.74,0.58,0.93,in_range_or_rounding
+MED,11869494,2,OR,0.75,0.59,0.96,in_range_or_rounding
+MED,11768046,1,OR,1.13,0.99,1.30,in_range_or_rounding
+MED,11768046,2,OR,1.39,1.01,1.92,in_range_or_rounding
+MED,11668134,1,relative risk,0.53,0.36,0.78,in_range_or_rounding
+MED,11591549,1,OR,3.8,2.2,6.6,in_range_or_rounding
+MED,11591549,2,OR,1.5,1.1,2.1,in_range_or_rounding
+MED,11591549,3,OR,1.8,1.2,2.7,in_range_or_rounding
+MED,11581448,1,AOR,2.7,2.1,3.4,in_range_or_rounding
+MED,11581448,2,AOR,5.6,3.9,7.9,in_range_or_rounding
+MED,11581448,3,AOR,2.6,2.0,3.4,in_range_or_rounding
+MED,11576072,1,OR,4.7,2.7,8.2,in_range_or_rounding
+MED,11567169,1,RR,1.7,1.1,2.5,in_range_or_rounding
+MED,11562513,1,HR,1.17,1.06,1.29,in_range_or_rounding
+MED,11562513,2,HR,0.66,0.52,0.82,in_range_or_rounding
+MED,11562513,3,HR,1.38,1.24,1.54,in_range_or_rounding
+MED,11676894,1,OR,5.17,21.82,1.23,reversed
+MED,11676894,2,OR,8.49,30.52,2.37,reversed
+MED,11676894,3,OR,4.68,17.76,1.24,reversed
+MED,11676894,4,OR,10.87,38.63,3.06,reversed
+MED,11676894,5,OR,6.11,27.68,1.38,reversed
+MED,11676894,6,OR,4.53,19.55,1.05,reversed
+MED,11676894,7,OR,4.56,20.24,1.02,reversed
+MED,11676894,8,OR,4.15,16.28,1.06,reversed
+MED,11676894,9,OR,3.43,10.91,1.08,reversed
+MED,11642415,1,AOR,3.64,2.29,5.74,in_range_or_rounding
+MED,11642415,2,AOR,1.94,1.53,2.46,in_range_or_rounding
+MED,11589355,1,OR,2.78,1.06,7.28,in_range_or_rounding
+MED,11589342,1,OR,1.31,0.96,1.51,in_range_or_rounding
+MED,11589341,1,OR,1.5,0.95,2.3,in_range_or_rounding
+MED,11575896,1,OR,1.35,1.06,1.72,in_range_or_rounding
+MED,11575896,2,OR,1.29,1.02,1.62,in_range_or_rounding
+MED,11570775,1,RR,2.09,1.14,3.82,in_range_or_rounding
+MED,11570775,2,RR,1.61,1.26,2.06,in_range_or_rounding
+MED,11570775,3,RR,1.79,1.12,2.85,in_range_or_rounding
+MED,11570775,4,RR,1.08,0.83,1.41,in_range_or_rounding
+MED,11560565,1,OR,1.37,1.21,1.55,in_range_or_rounding
+MED,11560565,2,OR,0.85,0.77,0.93,in_range_or_rounding
+MED,11555510,1,OR,2.2,1.1,4.4,in_range_or_rounding
+MED,11555510,2,OR,3.0,1.4,6.4,in_range_or_rounding
+MED,11549557,1,odds ratio,0.56,0.29,1.1,in_range_or_rounding
+MED,11529809,1,OR,6.8,3.2,14.4,in_range_or_rounding
+MED,11529809,2,OR,3.4,1.9,6.1,in_range_or_rounding
+MED,11529809,3,OR,4.7,2.5,8.9,in_range_or_rounding
+MED,11529809,4,OR,3.8,1.7,6.2,in_range_or_rounding
+MED,11529809,5,OR,2.8,1.3,5.9,in_range_or_rounding
+MED,11564616,1,OR,6.8,1.4,32.3,in_range_or_rounding
+MED,11529895,1,OR,5.95,3.89,9.10,in_range_or_rounding
+MED,11529892,1,OR,7.74,5.70,10.51,in_range_or_rounding
+MED,11510393,1,PR,97,92,103,in_range_or_rounding
+MED,11510393,2,PR,152,128,174,in_range_or_rounding
+MED,11510393,3,PR,112,104,120,in_range_or_rounding
+MED,11487756,1,OR,7.2,1.85,27.7,in_range_or_rounding
+MED,11487756,2,OR,2.9,1.9,4.37,in_range_or_rounding
+MED,11483843,1,OR,1.47,1.07,2.02,in_range_or_rounding
+MED,11483811,1,OR,6.7,1.5,30.4,in_range_or_rounding
+MED,11483811,2,OR,6.5,2.4,18.1,in_range_or_rounding
+MED,11483811,3,OR,5.9,1.3,26.2,in_range_or_rounding
+MED,11468604,1,relative risk,1.6,1.1,2.4,in_range_or_rounding
+MED,11468604,2,odds ratio,3.1,1.5,6.3,in_range_or_rounding
+MED,11462063,1,OR,1.42,0.95,2.12,in_range_or_rounding
+MED,11462063,2,OR,1.29,1.02,1.64,in_range_or_rounding
+MED,11462063,3,OR,1.34,1.01,1.77,in_range_or_rounding
+MED,11462063,4,OR,1.45,0.97,2.18,in_range_or_rounding
+MED,11462059,1,OR,2.35,1.49,3.72,in_range_or_rounding
+MED,11462059,2,OR,2.05,1.34,3.16,in_range_or_rounding
+MED,11462059,3,OR,1.93,1.25,2.99,in_range_or_rounding
+MED,11462059,4,OR,2.03,1.15,3.60,in_range_or_rounding
+MED,11462059,5,OR,0.41,0.22,0.74,in_range_or_rounding
+MED,11462059,6,OR,0.16,0.04,0.71,in_range_or_rounding
+MED,20084259,1,OR,9.08,7.16,11.52,in_range_or_rounding
+MED,20084259,2,OR,4.47,3.71,5.37,in_range_or_rounding
+MED,20084259,3,OR,1.71,1.48,1.96,in_range_or_rounding
+MED,20084259,4,OR,0.99,0.86,1.15,in_range_or_rounding
+MED,20084259,5,OR,3.31,2.58,4.23,in_range_or_rounding
+MED,20084259,6,OR,1.59,1.35,1.88,in_range_or_rounding
+MED,20084259,7,OR,0.71,0.60,0.86,in_range_or_rounding
+MED,11706929,1,OR,0.43,0.21,0.85,in_range_or_rounding
+MED,11520386,1,AOR,3.34,1.43,7.80,in_range_or_rounding
+MED,11520386,2,AOR,4.84,2.41,9.72,in_range_or_rounding
+MED,11476835,1,relative risk,0.44,0.20,1.00,in_range_or_rounding
+MED,11476195,1,aOR,9.3,2.8,30.2,in_range_or_rounding
+MED,11476195,2,aOR,19.3,4.7,79.3,in_range_or_rounding
+MED,11476195,3,aOR,17.9,3.5,90.8,in_range_or_rounding
+MED,11470996,1,OR,0.18,0.05,0.61,in_range_or_rounding
+MED,11470996,2,OR,2.82,1.15,6.88,in_range_or_rounding
+MED,11470996,3,OR,3.75,1.26,11.2,in_range_or_rounding
+MED,11470996,4,OR,5.46,1.15,26.0,in_range_or_rounding
+MED,11470996,5,OR,0.09,0.01,0.73,in_range_or_rounding
+MED,11470996,6,OR,11.0,2.19,55.3,in_range_or_rounding
+MED,11447394,1,odds ratio,1.2,1.18,1.23,in_range_or_rounding
+MED,11447043,1,adjusted odds ratio,1.198,1.054,1.363,in_range_or_rounding
+MED,11435185,1,OR,5.3,2.9,9.7,in_range_or_rounding
+MED,11435185,2,OR,2.7,1.5,4.7,in_range_or_rounding
+MED,11435185,3,OR,25.3,9.0,76.9,in_range_or_rounding
+MED,11435185,4,OR,0.35,0.16,0.79,in_range_or_rounding
+MED,11473678,1,OR,6.9,2.1,23.1,in_range_or_rounding
+MED,11473678,2,OR,6.0,1.9,19.2,in_range_or_rounding
+MED,11401137,1,RR,0.85,0.73,1.00,in_range_or_rounding
+MED,11401137,2,RR,0.86,0.81,0.92,in_range_or_rounding
+MED,11389296,1,OR,2.4,1.7,3.3,in_range_or_rounding
+MED,11389296,2,OR,1.5,1.1,2.1,in_range_or_rounding
+MED,11389296,3,OR,1.5,1.05,2.0,in_range_or_rounding
+MED,11389296,4,OR,1.9,1.3,2.8,in_range_or_rounding
+MED,11389296,5,OR,1.7,1.1,2.7,in_range_or_rounding
+MED,11377122,1,OR,3.0,1.1,7.7,in_range_or_rounding
+MED,11377122,2,OR,0.4,0.2,0.9,in_range_or_rounding
+MED,11359965,1,OR,0.2,0.1,0.5,in_range_or_rounding
+MED,11359965,2,OR,1.9,1.0,3.9,in_range_or_rounding
+MED,11359965,3,OR,2.2,1.0,4.5,in_range_or_rounding
+MED,11359963,1,odds ratio,15.0,6.0,37.6,in_range_or_rounding
+MED,11359962,1,OR,2.21,1.48,3.28,in_range_or_rounding
+MED,11359962,2,OR,1.49,1.18,1.87,in_range_or_rounding
+MED,11331730,1,odds ratio,2.6,1.2,5.7,in_range_or_rounding
+MED,11331730,2,odds ratio,3.6,1.4,8.9,in_range_or_rounding
+MED,11371409,1,OR,7.81,2.07,29.5,in_range_or_rounding
+MED,11371409,2,OR,1.38,0.69,2.73,in_range_or_rounding
+MED,11336279,1,OR,2.82,2.70,2.95,in_range_or_rounding
+MED,11336279,2,OR,5.29,4.99,5.62,in_range_or_rounding
+MED,11336279,3,OR,3.59,3.37,3.82,in_range_or_rounding
+MED,11336279,4,OR,2.86,2.61,3.14,in_range_or_rounding
+MED,11306340,1,RR,1.33,1.18,1.51,in_range_or_rounding
+MED,11306340,2,RR,1.12,0.99,1.27,in_range_or_rounding
+MED,11322094,1,OR,3.0,0.90,10.0,in_range_or_rounding
+MED,11322094,2,OR,3.1,1.26,7.6,in_range_or_rounding
+MED,11321684,1,aOR,2.38,1.37,4.12,in_range_or_rounding
+MED,11321684,2,aOR,3.14,1.46,6.75,in_range_or_rounding
+MED,11316644,1,OR,1.3,1.1,1.5,in_range_or_rounding
+MED,11316644,2,OR,1.3,1.0,1.8,in_range_or_rounding
+MED,11316644,3,OR,1.6,1.1,2.3,in_range_or_rounding
+MED,11316644,4,OR,1.5,1.1,2.2,in_range_or_rounding
+MED,11316107,1,odds ratio,1.61,1.34,1.95,in_range_or_rounding
+MED,11316107,2,odds ratio,1.45,1.17,1.79,in_range_or_rounding
+MED,11316107,3,odds ratio,1.35,1.12,1.61,in_range_or_rounding
+MED,11284804,1,RR,0.58,0.44,0.76,in_range_or_rounding
+MED,11284804,2,RR,0.74,0.65,0.85,in_range_or_rounding
+MED,11284804,3,RR,0.38,0.31,0.46,in_range_or_rounding
+MED,11284794,1,OR,1.7,1.2,2.5,in_range_or_rounding
+MED,11297958,1,relative risk,0.51,0.32,0.84,in_range_or_rounding
+MED,11295666,1,OR,3.23,1.53,6.80,in_range_or_rounding
+MED,11296079,1,OR,0.7,0.6,0.9,in_range_or_rounding
+MED,11296079,2,OR,0.8,0.7,0.9,in_range_or_rounding
+MED,11254820,1,OR,6.84,1.84,24.0,in_range_or_rounding
+MED,11254820,2,OR,8.47,2.72,26.2,in_range_or_rounding
+MED,11254820,3,OR,0.24,0.07,0.85,in_range_or_rounding
+MED,11254818,1,OR,10,2.9,34,in_range_or_rounding
+MED,11254818,2,OR,6,1.2,30,in_range_or_rounding
+MED,11254818,3,OR,3.2,1.6,6.6,in_range_or_rounding
+MED,11847300,1,OR,1.3,1.0,1.8,in_range_or_rounding
+MED,11847300,2,OR,1.1,0.8,1.6,in_range_or_rounding
+MED,11499855,1,OR,1.1,0.9,1.4,in_range_or_rounding
+MED,11499855,2,OR,1.2,0.5,2.8,in_range_or_rounding
+MED,11499855,3,RR,1.2,0.8,1.9,in_range_or_rounding
+MED,11282763,1,RR,4.1,1.6,10.8,in_range_or_rounding
+MED,11282763,2,RR,2.5,1.0,5.8,in_range_or_rounding
+MED,11282763,3,RR,0.58,0.43,0.78,in_range_or_rounding
+MED,11257738,1,OR,3.40,1.32,8.77,in_range_or_rounding
+MED,11257738,2,OR,1.46,1.02,2.10,in_range_or_rounding
+MED,11251402,1,odds ratio,2.07,1.11,3.87,in_range_or_rounding
+MED,11260150,1,OR,4.3,3.3,5.5,in_range_or_rounding
+MED,11260150,2,OR,7.0,5.3,9.3,in_range_or_rounding
+MED,11260150,3,OR,10.4,7.7,14,in_range_or_rounding
+MED,11260150,4,OR,1.31,1.10,1.57,in_range_or_rounding
+MED,11260150,5,OR,1.36,1.15,1.62,in_range_or_rounding
+MED,11260150,6,OR,1.37,1.14,1.63,in_range_or_rounding
+MED,11260150,7,OR,13.6,11.3,16.3,in_range_or_rounding
+MED,11258208,1,RR,1.68,1.25,2.26,in_range_or_rounding
+MED,11258208,2,RR,1.81,1.41,2.32,in_range_or_rounding
+MED,11258208,3,RR,1.93,1.35,2.77,in_range_or_rounding
+MED,11230618,1,OR,9.3,3.8,22.7,in_range_or_rounding
+MED,11230618,2,OR,7.4,2.2,24.5,in_range_or_rounding
+MED,11230618,3,OR,2.6,1.1,6.3,in_range_or_rounding
+MED,11230618,4,OR,2.9,1.3,6.2,in_range_or_rounding
+MED,11230590,1,OR,2.2,1.5,3.1,in_range_or_rounding
+MED,11230590,2,OR,24.2,8.4,69.5,in_range_or_rounding
+MED,11230590,3,OR,1.8,1.2,2.6,in_range_or_rounding
+MED,11230590,4,OR,1.8,1.02,3.2,in_range_or_rounding
+MED,11230590,5,OR,1.6,1.1,2.3,in_range_or_rounding
+MED,11231800,1,PR,1.4,1.0,3.6,in_range_or_rounding
+MED,11231800,2,PR,2.2,1.9,9.3,in_range_or_rounding
+MED,11231800,3,PR,1.9,1.4,7.1,in_range_or_rounding
+MED,11246581,1,OR,1.25,1.12,1.39,in_range_or_rounding
+MED,11246581,2,OR,1.10,1.03,1.18,in_range_or_rounding
+MED,11243948,1,OR,1.23,1.05,1.47,in_range_or_rounding
+MED,11243948,2,OR,3.45,1.56,7.69,in_range_or_rounding
+MED,11243948,3,OR,1.35,1.10,1.61,in_range_or_rounding
+MED,11240945,1,odds ratio,1.11,0.98,1.25,in_range_or_rounding
+MED,11240945,2,odds ratio,1.09,0.89,1.34,in_range_or_rounding
+MED,11240945,3,odds ratio,1.19,1.05,1.35,in_range_or_rounding
+MED,11240945,4,odds ratio,1.17,0.95,1.44,in_range_or_rounding
+MED,11240945,5,odds ratio,1.19,1.02,1.40,in_range_or_rounding
+MED,11240945,6,odds ratio,1.15,0.86,1.56,in_range_or_rounding
+MED,11240945,7,odds ratio,1.29,1.12,1.48,in_range_or_rounding
+MED,11240945,8,odds ratio,0.80,0.59,1.08,in_range_or_rounding
+MED,11182018,1,RR,2.91,1.81,4.68,in_range_or_rounding
+MED,11182018,2,RR,0.45,0.23,0.86,in_range_or_rounding
+MED,11182018,3,RR,0.55,0.34,0.88,in_range_or_rounding
+MED,11182011,1,OR,8.7,3.4,22.2,in_range_or_rounding
+MED,11182011,2,OR,0.45,0.2,0.9,in_range_or_rounding
+MED,11182011,3,OR,5.7,2.3,14.1,in_range_or_rounding
+MED,11284174,1,OR,3.33,1.85,7.65,in_range_or_rounding
+MED,11284174,2,OR,5.5,1.04,29.15,in_range_or_rounding
+MED,11284174,3,OR,4.03,1.17,13.79,in_range_or_rounding
+MED,11251858,1,adjusted odds ratio,2.1,1.1,4.0,in_range_or_rounding
+MED,11251858,2,adjusted odds ratio,2.0,1.1,3.5,in_range_or_rounding
+MED,11256553,1,OR,3.1,1.64,6.1,in_range_or_rounding
+MED,11251627,1,OR,2.32,1.11,4.80,in_range_or_rounding
+MED,11251627,2,OR,2.13,1.06,4.30,in_range_or_rounding
+MED,11251627,3,OR,1.84,0.89,3.80,in_range_or_rounding
+MED,11251627,4,OR,1.67,1.06,2.63,in_range_or_rounding
+MED,11179118,1,OR,1.8,1.1,2.9,in_range_or_rounding
+MED,11179118,2,OR,2.3,1.3,4.0,in_range_or_rounding
+MED,11179118,3,OR,2.1,1.2,3.6,in_range_or_rounding
+MED,11179118,4,OR,1.8,1.2,2.6,in_range_or_rounding
+MED,11179118,5,OR,2.1,1.3,3.4,in_range_or_rounding
+MED,11179118,6,OR,2.5,1.4,4.4,in_range_or_rounding
+MED,11179118,7,OR,3.1,1.6,6.1,in_range_or_rounding
+MED,11179118,8,OR,2.4,1.3,4.4,in_range_or_rounding
+MED,11179118,9,OR,3.2,1.7,5.8,in_range_or_rounding
+MED,11179118,10,OR,2.1,1.2,3.7,in_range_or_rounding
+MED,11179118,11,OR,3.4,1.4,7.8,in_range_or_rounding
+MED,11179118,12,OR,1.3,1.1,1.5,in_range_or_rounding
+MED,11179118,13,OR,1.6,1.3,2.0,in_range_or_rounding
+MED,11179118,14,OR,1.5,1.1,1.9,in_range_or_rounding
+MED,11179118,15,OR,1.7,1.3,2.2,in_range_or_rounding
+MED,11179118,16,OR,1.6,1.2,2.1,in_range_or_rounding
+MED,11179118,17,OR,1.5,1.1,2.0,in_range_or_rounding
+MED,11179118,18,OR,1.4,1.1,1.8,in_range_or_rounding
+MED,11179118,19,OR,1.9,1.2,3.0,in_range_or_rounding
+MED,11179117,1,OR,0.75,0.55,0.99,in_range_or_rounding
+MED,11179117,2,OR,0.67,0.48,0.95,in_range_or_rounding
+MED,11179100,1,Relative Risk,1.29,1.03,1.62,in_range_or_rounding
+MED,11179100,2,RR,1.56,1.03,2.38,in_range_or_rounding
+MED,11180733,1,relative risk,0.48,0.44,0.86,in_range_or_rounding
+MED,11171871,1,OR,2.1,1.4,3.1,in_range_or_rounding
+MED,11171871,2,OR,1.4,1.1,1.8,in_range_or_rounding
+MED,11171871,3,OR,1.4,0.9,2.1,in_range_or_rounding
+MED,11171871,4,OR,1.5,1.0,2.3,in_range_or_rounding
+MED,11179155,1,odds ratio,0.52,0.29,0.92,in_range_or_rounding
+MED,11831453,1,OR,3.76,1.52,9.34,in_range_or_rounding
+MED,11687183,1,relative risk,0.17,0.09,0.33,in_range_or_rounding
+MED,11687182,1,RR,3.93,1.4,10.9,in_range_or_rounding
+MED,11687103,1,Relative Risk,3.69,2.15,6.33,in_range_or_rounding
+MED,11687040,1,Odds Ratio,0.07,0.05,0.10,in_range_or_rounding
+MED,11687039,1,RR,1.39,0.63,3.08,in_range_or_rounding
+MED,11686981,1,relative risk,1.04,0.83,1.31,in_range_or_rounding
+MED,11571408,1,OR,2.33,1.23,4.39,in_range_or_rounding
+MED,11523577,1,RR,1.4,1.05,1.8,in_range_or_rounding
+MED,11406055,1,Odds Ratio,2.2,0.9,5.7,in_range_or_rounding
+MED,11307752,1,OR,0.95,0.50,1.81,in_range_or_rounding
+MED,11307752,2,OR,0.71,0.36,1.39,in_range_or_rounding
+MED,11307752,3,OR,6.85,0.77,60.73,in_range_or_rounding
+MED,11307752,4,OR,3.46,0.32,37.48,in_range_or_rounding
+MED,11297301,1,OR,3.36,1.88,5.99,in_range_or_rounding
+MED,11297301,2,OR,1.81,1.17,2.81,in_range_or_rounding
+MED,11297301,3,OR,2.32,1.22,4.44,in_range_or_rounding
+MED,11297301,4,OR,2.48,0.83,7.41,in_range_or_rounding
+MED,11297301,5,OR,0.66,0.42,1.04,in_range_or_rounding
+MED,11297301,6,OR,1.43,0.85,2.41,in_range_or_rounding
+MED,11281413,1,odds ratio,2.94,2.48,3.4,in_range_or_rounding
+MED,11281413,2,odds ratio,9.83,8.35,11.31,in_range_or_rounding
+MED,11279763,1,OR,0.33,0.17,0.64,in_range_or_rounding
+MED,11279763,2,OR,0.45,0.18,1.14,in_range_or_rounding
+MED,11279756,1,OR,0.40,0.21,0.78,in_range_or_rounding
+MED,11279756,2,OR,0.37,0.19,0.70,in_range_or_rounding
+MED,11279756,3,OR,0.35,0.21,0.59,in_range_or_rounding
+MED,11279756,4,OR,0.24,0.11,0.53,in_range_or_rounding
+MED,11279713,1,RR,0.74,0.38,1.46,in_range_or_rounding
+MED,11279713,2,RR,0.74,0.49,1.12,in_range_or_rounding
+MED,11279682,1,OR,0.33,0.13,0.82,in_range_or_rounding
+MED,11259797,1,OR,1.70,1.47,1.96,in_range_or_rounding
+MED,11259797,2,OR,1.69,1.28,2.22,in_range_or_rounding
+MED,11259797,3,OR,1.28,1.14,1.43,in_range_or_rounding
+MED,11259797,4,OR,1.23,1.09,1.38,in_range_or_rounding
+MED,11208657,1,adjusted odds ratio,1.30,1.01,1.67,in_range_or_rounding
+MED,11180674,1,OR,5.9,1.9,18.5,in_range_or_rounding
+MED,11180672,1,RR,1.54,1.22,1.95,in_range_or_rounding
+MED,11167956,1,odds ratio,1.65,1.16,2.34,in_range_or_rounding
+MED,11167956,2,odds ratio,0.50,0.42,0.60,in_range_or_rounding
+MED,11177060,1,OR,1.8,1.1,2.8,in_range_or_rounding
+MED,11177060,2,OR,2.0,1.4,2.8,in_range_or_rounding
+MED,11177060,3,OR,1.5,0.8,2.7,in_range_or_rounding
+MED,11177060,4,OR,1.3,0.8,2.2,in_range_or_rounding
+MED,11177060,5,OR,5.3,2.2,12.7,in_range_or_rounding
+MED,11177060,6,OR,2.3,1.1,5.1,in_range_or_rounding
+MED,11214127,1,risk ratio,0.55,0.34,0.89,in_range_or_rounding
+MED,11207019,1,odds ratio,0.33,0.28,0.40,in_range_or_rounding
+MED,11120897,1,RR,1.19,1.05,1.37,in_range_or_rounding
+MED,11686864,1,OR,3.1,1.1,8.8,in_range_or_rounding
+MED,11686864,2,OR,3.2,1.0,9.8,in_range_or_rounding
+MED,11192514,1,odds ratio,4.7,3.4,6.5,in_range_or_rounding
+MED,11122212,1,odds ratio,1.76,1.30,2.37,in_range_or_rounding
+MED,11112134,1,OR,1.66,1.17,2.36,in_range_or_rounding
+MED,11112134,2,OR,2.25,1.49,3.39,in_range_or_rounding
+MED,11099596,1,RR,4.1,1.59,10.35,in_range_or_rounding
+MED,11083738,1,hazard ratio,1.04,1.02,1.08,in_range_or_rounding
+MED,11083738,2,hazard ratio,1.04,1.02,1.05,in_range_or_rounding
+MED,11083885,1,OR,0.36,0.20,0.68,in_range_or_rounding
+MED,11083885,2,OR,2.04,1.20,3.45,in_range_or_rounding
+MED,11083885,3,OR,1.86,1.09,3.18,in_range_or_rounding
+MED,11083885,4,OR,2.14,1.35,3.68,in_range_or_rounding
+MED,11083885,5,OR,0.69,0.47,0.99,in_range_or_rounding
+MED,11083885,6,OR,2.09,1.02,4.47,in_range_or_rounding
+MED,19025857,1,aOR,5.34,3.22,8.83,in_range_or_rounding
+MED,19025857,2,aOR,2.11,1.19,3.72,in_range_or_rounding
+MED,19025857,3,aOR,2.27,1.24,4.16,in_range_or_rounding
+MED,11153587,1,OR,1.29,1.14,1.46,in_range_or_rounding
+MED,11153587,2,OR,1.13,1.00,1.28,in_range_or_rounding
+MED,11153587,3,OR,1.13,1.02,1.26,in_range_or_rounding
+MED,11153587,4,OR,1.16,1.03,1.30,in_range_or_rounding
+MED,11153587,5,OR,1.15,1.01,1.31,in_range_or_rounding
+MED,11152308,1,odds ratio,1.65,1.60,1.70,in_range_or_rounding
+MED,11152308,2,relative risk,3.4,3.3,3.6,in_range_or_rounding
+MED,11139004,1,OR,1.76,1.13,2.76,in_range_or_rounding
+MED,11139004,2,OR,2.21,1.12,4.33,in_range_or_rounding
+MED,11139004,3,OR,4.68,1.08,20.3,in_range_or_rounding
+MED,11097310,1,RR,2.3,1.2,4.7,in_range_or_rounding
+MED,11092713,1,adjusted odds ratio,8.6,1.3,56.7,in_range_or_rounding
+MED,11080708,1,OR,2.1,1.3,3.4,in_range_or_rounding
+MED,11080708,2,OR,3.0,1.8,5.4,in_range_or_rounding
+MED,11080708,3,OR,2.9,1.6,5.2,in_range_or_rounding
+MED,11069562,1,OR,1.7,1.0,3.1,in_range_or_rounding
+MED,11069562,2,OR,2.3,1.3,3.8,in_range_or_rounding
+MED,11069562,3,OR,1.3,1.0,1.8,in_range_or_rounding
+MED,11069562,4,OR,1.1,0.7,1.7,in_range_or_rounding
+MED,11069562,5,OR,2.3,1.1,5.1,in_range_or_rounding
+MED,11069562,6,OR,2.8,1.5,5.1,in_range_or_rounding
+MED,11069562,7,OR,1.6,1.0,2.6,in_range_or_rounding
+MED,11069562,8,OR,1.6,0.9,3.0,in_range_or_rounding
+MED,11060143,1,odds ratio,2.2,1.5,3.4,in_range_or_rounding
+MED,11050262,1,RR,1.9,1.1,3.4,in_range_or_rounding
+MED,11018354,1,OR,4.00,3.32,4.83,in_range_or_rounding
+MED,11018354,2,OR,0.92,0.87,0.98,in_range_or_rounding
+MED,11018354,3,OR,0.75,0.68,0.83,in_range_or_rounding
+MED,11018354,4,OR,0.77,0.62,0.96,in_range_or_rounding
+MED,11042705,1,OR,2.13,1.00,4.54,in_range_or_rounding
+MED,11042705,2,OR,0.25,0.08,0.70,in_range_or_rounding
+MED,11042705,3,OR,5.26,1.7,16.20,in_range_or_rounding
+MED,11042705,4,OR,7.5,1.64,34.48,in_range_or_rounding
+MED,11034970,1,OR,1.76,1.04,3.23,in_range_or_rounding
+MED,11034970,2,OR,2.10,1.10,4.75,in_range_or_rounding
+MED,11034970,3,OR,0.73,0.45,1.14,in_range_or_rounding
+MED,11034970,4,OR,0.87,0.51,1.43,in_range_or_rounding
+MED,11029325,1,OR,2.1,1.1,3.9,in_range_or_rounding
+MED,11029325,2,OR,1.5,1.3,1.9,in_range_or_rounding
+MED,11029325,3,OR,1.4,1.2,1.7,in_range_or_rounding
+MED,11029325,4,OR,1.3,1.1,1.6,in_range_or_rounding
+MED,11029325,5,OR,2.1,0.9,4.5,in_range_or_rounding
+MED,11041399,1,odds ratio,1.71,1.04,2.82,in_range_or_rounding
+MED,11027520,1,OR,5.71,1.63,19,in_range_or_rounding
+MED,10988098,1,adjusted odds ratio,0.87,0.63,1.21,in_range_or_rounding
+MED,10988098,2,OR,1.45,1.14,1.86,in_range_or_rounding
+MED,10988098,3,OR,1.22,1.01,1.48,in_range_or_rounding
+MED,10988098,4,OR,1.15,0.83,1.61,in_range_or_rounding
+MED,10988098,5,OR,1.44,1.05,1.95,in_range_or_rounding
+MED,10988098,6,OR,1.22,1.004,1.48,in_range_or_rounding
+MED,10988098,7,OR,1.03,0.72,1.48,in_range_or_rounding
+MED,10980723,1,OR,1.6,1.1,2.4,in_range_or_rounding
+MED,10980723,2,OR,1.7,1.5,2.1,in_range_or_rounding
+MED,10980797,1,OR,3.6,2.1,6.2,in_range_or_rounding
+MED,10980797,2,OR,4.4,2.0,10.0,in_range_or_rounding
+MED,10980797,3,OR,14.7,5.9,37.0,in_range_or_rounding
+MED,10980797,4,OR,2.3,1.4,3.7,in_range_or_rounding
+MED,10980797,5,OR,2.1,0.9,4.6,in_range_or_rounding
+MED,10980797,6,OR,4.0,2.2,7.1,in_range_or_rounding
+MED,10980797,7,OR,6.5,2.7,16,in_range_or_rounding
+MED,10980797,8,OR,3.2,1.3,7.9,in_range_or_rounding
+MED,10969122,1,OR,3.4,2.3,7.0,in_range_or_rounding
+MED,10969122,2,OR,1.8,1.2,2.6,in_range_or_rounding
+MED,10969122,3,OR,2.1,1.2,3.7,in_range_or_rounding
+MED,10969122,4,OR,2.0,1.3,3.1,in_range_or_rounding
+MED,10969218,1,OR,0.31,0.09,1.02,in_range_or_rounding
+MED,10969218,2,OR,0.10,0.04,0.27,in_range_or_rounding
+MED,10955751,1,odds ratio,9.28,1.87,45.96,in_range_or_rounding
+MED,10955751,2,odds ratio,6.19,2.04,18.81,in_range_or_rounding
+MED,10934090,1,OR,0.61,0.38,0.99,in_range_or_rounding
+MED,10934090,2,OR,0.4,0.2,0.8,in_range_or_rounding
+MED,10934067,1,OR,6.25,2.28,16.67,in_range_or_rounding
+MED,10934067,2,OR,1.72,1.05,2.86,in_range_or_rounding
+MED,10934067,3,OR,2.86,1.09,7.14,in_range_or_rounding
+MED,10934067,4,OR,3.65,1.99,6.98,in_range_or_rounding
+MED,10934067,5,OR,2.33,1.24,4.44,in_range_or_rounding
+MED,10934067,6,OR,1.57,1.41,1.78,in_range_or_rounding
+MED,10933077,1,OR,23.6,6.6,84.3,in_range_or_rounding
+MED,10933077,2,OR,0.3,0.16,0.57,in_range_or_rounding
+MED,10903229,1,RR,1.4,1.2,16,in_range_or_rounding
+MED,10903229,2,RR,1.4,0.9,2.0,in_range_or_rounding
+MED,10903229,3,RR,5.4,3.8,7.7,in_range_or_rounding
+MED,10903229,4,RR,28.1,10.2,77.2,in_range_or_rounding
+MED,10903222,1,RR,0.84,0.65,1.10,in_range_or_rounding
+MED,10884260,1,prevalence ratio,2.52,1.01,6.28,in_range_or_rounding
+MED,10840461,1,OR,3.61,1.57,8.26,in_range_or_rounding
+MED,10840461,2,OR,4.15,1.61,10.75,in_range_or_rounding
+MED,10840461,3,OR,1.81,1.12,2.93,in_range_or_rounding
+MED,10874657,1,OR,1.6,1.1,2.2,in_range_or_rounding
+MED,10852792,1,OR,0.14,0.03,0.66,in_range_or_rounding
+MED,10850502,1,relative risk,0.72,0.69,0.74,in_range_or_rounding
+MED,10846511,1,odds ratio,0.37,0.28,0.49,in_range_or_rounding
+MED,10834897,1,odds ratio,11.23,2.57,56.36,in_range_or_rounding
+MED,10817796,1,odds ratio,0.45,0.26,0.76,in_range_or_rounding
+MED,10817796,2,odds ratio,0.47,0.30,0.74,in_range_or_rounding
+MED,10817796,3,odds ratio,0.53,0.32,0.86,in_range_or_rounding
+MED,10984983,1,OR,44.7,5.5,206.1,in_range_or_rounding
+MED,10984983,2,OR,33.5,8.5,131.6,in_range_or_rounding
+MED,10984983,3,OR,10.8,2.2,52.8,in_range_or_rounding
+MED,10984983,4,OR,5.7,2.1,15.2,in_range_or_rounding
+MED,10984983,5,OR,4.0,1.9,8.6,in_range_or_rounding
+MED,10984983,6,OR,3.5,1.5,8.1,in_range_or_rounding
+MED,10984983,7,OR,3.0,1.1,8.8,in_range_or_rounding
+MED,10984983,8,OR,4.3,2.3,8.0,in_range_or_rounding
+MED,10929501,1,OR,3.86,2.17,6.96,in_range_or_rounding
+MED,10808177,1,odds ratio,16.4,2.0,131,in_range_or_rounding
+MED,10807819,1,OR,3.5,1.1,11.6,in_range_or_rounding
+MED,10807819,2,OR,3.5,1.8,6.8,in_range_or_rounding
+MED,10806146,1,OR,1.66,1.0,2.75,in_range_or_rounding
+MED,10806146,2,OR,2.33,1.11,4.91,in_range_or_rounding
+MED,10806146,3,OR,2.8,0.94,8.38,in_range_or_rounding
+MED,10806146,4,OR,2.2,0.94,5.38,in_range_or_rounding
+MED,10806145,1,OR,12.7,3.4,47.1,in_range_or_rounding
+MED,10806145,2,OR,2.4,1.1,5.5,in_range_or_rounding
+MED,10799624,1,RR,11,2.4,45,in_range_or_rounding
+MED,10799624,2,RR,58,40,85,in_range_or_rounding
+MED,10799624,3,RR,6.3,1.8,22.3,in_range_or_rounding
+MED,10800434,1,OR,3.42,1.13,10.36,in_range_or_rounding
+MED,10800434,2,OR,2.41,1.04,5.63,in_range_or_rounding
+MED,10800434,3,OR,2.76,1.03,7.41,in_range_or_rounding
+MED,10800434,4,OR,1.52,0.35,6.71,in_range_or_rounding
+MED,10800434,5,OR,1.81,0.62,5.29,in_range_or_rounding
+MED,10784241,1,relative risk,1.4,1.2,1.7,in_range_or_rounding
+MED,10784241,2,relative risk,1.7,1.0,2.8,in_range_or_rounding
+MED,10770819,1,OR,0.1,0.03,0.8,in_range_or_rounding
+MED,10843442,1,OR,0.7,0.6,0.8,in_range_or_rounding
+MED,10843442,2,OR,0.9,0.8,1.0,in_range_or_rounding
+MED,10817126,1,OR,0.29,0.10,0.87,in_range_or_rounding
+MED,10722767,1,OR,0.68,0.56,0.84,in_range_or_rounding
+MED,10722767,2,OR,0.59,0.40,0.85,in_range_or_rounding
+MED,10722767,3,OR,0.73,0.65,0.83,in_range_or_rounding
+MED,10722767,4,OR,0.75,0.65,0.88,in_range_or_rounding
+MED,10722767,5,OR,0.72,0.63,0.83,in_range_or_rounding
+MED,11021618,1,odds ratio,0.3,0.0,3.1,in_range_or_rounding
+MED,11021608,1,relative risk,1.52,1.01,2.29,in_range_or_rounding
+MED,11021608,2,relative risk,1.92,1.33,2.76,in_range_or_rounding
+MED,10963287,1,OR,2.76,2.22,3.42,in_range_or_rounding
+MED,10963287,2,OR,2.87,1.82,4.52,in_range_or_rounding
+MED,10963287,3,OR,1.81,1.32,2.49,in_range_or_rounding
+MED,10963287,4,OR,2.00,1.46,2.72,in_range_or_rounding
+MED,10759439,1,OR,2.39,1.06,5.36,in_range_or_rounding
+MED,10750936,1,OR,0.68,0.41,1.15,in_range_or_rounding
+MED,10728110,1,odds ratio,0.78,0.58,1.05,in_range_or_rounding
+MED,10728110,2,odds ratio,1.21,0.67,2.21,in_range_or_rounding
+MED,10712325,1,RR,10.3,1.3,83.7,in_range_or_rounding
+MED,10712325,2,RR,12.4,2.4,63.3,in_range_or_rounding
+MED,10699099,1,OR,9.1,1.2,68.0,in_range_or_rounding
+MED,10699099,2,OR,2.3,1.1,4.8,in_range_or_rounding
+MED,10699099,3,OR,.7,.5,.9,in_range_or_rounding
+MED,10699178,1,OR,2.31,1.33,4.00,in_range_or_rounding
+MED,10679537,1,RR,1.24,1.11,1.39,in_range_or_rounding
+MED,10679534,1,OR,0.52,0.37,0.74,in_range_or_rounding
+MED,10679534,2,OR,0.51,0.36,0.72,in_range_or_rounding
+MED,11778498,1,OR,4.0,1.7,9.7,in_range_or_rounding
+MED,10769359,1,odds ratio,1.64,1.21,2.20,in_range_or_rounding
+MED,10769359,2,odds ratio,1.66,1.21,2.27,in_range_or_rounding
+MED,10769359,3,odds ratio,1.58,1.09,2.28,in_range_or_rounding
+MED,10714532,1,adjusted odds ratio,2.00,0.59,6.74,in_range_or_rounding
+MED,10714532,2,adjusted odds ratio,1.63,1.05,2.54,in_range_or_rounding
+MED,10694105,1,aOR,1.5,1.1,2.1,in_range_or_rounding
+MED,10669860,1,relative risk,3.9,1.6,9.7,in_range_or_rounding
+MED,10651772,1,adjusted odds ratio,0.63,0.50,0.79,in_range_or_rounding
+MED,10651771,1,cOR,0.48,0.30,0.75,in_range_or_rounding
+MED,10651771,2,aOR,0.75,0.37,1.52,in_range_or_rounding
+MED,10651770,1,aOR,0.41,0.23,0.74,in_range_or_rounding
+MED,11104451,1,OR,0.40,0.31,0.52,in_range_or_rounding
+MED,11421467,1,OR,1.74,1.41,2.14,in_range_or_rounding
+MED,11421467,2,OR,3.71,3.06,4.51,in_range_or_rounding
+MED,11421467,3,OR,1.33,1.09,1.61,in_range_or_rounding
+MED,11293300,1,OR,1.44,1.17,1.78,in_range_or_rounding
+MED,11199861,1,OR,1.30,1.11,1.52,in_range_or_rounding
+MED,11199861,2,OR,1.84,1.03,3.37,in_range_or_rounding
+MED,11034671,1,RR,0.93,0.65,1.32,in_range_or_rounding
+MED,11034671,2,RR,0.75,0.62,0.89,in_range_or_rounding
+MED,11034750,1,OR,0.95,0.50,1.8,in_range_or_rounding
+MED,11034752,1,RR,0.26,0.15,0.43,in_range_or_rounding
+MED,11034752,2,RR,0.54,0.43,0.67,in_range_or_rounding
+MED,11034753,1,OR,2.9,1.5,5.7,in_range_or_rounding
+MED,11034753,2,OR,4.2,2.4,7.4,in_range_or_rounding
+MED,11059524,1,OR,1.29,0.96,1.74,in_range_or_rounding
+MED,11059524,2,OR,1.51,1.01,2.27,in_range_or_rounding
+MED,11059524,3,OR,1.54,0.90,2.42,in_range_or_rounding
+MED,11059524,4,OR,1.27,0.93,1.75,in_range_or_rounding
+MED,11059524,5,OR,1.74,1.12,2.6,in_range_or_rounding
+MED,10908556,1,OR,0.68,0.46,1.02,in_range_or_rounding
+MED,10908556,2,OR,1.00,0.66,1.52,in_range_or_rounding
+MED,10908555,1,RR,1.4,1.1,1.9,in_range_or_rounding
+MED,10908555,2,RR,1.9,1.1,3.3,in_range_or_rounding
+MED,10908552,1,OR,0.30,0.16,0.57,in_range_or_rounding
+MED,10908552,2,OR,0.5,0.24,1.06,in_range_or_rounding
+MED,10796685,1,OR,0.40,0.21,0.78,in_range_or_rounding
+MED,10796685,2,OR,0.37,0.19,0.70,in_range_or_rounding
+MED,10796685,3,OR,0.35,0.21,0,in_range_or_rounding
+MED,10796685,4,OR,0.24,0.11,0.53,in_range_or_rounding
+MED,10796650,1,odds ratio,0.31,0.09,1.02,in_range_or_rounding
+MED,10796650,2,odds ratio,0.10,0.04,0.27,in_range_or_rounding
+MED,10796618,1,odds ratio,1.2,0.66,2.18,in_range_or_rounding
+MED,10796617,1,odds ratio,0.27,0.21,0.35,in_range_or_rounding
+MED,10796617,2,odds ratio,0.28,0.19,0.42,in_range_or_rounding
+MED,10796600,1,odds ratio,0.57,0.38,0.88,in_range_or_rounding
+MED,10796600,2,odds ratio,0.71,0.57,0.90,in_range_or_rounding
+MED,10796600,3,odds ratio,0.57,0.40,0.82,in_range_or_rounding
+MED,10796600,4,odds ratio,0.55,0.38,0,above
+MED,10796600,5,odds ratio,0.53,0.39,0.72,in_range_or_rounding
+MED,10796600,6,odds ratio,0.35,0.18,0.68,in_range_or_rounding
+MED,10796596,1,RR,0.53,0.27,1.04,in_range_or_rounding
+MED,10796596,2,RR,0.64,0.48,0.87,in_range_or_rounding
+MED,10796596,3,RR,0.82,0.23,2.90,in_range_or_rounding
+MED,10796596,4,RR,0.21,0.01,4.11,in_range_or_rounding
+MED,10796594,1,Odds Ratio,0.60,0.40,0.88,in_range_or_rounding
+MED,10796594,2,Odds Ratio,0.74,0.47,1.15,in_range_or_rounding
+MED,10796594,3,Odds Ratio,0.98,0.64,1.52,in_range_or_rounding
+MED,10796580,1,odds ratio,0.40,0.18,0.86,in_range_or_rounding
+MED,10796540,1,odds ratio,6.9,3.1,15.5,in_range_or_rounding
+MED,10796506,1,OR,0.33,0.13,0.82,in_range_or_rounding
+MED,10796480,1,odds ratio,0.80,0.35,1.82,in_range_or_rounding
+MED,10796480,2,odds ratio,0.62,0.38,0.99,in_range_or_rounding
+MED,10796457,1,RR,0.71,0.26,1.89,in_range_or_rounding
+MED,10796457,2,RR,3.19,0.66,15.47,in_range_or_rounding
+MED,10697443,1,OR,0.27,0.21,0.35,in_range_or_rounding
+MED,10697443,2,OR,0.28,0.19,0.42,in_range_or_rounding
+MED,10673365,1,OR,2.08,1.20,3.57,in_range_or_rounding
+MED,10641362,1,OR,1.85,1.07,3.22,in_range_or_rounding
+MED,10641362,2,OR,3.27,1.40,7.64,in_range_or_rounding
+MED,10588624,1,PR,1.8,1.1,3.0,in_range_or_rounding
+MED,10588624,2,PR,1.8,1.1,3.1,in_range_or_rounding
+MED,10588624,3,PR,4.3,2.2,8.6,in_range_or_rounding
+MED,10588612,1,odds ratio,5.4,3.2,9.2,in_range_or_rounding
+MED,10588599,1,RR,4.80,1.9,11.9,in_range_or_rounding
+MED,10587412,1,OR,2.1,1.5,2.8,in_range_or_rounding
+MED,10587412,2,OR,2.2,1.5,3.2,in_range_or_rounding
+MED,10587412,3,OR,2.9,1.0,8.0,in_range_or_rounding
+MED,10587412,4,OR,5.3,1.6,17.5,in_range_or_rounding
+MED,10587412,5,OR,1.4,0.9,2.0,in_range_or_rounding
+MED,10587412,6,OR,1.6,1.0,2,in_range_or_rounding
+MED,10587412,7,OR,0.8,0.2,3.0,in_range_or_rounding
+MED,10734518,1,Odds ratio,2.44,1.2,5.0,in_range_or_rounding
+MED,10734518,2,Odds ratio,2.1,0.9,4.7,in_range_or_rounding
+MED,10734518,3,Odds ratio,0.4,0.14,0.98,in_range_or_rounding
+MED,10734518,4,Odds ratio,0.9,0.4,2.2,in_range_or_rounding
+MED,10599150,1,OR,1.28,1.08,1.48,in_range_or_rounding
+MED,10599150,2,OR,1.25,1.12,1.41,in_range_or_rounding
+MED,10599150,3,OR,1.40,1.06,1.85,in_range_or_rounding
+MED,10599150,4,OR,1.37,1.03,1.82,in_range_or_rounding
+MED,10599150,5,OR,1.33,1.18,1.49,in_range_or_rounding
+MED,10599150,6,OR,1.43,1.24,1.65,in_range_or_rounding
+MED,10582715,1,OR,0.27,0.10,0.72,in_range_or_rounding
+MED,10582715,2,OR,0.30,0.12,0.71,in_range_or_rounding
+MED,10582715,3,OR,2.88,1.03,8.05,in_range_or_rounding
+MED,10568627,1,odds ratio,1.51,1.16,1.96,in_range_or_rounding
+MED,10568627,2,odds ratio,1.58,1.13,2.21,in_range_or_rounding
+MED,10568627,3,odds ratio,3.03,1.32,6.92,in_range_or_rounding
+MED,10556130,1,OR,0.82,0.68,0.97,in_range_or_rounding
+MED,10556130,2,OR,1.22,0.99,1.50,in_range_or_rounding
+MED,10556130,3,OR,1.41,1.21,1.64,in_range_or_rounding
+MED,10556130,4,OR,0.83,0.70,0.97,in_range_or_rounding
+MED,10550735,1,OR,1.13,1.02,1.26,in_range_or_rounding
+MED,10550735,2,OR,0.76,0.67,0.88,in_range_or_rounding
+MED,10550735,3,OR,0.69,0.59,0.80,in_range_or_rounding
+MED,10550735,4,OR,1.29,1.11,1,in_range_or_rounding
+MED,10535782,1,OR,1.24,1.07,1.44,in_range_or_rounding
+MED,10535782,2,OR,1.62,1.34,1.96,in_range_or_rounding
+MED,10535782,3,OR,1.31,1.06,1.62,in_range_or_rounding
+MED,10770108,1,OR,1.71,1.52,1.92,in_range_or_rounding
+MED,10585020,1,odds ratio,1.08,1.05,1.12,in_range_or_rounding
+MED,10569463,1,OR,3.0,1.6,5.9,in_range_or_rounding
+MED,10524545,1,OR,5.3,2,14,in_range_or_rounding
+MED,10524545,2,OR,4.2,4.1,36.2,in_range_or_rounding
+MED,10524545,3,OR,4.2,1.2,14.3,in_range_or_rounding
+MED,10520058,1,OR,1.69,1.05,2.77,in_range_or_rounding
+MED,10520058,2,OR,2.30,1.05,5.41,in_range_or_rounding
+MED,10520058,3,OR,2.24,1.23,4.22,in_range_or_rounding
+MED,10518819,1,adjusted odds ratio,3.55,1.55,8.97,in_range_or_rounding
+MED,10518818,1,odds ratio,2.6,1.2,5.8,in_range_or_rounding
+MED,10518818,2,odds ratio,42.0,3.7,472.8,in_range_or_rounding
+MED,10497375,1,OR,4.0,1.7,93,in_range_or_rounding
+MED,10572209,1,OR,2.16,1.34,3.48,in_range_or_rounding
+MED,10572209,2,OR,4.25,2.24,8.06,in_range_or_rounding
+MED,10572209,3,OR,1.62,1.10,2.38,in_range_or_rounding
+MED,10496824,1,odds ratio,1.25,1.02,1.52,in_range_or_rounding
+MED,10482847,1,odds ratio,2.98,1.46,6.09,in_range_or_rounding
+MED,10471619,1,OR,1.44,1.09,1.90,in_range_or_rounding
+MED,10469775,1,OR,2.4,1.7,3.6,in_range_or_rounding
+MED,10469775,2,OR,3.2,1.9,5.5,in_range_or_rounding
+MED,10469775,3,OR,2.2,1.1,4.2,in_range_or_rounding
+MED,10469775,4,OR,1.6,1.0,2.4,in_range_or_rounding
+MED,10472948,1,RR,1.6,1.2,2.2,in_range_or_rounding
+MED,10472948,2,RR,2.3,1.4,3.8,in_range_or_rounding
+MED,10469028,1,OR,2.12,1.04,4.32,in_range_or_rounding
+MED,10565563,1,RR,1.51,1.14,1.99,in_range_or_rounding
+MED,10565563,2,RR,1.39,1.18,1.63,in_range_or_rounding
+MED,10565561,1,OR,3.19,1.74,5.84,in_range_or_rounding
+MED,10565561,2,OR,2.06,1.16,3.65,in_range_or_rounding
+MED,10565561,3,OR,3.89,1.06,14.30,in_range_or_rounding
+MED,10565561,4,OR,1.91,1.11,3.33,in_range_or_rounding
+MED,10496643,1,OR,6.00,1.41,26.1,in_range_or_rounding
+MED,10496643,2,OR,4.69,1.37,17.65,in_range_or_rounding
+MED,10480702,1,OR,1.41,1.08,1.84,in_range_or_rounding
+MED,10452748,1,OR,8.1,5.4,12.1,in_range_or_rounding
+MED,10452748,2,OR,11.6,6.2,21.9,in_range_or_rounding
+MED,10452748,3,OR,1.7,1.2,2.6,in_range_or_rounding
+MED,10453853,1,RR,0.68,0.47,0.99,in_range_or_rounding
+MED,10453853,2,RR,1.21,0.67,2.18,in_range_or_rounding
+MED,10447665,1,OR,3.1,1.3,7,in_range_or_rounding
+MED,10413716,1,AOR,1.17,1.05,1.31,in_range_or_rounding
+MED,10413716,2,AOR,1.77,1.07,2.94,in_range_or_rounding
+MED,10413716,3,ARR,1.27,1.05,1.53,in_range_or_rounding
+MED,10413716,4,RR,1.34,1.02,1.75,in_range_or_rounding
+MED,10413716,5,ARR,1.27,0.98,1.66,in_range_or_rounding
+MED,10413716,6,AOR,0.82,0.72,0.92,in_range_or_rounding
+MED,10413716,7,AOR,0.82,0.71,0.96,in_range_or_rounding
+MED,10413716,8,RR,2.81,1.36,5.84,in_range_or_rounding
+MED,10489821,1,OR,0.25,0.11,0.54,in_range_or_rounding
+MED,10489821,2,OR,0.31,0.10,0.92,in_range_or_rounding
+MED,10485351,1,OR,3.70,2.00,6.88,in_range_or_rounding
+MED,10485351,2,OR,2.71,1.48,4.98,in_range_or_rounding
+MED,10485351,3,OR,3.04,1.61,5.75,in_range_or_rounding
+MED,10485351,4,OR,2.46,1.33,4.53,in_range_or_rounding
+MED,10447127,1,OR,1.28,1.04,1.56,in_range_or_rounding
+MED,10447127,2,OR,1.26,0.85,1.88,in_range_or_rounding
+MED,10447127,3,OR,1.34,1.12,1.60,in_range_or_rounding
+MED,10442527,1,RR,1.4,1.0,2.0,in_range_or_rounding
+MED,10416095,1,OR,2.5,1.1,5.8,in_range_or_rounding
+MED,10416095,2,OR,3.9,1.7,9.0,in_range_or_rounding
+MED,10390409,1,OR,3.67,1.79,7.52,in_range_or_rounding
+MED,10390409,2,OR,2.73,1.13,6.60,in_range_or_rounding
+MED,10390409,3,OR,0.64,0.46,0.88,in_range_or_rounding
+MED,10390409,4,OR,0.65,0.42,1.00,in_range_or_rounding
+MED,10390405,1,RR,1.28,1.04,1.58,in_range_or_rounding
+MED,10389745,1,RR,6.55,3.40,12.63,in_range_or_rounding
+MED,10389745,2,RR,0.59,0.49,0.71,in_range_or_rounding
+MED,10389745,3,RR,0.72,0.61,0.85,in_range_or_rounding
+MED,10377205,1,OR,3.4,2.3,5.1,in_range_or_rounding
+MED,10377205,2,OR,3.1,2.1,4.7,in_range_or_rounding
+MED,10377202,1,OR,2.3,1.1,5.5,in_range_or_rounding
+MED,10377202,2,OR,1.02,0.97,1.06,in_range_or_rounding
+MED,10427580,1,RR,1.4,1.0,2.2,in_range_or_rounding
+MED,10385358,1,OR,2.51,1.47,4.28,in_range_or_rounding
+MED,10385358,2,odds ratio,10.81,1.38,84.66,in_range_or_rounding
+MED,10385358,3,OR,2.23,1.13,4.39,in_range_or_rounding
+MED,10334999,1,OR,0.79,0.66,0.95,in_range_or_rounding
+MED,10334999,2,OR,1.95,1.65,2.32,in_range_or_rounding
+MED,10334999,3,OR,1.67,1.52,1.84,in_range_or_rounding
+MED,10380087,1,crude odds ratio,3.3,1.3,8.4,in_range_or_rounding
+MED,10355379,1,odds ratio,2.3,1.4,3.8,in_range_or_rounding
+MED,10355379,2,odds ratio,3.6,1.6,8.0,in_range_or_rounding
+MED,10336592,1,OR,2.74,1.10,6.85,in_range_or_rounding
+MED,10336592,2,OR,1.08,0.54,2,in_range_or_rounding
+MED,10336592,3,OR,1.23,0.71,2.13,in_range_or_rounding
+MED,10347988,1,odds ratio,2.62,1.29,5.35,in_range_or_rounding
+MED,10331724,1,OR,1.8,1.1,3.0,in_range_or_rounding
+MED,10331724,2,OR,4.6,2.0,10.5,in_range_or_rounding
+MED,10331724,3,OR,3.4,1.4,8.5,in_range_or_rounding
+MED,10464894,1,RR,0.6,0.50,0.69,in_range_or_rounding
+MED,10092690,1,OR,6.29,1.84,21.52,in_range_or_rounding
+MED,10092690,2,OR,3.78,1.06,13.5,in_range_or_rounding
+MED,10092690,3,OR,4.12,1.36,12.49,in_range_or_rounding
+MED,10092690,4,OR,4.04,1.47,11.13,in_range_or_rounding
+MED,10092690,5,OR,3.45,1.35,9.10,in_range_or_rounding
+MED,10092690,6,OR,2.56,1.52,4.35,in_range_or_rounding
+MED,10092690,7,OR,5.03,1.17,21.58,in_range_or_rounding
+MED,10092690,8,OR,7.75,2.21,27.14,in_range_or_rounding
+MED,10092690,9,OR,3.33,0.95,11.10,in_range_or_rounding
+MED,10092690,10,OR,3.55,1.05,11.94,in_range_or_rounding
+MED,10092690,11,OR,0.21,0.05,0.95,in_range_or_rounding
+MED,10208188,1,incidence rate ratio,0.7,0.6,0.9,in_range_or_rounding
+MED,10208188,2,incidence rate ratio,0.7,0.6,0.9,in_range_or_rounding
+MED,10103298,1,adjusted odds ratio,1.89,1.34,2,in_range_or_rounding
+MED,10051274,1,OR,2.06,1.28,3.31,in_range_or_rounding
+MED,10051274,2,OR,1.66,1.02,2.71,in_range_or_rounding
+MED,10051274,3,OR,1.29,0.81,2.03,in_range_or_rounding
+MED,10051274,4,OR,5.78,1.63,20.51,in_range_or_rounding
+MED,10051248,1,OR,1.45,1.14,1.83,in_range_or_rounding
+MED,10051248,2,OR,1.54,1.08,2.19,in_range_or_rounding
+MED,10232415,1,OR,2.8,1.1,7.2,in_range_or_rounding
+MED,10232415,2,OR,2.0,15,3.4,reversed
+MED,10232415,3,OR,2.6,1.4,7.3,in_range_or_rounding
+MED,10232415,4,OR,2.2,1.2,3.2,in_range_or_rounding
+MED,10202338,1,odds ratio,1.77,1.15,2.73,in_range_or_rounding
+MED,10202338,2,odds ratio,0.40,0.20,0.81,in_range_or_rounding
+MED,10102313,1,odds ratio,5.6,1.1,27,in_range_or_rounding
+MED,10094318,1,IRR,1.3,1.0,1.6,in_range_or_rounding
+MED,10085278,1,OR,1.44,1.01,2,in_range_or_rounding
+MED,10085278,2,OR,0.85,0.62,1.16,in_range_or_rounding
+MED,10065680,1,OR,2.73,1.75,4.26,in_range_or_rounding
+MED,10065680,2,OR,2.22,1.13,4.37,in_range_or_rounding
+MED,10065680,3,OR,0.46,0.23,0.94,in_range_or_rounding
+MED,10025473,1,relative risk,1.50,1.16,1.94,in_range_or_rounding
+MED,10025473,2,relative risk,1.31,1.08,1.59,in_range_or_rounding
+MED,10464858,1,OR,4.6,2.8,7.5,in_range_or_rounding
+MED,10464858,2,OR,2.3,1.4,3.7,in_range_or_rounding
+MED,10464858,3,OR,2.3,1.6,4.6,in_range_or_rounding
+MED,10195682,1,OR,3.4,1.7,7,in_range_or_rounding
+MED,10195682,2,OR,0.16,0.06,0.46,in_range_or_rounding
+MED,10092402,1,RR,2.37,1.13,4.81,in_range_or_rounding
+MED,10092402,2,RR,2.96,1.68,5.03,in_range_or_rounding
+ETH,663847,1,Odds Ratio,1.9,1.1,3.2,in_range_or_rounding
+ETH,663847,2,Odds Ratio,2.62,1.50,4.55,in_range_or_rounding
+ETH,663847,3,adjusted odds ratio,3.03,1.65,5.57,in_range_or_rounding
+MED,10051699,1,OR,0.34,0.12,0.89,in_range_or_rounding
+MED,10051699,2,OR,0.31,0.13,0.73,in_range_or_rounding
+MED,10051699,3,OR,0.77,0.38,1.58,in_range_or_rounding
+MED,10051699,4,OR,0.86,0.49,1.50,in_range_or_rounding
+MED,10051699,5,OR,0.24,0.09,0.66,in_range_or_rounding
+MED,10051699,6,OR,0.54,0.15,1.96,in_range_or_rounding
+MED,10029232,1,RR,1.33,1.16,1.52,in_range_or_rounding
+MED,9884745,1,OR,1.8,1.3,2.5,in_range_or_rounding
+MED,9883789,1,OR,1.73,1.10,2.72,in_range_or_rounding
+MED,9883789,2,OR,1.82,1.26,2.63,in_range_or_rounding
+MED,10326047,1,OR,0.87,0.76,0.98,in_range_or_rounding
+MED,10192766,1,OR,4.99,2.29,10.89,in_range_or_rounding
+MED,10192766,2,OR,1.49,1.05,2.20,in_range_or_rounding
+MED,10728279,1,OR,1.93,1.49,2.49,in_range_or_rounding
+MED,10728279,2,OR,1.34,1.04,1.72,in_range_or_rounding
+MED,10195073,1,odds ratio,0.6,0.4,1.0,in_range_or_rounding
+MED,9930596,1,cOR,0.4,0.1,1.2,in_range_or_rounding
+MED,9930596,2,aOR,0.3,0.1,0.7,in_range_or_rounding
+MED,9928645,1,OR,0.31,0.12,0.83,in_range_or_rounding
+MED,9889443,1,OR,1.52,1.19,1.94,in_range_or_rounding
+MED,9889443,2,OR,1.51,1.26,1.80,in_range_or_rounding
+MED,10193388,1,OR,1.96,1.41,2.71,in_range_or_rounding
+MED,9924455,1,OR,1.69,1.24,2.30,in_range_or_rounding
+MED,9924207,1,OR,0.90,0.41,1.96,in_range_or_rounding
+MED,9864005,1,OR,1.59,0.70,3.55,in_range_or_rounding
+MED,9822401,1,odds ratio,5.5,2.2,13.7,in_range_or_rounding
+MED,9869312,1,odds ratio,2.9,1.1,7.9,in_range_or_rounding
+MED,9787684,1,RR,0.9,0.7,1.3,in_range_or_rounding
+MED,9784442,1,odds ratio,1.20,0.66,2.18,in_range_or_rounding
+MED,9769265,1,OR,1.36,1.18,1.55,in_range_or_rounding
+MED,9769265,2,OR,1.26,1.10,1.45,in_range_or_rounding
+MED,9769265,3,OR,1.37,1.12,1.68,in_range_or_rounding
+MED,9769265,4,OR,1.44,1.25,1.65,in_range_or_rounding
+MED,9769265,5,OR,2.18,1.68,2,in_range_or_rounding
+MED,9769265,6,OR,1.71,1.05,2.79,in_range_or_rounding
+MED,9769265,7,OR,1.62,1.46,1.80,in_range_or_rounding
+MED,9769265,8,OR,1.86,1.60,2.15,in_range_or_rounding
+MED,9765164,1,relative risk,0.93,0.65,1.32,in_range_or_rounding
+MED,9752982,1,OR,2.5,1.1,5.6,in_range_or_rounding
+MED,9752982,2,OR,1.7,0.8,3.8,in_range_or_rounding
+MED,9752982,3,OR,3.1,0.9,10.3,in_range_or_rounding
+MED,9752982,4,OR,2.3,0.8,7.0,in_range_or_rounding
+MED,9738176,1,OR,2.83,1.16,4.87,in_range_or_rounding
+MED,9738176,2,OR,1.71,1.18,2.48,in_range_or_rounding
+MED,9738176,3,OR,1.21,0.83,1.74,in_range_or_rounding
+MED,9737558,1,OR,4.83,2.18,10.7,in_range_or_rounding
+MED,9731017,1,RR,1.09,0.60,1.98,in_range_or_rounding
+MED,9731017,2,RR,0.81,0.25,2.62,in_range_or_rounding
+MED,9721785,1,OR,1.7,1.0,2.9,in_range_or_rounding
+MED,9721785,2,OR,1.9,1.1,3.4,in_range_or_rounding
+MED,10193342,1,odds ratio,1.9,1.2,2.9,in_range_or_rounding
+MED,9849541,1,RR,1.037,1.008,1.066,in_range_or_rounding
+MED,9756196,1,odds ratio,0.85,0.82,0.87,in_range_or_rounding
+MED,9754857,1,odds ratio,8.1,4.0,16.2,in_range_or_rounding
+MED,9726716,1,RR,0.92,0.84,1.0,in_range_or_rounding
+MED,9726716,2,RR,0.84,0.67,1.04,in_range_or_rounding
+MED,9726716,3,RR,0.80,0.61,1.06,in_range_or_rounding
+MED,9729180,1,OR,1.3,1.0,1.7,in_range_or_rounding
+MED,9708596,1,odds ratio,1.6,1.2,2.2,in_range_or_rounding
+MED,9651418,1,OR,2.02,1.42,2.87,in_range_or_rounding
+MED,9651418,2,OR,1.51,0.94,2.43,in_range_or_rounding
+MED,9651418,3,OR,1.91,1.35,2.71,in_range_or_rounding
+MED,9651418,4,OR,1.51,0.92,2.47,in_range_or_rounding
+MED,9651418,5,OR,1.14,0.79,1.64,in_range_or_rounding
+MED,9655726,1,OR,3.2,1.5,6.7,in_range_or_rounding
+MED,9655726,2,OR,4.1,1.7,10.1,in_range_or_rounding
+MED,9655726,3,OR,1.4,0.6,3.2,in_range_or_rounding
+MED,9655726,4,OR,2.7,1.0,7.2,in_range_or_rounding
+MED,9655726,5,OR,4.1,1.0,16.0,in_range_or_rounding
+MED,9655725,1,OR,2.1,1.2,3.5,in_range_or_rounding
+MED,9655725,2,OR,1.9,1.1,3.3,in_range_or_rounding
+MED,9655725,3,OR,1.9,1.02,3.6,in_range_or_rounding
+MED,9655725,4,OR,0.4,0.2,0.97,in_range_or_rounding
+MED,9655725,5,OR,0.2,0.04,0.97,in_range_or_rounding
+MED,9655718,1,RR,1.2,0.8,1.8,in_range_or_rounding
+MED,9655718,2,RR,0.6,0.4,0.9,in_range_or_rounding
+MED,9655718,3,RR,1.3,0.7,2.4,in_range_or_rounding
+MED,9752069,1,odds ratio,4,1,12,in_range_or_rounding
+MED,9669568,1,adjusted odds ratio,2.22,1.13,4.38,in_range_or_rounding
+MED,9657580,1,odds ratio,2.06,1.30,3.24,in_range_or_rounding
+MED,9657572,1,OR,4.2,1.5,11.7,in_range_or_rounding
+MED,9657572,2,OR,1.43,1.1,2.0,in_range_or_rounding
+MED,9657572,3,OR,1.3,1.0,1.7,in_range_or_rounding
+MED,9657572,4,odds ratio,1.85,1.03,3.33,in_range_or_rounding
+MED,9620909,1,OR,27.5,6.60,113.7,in_range_or_rounding
+MED,9620909,2,OR,9.9,3.0,32.9,in_range_or_rounding
+MED,9620909,3,OR,3.5,1.0,11.8,in_range_or_rounding
+MED,9620909,4,OR,15.0,1.3,166,in_range_or_rounding
+MED,9707466,1,RR,2.33,1.63,3.33,in_range_or_rounding
+MED,9707466,2,RR,0.02,0.003,0.20,in_range_or_rounding
+MED,9659092,1,relative risk,2.88,1.42,5.87,in_range_or_rounding
+MED,9612454,1,OR,1.82,1.55,2.15,in_range_or_rounding
+MED,9612454,2,OR,1.88,1.68,2.11,in_range_or_rounding
+MED,9604186,1,OR,11.9,1.3,109.8,in_range_or_rounding
+MED,9604186,2,OR,20.9,1.9,229.8,in_range_or_rounding
+MED,9604186,3,OR,7.3,1.2,43.4,in_range_or_rounding
+MED,9600493,1,OR,3.0,1.6,5.8,in_range_or_rounding
+MED,9565412,1,OR,1.39,1.13,1.69,in_range_or_rounding
+MED,9741366,1,adjusted odds ratio,3.99,1.60,9.97,in_range_or_rounding
+MED,9663517,1,aRR,4.0,2.5,6.5,in_range_or_rounding
+MED,9663517,2,aRR,2.0,1.3,3.2,in_range_or_rounding
+MED,9590484,1,OR,3.14,1.00,9.93,in_range_or_rounding
+MED,9590484,2,OR,6.25,1.76,22.1,in_range_or_rounding
+MED,9590484,3,OR,4.30,2.07,8.94,in_range_or_rounding
+MED,9564978,1,OR,3.0,1.3,7.2,in_range_or_rounding
+MED,9564978,2,OR,4.8,1.3,18,in_range_or_rounding
+MED,9564801,1,RR,1.8,1.3,2.5,in_range_or_rounding
+MED,9563736,1,RR,1.9,1.3,2.8,in_range_or_rounding
+MED,9563736,2,RR,1.7,1.1,2.7,in_range_or_rounding
+MED,9563736,3,RR,1.6,1.1,2.3,in_range_or_rounding
+MED,9562196,1,OR,9.3,6.4,13.6,in_range_or_rounding
+MED,9562196,2,OR,1.17,1.14,1.20,in_range_or_rounding
+MED,9562196,3,OR,0.34,0.26,0.44,in_range_or_rounding
+MED,9562196,4,OR,3.3,1.1,11.3,in_range_or_rounding
+MED,9559405,1,RR,4.1,1.63,10.28,in_range_or_rounding
+MED,9673105,1,relative risk,1.24,1.15,1.34,in_range_or_rounding
+MED,9659358,1,pooled odds ratio,1.31,1.22,1.41,in_range_or_rounding
+MED,9580554,1,OR,12.8,4.4,37.4,in_range_or_rounding
+MED,9580554,2,OR,10.3,1.6,65.2,in_range_or_rounding
+MED,9580554,3,OR,5.6,2.1,15.3,in_range_or_rounding
+MED,9556008,1,OR,2.3,1.1,4.9,in_range_or_rounding
+MED,9474071,1,HR,2.3,1.6,3.4,in_range_or_rounding
+MED,9474071,2,HR,2.7,1.6,4.3,in_range_or_rounding
+MED,9474071,3,HR,2.6,1.6,4.1,in_range_or_rounding
+MED,9624297,1,pooled odds ratio,0.87,0.62,1.24,in_range_or_rounding
+MED,9537730,1,risk ratio,2.565,1.333,4.935,in_range_or_rounding
+MED,9519222,1,OR,1.15,1.01,1.31,in_range_or_rounding
+MED,9577518,1,odds ratio,0.2,0.1,0.8,in_range_or_rounding
+MED,9577515,1,OR,0.75,0.31,1.78,in_range_or_rounding
+MED,9577515,2,OR,3.86,1.99,7.50,in_range_or_rounding
+MED,9576146,1,OR,1.93,1.17,8.73,in_range_or_rounding
+MED,9576146,2,OR,4.5,1.25,16.3,in_range_or_rounding
+MED,9576146,3,OR,1.94,1.23,3.04,in_range_or_rounding
+MED,9438488,1,OR,2.5,1.1,5.6,in_range_or_rounding
+MED,9438488,2,OR,3.1,1.2,7.8,in_range_or_rounding
+MED,9438488,3,OR,0.8,0.3,2.5,in_range_or_rounding
+MED,9426478,1,OR,2.8,1.8,4.6,in_range_or_rounding
+MED,9426478,2,OR,0.3,0.1,0.6,in_range_or_rounding
+MED,9412567,1,hazard ratio,2.6,1.2,5.4,in_range_or_rounding
+MED,9412567,2,adjusted hazard ratio,7.5,3.6,15.9,in_range_or_rounding
+MED,9412567,3,adjusted hazard ratio,3.6,1.5,8.5,in_range_or_rounding
+MED,9412567,4,adjusted hazard ratio,0.9,0.4,2.2,in_range_or_rounding
+MED,9487341,1,OR,5.1,2.4,10.6,in_range_or_rounding
+MED,9487341,2,OR,2.9,1.0,8.8,in_range_or_rounding
+MED,9487341,3,OR,2.1,1.2,3.5,in_range_or_rounding
+MED,9426084,1,OR,10.2,4.2,25,in_range_or_rounding
+MED,9396981,1,OR,2.2,1.1,4.3,in_range_or_rounding
+MED,9372654,1,odds ratio,3.8,2.4,6.0,in_range_or_rounding
+MED,9372654,2,odds ratio,1.8,1.1,2.9,in_range_or_rounding
+MED,9371166,1,odds ratio,1.9,1.2,2.9,in_range_or_rounding
+MED,9415352,1,OR,3.3,1.5,7.3,in_range_or_rounding
+MED,9415352,2,OR,6.6,2.2,19.8,in_range_or_rounding
+MED,9370028,1,odds ratio,4.5,1.2,17.1,in_range_or_rounding
+MED,9370028,2,odds ratio,0.4,0.2,0.9,in_range_or_rounding
+MED,9368515,1,RR,1.6,0.8,3.0,in_range_or_rounding
+MED,9377963,1,OR,8.9,1.3,61,in_range_or_rounding
+MED,9377963,2,OR,9.7,1.1,83,in_range_or_rounding
+MED,9629720,1,odds ratio,7.07,2.34,21.36,in_range_or_rounding
+MED,9423581,1,OR,1.5,1.1,2.1,in_range_or_rounding
+MED,9423581,2,OR,4.5,2.2,8.4,in_range_or_rounding
+MED,9371204,1,RR,1.021,0.985,1.059,in_range_or_rounding
+MED,9371204,2,RR,1.075,1.026,1.126,in_range_or_rounding
+MED,9371204,3,RR,1.030,0.979,1.084,in_range_or_rounding
+MED,9371204,4,RR,1.080,1.025,1.140,in_range_or_rounding
+MED,9327481,1,relative risk,6.86,5.98,7.87,in_range_or_rounding
+MED,9311359,1,OR,2.3,1.0,5.3,in_range_or_rounding
+MED,9311359,2,OR,3.4,1.1,8.9,in_range_or_rounding
+MED,9287965,1,odds ratio,1.60,1.51,1.70,in_range_or_rounding
+MED,9282702,1,OR,0.45,0.21,0.94,in_range_or_rounding
+MED,9282702,2,OR,0.45,0.27,0.76,in_range_or_rounding
+MED,9219658,1,OR,2.54,1.18,5.44,in_range_or_rounding
+MED,9219658,2,OR,2.37,1.05,5.33,in_range_or_rounding
+MED,9219658,3,OR,2.51,1.21,5.24,in_range_or_rounding
+MED,9275139,1,OR,19.2,5.4,72.7,in_range_or_rounding
+MED,9275139,2,OR,6.8,2.2,22.0,in_range_or_rounding
+MED,9275139,3,OR,4.3,1.5,12.8,in_range_or_rounding
+MED,9275139,4,OR,6.5,2.0,22.2,in_range_or_rounding
+MED,9247850,1,OR,1.49,1.24,1.79,in_range_or_rounding
+MED,9249267,1,OR,2.5,1.46,4.26,in_range_or_rounding
+MED,9249267,2,OR,3.53,1.90,6.54,in_range_or_rounding
+MED,9249267,3,OR,2.11,1.33,3.60,in_range_or_rounding
+MED,9249267,4,OR,1.64,1.34,2.36,in_range_or_rounding
+MED,9249267,5,OR,0.64,0.47,0.89,in_range_or_rounding
+MED,9249267,6,OR,2.43,1.69,3.49,in_range_or_rounding
+MED,9249267,7,OR,1.64,1.18,2.41,in_range_or_rounding
+MED,9246133,1,OR,1.20,1.04,1.39,in_range_or_rounding
+MED,9246133,2,OR,1.54,1.13,2.10,in_range_or_rounding
+MED,9240105,1,RR,2.39,1.86,3.07,in_range_or_rounding
+MED,9236506,1,adjusted odds ratio,1.9,1.1,3.5,in_range_or_rounding
+MED,9228959,1,odds ratio,0.31,0.22,0.43,in_range_or_rounding
+MED,9223692,1,OR,3.28,1.26,8.50,in_range_or_rounding
+MED,9211211,1,OR,1.7,1.3,2.3,in_range_or_rounding
+MED,9211211,2,OR,1.7,1.4,2.2,in_range_or_rounding
+MED,9211211,3,OR,2.2,1.5,3.2,in_range_or_rounding
+MED,9211211,4,OR,1.9,1.4,2.6,in_range_or_rounding
+MED,9196092,1,OR,3.40,1.06,10.80,in_range_or_rounding
+MED,9196092,2,OR,1.87,1.08,3.19,in_range_or_rounding
+MED,9196092,3,OR,2.58,1.45,4.85,in_range_or_rounding
+MED,9196092,4,OR,8.64,1.02,73.70,in_range_or_rounding
+MED,9196092,5,OR,1.93,1.02,3.67,in_range_or_rounding
+MED,9187167,1,RR,10.5,8.0,13.8,in_range_or_rounding
+MED,9187167,2,RR,1.28,1.18,1.39,in_range_or_rounding
+MED,9131220,1,incidence rate ratio,3.2,1.2,8.3,in_range_or_rounding
+MED,9196450,1,OR,1.57,0.83,2.95,in_range_or_rounding
+MED,9179433,1,OR,5.3,1.9,14.4,in_range_or_rounding
+MED,9179433,2,OR,0.42,0.24,0.74,in_range_or_rounding
+MED,9179433,3,OR,0.48,0.28,0.83,in_range_or_rounding
+MED,9163645,1,OR,1.2,1.0,1.5,in_range_or_rounding
+MED,9163645,2,OR,1.8,1.3,2.5,in_range_or_rounding
+MED,9136821,1,OR,4.2,2.9,6.0,in_range_or_rounding
+MED,9136821,2,OR,4.7,2.9,7.4,in_range_or_rounding
+MED,9136821,3,OR,3.1,1.9,5.0,in_range_or_rounding
+MED,9136821,4,OR,1.9,1.0,3.6,in_range_or_rounding
+MED,9617776,1,OR,5.7,4.4,7.4,in_range_or_rounding
+MED,9617776,2,OR,4.4,3.3,5.7,in_range_or_rounding
+MED,9617776,3,OR,4.9,3.6,6.5,in_range_or_rounding
+MED,9617776,4,OR,5.8,4.1,8.1,in_range_or_rounding
+MED,9154696,1,adjusted odds ratio,2.2,1.5,3.2,in_range_or_rounding
+MED,9154696,2,adjusted odds ratio,1.5,1.0,2.2,in_range_or_rounding
+MED,9111488,1,OR,2.4,2.0,2.9,in_range_or_rounding
+MED,9111488,2,OR,1.5,1.3,1.8,in_range_or_rounding
+MED,9111488,3,OR,1.4,1.2,1.7,in_range_or_rounding
+MED,9111488,4,OR,0.5,0.4,0.6,in_range_or_rounding
