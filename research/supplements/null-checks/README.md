@@ -33,11 +33,12 @@ All discrepancies describe arithmetic or label mismatches observable in static c
 - **2010 overall SD (`J12`, `minor`):** Printed `0.17 ± 0.67` duplicates the 2009 cell (`J11`) verbatim; the computed ordinal-code `0–5` SD for 2010 is `0.683` (`diff = −0.013`), whereas all other 10 years match ordinal-code SD within `≤0.005`.
 
 ### 2. `batch6000` item `398` — `PMC8914610` (`aair-14-220-s003.xls`, 3 `high` flags)
-- **Convex-hull violations in person-year rate rows:** All 36 percentage checks, 14 subgroup count sums, and 4 hospitalization-duration bounds pass. Three `"per person-year, mean ± SE"` rows report a Total mean strictly below *both* its `≥3` and `<3` subgroup means, which cannot arise under any positive subgroup person-time weights:
+- **Follow-up.** [The model and rounding check](../../replications/emergency-rates/README.md) found that the published regression method offers a plausible explanation. These three flags are conditional on interpreting the figures as raw means. They should be excluded from confirmed error totals.
+- **Arithmetic mean check.** All 36 percentage checks, 14 subgroup count sums, and 4 hospitalization-duration bounds pass. Three `"per person-year, mean ± SE"` rows report a Total mean strictly below *both* its `≥3` and `<3` subgroup means, which cannot arise under any positive subgroup person-time weights:
   - `D21,F21,H21` (Asthma-related ER visits, Inhaled): Total `0.04 ± 0.00` vs `≥3` `0.11 ± 0.02` (`n=1,198`) and `<3` `0.09 ± 0.27` (`n=8,785`; implied `<3` SD `= 25.31`; `n`-weighted mean `0.092`).
   - `E21,G21,I21` (Asthma-related ER visits, Oral): Total `0.06 ± 0.02` vs `≥3` `0.12 ± 0.04` (`n=3,386`) and `<3` `0.22 ± 0.50` (`n=24,499`; implied `<3` SD `= 78.26`; `n`-weighted mean `0.208`).
   - `E24,G24,I24` (Asthma-related hospitalizations, Oral): Total `0.21 ± 0.05` vs `≥3` `0.47 ± 0.10` and `<3` `0.31 ± 0.16` (implied `<3` SD `= 25.04`; `n`-weighted mean `0.329`).
-- A different denominator, outlier handling, or event-only subset in the `<3` column could explain the gap; patient-level data are not in the cache.
+- The aggregate subgroup and event counts reconcile. The exact calculations behind the reported rates remain unavailable.
 
 ### 3. `batch6000` item `148` — `PMC7373267` (`pmed.1003145.s006.xlsx`, 5 flags: 3 `moderate`, 2 `minor`)
 - **`C5:E5` through `C9:E9` (`printed_pct_vs_raw_n_over_N`):** For 5 of 7 drugs, printed escalation percentages differ from raw `Escalated N / Total N` by `−2.18` to `+1.03` pp:
