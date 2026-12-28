@@ -20,6 +20,11 @@ Keep public metadata, aggregate calculations and original commentary here. Exclu
 
 ## Findings to read first
 
+A [dupilumab review](research/clinical/dupilumab-check.md) converted seven trial comparisons in a way that exactly fits a mix-up between two logarithms at the precision shown. In one comparison, the original trial reported 47.7% fewer severe attacks per year. The review plot implies 24% fewer. [Three later publications](research/clinical/dupilumab-citations/README.md) repeated estimates from this review. Removing its row from the 2025 synthesis of multiple drugs barely moved the pooled ratio, from 0.554 to 0.549. The original calculation files would be needed to establish how the numbers were produced.
+
+The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an unusually precise lung-function difference. Using the two trials’ adjusted contrasts, the approximate difference is −0.023 L and its interval includes zero. This test addresses a difference between the inhalers. The original trials also asked a separate question about noninferiority.
+
+
 | Question | What the evidence shows |
 |---|---|
 | [Why do 43 responders reappear?](research/registries/PERFORM.md) | A trial team reported falsification evidence at one site. An alternative analysis adds 113 lung-function records and 43 responders despite reported early withdrawal. [Timing and visit definitions](research/enforcement/perform-timing.md) remain unresolved. The main analysis excluded this site. |
@@ -36,6 +41,11 @@ Keep public metadata, aggregate calculations and original commentary here. Exclu
 [US federal findings](research/enforcement/ori.md) · [Canada](research/enforcement/canada.md) · [UK](research/enforcement/uk.md) · [Japan](research/japan) · [Spanish and Portuguese records](research/latam) · [Financial disclosures](research/disclosures-gina) · [Selective reporting studies](research/disclosure)
 
 ## Additional checks
+
+- [Clinical reviews and guidelines](research/clinical/README.md) include an independent [zinc sensitivity analysis](research/clinical/zinc-sensitivity/report.md). Its conclusions depend on which studies and uncertainty methods are used.
+- The [international trial index](research/registries/international/README.md) links 9,763 WHO representatives to national records. The 4,923 matching WHO rows refer to 4,918 distinct US IDs after aliases are merged.
+- [Notice reconciliation](research/notices/reconciliation/RECONCILIATION_REPORT.md) separates corrections, false matches and missing data. The [citation follow-up](research/notices/downstream/DOWNSTREAM_REPORT.md) distinguishes references from affirmative use. A bibliography entry cannot tell us what the authors believed.
+- [Unusually narrow intervals](research/precision/README.md) and [aggregate spreadsheet checks](research/supplements/content/README.md) are separate screens. [Table retrieval](research/recovery/README.md) shows how the version number can account for apparently missing papers.
 
 - The [publication notice ledger](research/notices/REPORT.md) covers 645 initial records and 102 additional candidates. These include corrections and false matches. Some classifications rest on metadata. The validation log identifies 86 dates recorded at partial or nonstandard precision.
 - The [registry audit](research/registries/README.md) separates the 5,347 asthma condition records from 249 more records with asthma outcome measures. See [safety and validity exclusions](research/registries/duplicates/QUALITY.md) for the underlying sources.
