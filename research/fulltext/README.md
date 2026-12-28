@@ -28,13 +28,24 @@ The local line-oriented files retain results and checksums only. A lock prevents
 
 ## Source reviews
 
-For the first 5,000 retrievals, 4,759 documents were parsed and 241 were identified as case reports and set aside. Just 1,087 documents supplied at least one eligible comparison. The [first review](review-0000/README.md) and [second review](review-2500/README.md) cover all 116 flags across 40 articles. Of these, 60 flags in 28 articles concern inconsistent printed values under the stated interpretations. Of those 28 articles, 18 were classified as directly asthma related. These counts include minor discrepancies and repeated tests of the same result. Another 39 flags arose from table layout or the choice of test, 12 have plausible explanations such as rounding or different denominators, and five remain unresolved.
+The first 12,500 retrievals yielded 12,010 parsed documents, 484 case reports set aside and six missing version-one files. Only 2,547 documents supplied at least one eligible comparison. All 350 flags in 131 articles received a source review. The assessments identify 197 discrepancies in 93 articles, including 55 articles directly related to asthma. Other flags reflect table layout or test selection (71), plausible explanations such as rounding or different denominators (55), or unresolved questions (27). These are selected arithmetic checks. Several flags can describe a single result and a discrepancy can be minor.
+
+| Retrievals | Papers flagged | Flags | Discrepancies | Layout or test | Plausible explanation | Unresolved |
+|---|---:|---:|---:|---:|---:|---:|
+| [1–2,500](review-0000/README.md) | 15 | 33 | 20 | 5 | 7 | 1 |
+| [2,501–5,000](review-2500/README.md) | 25 | 83 | 40 | 34 | 5 | 4 |
+| [5,001–7,500](review-5000/README.md) | 36 | 90 | 49 | 10 | 25 | 6 |
+| [7,501–10,000](review-7500/README.md) | 28 | 90 | 56 | 15 | 10 | 9 |
+| [10,001–12,500](review-10000/README.md) | 27 | 54 | 32 | 7 | 8 | 7 |
 
 From the repository root, the following checks compare the assessments with their source file hashes, table positions, methods and values.
 
 ```sh
 python -B research/fulltext/verify_reviews.py direct 0 2500 review-0000
 python -B research/fulltext/verify_reviews.py direct 2500 5000 review-2500
+python -B research/fulltext/verify_reviews.py direct 5000 7500 review-5000
+python -B research/fulltext/verify_reviews.py direct 7500 10000 review-7500
+python -B research/fulltext/verify_reviews.py direct 10000 12500 review-10000
 ```
 
 The article type field records the XML tag when collected. The first 5,769 direct files predate this field. A blank means the tag is unknown. The checks for case reports ran throughout. Before resuming, the collector now checks the whole saved sequence against the requested inventory.
