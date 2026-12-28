@@ -1,0 +1,1030 @@
+source_row,target,target_doi,priority,trial_types,result_links,reference,same_text_rows,status,correction_pmid,correction_doi,matching_reference,link_sources,prior_doi_check,matched_records,candidates,target_url
+1,MED:10048243,,asthma_title,,,Aust Fam Physician 1999 Mar;28(3):208,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10048243/
+2,MED:10077141,10.3109/02770909909065155,asthma_title,,,J Asthma. 2011 May;48(4):427,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10077141/
+3,MED:10091210,,asthma_title,,,Med Clin (Barc) 1999 Apr 17;112(13):494,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10091210/
+4,MED:10091568,10.2307/3472107,asthma_title,,,Am J Nurs 1999 Jun;99(6):16,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10091568/
+5,MED:10213547,10.1016/s0140-6736(97)05333-6,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Lancet 1998 Jan 31;351(9099):376,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10213547/
+6,MED:10319056,10.1136/thx.53.9.744,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Thorax 1999 Feb;54(2):188,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10319056/
+7,MED:10332966,,other,,,J Rheumatol 1999 Jul;26(7):1645,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10332966/
+8,MED:10343627,10.1136/thx.54.1.27,other,,,Thorax 1999 Apr;54(4):376,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10343627/
+9,MED:10347636,,asthma_title,,,Ned Tijdschr Geneeskd 1999 May 8;143(19):1016,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10347636/
+10,MED:10347988,10.1016/s0140-6736(98)07397-8,asthma_title,,,Lancet 1999 Jul 10;354(9173):166,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10347988/
+11,MED:10362036,10.1034/j.1399-3003.1999.13d10.x,asthma_title,,,Eur Respir J 2001 Jun;17(6):1336,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10362036/
+12,MED:10371091,10.1034/j.1398-9995.1999.00763.x,other,,,Allergy 1999 Dec;54(12):1327,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10371091/
+13,MED:10382561,10.1081/clt-100102425,other,,,J Toxicol Clin Toxicol 2000;38(7):813,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10382561/
+14,MED:10386217,,asthma_title,,,Can Fam Physician 1999 Jul;45:1655,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10386217/
+15,MED:10410917,10.1034/j.1399-3038.1999.101001.x,asthma_title,,,Pediatr Allergy Immunol 2000 May;11(2):127,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10410917/
+16,MED:10421216,,asthma_title,,,MMWR CDC Surveill Summ 1999 Sep 24;48(37):833,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10421216/
+17,MED:10421834,10.1046/j.1365-2222.1999.00020.x,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,Clin Exp Allergy 2000 Jan;30(1):152,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10421834/
+18,MED:10424120,,asthma_title,,,N C Med J 1999 Sep-Oct;60(5):260,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10424120/
+19,MED:10436181,10.1007/s002510050567,other,,,Immunogenetics 2000 Jan;51(1):83,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10436181/
+20,MED:10442527,10.1034/j.1398-9995.1999.00896.x,other,,,Allergy 1999 Nov;54(11):1223,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10442527/
+21,MED:10453848,10.1378/chest.116.2.273,asthma_title,,,Chest 1999 Nov;116(5):1499,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10453848/
+22,MED:10462997,,asthma_title,,,J Formos Med Assoc 1999 Sep;98(9):655,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10462997/
+23,MED:10464887,10.1016/s0954-6111(99)90019-7,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Respir Med 1999 May;93(5):370,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10464887/
+24,MED:10502818,10.1038/13476,other,,,Nat Med 2000 Feb;6(2):229,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10502818/
+25,MED:10559084,10.1378/chest.116.5.1257,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest 2001 Aug;120(2):691,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10559084/
+26,MED:10577492,,other,,,MMWR Morb Mortal Wkly Rep 1999 Nov 12;48(44):1027,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10577492/
+27,MED:10590913,10.1097/00008480-199912000-00012,asthma_title,,,Curr Opin Pediatr 2000 Feb;12(1):96,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10590913/
+28,MED:10599150,,asthma_title,,,Wien Klin Wochenschr 1999 Dec 10;111(22-23):1006,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10599150/
+29,MED:10608425,10.1097/00063198-200001000-00009,asthma_title,,,Curr Opin Pulm Med 2000 Mar;6(2):170,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10608425/
+30,MED:10622442,10.1016/s0165-5876(99)00252-9,other,,,Int J Pediatr Otorhinolaryngol 2000 Apr 15;52(2):203,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10622442/
+31,MED:10630831,10.1345/aph.18430,asthma_title,,,Ann Pharmacother 2000 Apr;34(4):541,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10630831/
+32,MED:10688558,10.1136/bmj.320.7234.537,asthma_title,,,BMJ 2000 Apr 8;320(7240):984,2,pmcid_lead_only,,,,,,PMC:PMC56668,PMC:PMC56373|PMC:PMC56668,https://pubmed.ncbi.nlm.nih.gov/10688558/
+33,MED:10688558,10.1136/bmj.320.7234.537,asthma_title,,,BMJ 2000 Jul 29;321(7256):275,1,pmcid_lead_only,,,,,,PMC:PMC56703,PMC:PMC56703,https://pubmed.ncbi.nlm.nih.gov/10688558/
+34,MED:10697253,,asthma_title,,,Asian Pac J Allergy Immunol. 2014 Jun;32(2):144,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10697253/
+35,MED:10725739,10.4049/jimmunol.164.7.3790,other,,,J Immunol 2000 May 15;164(10):5532,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10725739/
+36,MED:10731173,10.1136/bmj.320.7238.827,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,BMJ 2000 Apr 8;320(7240):984,2,pmcid_lead_only,,,,,,PMC:PMC56373,PMC:PMC56373|PMC:PMC56668,https://pubmed.ncbi.nlm.nih.gov/10731173/
+37,MED:10737442,10.1001/jama.283.19.2519,other,,,MMWR Morb Mortal Wkly Rep 2000 Mar 10;49(9):189,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10737442/
+38,MED:10751075,,asthma_title,,,Int J Tuberc Lung Dis 2001 Jul;5(7):689,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10751075/
+39,MED:10756226,10.1067/mai.2000.105319,asthma_title,,,J Allergy Clin Immunol 2001 Feb;107(2):223,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10756226/
+40,MED:10760010,10.1046/j.1440-1754.2000.00457.x,asthma_title,,,J Paediatr Child Health. J Paediatr Child Health. 2003 Jul;39(5):397,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10760010/
+41,MED:10780271,,other,,,Pharmacogenetics 2001 Mar;11(2):185,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10780271/
+42,MED:10792352,10.1046/j.1365-2222.2000.00766.x,asthma_title,,,Clin Exp Allergy 2000 Sep;30(9):1334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10792352/
+43,MED:10848916,10.1046/j.1365-2222.2000.00856.x,other,,,Clin Exp Allergy 2000 Oct;30(10):1494,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10848916/
+44,MED:10854500,10.1136/oem.57.7.472,other,,,Occup Environ Med 2001 Jan;58(1):64,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10854500/
+45,MED:10873678,10.1006/bbrc.2000.2989,other,,,Biochem Biophys Res Commun 2000 Aug 11;274(3):880,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10873678/
+46,MED:10884153,10.5271/sjweh.480,asthma_title,,,Scand J Work Environ Health 2000 Apr;26(2):183,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10884153/
+47,MED:10891328,10.1006/bbrc.2000.3023,other,,,Biochem Biophys Res Commun 2000 Aug 28;275(2):713,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10891328/
+48,MED:10894574,10.1111/j.1572-0241.2000.02073.x,other,,,Am J Gastroenterol 2001 Jul;96(7):2290,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10894574/
+49,MED:10897521,,asthma_title,,,Br J Gen Pract 2000 Sep;50(458):755,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10897521/
+50,MED:10933102,10.1034/j.1399-3003.2000.16a27.x,other,,,Eur Respir J 2000 Nov;16(5):1029,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10933102/
+51,MED:10942447,10.1136/jech.54.9.677,other,,,J Epidemiol Community Health 2001 Mar;55(3):216,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10942447/
+52,MED:10968496,10.1034/j.1399-3003.2000.16b08.x,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 2000 Sep;16(3):579,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/10968496/
+53,MED:11006372,10.1056/nejm200009283431308,asthma_title,,,N Engl J Med 2000 Nov 23;343(21):1584,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11006372/
+54,MED:11074834,10.1001/archotol.126.11.1363,other,,,Arch Otolaryngol Head Neck Surg. 2014 Apr;140(4):356,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11074834/
+55,MED:11107605,10.1097/00006205-200025110-00002,asthma_title,,,Nurse Pract 2001 Mar;26(3):19,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11107605/
+56,MED:11112891,10.1067/mai.2000.110920,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,J Allergy Clin Immunol 2001 Apr;107(4):614,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11112891/
+57,MED:11167353,10.1034/j.1398-9995.2001.00833.x,other,,,Allergy 2001 May;56(5):451,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11167353/
+58,MED:11167376,10.1034/j.1398-9995.2001.056002152.x,other_trial,Clinical Trial|Controlled Clinical Trial,,Allergy 2001 May;56(5):451,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11167376/
+59,MED:11207023,10.1053/rmed.2000.1006,asthma_title,,,Respir Med 2001 Jul;95(7):627,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11207023/
+60,MED:11207314,10.4049/jimmunol.166.5.3542,other,,,J Immunol. 2005 Dec 15;175(12):8442,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11207314/
+61,MED:11240941,10.1067/mai.2001.113759,asthma_title,,,J Allergy Clin Immunol 2001 Apr;107(4):591,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11240941/
+62,MED:11243944,10.1378/chest.119.3.691,asthma_title,,,Chest 2002 Jun;121(6):2085,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11243944/
+63,MED:11246707,,asthma_title,,,J Allergy Clin Immunol 2001 Jun;107(6):970,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11246707/
+64,MED:11246707,,asthma_title,,,J Allergy Clin Immunol 2001 May;107(5):811,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11246707/
+65,MED:11306963,10.1159/000053705,asthma_title,,,Int Arch Allergy Immunol. 2012 Feb;157(2):212,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11306963/
+66,MED:11310649,,asthma_title,,,Am Fam Physician 2002 Feb 1;65(3):386,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11310649/
+67,MED:11314057,,other,,,J Dent Hyg 2000 Summer;74(3):238-9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11314057/
+68,MED:11335763,10.1542/peds.107.4.794,other,,,Pediatrics 2001 Aug;108(2):502,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11335763/
+69,MED:11403224,10.1023/a:1011078930363,asthma_title,,,J Clin Immunol 2002 Jan;22(1):49,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11403224/
+70,MED:11410189,10.1016/s0140-6736(00)04958-8,other,,,Lancet 2001 Sep 8;358(9284):846,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11410189/
+71,MED:11421506,10.1053/rmed.2001.1074,other_trial,Clinical Trial|Randomized Controlled Trial,,Respir Med 2001 Sep;95(9):769,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11421506/
+72,MED:11441116,10.4049/jimmunol.167.2.1060,other,,,J Immunol. 2005 Dec 15;175(12):8442,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11441116/
+73,MED:11463600,10.1164/ajrccm.164.2.2006043,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Am J Respir Crit Care Med. 2004 Aug 1;170(3):345,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11463600/
+74,MED:11476078,10.1136/oem.58.8.544a,asthma_title,,,Occup Environ Med 2001 Oct;58(10):683,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11476078/
+75,MED:11490018,10.4049/jimmunol.167.4.2298,other,,,J Immunol 2001 Oct 15;167(8):following 4770,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11490018/
+76,MED:11511026,10.2165/00003495-200161090-00011,asthma_title,,,Drugs 2001;61(11):1544,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11511026/
+77,MED:11529281,10.1183/09031936.01.00092101,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 2001 Oct;18(4):739-40,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11529281/
+78,MED:11533355,10.1542/peds.108.3.798,other,,,Pediatrics 2001 Nov;108(5):A24,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11533355/
+79,MED:11533355,10.1542/peds.108.3.798,other,,,Pediatrics 2002 May;109(5):40,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11533355/
+80,MED:11570616,10.1016/s1081-1206(10)62227-2,asthma_title,,,Ann Allergy Asthma Immunol. 2003 Jul;91(1):99,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11570616/
+81,MED:11641509,10.1136/thorax.56.11.851,asthma_title,,,Thorax 2002 Feb;57(2):188,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11641509/
+82,MED:11673820,10.1086/324650,asthma_title,,,Am J Hum Genet 2002 Jul;71(1):215,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11673820/
+83,MED:11714081,10.1081/jas-100107123,asthma_title,,,J Asthma 2002 Oct;39(7):673,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11714081/
+84,MED:11734434,10.1164/ajrccm.164.10.2106119,asthma_title,,,Am J Respir Crit Care Med. 2003 Jul 1;168(1):132,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11734434/
+85,MED:11736746,10.1034/j.1398-9995.2001.00196.x,other,,,Allergy 2002 Feb;57(2):178,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11736746/
+86,MED:11739143,10.1164/ajrccm.164.11.2006165,asthma_title,,,Am J Respir Crit Care Med. 2002 Oct 15;166(8):1143,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11739143/
+87,MED:11747244,10.1002/ppul.1153,other,,,Pediatr Pulmonol 2002 Apr;33(4):322,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11747244/
+88,MED:11753454,10.1155/2001/163629,asthma_title,,,Can Respir J 2002 Jan-Feb;9(1):37,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11753454/
+89,MED:11772331,10.1517/14656566.3.1.33,other,,,Expert Opin Pharmacother 2002 Jul;3(7):1029,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11772331/
+90,MED:11784622,10.1016/s0140-6736(01)07214-2,other,,,Lancet 2002 Jan 26;359(9303):360,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11784622/
+91,MED:11815735,10.1159/000049525,other,,,Int Arch Allergy Immunol 2002 Apr;127(4):336,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11815735/
+92,MED:11843331,10.1183/09031936.02.00203502,other,,,Eur Respir J 2002 Mar;19(3):585,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11843331/
+93,MED:11844508,10.1016/s0140-6736(02)07597-9,asthma_title,,,Lancet 2002 Mar 9;359(9309):896,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11844508/
+94,MED:11910892,10.1038/nri722,other,,,Nature Rev Immunol 2002 Mar;2(3):215,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11910892/
+95,MED:11914999,10.1086/339548,other,,,Clin Infect Dis 2002 May 1;34(9):1293,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11914999/
+96,MED:11917755,,asthma_title,,,JAAPA 2002 Apr;15(4):73,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11917755/
+97,MED:11923159,10.1136/bmj.324.7340.763,asthma_title,,,BMJ 2002 May 11;324(7346):1131,1,pmcid_lead_only,,,,,,PMC:PMC107907,PMC:PMC107907,https://pubmed.ncbi.nlm.nih.gov/11923159/
+98,MED:11929744,10.1289/ehp.02110s2323,other,,,Environ Health Perspect 2002 Jun;110 Suppl 3:489,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11929744/
+99,MED:11948029,10.1378/chest.121.4.1028,asthma_title,,,Chest 2002 Jul;122(1):387,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11948029/
+100,MED:11964721,10.1097/01.all.0000011054.18314.67,other,,,Curr Opin Allergy Clin Immunol 2002 Feb;2(1):87,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11964721/
+101,MED:11986487,10.1542/peds.109.5.e81,other,,,Pediatrics 2002 Jun;109(6):1195,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11986487/
+102,MED:11998986,10.1183/09031936.02.00247302,asthma_title,,,Eur Respir J. 2003 Apr;21(4):735,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/11998986/
+103,MED:12009071,,other,,,Asian Pac J Allergy Immunol. 2013 Dec;31(4):334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12009071/
+104,MED:12030723,10.1183/09031936.02.00241502,asthma_title,,,Eur Respir J. 2009 May;33(5):1240,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12030723/
+105,MED:12037223,10.1136/thorax.57.6.489,asthma_title,,,Thorax 2002 Aug;57(8):752,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12037223/
+106,MED:12066852,10.1081/iph-120003759,asthma_title,,,Immunopharmacol Immunotoxicol. 2003 Feb;25(1):129.,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12066852/
+107,MED:12087804,,other,,,Med Lav. 2002 Jul-Aug;93(4):359,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12087804/
+108,MED:12090866,10.1001/jama.288.1.82,other,,,JAMA. 2003 Aug 13;290(6):756,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12090866/
+109,MED:12117040,10.1053/rmed.2002.1291,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Respir Med. 2003 Feb;97(2):194,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12117040/
+110,MED:12141768,10.1177/194589240201600301,other,,,Am J Rhinol 2002 Sep-Oct;16(5):290,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12141768/
+111,MED:12144547,10.1034/j.1398-9995.57.s72.3.x,asthma_title,,,Allergy. 2003 Apr;58(4):366,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12144547/
+112,MED:12162754,10.2165/00019053-200220100-00002,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Pharmacoeconomics 2002;20(12):853,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12162754/
+113,MED:12169183,10.1034/j.1398-9995.2002.23625.x,asthma_title,,,Allergy. 2002 Dec;57(12):1208.,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12169183/
+114,MED:12171821,10.1378/chest.122.2.489,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest 2002 Nov;122(5):1870,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12171821/
+115,MED:12203845,10.1002/ppul.10077,asthma_title,,,Pediatr Pulmonol 2002 Dec;34(6):498,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12203845/
+116,MED:12217992,10.1136/bmj.325.7363.520,other,,,BMJ. 2003 Aug 9;327(7410):325,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12217992/
+117,MED:12225256,10.5694/j.1326-5377.2002.tb04852.x,asthma_title,,,Med J Aust 2002 Oct 7;177(7):396,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12225256/
+118,MED:12228151,10.1136/bmj.325.7364.600/a,asthma_title,,,BMJ.2008 Apr 19;336(7649) doi:10.1136/bmj.39552.645775.AD,1,doi_in_reference,,10.1136/bmj.39552.645775.ad,,,,,,https://pubmed.ncbi.nlm.nih.gov/12228151/
+119,MED:12241719,10.1016/s0140-6736(02)09676-9,asthma_title,,,Lancet 2002 Dec 7;360(9348):1892,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12241719/
+120,MED:12242471,10.1007/s00484-002-0139-x,other,,,Int J Biometeorol. 2003 Mar;47(2):113-5,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12242471/
+121,MED:12359650,10.1164/rccm.200203-256oc,other,,,Am J Respir Crit Care Med. 2003 Jan 1;167(1):91.,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12359650/
+122,MED:12405889,10.5694/j.1326-5377.2003.tb05054.x,other,,,Med J Aust. 2003 Jan 6;178(1):47,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12405889/
+123,MED:12444395,10.1002/oti.170,asthma_title,,,Occup Ther Int. 2005;12(1):60-1,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12444395/
+124,MED:12475833,10.1378/chest.122.6.1956,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest. 2003 Jun;123(6):2164,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12475833/
+125,MED:12483765,10.1002/sim.1330,other,,,Stat Med. 2004 Sep 30;23(18):2935,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12483765/
+126,MED:12532113,10.1067/mai.2003.36,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol. 2003 Apr;111(4):735,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12532113/
+127,MED:12534952,10.1046/j.0818-9641.2002.01144.x,other,,,Immunol Cell Biol. 2004 Dec;82(6):653,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12534952/
+128,MED:12542074,,asthma_title,,,J Allergy Clin Immunol. 2003 Mar;111(3):466,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12542074/
+129,MED:12592296,10.1067/mai.2003.143,other,,,J Allergy Clin Immunol. 2003 Aug;112(2):267,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12592296/
+130,MED:12595614,10.1093/rheumatology/keg066,other,,,Rheumatology (Oxford). 2003 May;42(5):711,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12595614/
+131,MED:12612294,10.1136/thorax.58.3.204,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,NCT00140946,Thorax. 2003 Apr;58(4):370,1,citation_only_candidate,,,,,,,PMC:PMC1746640,https://pubmed.ncbi.nlm.nih.gov/12612294/
+132,MED:12622746,10.1034/j.1398-9995.2003.23777.x,other,,,Allergy. 2003 Sep;58(9):954,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12622746/
+133,MED:12635013,10.1055/s-2003-37832,asthma_title,,,Rofo Fortschr Geb Rontgenstr Neuen Bildgeb Verfahr. 2003 May;175(5):645,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12635013/
+134,MED:12668547,,asthma_title,,,CMAJ. 2003 Apr 15;168(8):966,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12668547/
+135,MED:12672304,10.1016/s0140-6736(03)12899-1,asthma_title,,,Lancet. 2003 Jun 7;361(9373):1994,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12672304/
+136,MED:12685973,,other,,,J Coll Physicians Surg Pak. 2003 May;13(5):302,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12685973/
+137,MED:12720509,10.5694/j.1326-5377.2003.tb05408.x,asthma_title,,,Med J Aust. 2003 Jul 7;179(1):17,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12720509/
+138,MED:12753526,10.1046/j.1440-1843.2003.00453.x,other,,,Respirology. 2005 Sep;10(4):553,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12753526/
+139,MED:12759450,10.4049/jimmunol.170.11.5681,other,,,J Immunol. 2003 Jul 15;171(2):following 1108,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12759450/
+140,MED:12761043,10.1093/hmg/ddg142,asthma_title,,,Hum Mol Genet. 2003 Aug 15;12(16):2083,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12761043/
+141,MED:12775136,10.1016/s1081-1206(10)61848-0,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Ann Allergy Asthma Immunol. 2003 Sep;91(3):308,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12775136/
+142,MED:12797503,10.1183/09031936.03.00008403,other,,,Eur Respir J. 2003 Oct;22(4):718,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12797503/
+143,MED:12814142,10.1053/rmed.2003.1486,other_trial,Clinical Trial|Randomized Controlled Trial,,Respir Med. 2003 Nov;97(11):1243,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12814142/
+144,MED:12823154,10.1046/j.1365-2036.2003.01606.x,other,,,Aliment Pharmacol Ther. 2003 Aug 1;18(3):355,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12823154/
+145,MED:12911421,10.1034/j.1398-9995.2003.00215.x,other,,,Allergy. 2003 Oct;58(10):1070,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12911421/
+146,MED:12929305,,asthma_title,,,Isr Med Assoc J. 2003 Sep;5(9):684,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/12929305/
+147,MED:1306069,10.1542/pir.13-11-403,asthma_title,,,Pediatr Rev 1993 Mar;14(3):102,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1306069/
+148,MED:1318492,10.5694/j.1326-5377.1992.tb136997.x,asthma_title,,,Med J Aust 1992 Sep 7;157(5):360,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1318492/
+149,MED:1339915,,asthma_title,,,J Med Liban 1993;41(1):53,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1339915/
+150,MED:1346562,,other_trial,Clinical Trial|Randomized Controlled Trial,,Ann Allergy 1992 May;68(5):390,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1346562/
+151,MED:1353553,10.1016/0140-6736(92)91468-n,other,,,Lancet 1992 Oct 31;340(8827):1110,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1353553/
+152,MED:1359512,,other,,,Pol Tyg Lek 1992 Jun 15-29;47(24-26):557,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1359512/
+153,MED:1382936,10.2165/00003495-199244030-00007,asthma_title,,,Drugs. 1992 Dec;44(6):1012,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1382936/
+154,MED:1382936,10.2165/00003495-199244030-00007,asthma_title,,,Drugs. 1993 Jan;45(1):1301,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1382936/
+155,MED:1392746,10.1136/bmj.304.6831.873,other,,,BMJ 1992 May 2;304(6835):1157,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1392746/
+156,MED:1426215,10.1183/09031936.93.05091062,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1993;6(1):150,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1426215/
+157,MED:1430708,10.1016/0091-6749(92)90109-f,other_trial,Clinical Trial|Controlled Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1993 Apr;91(4):966,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1430708/
+158,MED:14512127,10.1016/s0149-2918(03)80212-6,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Clin Ther. 2003 Oct;25(10):2634,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14512127/
+159,MED:14515063,10.1097/00008571-200310000-00008,other_trial,Clinical Trial|Randomized Controlled Trial,,Pharmacogenetics. 2003 Nov;13(11):704,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14515063/
+160,MED:14515063,10.1097/00008571-200310000-00008,other_trial,Clinical Trial|Randomized Controlled Trial,,Pharmacogenetics. 2007 Jul;17(7):569,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14515063/
+161,MED:14529054,10.1111/j.1742-1241.2003.tb10559.x,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Int J Clin Pract. 2007 Feb;61(2):352,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14529054/
+162,MED:1454088,10.1056/nejm199212313272708,asthma_title,,,N Engl J Med 1993 Jun 3;328(22):1640,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1454088/
+163,MED:14561174,10.2174/1568010033344507,other,,,Curr Drug Targets Inflamm Allergy. 2003 Jun;2(2):197,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14561174/
+164,MED:14567487,,other,,,Am Fam Physician. 2004 Mar 1;69(5):1049,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14567487/
+165,MED:14587536,,other_trial,Clinical Trial,,Int J Occup Med Environ Health. 2003;16(4):328,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14587536/
+166,MED:14597483,10.1164/rccm.200306-800oc,other,,,Am J Respir Crit Care Med. 2004 Jun 1;169(11):1262,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14597483/
+167,MED:1461155,10.1111/j.1348-0421.1992.tb02101.x,asthma_title,,,Microbiol Immunol 1992;36(12):followi,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1461155/
+168,MED:14619336,,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,Allergy Asthma Proc. 2003 Nov-Dec;24(6):449,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14619336/
+169,MED:14674930,10.1046/j.1398-9995.2003.00355.x,asthma_title,,,Allergy. 2005 Apr;60(4):548,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14674930/
+170,MED:14692432,10.1016/s1081-1206(10)61517-7,asthma_title,,,Ann Allergy Asthma Immunol. 2004 Jan;92(1):87,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14692432/
+171,MED:14698147,10.1016/j.bmcl.2003.11.016,other,,,Bioorg Med Chem Lett. 2004 Feb 23;14(4):1057,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14698147/
+172,MED:14712884,,other_trial,Clinical Trial|Randomized Controlled Trial,,Int J Clin Pract. 2004 Jul;58(7):728,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14712884/
+173,MED:14713906,10.1016/j.jaci.2003.09.047,other,,,J Allergy Clin Immunol. 2004 Mar;113(3):406,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14713906/
+174,MED:14713909,10.1016/j.jaci.2003.09.037,asthma_title,,,J Allergy Clin Immunol. 2004 Mar;113(3):391,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14713909/
+175,MED:14719785,10.1007/bf02723822,asthma_title,,,Indian J Pediatr. 2004 Feb;71(2):128,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14719785/
+176,MED:1472236,,asthma_title,,,N Z Med J 1992 Oct 14;105(943):414,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1472236/
+177,MED:14729886,10.1136/jech.58.2.103,other,,,J Epidemiol Community Health. 2004 Apr;58(4):355,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14729886/
+178,MED:14735150,10.1038/sj.gene.6364030,asthma_title,,,Genes Immun. 2005 Feb;6(1):70,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14735150/
+179,MED:14741249,10.1016/j.bmcl.2003.11.063,other,,,Bioorg Med Chem Lett. 2004 May 3;14(9):2371,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14741249/
+180,MED:14767439,10.1016/j.jaci.2003.10.046,asthma_title_trial,Clinical Trial,NCT03372473,J Allergy Clin Immunol. 2004 Apr;113(4):676,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14767439/
+181,MED:14963296,10.1126/science.303.5660.941a,asthma_title,,,Science. 2004 Apr 2;304(5667):51,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14963296/
+182,MED:14975777,10.1016/s0005-7967(03)00104-9,other,,,Behav Res Ther. 2005 Jan;43(1):151,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14975777/
+183,MED:14985080,10.1016/j.bbrc.2004.01.168,other,,,Biochem Biophys Res Commun. 2004 Jun 4;318(3):802,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/14985080/
+184,MED:1498729,10.1139/y92-081,other,,,Can J Physiol Pharmacol 1992 Oct;70(10):1436,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1498729/
+185,MED:15009778,10.1111/j.1525-1497.2004.30311.x,asthma_title,,,J Gen Intern Med. 2004 Aug;19(8):903,1,citation_only_candidate,,,,,,,PMC:PMC1492496,https://pubmed.ncbi.nlm.nih.gov/15009778/
+186,MED:1505756,10.2500/108854192778878746,asthma_title,,,Allergy Proc 1992 Jul-Aug;13(4):203,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1505756/
+187,MED:15064240,10.1152/ajplung.00367.2003,other,,,Am J Physiol Lung Cell Mol Physiol. 2004 Aug;287(2):L454,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15064240/
+188,MED:15078748,10.1378/chest.125.4.1372,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest. 2006 Jul;130(1):308,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15078748/
+189,MED:15115270,,asthma_title,,,Isr Med Assoc J. 2004 Jun;6(6):379,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15115270/
+190,MED:1512301,10.1007/bf00918151,other,,,J Clin Immunol 1993 Jan;13(1):80,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1512301/
+191,MED:15136376,10.1378/chest.125.5.1680,asthma_title,,,Chest. 2004 Jul;126(1):324,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15136376/
+192,MED:15182278,10.1111/j.1440-1843.2004.00558.x,asthma_title,,,Respirology. 2005 Sep;10(4):553,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15182278/
+193,MED:15202030,10.1016/s0873-2159(15)30572-9,other,,,Rev Port Pneumol. 2004 Sep-Oct;10(5):451-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15202030/
+194,MED:15208585,10.1016/j.jaci.2004.03.046,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol. 2006 Apr;117(4):773,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15208585/
+195,MED:1521221,,asthma_title,,,Can Med Assoc J 1992 Nov 1;147(9):1316,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1521221/
+196,MED:15215002,10.1097/01.pcc.0000128670.36435.83,other_trial,Clinical Trial|Randomized Controlled Trial,,Pediatr Crit Care Med. 2004 Nov;5(6):590,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15215002/
+197,MED:1533595,10.1183/09031936.93.05010021,other_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1992 Jul;5(7):904,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1533595/
+198,MED:15347697,10.1093/jpepsy/jsh051,asthma_title,,,J Pediatr Psychol. 2005 Jan-Feb;30(1):123,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15347697/
+199,MED:15373934,10.1111/j.1365-2125.2004.02178.x,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Br J Clin Pharmacol. 2004 Nov;58(5):563,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15373934/
+200,MED:1538167,10.1093/infdis/165.3.589a,asthma_title,,,J Infect Dis 1992 May;165(5):984,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1538167/
+201,MED:15449966,10.2165/00148581-200406050-00001,asthma_title,,,Paediatr Drugs. 2005;7(1):65,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15449966/
+202,MED:15460072,10.2746/0425164044877323,other,,,Equine Vet J. 2006 Jan;38(1):75,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15460072/
+203,MED:15462701,10.1185/030079904x5409,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Curr Med Res Opin. 2005 Feb;21(2):323,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15462701/
+204,MED:1546819,,asthma_title,,,Ann Allergy 1992 Sep;69(3):174,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1546819/
+205,MED:1547419,10.1136/bmj.304.6825.479,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,BMJ 1992 Apr 25;304(6834):1092,1,pmcid_lead_only,,,,,,PMC:PMC1881921,PMC:PMC1881921,https://pubmed.ncbi.nlm.nih.gov/1547419/
+206,MED:15480311,10.1016/j.jaci.2004.06.055,asthma_title,,,J Allergy Clin Immunol. 2005 Feb;115(2):232,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15480311/
+207,MED:15491779,10.1016/j.tips.2004.09.009,other,,,Trends Pharmacol Sci. 2005 Jan;26(1):9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15491779/
+208,MED:15520765,10.1016/j.jpeds.2004.06.072,asthma_title,,,J Pediatr. 2004 Dec;145(6):864,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15520765/
+209,MED:15525897,,asthma_title,,,MMWR Morb Mortal Wkly Rep. 2005 Sep 23;54(37):935,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15525897/
+210,MED:15525951,10.1038/432007a,asthma_title,,,Nature. 2004 Nov 18;432(7015):264,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15525951/
+211,MED:15528330,10.4049/jimmunol.173.10.5963,other,,,J Immunol. 2008 Jul 15;181(2):1582,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15528330/
+212,MED:1554194,10.1164/ajrccm/145.4_pt_1.741,asthma_title,,,Am Rev Respir Dis 1992 Jul;146(1):269,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1554194/
+213,MED:15551365,10.1002/ajim.20105,other,,,Am J Ind Med. 2005 Feb;47(2):189,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15551365/
+214,MED:15563703,10.1136/thx.2004.024604,asthma_title,,,Thorax. 2005 Mar;60(3):261,1,citation_only_candidate,,,,,,,PMC:PMC1747317,https://pubmed.ncbi.nlm.nih.gov/15563703/
+215,MED:15577839,10.1016/j.jaci.2004.08.029,other,,,J Allergy Clin Immunol. 2005 Feb;115(2):329,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15577839/
+216,MED:15580199,10.1016/j.jpeds.2004.08.029,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Pediatr. 2005 Mar;146(3):413,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15580199/
+217,MED:15582044,10.1016/s0140-6736(04)17526-0,asthma_title,,,Lancet. 2005 Jan 22;365(9456):294,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15582044/
+218,MED:15593301,10.1002/eji.200425439,other,,,Eur J Immunol. 2005 Oct;35(10):3083,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15593301/
+219,MED:15606609,10.1111/j.1365-2249.2005.02666.x,asthma_title,,,Clin Exp Immunol. 2005 Apr;140(1):192,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15606609/
+220,MED:15607094,10.1016/j.mri.2004.08.005,other,,,Magn Reson Imaging. 2005 Jan;23(1):119,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15607094/
+221,MED:15618708,10.2133/dmpk.17.532,other,,,Drug Metab Pharmacokinet. 2005 Aug;20(4):308,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15618708/
+222,MED:1563505,10.1183/09031936.93.05040463,other,,,Eur Respir J 1992 Jul;5(7):904,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1563505/
+223,MED:15637545,10.1016/j.jaci.2004.10.023,asthma_title,,,J Allergy Clin Immunol. 2005 Mar;115(3):477,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15637545/
+224,MED:15637546,10.1016/j.jaci.2004.10.011,other,,,J Allergy Clin Immunol. 2009 Jul;124(1):73,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15637546/
+225,MED:15660491,10.1622/1059-8405(2005)021[0023:tsnria]2.0.co;2,asthma_title,,,J Sch Nurs. 2005 Dec;21(6):355,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15660491/
+226,MED:15660567,10.1111/j.1600-0668.2004.00320.x,other,,,Indoor Air. 2005 Feb;15(1):67,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15660567/
+227,MED:15668741,10.1172/jci22433,other,,,J Clin Invest. 2005 May;115(5):1388,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15668741/
+228,MED:15696078,10.1016/j.jaci.2004.11.013,asthma_title,,,J Allergy Clin Immunol. 2005 Oct;116(4):767,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15696078/
+229,MED:1570583,,asthma_title,,,S Afr Med J 1992 Apr 18;81(8):440,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1570583/
+230,MED:15718476,10.1093/aje/kwi059,asthma_title,,,Am J Epidemiol. 2005 Dec 15;162(12):1237,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15718476/
+231,MED:15764907,10.1097/01.all.0000162309.97480.45,asthma_title,,,Curr Opin Allergy Clin Immunol. 2005 Jun;5(3):307,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15764907/
+232,MED:15806006,10.1016/j.jaci.2005.01.030,other,,,J Allergy Clin Immunol. 2006 Dec;118(6):1319,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15806006/
+233,MED:15813811,10.1111/j.1398-9995.2004.00764.x,other,,,Allergy. 2005 Nov;60(11):1458,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15813811/
+234,MED:15838716,10.1007/s00198-005-1892-6,other,,,Osteoporos Int. 2009 May;20(5):837,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15838716/
+235,MED:15860692,10.1197/j.aem.2004.12.013,asthma_title,,,Acad Emerg Med. 2005 May;12(6):576,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15860692/
+236,MED:15867847,10.1016/j.jaci.2005.01.033,asthma_title,,,J Allergy Clin Immunol. 2005 Aug;116(2):298,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15867847/
+237,MED:15942351,10.1097/01.ccm.0000166876.41694.ca,other,,,Crit Care Med. 2005 Jul;33(7):1678,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15942351/
+238,MED:15945502,,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Rev Med Pharmacol Sci. 2005 Jul-Aug;9(4):226,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15945502/
+239,MED:15957630,10.1007/s10877-005-1158-z,other,,,J Clin Monit Comput. 2005 Dec;19(6):463-4,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15957630/
+240,MED:15969661,10.1111/j.1365-2222.2005.02251.x,asthma_title,,,Clin Exp Allergy. 2006 Feb;36(2):249,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15969661/
+241,MED:15994260,10.1136/thx.2004.029561,asthma_title,,,Thorax. 2006 Mar;61(3):274,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15994260/
+242,MED:15999162,,asthma_title,,,Aust Fam Physician. 2005 Aug;34(8):616,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/15999162/
+243,MED:16002955,10.1378/chest.128.1.337,asthma_title,,,Chest. 2005 Nov;128(5):3779,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16002955/
+244,MED:16007115,10.1038/sj.jea.7500434,other,,,J Expo Sci Environ Epidemiol. 2006 Sep;16(5):471,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16007115/
+245,MED:16007115,10.1038/sj.jea.7500434,other,,,J Expo Sci Environ Epidemiol. 2007 Jan;17(1):122,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16007115/
+246,MED:16055613,10.1136/thx.2005.040444,asthma_title,,,Thorax. 2006 Mar;61(3):274,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16055613/
+247,MED:16055613,10.1136/thx.2005.040444,asthma_title,,,Thorax. 2006 May;61(5):458,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16055613/
+248,MED:16055613,10.1136/thx.2005.040444,asthma_title,,,Thorax. 2008 Nov;63(11):1029,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16055613/
+249,MED:16055613,10.1136/thx.2005.040444,asthma_title,,,Thorax. 2010 Dec;65(12):1118,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16055613/
+250,MED:16061590,10.1542/peds.2004-1172,asthma_title_trial,Randomized Controlled Trial,,Pediatrics. 2005 Oct;116(4):1058,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16061590/
+251,MED:16081622,10.1152/japplphysiol.00391.2005,asthma_title_trial,Clinical Trial,,J Appl Physiol. 2006 Feb;100(2):752,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16081622/
+252,MED:16081622,10.1152/japplphysiol.00391.2005,asthma_title_trial,Clinical Trial,,J Appl Physiol. 2006 Mar;100(3):1096,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16081622/
+253,MED:16088633,10.1055/s-2002-34333,other,,,Semin Respir Crit Care Med. 2003 Apr;24(2):229,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16088633/
+254,MED:16100208,10.1378/chest.128.2.1047,other,,,Chest. 2005 Nov;128(5):3779,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16100208/
+255,MED:16108140,10.1056/nejm200508183530716,asthma_title,,,N Engl J Med. 2006 Jan 12;354(2):215,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16108140/
+256,MED:16135725,10.1183/09031936.05.00147504,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J. 2006 Mar;27(3):658,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16135725/
+257,MED:16140679,10.1542/peds.2005-0386,asthma_title,,,Pediatrics. 2005 Nov;116(5):1266,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16140679/
+258,MED:16159628,10.1016/j.jaci.2005.04.035,asthma_title,,,J Allergy Clin Immunol. 2007 Aug;120(2):307,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16159628/
+259,MED:16159628,10.1016/j.jaci.2005.04.035,asthma_title,,,J Allergy Clin Immunol. 2008 Apr;121(4):999,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16159628/
+260,MED:16159636,10.1016/j.jaci.2005.05.031,asthma_title,,,J Allergy Clin Immunol. 2006 May;117(5):1140,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16159636/
+261,MED:16162694,10.1378/chest.128.3.1104,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest. 2006 Dec;130(6):1954,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16162694/
+262,MED:16175592,10.1002/ppul.20275,asthma_title_trial,Controlled Clinical Trial,,Pediatr Pulmonol. 2006 Jan;41(1):102,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16175592/
+263,MED:16176400,10.1111/j.1399-3038.2005.00301.x,other_trial,Randomized Controlled Trial,,Pediatr Allergy Immunol. 2006 Jun;17(4):318,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16176400/
+264,MED:16194515,10.1016/s1579-2129(06)60272-3,asthma_title,,,Arch Bronconeumol. 2005 Nov;41(11):643,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16194515/
+265,MED:16227587,10.1128/mcb.25.21.9360-9368.2005,other,,,Mol Cell Biol. 2012 May;32(9):1759,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16227587/
+266,MED:16244093,10.1136/thx.2005.040881,asthma_title,,,Thorax. 2006 Mar;61(3):274,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16244093/
+267,MED:16251765,10.1385/criai:29:2:113,asthma_title,,,Clin Rev Allergy Immunol. 2005 Dec;29(3):345,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16251765/
+268,MED:16264042,10.1183/09031936.05.00028305,asthma_title_trial,Randomized Controlled Trial,,Eur Respir J. 2005 Dec;26(6):1191,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16264042/
+269,MED:16264042,10.1183/09031936.05.00028305,asthma_title_trial,Randomized Controlled Trial,,Eur Respir J. 2011 Aug;38(2):491,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16264042/
+270,MED:16268185,,asthma_title,,,Rev Alerg Mex. 2005 Sep-Oct;52(5):182,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16268185/
+271,MED:16296727,10.1517/17425247.1.1.165,other,,,Expert Opin Drug Deliv. 2005 Jan;2(1):199,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16296727/
+272,MED:16320347,10.1002/humu.20273,other,,,Hum Mutat. 2006 Apr;27(4):387,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16320347/
+273,MED:16322136,10.1542/peds.2005-0487,other,,,Pediatrics. 2006 Jun;117(6):2334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16322136/
+274,MED:1632477,10.1111/j.1398-9995.1992.tb05096.x,other,,,Allergy 1992 Dec;47(6):698,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1632477/
+275,MED:16333007,10.1001/jama.294.21.2720,other,,,JAMA. 2005 Dec 28;294(24):3092,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16333007/
+276,MED:16334921,10.1016/j.jaci.2005.08.017,asthma_title,,,J Allergy Clin Immunol. 2006 Feb;117(2):262,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16334921/
+277,MED:16364169,10.1111/j.1398-9995.2006.00993.x,asthma_title,,,Allergy. 2006 Apr;61(4):514,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16364169/
+278,MED:16372009,10.1038/nature04332,other,,,Nature. 2006 Jan 26;439(7075):502,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16372009/
+279,MED:16385446,10.1086/498850,other,,,Am J Hum Genet. 2009 Feb;84(2):301,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16385446/
+280,MED:16391567,10.1038/sj.ejhg.5201532,asthma_title,,,Eur J Hum Genet. 2007 Jun;15(6):714,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16391567/
+281,MED:16415501,,other,,,Pharmacol Rep. 2006 Jul-Aug;58(4):582,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16415501/
+282,MED:16424409,10.1378/chest.129.1.15,asthma_title_trial,Randomized Controlled Trial,,Chest. 2006 May;129(5):1393,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16424409/
+283,MED:16455972,10.4049/jimmunol.176.4.2161,other,,,J Immunol. 2006 May 1;176(9):5683,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16455972/
+284,MED:16466046,,asthma_title,,,Int J Tuberc Lung Dis. 2006 Nov;10(11):1304,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16466046/
+285,MED:16477457,10.1007/s00103-005-1222-3,other,,,Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz. 2006 May;49(5):438,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16477457/
+286,MED:16509916,10.1111/j.1440-1754.2006.00814.x,other,,,J Paediatr Child Health. 2006 Jun;42(6):399,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16509916/
+287,MED:16512807,10.1111/j.1398-9995.2006.01031.x,other,,,Allergy. 2006 Jun;61(6):789,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16512807/
+288,MED:16514772,10.1016/j.jaci.2005.12.001,other,,,J Allergy Clin Immunol. 2006 Jun;117(6):1373,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16514772/
+289,MED:16514772,10.1016/j.jaci.2005.12.001,other,,,J Allergy Clin Immunol. 2014 Nov;134(5):1217,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16514772/
+290,MED:16521320,,asthma_title,,,J Allergy Clin Immunol. 2006 May;117(5):1117,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16521320/
+291,MED:16522453,10.1016/j.jaci.2005.11.034,asthma_title,,,J Allergy Clin Immunol. 2007 Jul;120(1):47,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16522453/
+292,MED:16544243,10.1055/s-2006-933709,other,,,Dtsch Med Wochenschr. 2006 Apr 28;131(17):994,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16544243/
+293,MED:16570909,10.1021/jm060036n,other,,,J Med Chem. 2006 Jun 1;49(11):3430,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16570909/
+294,MED:16571616,10.1183/09031936.06.00008105,asthma_title_trial,Clinical Trial,,Eur Respir J. 2009 May;33(5):1240,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16571616/
+295,MED:16580469,10.1016/j.jaci.2006.01.015,asthma_title,,,J Allergy Clin Immunol. 2006 Jun;117(6):1483,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16580469/
+296,MED:16629783,10.1111/j.1398-9995.2006.01027.x,asthma_title,,,Allergy. 2007 Aug;62(8):968,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16629783/
+297,MED:16629791,10.1111/j.1398-9995.2006.01073.x,asthma_title_trial,Randomized Controlled Trial,,Allergy. 2006 Jun;61(6):789,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16629791/
+298,MED:16632615,10.1259/bjr/88469693,other,,,Br J Radiol. 2007 Feb;80(950):145,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16632615/
+299,MED:16677244,10.1111/j.1398-9995.2006.01007.x,asthma_title,,,Allergy. 2006 Sep;61(9):1153,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16677244/
+300,MED:16701744,10.1016/j.pcrj.2005.08.005,other,,,Prim Care Respir J. 2006 Apr;15(2):128,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16701744/
+301,MED:16708511,,asthma_title_trial,Randomized Controlled Trial,,J Natl Med Assoc. 2009 Feb;101(2):99,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16708511/
+302,MED:16720498,10.1080/08035250600554268,other,,,Acta Paediatr. 2006 Jun;95(6):767,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16720498/
+303,MED:1672771,10.1016/0952-3278(91)90066-e,other,,,Prostaglandins Leukot Essent Fatty Acids 1991 Jun;43(2):134,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1672771/
+304,MED:16737986,10.1183/09031936.06.00089005,asthma_title,,,Eur Respir J. 2006 Dec;28(6):1292,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16737986/
+305,MED:16759994,10.1289/ehp.8559,other,,,Environ Health Perspect. 2006 Aug;114(8):460,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16759994/
+306,MED:16771951,10.1111/j.1572-0241.2006.00672.x,other,,,Am J Gastroenterol. 2006 Aug;101(8):1944,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16771951/
+307,MED:16779463,10.1155/2006/825281,asthma_title_trial,Randomized Controlled Trial,,Can Respir J. 2006 Jul-Aug;13(5):279,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16779463/
+308,MED:16802845,10.2165/00019053-200624070-00008,asthma_title_trial,Randomized Controlled Trial,,Pharmacoeconomics. 2008;26(10):894,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16802845/
+309,MED:16815151,10.1016/j.jaci.2006.03.045,asthma_title,,,J Allergy Clin Immunol. 2006 Sep;118(3):724,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16815151/
+310,MED:16832217,10.1097/01.jom.0000226917.47400.2a,asthma_title,,,J Occup Environ Med. 2006 Sep;48(9):969,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16832217/
+311,MED:16873737,10.2105/ajph.2005.079400,asthma_title,,,Am J Public Health. 2006 Oct;96(10):1723,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16873737/
+312,MED:16880370,10.1183/09031936.06.00001306,other,,,Eur Respir J. 2006 Oct;28(4):887-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16880370/
+313,MED:16892777,10.1016/s1081-1206(10)61365-8,asthma_title,,,Ann Allergy Asthma Immunol. 2006 Oct;97(4):562,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16892777/
+314,MED:16898377,,asthma_title,,,Int J Tuberc Lung Dis. 2006 Nov;10(11):1304,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16898377/
+315,MED:16902064,10.1152/japplphysiol.00344.2006,asthma_title,,,J Appl Physiol. 2007 Mar;102(3):1296,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16902064/
+316,MED:16914300,10.1016/j.rmed.2006.07.001,other,,,Respir Med. 2007 Dec;101(12):2568,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16914300/
+317,MED:16921126,10.1513/pats.200603-068ms,other,,,Proc Am Thorac Soc. 2007 Aug 15;4(5):473,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16921126/
+318,MED:16925692,10.1111/j.1399-3038.2006.00425.x,asthma_title_trial,Randomized Controlled Trial,,Pediatr Allergy Immunol. 2006 Nov;17(7):551,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16925692/
+319,MED:16935684,10.1016/s0140-6736(06)69283-0,asthma_title,,,Lancet. 2007 Sep 29;370(9593):1128,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16935684/
+320,MED:16935687,10.1016/s0140-6736(06)69286-6,asthma_title,,,Lancet. 2006 Sep 30;368(9542):1154,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16935687/
+321,MED:16946229,10.1097/01.aog.0000235059.84188.9c,asthma_title,,,Obstet Gynecol. 2006 Dec;108(6):1556,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16946229/
+322,MED:16948628,10.5694/j.1326-5377.2006.tb00619.x,other,,,Med J Aust. 2006 Oct 2;185(7):400,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16948628/
+323,MED:16948990,10.1016/s1579-2129(06)60551-x,other_trial,Randomized Controlled Trial,,Arch Bronconeumol. 2006 Oct;42(10):491,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/16948990/
+324,MED:17014628,10.1111/j.1399-3038.2006.00429.x,asthma_title,,,Pediatr Allergy Immunol. 2007 Feb;18(1):90,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17014628/
+325,MED:17030228,10.1016/j.jaci.2006.08.009,other,,,J Allergy Clin Immunol. 2007 Feb;119(2):296,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17030228/
+326,MED:17045017,,asthma_title,,,Zhonghua Jie He He Hu Xi Za Zhi. 2006 Sep;29(9):602,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17045017/
+327,MED:17056581,10.4049/jimmunol.177.9.6489,other,,,J Immunol. 2007 Oct 15;179(8):5604,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17056581/
+328,MED:17067442,,other,,,Clin Exp Rheumatol. 2007 May-Jun;25(3):507-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17067442/
+329,MED:17073885,10.1111/j.1398-9995.2006.01182.x,asthma_title,,,Allergy. 2006 Dec;61(12):1494,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17073885/
+330,MED:17074917,10.1183/09031936.00085606,asthma_title,,,Eur Respir J. 2007 Apr;29(4):823,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17074917/
+331,MED:17095339,10.1016/j.jpeds.2006.07.045,asthma_title_trial,Randomized Controlled Trial,,J Pediatr. 2007 May;150(5):565,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17095339/
+332,MED:17097865,10.1016/j.rmed.2006.10.001,asthma_title,,,Respir Med. 2007 May;101(5):1048,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17097865/
+333,MED:17107988,10.1183/09031936.00095906,asthma_title_trial,"Clinical Trial, Phase III|Randomized Controlled Trial",NCT00413387,Eur Respir J. 2007 Jun;29(6):1286,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17107988/
+334,MED:17107988,10.1183/09031936.00095906,asthma_title_trial,"Clinical Trial, Phase III|Randomized Controlled Trial",NCT00413387,Eur Respir J. 2008 Sep;32(3):822,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17107988/
+335,MED:17133125,10.1097/mcp.0b013e328010a890,asthma_title,,,Curr Opin Pulm Med. 2007 Mar;13(2):156-7,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17133125/
+336,MED:17135449,10.1136/oem.2006.025213,other,,,Occup Environ Med. 2010 Dec;67(12):877,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17135449/
+337,MED:17137405,10.2165/00003495-200666170-00006,asthma_title_trial,Randomized Controlled Trial,,Drugs. 2007;67(5):759,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17137405/
+338,MED:17140647,10.1016/j.jaci.2006.09.042,asthma_title_trial,Randomized Controlled Trial,,J Allergy Clin Immunol. 2007 Aug;120(2):285,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17140647/
+339,MED:1715268,10.2165/00003495-199141060-00009,other_trial,Clinical Trial,,Drugs 1991 Oct;42(4):639,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1715268/
+340,MED:1715268,10.2165/00003495-199141060-00009,other_trial,Clinical Trial,,Drugs 1992 Feb;43(2):145,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1715268/
+341,MED:17177014,10.1007/s00787-006-1006-9,other,,,Eur Child Adolesc Psychiatry. 2009 Mar;18(3):194-6,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17177014/
+342,MED:17189532,10.1136/thx.2006.057935,asthma_title,,,Thorax. 2008 Nov;63(11):1029,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17189532/
+343,MED:17259808,10.2332/allergolint.o-06-439,asthma_title,,,Allergol Int. 2007 Sep;56(3):317,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17259808/
+344,MED:17283563,10.2500/ajr.2007.21.2909,other,,,Am J Rhinol. 2007 Mar-Apr;21(2):256,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17283563/
+345,MED:17286723,10.1111/j.1365-2753.2006.00645.x,asthma_title,,,J Eval Clin Pract. 2009 Apr;15(2):408,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17286723/
+346,MED:17291990,10.1016/j.freeradbiomed.2006.12.005,asthma_title_trial,Clinical Trial,,Free Radic Biol Med. 2007 Nov 1;43(9):1348,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17291990/
+347,MED:17297524,10.3132/pcrj.2007.00006,asthma_title,,,Prim Care Respir J. 2007 Apr;16(2):126,1,title_and_citation,,10.3132/pcrj.2007.00027,PMC:PMC6634197,direct,,PMC:PMC6634197,PMC:PMC6634197,https://pubmed.ncbi.nlm.nih.gov/17297524/
+348,MED:17301299,10.1056/nejmoa065368,other_trial,Randomized Controlled Trial,,N Engl J Med. 2007 Mar 22;356(12):1283,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17301299/
+349,MED:17305662,10.1111/j.1742-6723.2006.00929.x,asthma_title,,,Emerg Med Australas. 2007 Jun;19(3):286,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17305662/
+350,MED:17309526,10.1111/j.1742-7843.2007.00043.x,asthma_title,,,Basic Clin Pharmacol Toxicol. 2007 May;100(5):360,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17309526/
+351,MED:17310693,10.1021/es062367v,other,,,Environ Sci Technol. 2008 Mar 1;42(5):1812,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17310693/
+352,MED:17321575,10.1016/j.jaci.2007.01.005,other,,,J Allergy Clin Immunol. 2007 Nov;120(5):1102,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17321575/
+353,MED:17338790,10.1111/j.1399-3038.2006.00493.x,asthma_title_trial,Randomized Controlled Trial,,Pediatr Allergy Immunol. 2007 May;18(3):272,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17338790/
+354,MED:17338895,10.1157/13099088,asthma_title,,,Allergol Immunopathol (Madr). 2007 May-Jun;35(3):120,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17338895/
+355,MED:17346301,10.1111/j.1399-3038.2006.00507.x,asthma_title_trial,"Clinical Trial, Phase II",,Pediatr Allergy Immunol. 2007 Jun;18(4):368,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17346301/
+356,MED:17346945,10.1016/j.bbadis.2007.01.013,other,,,Biochim Biophys Acta. 2007 Oct;1772(10):1182,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17346945/
+357,MED:17357796,10.1007/s00420-007-0183-2,asthma_title,,,Int Arch Occup Environ Health. 2008 Feb;81(4):503,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17357796/
+358,MED:17360726,10.1183/09031936.00113606,asthma_title,,,Eur Respir J. 2007 Sep;30(3):603,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17360726/
+359,MED:17379071,10.1016/j.exphem.2007.01.052,asthma_title,,,Exp Hematol. 2007 Jul;35(7):1153-61,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17379071/
+360,MED:17384770,10.1289/ehp.8870,asthma_title,,,Environ Health Perspect. 2007 May;115(5):A241,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17384770/
+361,MED:1739187,,asthma_title,,,Ann Allergy 1992 Apr;68(4):305,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1739187/
+362,MED:17428402,10.1157/13101340,asthma_title,,,Allergol Immunopathol (Madr). 2007 May-Jun;35(3):121,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17428402/
+363,MED:17432997,10.1111/j.1399-3038.2006.00504.x,asthma_title_trial,Clinical Trial,,Pediatr Allergy Immunol. 2012 Mar;23(2):207,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17432997/
+364,MED:17432999,10.1111/j.1399-3038.2006.00514.x,other_trial,Clinical Trial,,Pediatr Allergy Immunol. 2007 May;18(3):272,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17432999/
+365,MED:17435266,10.1007/s12019-006-0004-7,other,,,Compr Ther. 2006 Winter;32(4):274,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17435266/
+366,MED:17441796,10.1111/j.1398-9995.2007.01316.x,asthma_title,,,Allergy. 2008 Mar;63(3):382,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17441796/
+367,MED:17507702,10.1056/nejmoa070013,asthma_title_trial,Randomized Controlled Trial,,N Engl J Med. 2007 Aug 16;357(7):728,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17507702/
+368,MED:17508962,10.1111/j.1398-9995.2007.01394.x,asthma_title,,,Allergy. 2007 Aug;62(8):968,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17508962/
+369,MED:17515388,10.2214/ajr.06.1328,other,,,AJR Am J Roentgenol. 2007 Sep;189(3):512,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17515388/
+370,MED:17523699,10.2165/00148581-200709030-00007,asthma_title,,,Paediatr Drugs. 2008;10(2):92,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17523699/
+371,MED:17542835,10.1111/j.1600-0668.2007.00474.x,other,,,Indoor Air. 2007 Aug;17(4):334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17542835/
+372,MED:17545276,10.1136/bjsm.2006.034983,asthma_title,,,Br J Sports Med. 2009 Apr;43(4):310-1,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17545276/
+373,MED:1755876,10.1136/bmj.303.6808.947,other_trial,Clinical Trial|Randomized Controlled Trial,,BMJ 1991 Nov 9;303(6811):1176,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1755876/
+374,MED:17573730,10.1111/j.1398-9995.2007.01365.x,other_trial,Randomized Controlled Trial,,Allergy. 2007 Sep;62(9):1100,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17573730/
+375,MED:17574160,10.1016/j.prrv.2007.05.004,other,,,Paediatr Respir Rev. 2008 Mar;9(1):68,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17574160/
+376,MED:17594245,10.1089/apc.2006.0117,other,,,AIDS Patient Care STDS. 2007 Jul;21(7):526,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17594245/
+377,MED:17599330,10.1086/519505,asthma_title,,,Clin Infect Dis. 2007 Sep 1;45(5):672,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17599330/
+378,MED:17599330,10.1086/519505,asthma_title,,,Clin Infect Dis. 2008 Dec 1;47(11):1498,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17599330/
+379,MED:17650182,10.1111/j.1365-3024.2007.00957.x,other,,,Parasite Immunol. 2007 Oct;29(10):539,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17650182/
+380,MED:17673768,10.1136/bmj.39255.692222.ae,asthma_title,,,BMJ. 2007 Aug 18;335(7615). doi: 10.1136/bmj.39307.649826.AD,1,doi_in_reference,,10.1136/bmj.39307.649826.ad,,,,,,https://pubmed.ncbi.nlm.nih.gov/17673768/
+381,MED:17692242,10.1016/s1579-2129(07)60098-6,asthma_title,,,Arch Bronconeumol. 2007 Oct;43(10):589,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17692242/
+382,MED:17693426,10.1093/toxsci/kfm194,other,,,Toxicol Sci. 2008 Aug;104(2):428,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17693426/
+383,MED:17714927,10.1016/j.rmed.2007.05.019,asthma_title,,,Respir Med. 2012 Apr;106(4):599,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17714927/
+384,MED:17766628,10.1183/09031936.00084107,asthma_title,,,Eur Respir J. 2007 Nov;30(5):1026,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17766628/
+385,MED:17785164,10.1016/s1695-4033(07)70616-1,asthma_title,,,An Pediatr (Barc). 2008 Mar;68(3):294,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17785164/
+386,MED:17822538,10.1186/1465-9921-8-61,other,,,Respir Res. 2008 Feb;9(1):22,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17822538/
+387,MED:17847008,10.1086/521200,asthma_title,,,Am J Hum Genet. 2008 Jan;82(1):251,1,title_and_citation,,10.1016/j.ajhg.2007.12.008,PMC:PMC2253970,broad|direct,,PMC:PMC2253970,PMC:PMC2253970,https://pubmed.ncbi.nlm.nih.gov/17847008/
+388,MED:17868210,10.1111/j.1472-8206.2007.00509.x,asthma_title_trial,"Clinical Trial, Phase I|Randomized Controlled Trial",,Fundam Clin Pharmacol. 2008 Feb;22(1):105,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17868210/
+389,MED:17878337,10.4049/jimmunol.179.7.4415,other,,,J Immunol. 2010 Mar 15;184(6):3298,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17878337/
+390,MED:17884991,10.1165/rcmb.2006-0453oc,asthma_title,,,Am J Respir Cell Mol Biol.2008 Nov;39(5):628-9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17884991/
+391,MED:17894900,,other,,,Respir Care. 2011 Jun;56(6):888,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17894900/
+392,MED:17905575,10.1016/j.rmed.2007.07.014,asthma_title_trial,Randomized Controlled Trial,,Respir Med. 2008 Jun;102(6):937-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17905575/
+393,MED:17936893,10.1016/j.jaci.2007.09.022,asthma_title,,,J Allergy Clin Immunol. 2008 Jan;121(1):178,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17936893/
+394,MED:17941280,10.1016/s1081-1206(10)60549-2,other,,,Ann Allergy Asthma Immunol. 2007 Dec;99(6):495,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17941280/
+395,MED:17983880,10.1016/j.jaci.2007.09.043,asthma_title_trial,,NCT04566835,J Allergy Clin Immunol. 2008 Jun;121(6):1330,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/17983880/
+396,MED:18031559,10.1111/j.1365-2222.2007.02874.x,asthma_title_trial,Clinical Trial,,Clin Exp Allergy. 2008 Feb;38(2):383,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18031559/
+397,MED:18053013,10.1111/j.1398-9995.2007.01586.x,asthma_title,,,Allergy. 2008 May;63(5):630,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18053013/
+398,MED:18070159,10.1111/j.1365-2222.2007.02902.x,other,,,Clin Exp Allergy. 2008 Apr;38(4):699,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18070159/
+399,MED:18073398,10.1513/pats.200707-103th,other,,,Proc Am Thorac Soc. 2008 Feb 15;5(2):283-4,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18073398/
+400,MED:18075488,,other,,,MMWR Morb Mortal Wkly Rep. 2008 Apr 25;57(16):436,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18075488/
+401,MED:18076725,10.1111/j.1651-2227.2007.00526.x,asthma_title,,,Acta Paediatr. 2008 Apr;97(4):520,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18076725/
+402,MED:18185079,10.1097/01.mpg.0000302959.55428.05,other,,,J Pediatr Gastroenterol Nutr. 2009 Jan;48(1):121-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18185079/
+403,MED:18195000,10.1542/peds.2007-1243,other,,,Pediatrics. 2009 Sep;124(3):999-1000,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18195000/
+404,MED:18214538,10.1007/s00431-007-0644-3,asthma_title,,,Eur J Pediatr. 2008 Jul;167(7):737-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18214538/
+405,MED:18286548,10.1002/ppul.20770,asthma_title,,,Pediatr Pulmonol. 2008 Jul;43(7):727-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18286548/
+406,MED:18290392,10.26719/2007.13.5.1005,asthma_title,,,East Mediterr Health J. 2009 Nov-Dec;15(6):1364,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18290392/
+407,MED:18322190,10.4049/jimmunol.180.6.3833,other,,,J Immunol. 2008 May 15;180(10):7047-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18322190/
+408,MED:18384429,10.1111/j.1365-2222.2008.02969.x,other,,,Clin Exp Allergy. 2008 Aug;38(8):1409,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18384429/
+409,MED:18387797,10.1016/j.rmed.2007.12.029,asthma_title_trial,Randomized Controlled Trial,,Respir Med. 2008 Dec;102(12):1845,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18387797/
+410,MED:18403664,10.1378/chest.07-2800,other,,,Chest. 2013 Aug;144(2):721,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18403664/
+411,MED:18431485,10.1371/journal.pone.0002000,other,,,PLoS ONE. 2008;3(4). doi: 10.1371/annotation/d0a416fa-b683-4721-88c1-3f6dc9a04d8d,1,doi_in_reference,,10.1371/annotation/d0a416fa-b683-4721-88c1-3f6dc9a04d8d,,,,,,https://pubmed.ncbi.nlm.nih.gov/18431485/
+412,MED:18432053,,other,,,Indian J Exp Biol. 2008 Jun;46(6):436,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18432053/
+413,MED:18443029,,other,,,J Am Osteopath Assoc.2008 May;108(5): 266,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18443029/
+414,MED:18498543,10.1111/j.1365-2222.2008.02974.x,other,,,Clin Exp Allergy. 2008 Jul;38(7):1241,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18498543/
+415,MED:1850966,10.1164/ajrccm/143.5_pt_1.1177,asthma_title,,,Am Rev Respir Dis 1991 Sep;144(3 Pt 1):733,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1850966/
+416,MED:18537720,10.2174/138955708784567395,asthma_title,,,Mini Rev Med Chem. 2008 Sep;8(10):1064,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18537720/
+417,MED:18544207,,asthma_title_trial,"Clinical Trial, Phase III",,Int J Tuberc Lung Dis. 2009 Jan;13(1):150,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18544207/
+418,MED:18569233,10.1080/02770900801971818,asthma_title_trial,Randomized Controlled Trial,,J Asthma. 2009 Feb;46(1):104,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18569233/
+419,MED:1858077,10.1136/thx.46.6.405,asthma_title,,,Thorax 1991 Sep;46(9):688,1,pmcid_lead_only,,,,,,PMC:PMC463382,PMC:PMC463382,https://pubmed.ncbi.nlm.nih.gov/1858077/
+420,MED:18588552,10.1111/j.1398-9995.2008.01716.x,asthma_title,,,Allergy. 2008 Dec;63(12):1647.,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18588552/
+421,MED:18602067,10.1016/j.intimp.2008.04.011,other,,,Int Immunopharmacol. 2008 Dec 10;8(12):1714,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18602067/
+422,MED:18635886,10.1164/rccm.200710-1542oc,asthma_title,,,Am J Respir Crit Care Med. 2012 Nov 1;186(9):932,1,title_and_citation,,10.1164/ajrccm.186.9.932,PMC:PMC5464216,direct,,PMC:PMC5464216,PMC:PMC5464216,https://pubmed.ncbi.nlm.nih.gov/18635886/
+423,MED:18670314,10.1097/jto.0b013e318180271d,other,,,J Thorac Oncol. 2008 Oct;3(10):1193,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18670314/
+424,MED:18672380,10.1016/j.jasms.2008.06.021,other,,,J Am Soc Mass Spectrom. 2010 Aug;21(8):1470,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18672380/
+425,MED:18681088,10.1016/s1081-1206(10)60838-1,asthma_title,,,Ann Allergy Asthma Immunol. 2008 Nov;101(5):557,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18681088/
+426,MED:18681495,10.2165/00003495-200868120-00010,asthma_title,,,Drugs. 2008;68(15):2162,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18681495/
+427,MED:18685536,10.1249/mss.0b013e31875719a,other,,,Med Sci Sports Exerc. 2008 Dec;40(12):2146,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18685536/
+428,MED:18687919,10.1503/cmaj.080982,asthma_title,,,CMAJ. 2008 Sep 23;179(7):678,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18687919/
+429,MED:18691307,10.1111/j.1398-9995.2008.01672.x,asthma_title,,,Allergy. 2009 May;64(5):822,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18691307/
+430,MED:18728201,10.1136/thx.2007.089193,other,,,Thorax. 2014 Jul;69(7):672,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18728201/
+431,MED:18768579,10.1183/09031936.00026808,asthma_title,,,Eur Respir J. 2009 Nov;34(5):1212,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18768579/
+432,MED:18773329,10.1080/02770900802017744,asthma_title,,,J Asthma. 2009 Oct;46(8):859,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18773329/
+433,MED:18773329,10.1080/02770900802017744,asthma_title,,,J Asthma. 2009 Sep;46(7):750,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18773329/
+434,MED:18779187,10.1378/chest.08-0201,asthma_title,,,Chest. 2008 Oct;134(4):892,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18779187/
+435,MED:18802081,10.4049/jimmunol.181.7.4780,other,,,J Immunol. 2008 Dec 1;181(11):8170,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18802081/
+436,MED:18814453,10.1016/s1081-1206(10)60495-4,asthma_title_trial,Randomized Controlled Trial,,Ann Allergy Asthma Immunol. 2009 Feb;102(2):175,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18814453/
+437,MED:18830519,10.3132/pcrj.2008.00053,asthma_title,,,Prim Care Respir J. 2009 Sep;18(3):184,1,title_and_citation,,10.4104/pcrj.2009.00034,PMC:PMC6619266,direct,,PMC:PMC6619266,PMC:PMC6619266,https://pubmed.ncbi.nlm.nih.gov/18830519/
+438,MED:18923331,10.1097/ede.0b013e3181886e76,asthma_title,,,Epidemiology. 2009 Jul;20(4):630,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18923331/
+439,MED:18926059,10.2500/aap.2008.29.3158,asthma_title_trial,Randomized Controlled Trial,,Allergy Asthma Proc. 2008 Nov-Dec;29(6):675,1,title_and_citation,29165189,10.2500/108854112787226134,MED:29165189,broad|direct|pubmed,,MED:29165189,MED:29165189,https://pubmed.ncbi.nlm.nih.gov/18926059/
+440,MED:18948425,10.1164/rccm.200805-737oc,asthma_title_trial,Randomized Controlled Trial,,Am J Respir Crit Care Med. 2009 Feb 15;179(4):330-1,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18948425/
+441,MED:18978129,10.1183/09031936.00135508,asthma_title,,,Eur Respir J. 2009 Jan;33(1):223,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18978129/
+442,MED:18990678,10.1164/rccm.200807-1126oc,asthma_title_trial,Randomized Controlled Trial,,Am J Respir Crit Care Med. 2010 Oct 1;182(7):983-4,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/18990678/
+443,MED:19008298,10.1136/thx.2008.102970,asthma_title,,,Thorax. 2009 Jun;64(6):550,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19008298/
+444,MED:19014848,10.1016/j.clinthera.2008.10.005,asthma_title,,,Clin Ther. 2014 Oct 1;36(10):1480,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19014848/
+445,MED:19015563,10.1503/cmaj.081332,asthma_title,,,CMAJ. 2008 Dec 2;179(12):1301,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19015563/
+446,MED:19017704,10.1136/oem.2008.041079,other,,,Occup Environ Med. 2009 Oct;66(10):711-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19017704/
+447,MED:19029869,,asthma_title,,,Treat Guidel Med Lett. 2009 Jan;7(77):10,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19029869/
+448,MED:19046132,10.1517/14728210802591378,asthma_title,,,Expert Opin Emerg Drugs. 2009 Mar;14(1):205,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19046132/
+449,MED:19124371,10.1177/1753465808093933,other,,,Ther Adv Respir Dis. 2008 Dec;2(6):423,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19124371/
+450,MED:19125369,10.1080/00365510802632155,other,,,Scand J Clin Lab Invest. 2009;69(4):535,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19125369/
+451,MED:19153539,10.2332/allergolint.o-08-547,other,,,Allergol Int. 2009 Dec;58(4):605,1,keyed_duplicate,27931731,10.2332/allergolint.o-08-547e,Allergol Int. 2009;58(4):605. doi: 10.2332/allergolint.O-08-547E,direct,,,,https://pubmed.ncbi.nlm.nih.gov/19153539/
+452,MED:19164356,10.1183/09031936.00079908,asthma_title_trial,Randomized Controlled Trial,,Eur Respir J. 2009 Sep;34(3):783,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19164356/
+453,MED:19176837,10.1136/thx.2007.084814,asthma_title,,,Thorax. 2009 May;64(5):459,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19176837/
+454,MED:1917749,10.1152/jappl.1991.71.1.259,other,,,J Appl Physiol 1991 Dec;71(6):following Author Index,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1917749/
+455,MED:1917749,10.1152/jappl.1991.71.1.259,other,,,J Appl Physiol 1991 Oct;71(4):following Table of Contents,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1917749/
+456,MED:19182395,10.1248/bpb.32.304,asthma_title,,,Biol Pharm Bull. 2009 May;32(5):953,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19182395/
+457,MED:1918725,10.1016/0091-6749(91)90153-f,other,,,J Allergy Clin Immunol 1992 May;89(5):1062,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1918725/
+458,MED:19221603,10.1371/journal.pone.0004488,asthma_title,,,PLoS One. 2009;4(8). doi: 10.1371/annotation/6a678269-9623-4a13-8b19-4e9431ff3cb6,1,doi_in_reference,,10.1371/annotation/6a678269-9623-4a13-8b19-4e9431ff3cb6,,,,,,https://pubmed.ncbi.nlm.nih.gov/19221603/
+459,MED:19234843,10.1007/s00540-008-0712-5,asthma_title,,,J Anesth. 2009;23(2):314,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19234843/
+460,MED:1923662,10.1002/ppul.1950110102,other,,,Pediatr Pulmonol 1992 Jan;12(1):67,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1923662/
+461,MED:19246719,10.1164/rccm.200806-974oc,other,,,Am J Respir Crit Care Med. 2009 Nov 15;180(10):1032,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19246719/
+462,MED:19254389,10.1186/1465-9921-10-15,asthma_title,,,Respir Res. 2009;10: 64 doi:10.1186/1465-9921-10-64,1,doi_in_reference,,10.1186/1465-9921-10-64,PMC:PMC2713211,direct,,PMC:PMC2713211,PMC:PMC2713211,https://pubmed.ncbi.nlm.nih.gov/19254389/
+463,MED:19255024,10.1542/peds.2008-0115,asthma_title,,,Pediatrics. 2009 May;123(5):1437,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19255024/
+464,MED:19255039,10.1542/peds.2008-1153,asthma_title,,,Pediatrics. 2009 Sep;124(3):1000,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19255039/
+465,MED:19255389,10.1001/archpediatrics.2008.577,asthma_title_trial,Randomized Controlled Trial,,Arch Pediatr Adolesc Med. 2009 May;163(5):493,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19255389/
+466,MED:19264686,10.1056/nejmoa0808991,asthma_title_trial,Randomized Controlled Trial,,N Engl J Med. 2011 Feb 10;364(6):588,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19264686/
+467,MED:19264689,10.1056/nejmra0804579,asthma_title,,,N Engl J Med. 2009 Apr 16;360(16):1685,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19264689/
+468,MED:19264689,10.1056/nejmra0804579,asthma_title,,,N Engl J Med. 2009 Sep 10;361(11):1123,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19264689/
+469,MED:1929255,10.1128/aac.35.6.1137,asthma_title_trial,Clinical Trial,,Antimicrob Agents Chemother 1991 Nov;35(11):2456,1,pmcid_lead_only,,,,,,PMC:PMC245407,PMC:PMC245407,https://pubmed.ncbi.nlm.nih.gov/1929255/
+470,MED:19299740,10.4049/jimmunol.0803659,other,,,J Immunol. 2010 Jul 15;185(2):1341,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19299740/
+471,MED:19337515,10.1289/ehp.0800311,other,,,Environ Health Perspect. 2009 Apr;117(4):A143,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19337515/
+472,MED:19349248,10.1109/memb.2009.931791,other,,,IEEE Eng Med Biol Mag. 2009 May-Jun;28(3):65,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19349248/
+473,MED:19362459,10.1016/j.rmed.2009.03.008,asthma_title,,,Respir Med. 2010 Jun;104(6):924,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19362459/
+474,MED:19404873,10.1080/15476910802481443,other,,,J Immunotoxicol. 2009 Mar;6(1):74,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19404873/
+475,MED:19404874,10.1080/15476910802483324,other,,,J Immunotoxicol. 2009 Mar;6(1):74,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19404874/
+476,MED:19404877,10.1080/15476910802481765,asthma_title,,,J Immunotoxicol. 2009 Mar;6(1):74,3,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19404877/
+477,MED:19409095,10.1186/1745-6215-10-28,other_trial,Randomized Controlled Trial,,Trials. 2010;11:23,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19409095/
+478,MED:19447921,10.1378/chest.09-0624,other,,,Chest. 2010 Mar;137(3):744,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19447921/
+479,MED:19452087,10.1590/s0325-00752009000200009,asthma_title,,,Arch Argent Pediatr. 2009 Jun;107(3):228,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19452087/
+480,MED:19462961,10.1021/tx900071f,other,,,Chem Res Toxicol. 2009 Aug;22(8):1490,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19462961/
+481,MED:19467290,10.1016/j.tox.2009.05.014,other,,,Toxicology. 2009 Aug 21;262(3):272,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19467290/
+482,MED:19483109,10.1164/rccm.200903-0392oc,asthma_title_trial,Controlled Clinical Trial|Randomized Controlled Trial,,Am J Respir Crit Care Med. 2009 Oct 15;180(8):796,1,title_and_citation,,10.1164/ajrccm.180.8.796,PMC:PMC5464214,direct,,PMC:PMC5464214,PMC:PMC5464214,https://pubmed.ncbi.nlm.nih.gov/19483109/
+483,MED:19484680,10.1080/02770900902847727,asthma_title_trial,Randomized Controlled Trial,,J Asthma. 2009 Oct;46(8):858,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19484680/
+484,MED:19492667,10.1016/s1081-1206(10)60517-0,asthma_title,,,Ann Allergy Asthma Immunol. 2009 Jul;103(1):90,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19492667/
+485,MED:19494313,10.4049/jimmunol.0800891,other,,,J Immunol. 2009 Sep 1;183(5):3551,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19494313/
+486,MED:19495991,10.1208/s12248-009-9121-4,other,,,AAPS J. 2011 Mar;13(1):141,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19495991/
+487,MED:1952314,10.1016/s0196-0644(05)81481-7,asthma_title,,,Ann Emerg Med 1992 Oct;21(10):1272,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1952314/
+488,MED:19530412,,other,,,J Investig Allergol Clin Immunol. 2009;19(4):339,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19530412/
+489,MED:19544176,10.1080/02770900902818389,asthma_title,,,J Asthma. 2009 Nov;46(9):972,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19544176/
+490,MED:19549429,10.2500/aap.2009.30.3233,asthma_title,,,Allergy Asthma Proc. 2009 Sep-Oct;30(5):565,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19549429/
+492,MED:19576566,10.1016/j.ajhg.2009.06.011,asthma_title_trial,,NCT00021840,Am J Hum Genet. 2009 Aug;85(2):302,1,title_and_citation,,10.1016/j.ajhg.2009.07.008,PMC:PMC2771573,direct,,PMC:PMC2771573,PMC:PMC2771573,https://pubmed.ncbi.nlm.nih.gov/19576566/
+493,MED:19581876,10.1038/nbt.1549,other,,,Nat Biotechnol. 2009 Sep;27(9):864,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19581876/
+494,MED:19593855,10.1056/nejmc090990,asthma_title,,,N Engl J Med. 2013 Jan 31;368(5):490,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19593855/
+495,MED:19609496,10.1007/s12325-009-0044-3,other,,,Adv Ther. 2009 Aug;26(8):812,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19609496/
+496,MED:19619101,10.5694/j.1326-5377.2009.tb02708.x,asthma_title_trial,Randomized Controlled Trial,,Med J Aust. 2009 Sep 7;191(5):296,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19619101/
+497,MED:19634987,10.1089/ars.2008.2425,asthma_title,,,Antioxid Redox Signal. 2010 Feb;12(2):321,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19634987/
+498,MED:19639720,,other,,,J Investig Allergol Clin Immunol. 2010;20(1):94,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19639720/
+499,MED:19651467,10.1016/j.arbres.2009.05.009,asthma_title,,,Arch Bronconeumol. 2010 Aug;46(8):451,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19651467/
+500,MED:19663129,10.1016/s1081-1206(10)60145-7,asthma_title_trial,Randomized Controlled Trial,,Ann Allergy Asthma Immunol. 2010 Apr;104(4):357,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19663129/
+501,MED:19675344,10.1513/pats.200810-119st,asthma_title,,,Proc Am Thorac Soc. 2009 Dec;6(8):728,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19675344/
+502,MED:1969058,10.1016/0140-6736(90)90470-p,asthma_title,,,Lancet 1990 Apr 21;335(8695):984,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1969058/
+503,MED:19714205,10.1371/journal.pgen.1000623,asthma_title,,,PLoS Genet. 2009 Dec;5(12). doi: 10.1371/annotation/dde89c4c-03f7-4747-8426-180c4ecee5d5,1,doi_in_reference,,10.1371/annotation/dde89c4c-03f7-4747-8426-180c4ecee5d5,,,,,,https://pubmed.ncbi.nlm.nih.gov/19714205/
+504,MED:19740126,10.1111/j.1398-9995.2009.02096.x,other_trial,Randomized Controlled Trial,,Allergy. 2010 Mar;65(3):412,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19740126/
+505,MED:19755931,10.1203/pdr.0b013e3181c0b200,asthma_title,,,Pediatr Res. 2014 Nov;76(5):498,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19755931/
+506,MED:1977482,10.1136/bmj.301.6753.651,asthma_title,,,BMJ 1990 Oct 20;301(6757):924,1,citation_only_candidate,,,,,,,PMC:PMC1664138,https://pubmed.ncbi.nlm.nih.gov/1977482/
+507,MED:19798059,10.1038/ijir.2009.46,other,,,Int J Impot Res. 2010 May-Jun;22(3):210,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19798059/
+508,MED:19828512,10.1136/jech.2008.082842,asthma_title,,,J Epidemiol Community Health. 2010 Dec;64(12):1105,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19828512/
+509,MED:19842841,10.1080/01902140902745174,asthma_title,,,Exp Lung Res. 2009 Aug;35(6):539,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19842841/
+510,MED:19852559,10.3109/10408440903283641,asthma_title,,,Crit Rev Toxicol. 2010 Mar;40(3):286,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19852559/
+511,MED:19862938,,asthma_title,,,J Investig Allergol Clin Immunol. 2012;22(1):79,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19862938/
+512,MED:19915294,10.2169/internalmedicine.48.2505,asthma_title,,,Intern Med. 2009;48(23):2053,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19915294/
+513,MED:19940022,10.1152/ajplung.00042.2009,asthma_title,,,Am J Physiol Lung Cell Mol Physiol. 2011 Jan;300(1):L149,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19940022/
+514,MED:19941779,10.2807/ese.14.44.19389-en,other,,,Euro Surveill. 2009;14(45) pii: 19398,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19941779/
+515,MED:19947319,,asthma_title,,,Rev Med Liege. 2009 Nov;64(11):599,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19947319/
+516,MED:1995201,10.1177/000992289103000106,other,,,Clin Pediatr (Phila) 1991 May;30(5):326,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1995201/
+517,MED:19957348,10.1002/ajh.21565,other,,,Am J Hematol. 2010 May;85(5):399,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/19957348/
+518,MED:1999791,10.1016/s0022-3476(05)82167-5,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Pediatr 1991 Jul;119(1 Pt 1):164,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/1999791/
+519,MED:20032318,10.1056/nejmoa0901867,asthma_title,,,N Engl J Med. 2010 Sep 2;363(10):994,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20032318/
+520,MED:20032318,10.1056/nejmoa0901867,asthma_title,,,N Engl J Med. 2012 Feb 16;366(7):672,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20032318/
+521,MED:20056967,10.1136/jech.2009.083576,asthma_title,,,J Epidemiol Community Health. 2011 Jul;65(7):647,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20056967/
+522,MED:20056967,10.1136/jech.2009.083576,asthma_title,,,J Epidemiol Community Health. 2012 Feb;66(2):192,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20056967/
+523,MED:20100189,10.1111/j.1365-2222.2009.03439.x,asthma_title,,,Clin Exp Allergy. 2010 Nov;40(11):1711,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20100189/
+524,MED:20100764,10.1542/peds.2009-1465,other,,,Pediatrics. 2011 May;127(5):1007-9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20100764/
+525,MED:20109989,10.1016/j.hrtlng.2009.10.002,other,,,Heart Lung. 2010 May-Jun;39(3):260,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20109989/
+526,MED:2011043,10.1007/bf02714140,other,,,Lung 1991;169(4):245,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2011043/
+527,MED:2011160,10.1056/nejm199104253241704,asthma_title,,,N Engl J Med 1991 Sep 5;325(10):747,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2011160/
+528,MED:20128182,10.1177/000348941011900104,other,,,Ann Otol Rhinol Laryngol. 2010 Aug;119(8):572,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20128182/
+529,MED:2013669,10.1016/0091-6749(91)90119-9,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1992 Mar;89(3):778,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2013669/
+530,MED:20148372,10.1055/s-0030-1247592,asthma_title_trial,Randomized Controlled Trial,,Int J Sports Med. 2010 Jun;31(6):439,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20148372/
+531,MED:20190433,10.1248/cpb.58.307,other,,,Chem Pharm Bull (Tokyo). 2010 May;58(5):773,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20190433/
+532,MED:2021388,10.1056/nejm199102283240903,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,N Engl J Med 1991 May 9;324(19):1380,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2021388/
+533,MED:20231466,10.1073/pnas.0910720107,asthma_title,,,Proc Natl Acad Sci U S A. 2010 Apr 27;107(17):8041,1,citation_only_candidate,,,,,,,PMC:PMC2867853,https://pubmed.ncbi.nlm.nih.gov/20231466/
+534,MED:20232214,10.1007/s00441-010-0947-y,other,,,Cell Tissue Res. 2010 Jun;340(3):613,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20232214/
+535,MED:20237497,10.1038/jes.2010.7,other,,,J Expo Sci Environ Epidemiol. 2010 Nov;20(7):656,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20237497/
+536,MED:2024791,10.1016/s0196-0644(05)81605-1,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Ann Emerg Med 1991 Sep;20(9):1031,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2024791/
+537,MED:20298371,10.1111/j.1752-699x.2008.00107.x,asthma_title,,,Clin Respir J. 2009 Jan;3(1):63,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20298371/
+538,MED:20298399,10.1111/j.1752-699x.2009.00129.x,asthma_title_trial,"Clinical Trial, Phase IV|Randomized Controlled Trial",,Clin Respir J. 2009 Jul;3(3):185,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20298399/
+539,MED:20350267,10.1586/egh.09.67,other,,,Expert Rev Gastroenterol Hepatol. 2010 Jun;4(3):386,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20350267/
+540,MED:20381783,10.1016/j.cppeds.2010.02.003,other,,,Curr Probl Pediatr Adolesc Health Care. 2010 Jul;40(6):152,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20381783/
+541,MED:2038381,,asthma_title,,,Ned Tijdschr Geneeskd 1991 Dec 28;135(52):2512,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2038381/
+542,MED:2038381,,asthma_title,,,Ned Tijdschr Geneeskd 1991 Jun 1;135(22):1016,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2038381/
+543,MED:20407735,10.4104/pcrj.2010.00022,asthma_title,,,Prim Care Respir J. 2011 Dec;20(4):414,1,title_and_citation,,10.4104/pcrj.2011.00105,PMC:PMC6549867,broad|direct,,PMC:PMC6549867,PMC:PMC6549867,https://pubmed.ncbi.nlm.nih.gov/20407735/
+544,MED:20409021,10.1111/j.1440-1843.2010.01745.x,other,,,Respirology. 2010 Oct;15(7):1146,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20409021/
+545,MED:20409023,10.1111/j.1440-1843.2010.01743.x,asthma_title,,,Respirology. 2013 Feb;18(2):387,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20409023/
+546,MED:20413543,10.1183/09031936.00181209,other,,,Eur Respir J. 2011 Mar;37(3):727,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20413543/
+547,MED:2045618,10.1016/0091-6749(91)92162-t,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1992 Aug;90(2):278,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2045618/
+548,MED:20485948,10.1590/s1806-37132010000200015,asthma_title,,,J Bras Pneumol. 2010 Oct;36(5):669,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20485948/
+549,MED:20486328,10.1016/j.anai.2010.03.013,asthma_title,,,Ann Allergy Asthma Immunol. 2010 Jul;105(1):97-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20486328/
+550,MED:20507998,10.1074/jbc.r110.125880,other,,,J Biol Chem. 2010 Dec 3;285(49):38740,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20507998/
+551,MED:20520113,10.1097/01.naj.0000372069.78392.79,asthma_title,,,Am J Nurs. 2010 Jun;110(6):13,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20520113/
+552,MED:20525715,10.1183/09031936.00026910,other,,,Eur Respir J. 2012 Mar;39(3):793,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20525715/
+554,MED:20566752,10.2353/ajpath.2010.090936,other,,,Am J Pathol. 2010 Oct;177(4):2145,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20566752/
+555,MED:20574000,10.4049/jimmunol.1001131,other,,,J Immunol. 2010 Oct 1;185(7):4506,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20574000/
+556,MED:20592726,10.1038/clpt.2010.94,other,,,Clin Pharmacol Ther. 2014 Nov;96(5):625,1,keyed_duplicate,28346676,10.1038/clpt.2014.152,Clin Pharmacol Ther. 2014 Nov;96(5):625. doi: 10.1038/clpt.2014.152.,direct,,,,https://pubmed.ncbi.nlm.nih.gov/20592726/
+557,MED:20601332,10.1289/ehp.1002224,asthma_title,,,Environ Health Perspect. 2010 Spe;118(9):A380,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20601332/
+558,MED:2060391,10.1378/chest.100.1.51,asthma_title,,,Chest 1992 Feb;101(2):592,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2060391/
+559,MED:20635789,,asthma_title,,,J Investig Allergol Clin Immunol. 2010;20(4):363,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20635789/
+560,MED:20635789,,asthma_title,,,J Investig Allergol Clin Immunol. 2010;20(5):455,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20635789/
+561,MED:2064137,10.1164/ajrccm/144.1.31,asthma_title,,,Am Rev Respir Dis 1991 Oct;144(4):995,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2064137/
+562,MED:2064144,10.1164/ajrccm/144.1.88,asthma_title,,,Am Rev Respir Dis 1991 Oct;144(4):995,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2064144/
+563,MED:20664577,10.1038/mi.2010.41,other,,,Mucosal Immunol. 2011 Jan;4(1):124,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20664577/
+564,MED:20668924,10.1007/s10900-010-9296-8,asthma_title,,,J Community Health. 2011 Apr;36(2):191-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20668924/
+565,MED:20692673,10.1016/j.jns.2010.07.005,other,,,J Neurol Sci. 2011 Apr 15;303(1-2):150,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20692673/
+566,MED:20692689,10.1016/j.jaci.2010.06.022,other,,,J Allergy Clin Immunol. 2010 Dec;126(6):1104,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20692689/
+567,MED:20696559,10.1016/j.phymed.2010.03.003,other,,,Phytomedicine. 2011 Feb 15;18(4):334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20696559/
+568,MED:20705942,10.1165/rcmb.2010-0029oc,asthma_title,,,Am J Respir Cell Mol Biol. 2013 Feb;48(2):268,1,title_and_citation,,10.1165/ajrcmb.48.2.268,PMC:PMC5459529,broad|direct,,PMC:PMC5459529,PMC:PMC5459529,https://pubmed.ncbi.nlm.nih.gov/20705942/
+569,MED:2076160,,asthma_title,,,"Eur Respir J Suppl 1991 Mar;4(3):382, 659S-660",1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2076160/
+570,MED:20800791,10.1016/j.anai.2010.07.008,other,,,Ann Allergy Asthma Immunol. 2010 Nov;105(5):406,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20800791/
+571,MED:20803817,10.1097/inf.0b013e3181dea5de,other,,,Pediatr Infect Dis J. 2010 Nov;29(11):1066,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20803817/
+572,MED:20815308,,asthma_title,,,J Investig Allergol Clin Immunol. 2010;20(5):455-6,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20815308/
+573,MED:20816189,10.1016/j.jaci.2010.07.008,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol. 2010 Nov;126(5):959-61,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20816189/
+574,MED:20816192,10.1016/j.jaci.2010.06.020,other,,,J Allergy Clin Immunol. 2012 Apr;129(4):1176,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20816192/
+575,MED:20829338,10.1378/chest.10-0186,asthma_title,,,Chest. 2011 Mar;139(3):733,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20829338/
+576,MED:20846083,10.3109/02770903.2010.491140,asthma_title,,,J Asthma. 2010 Nov;47(9):1065,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20846083/
+577,MED:20858152,10.1080/02770903.2010.494753,asthma_title_trial,Clinical Trial,,J Asthma. 2011 Aug;48(6):650-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20858152/
+578,MED:20874458,10.3109/02770903.2010.514634,asthma_title_trial,Randomized Controlled Trial,NCT00379288,J Asthma. 2011 Feb;48(1):114,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20874458/
+579,MED:20934626,10.1016/j.anai.2010.07.012,asthma_title,,,Ann Allergy Asthma Immunol. 2011 Feb;106(2):178,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20934626/
+580,MED:20943043,10.1177/039463201002300307,other,,,Int J Immunopathol Pharmacol. 2011 Jan-Mar;24(1):2 p following 274,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20943043/
+581,MED:20965551,10.1016/j.jaci.2010.08.024,other,,,J Allergy Clin Immunol. 2011 Apr;127(4):859,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/20965551/
+582,MED:20976153,10.1371/journal.pone.0013423,other,,,PLoS One. 2011;6(6). doi:10.1371/annotation/4288210e-9577-4510-9374-6c16037a2224,1,doi_in_reference,,10.1371/annotation/4288210e-9577-4510-9374-6c16037a2224,,,,,,https://pubmed.ncbi.nlm.nih.gov/20976153/
+583,MED:20976153,10.1371/journal.pone.0013423,other,,,PLoS One. 2011;6(6). doi:10.1371/annotation/d452fac2-f6e6-4aec-88f6-51535b27c9da,1,doi_in_reference,,10.1371/annotation/d452fac2-f6e6-4aec-88f6-51535b27c9da,,,,,,https://pubmed.ncbi.nlm.nih.gov/20976153/
+584,MED:2102149,10.1111/j.1742-1241.1990.tb10107.x,asthma_title,,,Br J Clin Pract 1991 Spring;45(1):67,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2102149/
+585,MED:21035602,10.1016/j.aca.2010.09.040,other,,,Anal Chim Acta. 2011 Mar 25;690(1):135,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21035602/
+586,MED:21045758,,asthma_title,,,Med Lett Drugs Ther. 2010 Nov 15;52(1351):92,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21045758/
+587,MED:21050327,10.1111/j.1708-8305.2010.00455.x,other,,,J Travel Med. 2011 May-Jun;18(3):216,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21050327/
+588,MED:21103802,10.4104/pcrj.2010.00081,other,,,Prim Care Respir J. 2011 Mar;20(1):32,1,keyed_duplicate,31700445,10.4104/pcrj.2011.00018,Prim Care Respir J. 2011 Mar;20(1):32. doi: 10.4104/pcrj.2011.00018.,direct,,,,https://pubmed.ncbi.nlm.nih.gov/21103802/
+589,MED:21117021,10.1055/s-0030-1255958,other,,,Pneumologie. 2011 Mar;65(3):e48,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21117021/
+590,MED:21146915,10.1016/j.aller.2010.07.004,asthma_title,,,Allergol Immunopathol (Madr). 2012 Jul-Aug;40(4):264,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21146915/
+591,MED:21150878,10.1038/ejhg.2010.191,asthma_title,,,Eur J Hum Genet. 2011 Oct;19(10):1109,1,title_and_citation,,10.1038/ejhg.2011.92,PMC:PMC3190252,direct,,PMC:PMC3190252,PMC:PMC3190252,https://pubmed.ncbi.nlm.nih.gov/21150878/
+592,MED:21169467,10.1164/rccm.201006-0951oc,asthma_title,,,Am J Respir Crit Care Med. 2012 Jan 1;185(1):115,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21169467/
+593,MED:21190986,10.1093/aje/kwq400,asthma_title,,,Am J Epidemiol. 2011 Apr 1;173(7):846,1,title_and_citation,,10.1093/aje/kwr055,PMC:PMC3105286,direct,,PMC:PMC3105286,PMC:PMC3105286,https://pubmed.ncbi.nlm.nih.gov/21190986/
+594,MED:21190986,10.1093/aje/kwq400,asthma_title,,,Am J Epidemiol. 2011 Jun 15;173(12):1475,1,title_and_citation,,10.1093/aje/kwr174,PMC:PMC3246684,direct,,PMC:PMC3246684,PMC:PMC3246684,https://pubmed.ncbi.nlm.nih.gov/21190986/
+595,MED:21199160,10.1111/j.1440-1843.2010.01918.x,other,,,Respirology. 2012 Jan;17(1):192,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21199160/
+596,MED:21211642,10.1016/j.jaci.2010.11.034,other_trial,"Clinical Trial, Phase III|Randomized Controlled Trial",NCT00550550,J Allergy Clin Immunol. 2011 Aug;128(2):436,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21211642/
+597,MED:21216722,10.1289/ehp.1002653,asthma_title,,,Environ Health Perspect. 2011 Apr;119(4):564,1,linked_metadata,,10.1289/ehp.1002653-erratum,PMC:PMC3944982,direct,,PMC:PMC3944982,PMC:PMC3944982,https://pubmed.ncbi.nlm.nih.gov/21216722/
+598,MED:21249463,10.1007/s11606-010-1624-2,asthma_title,,,J Gen Intern Med. 2011 Apr;26(4):458,1,title_and_citation,,10.1007/s11606-011-1671-3,PMC:PMC3055959,direct,,PMC:PMC3055959,PMC:PMC3055959,https://pubmed.ncbi.nlm.nih.gov/21249463/
+599,MED:21272699,10.1016/j.jada.2010.10.051,asthma_title,,,J Am Diet Assoc. 2011 Apr;111(4):626,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21272699/
+600,MED:21281868,10.1016/j.jaci.2010.10.042,asthma_title,,,J Allergy Clin Immunol. 2012 Feb;129(2):587-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21281868/
+601,MED:21285055,10.1378/chest.10-1210,asthma_title,,,Chest. 2011 Apr;139(4):972,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21285055/
+602,MED:2131210,10.1136/bmj.1.5276.485-a,asthma_title,,,Drug Ther Bull 1990 Sep 3;28(18):72,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2131210/
+604,MED:21332797,10.1111/j.1399-3038.2010.01094.x,other,,,Pediatr Allergy Immunol. 2011 Sep;22(6):648,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21332797/
+605,MED:21333346,10.1016/j.jaci.2010.11.045,other_trial,Randomized Controlled Trial,NCT00200850,J Allergy Clin Immunol. 2011 Jun;127(6):1561,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21333346/
+606,MED:21339276,10.1542/peds.2010-1465,asthma_title,,,Pediatrics. 2012 Mar;129(3):595-6,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21339276/
+607,MED:21357889,10.1183/09059180.00010410,other,,,Eur Respir Rev. 2011 Jun;20(120):123,1,pmcid_lead_only,,,,,,PMC:PMC9487790,PMC:PMC9487790,https://pubmed.ncbi.nlm.nih.gov/21357889/
+608,MED:21357889,10.1183/09059180.00010410,other,,,Eur Respir Rev. 2011 Jun;20(120):124,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21357889/
+609,MED:2136586,10.1136/bmj.301.6755.797,asthma_title,,,BMJ 1990 Dec 1;301(6763):1272,1,citation_only_candidate,,,,,,,PMC:PMC1664383,https://pubmed.ncbi.nlm.nih.gov/2136586/
+610,MED:21367593,10.1016/j.rmed.2011.01.005,other_trial,,NCT04203446|NCT04349735,Respir Med. 2012 May;106(5):757,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21367593/
+611,MED:21377040,10.1016/j.jaci.2010.11.050,other,,,J Allergy Clin Immunol. 2011 Oct;128(4):739,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21377040/
+612,MED:21402291,10.1016/j.jval.2010.08.001,other,,,Value Health. 2015 Sep;18(6):939,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21402291/
+613,MED:21406510,10.1183/09031936.00186510,asthma_title_trial,Randomized Controlled Trial,,Eur Respir J. 2012 May;39(5):1280,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21406510/
+614,MED:21419218,10.1016/j.freeradbiomed.2011.03.015,asthma_title,,,Free Radic Biol Med. 2013 May;58:45,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21419218/
+615,MED:21420159,10.1016/j.jaci.2011.02.012,asthma_title,,,J Allergy Clin Immunol. 2011 Jul;128(1):253,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21420159/
+616,MED:21437156,10.3904/kjim.2011.26.1.8,asthma_title,,,Korean J Intern Med. 2011 Jun;26(2):253,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21437156/
+617,MED:21439045,10.1186/1475-925x-10-21,other,,,Biomed Eng Online. 2011;10:43,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21439045/
+618,MED:21443066,10.1016/s0027-9684(15)30263-7,asthma_title,,,J Natl Med Assoc. 2011 Apr;103(4):299,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21443066/
+619,MED:21474346,10.1016/j.immuni.2011.03.015,asthma_title,,,Immunity. 2011 Apr 22;34(4):627,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21474346/
+620,MED:21488194,10.3349/ymj.2011.52.3.495,other,,,Yonsei Med J. 2011 Jul;52(4):699,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21488194/
+621,MED:21492424,10.1186/cc10140,asthma_title_trial,Clinical Trial,,Crit Care. 2011;15(6):450,1,linked_metadata,,10.1186/cc10511,PMC:PMC3388664,direct,,PMC:PMC3388664,PMC:PMC3388664,https://pubmed.ncbi.nlm.nih.gov/21492424/
+622,MED:21515220,10.1016/j.jfms.2011.03.009,other,,,J Feline Med Surg. 2011 Jul;13(7):536,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21515220/
+623,MED:21530865,10.1016/j.anai.2011.02.008,other,,,Ann Allergy Asthma Immunol. 2011 Aug;107(2):185,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21530865/
+624,MED:21563709,10.1177/00333549111260s105,other,,,Public Health Rep. 2011 Sep-Oct;126(5):624,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21563709/
+625,MED:21586508,10.1177/1753465811407236,other_trial,Randomized Controlled Trial,,Ther Adv Respir Dis. 2012 Aug;6(4):247,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21586508/
+626,MED:21643870,10.1007/s12192-011-0271-9,asthma_title,,,Cell Stress Chaperones. 2011 Nov;16(6):673,1,title_and_citation,,10.1007/s12192-011-0278-2,PMC:PMC3220387,direct,,PMC:PMC3220387,PMC:PMC3220387,https://pubmed.ncbi.nlm.nih.gov/21643870/
+627,MED:21653905,10.1165/rcmb.2011-0120ed,asthma_title,,,Am J Respir Cell Mol Biol. 2012 Jan;46(1):125,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21653905/
+628,MED:21698909,,asthma_title,,,Rev Prat. 2011 Sep;61(7):982,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21698909/
+629,MED:21704881,10.1016/j.anai.2011.03.011,asthma_title,,,Ann Allergy Asthma Immunol. 2014 Mar;112(3):273,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21704881/
+630,MED:21733682,10.1016/j.bmcl.2011.06.012,other,,,Bioorg Med Chem Lett. 2011 Oct 1;21(19):6019,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21733682/
+631,MED:21739746,,asthma_title,,,Pediatr Nurs. 2011 Sep-Oct;37(5):242,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21739746/
+632,MED:21749459,10.1111/j.1399-3038.2011.01188.x,asthma_title,,,Pediatr Allergy Immunol. 2012 Aug;23(5):503,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21749459/
+633,MED:21768379,10.1073/pnas.1106582108,other,,,Proc Natl Acad Sci U S A. 2011 Nov 1;108(44):18185,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21768379/
+634,MED:21779162,10.1371/journal.ppat.1002114,asthma_title,,,PLoS Pathog. 2012 Apr;8(4): doi/10.1371/annotation/43a4a197-1739-4561-8b8d-b13cd6d7009f,1,doi_in_reference,,10.1371/annotation/43a4a197-1739-4561-8b8d-b13cd6d7009f,,,,,,https://pubmed.ncbi.nlm.nih.gov/21779162/
+635,MED:21784968,10.1152/ajplung.00381.2010,asthma_title,,,Am J Physiol Lung Cell Mol Physiol. 2012 Feb; 302 (3):L360,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21784968/
+636,MED:21791688,10.1001/jama.2011.1025,other,,,JAMA. 2011 Sep 7;306(9):933,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21791688/
+637,MED:21810636,10.1001/archpediatrics.2011.111,asthma_title_trial,Randomized Controlled Trial,,Arch Pediatr Adolesc Med. 2011 Sep;165(9):791,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21810636/
+638,MED:21850204,10.7150/ijbs.7.947,other,,,Int J Biol Sci. 2012;8(1):124,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21850204/
+639,MED:21868505,10.1164/rccm.201010-1706oc,asthma_title,,,Am J Respir Crit Care Med. 2013 Jan 15;187(2):219,1,title_and_citation,,10.1164/ajrccm.187.2.219,PMC:PMC5464248,direct,,PMC:PMC5464248,PMC:PMC5464248,https://pubmed.ncbi.nlm.nih.gov/21868505/
+640,MED:21906790,10.1016/j.jaci.2011.08.010,asthma_title,,,J Allergy Clin Immunol. 2012 Jan;129(1):270,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21906790/
+641,MED:21928284,10.1002/eji.201141631,other,,,Eur J Immunol. 2012 Jun;42(6):1649,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21928284/
+642,MED:21931678,10.1371/journal.pone.0024307,other,,,PLoS One. 2011;6(10). doi:10.1371/annotation/0174b439-c62b-42e8-a420-3defbfe5c8e9,1,doi_in_reference,,10.1371/annotation/0174b439-c62b-42e8-a420-3defbfe5c8e9,,,,,,https://pubmed.ncbi.nlm.nih.gov/21931678/
+643,MED:21942354,10.3109/02770903.2011.611954,asthma_title_trial,Randomized Controlled Trial,,J Asthma. 2012 Aug;49(6):663,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21942354/
+644,MED:21966524,10.1371/journal.pone.0025412,other,,,PLoS One. 2014;9(9):e109474,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21966524/
+645,MED:2196959,10.1136/bmj.300.6740.1602,asthma_title,,,BMJ 1990 Jul 7;301(6742):4,1,citation_only_candidate,,,,,,,PMC:PMC1663363,https://pubmed.ncbi.nlm.nih.gov/2196959/
+646,MED:21978232,10.3109/02770903.2011.618568,asthma_title,,,J Asthma. 2012 Apr;49(3):327,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21978232/
+647,MED:21987327,10.1590/s1413-81232011001000020,asthma_title,,,Cien Saude Colet. 2012 Mar;17(3):809,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21987327/
+648,MED:21990575,10.2967/jnumed.110.086355,asthma_title,,,J Nucl Med. 2014 Apr;55(4):698,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21990575/
+649,MED:21991913,10.1056/nejmc1108965,asthma_title,,,N Engl J Med. 2012 Apr 12;366(15):1454,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/21991913/
+650,MED:22005613,,other,,,Prev Chronic Dis. 2012 Jan;9:E33,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22005613/
+651,MED:22053307,10.5415/apallergy.2011.1.3.115,other,,,Asia Pac Allergy. 2012 Jan;2(1):90,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22053307/
+652,MED:22091744,10.3109/02770903.2011.631242,asthma_title,,,J Asthma. 2012 Feb;49(1):114,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22091744/
+653,MED:22095348,10.2105/ajph.2011.300378,other,,,Am J Public Health. 2012 Feb;102(2):202,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22095348/
+654,MED:22133208,10.3109/02770903.2011.633788,asthma_title_trial,"Clinical Trial, Phase IV|Randomized Controlled Trial",,J Asthma. 2012 Oct;49(8):884,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22133208/
+655,MED:22170489,10.1038/jid.2011.404,other,,,J Invest Dermatol. 2012 Nov;132(11):2667,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22170489/
+656,MED:22188824,10.1016/j.jaci.2011.11.017,asthma_title_trial,Clinical Trial,,J Allergy Clin Immunol. 2012 Dec;130(6):1441,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22188824/
+657,MED:22203879,10.1155/2012/769508,other,,,Evid Based Complement Alternat Med. 2014;2014:832758,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22203879/
+658,MED:2221588,10.1164/ajrccm/142.4.822,asthma_title,,,Am Rev Respir Dis 1991 Feb;143(2):451,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2221588/
+659,MED:22222815,10.1016/j.humimm.2011.12.001,asthma_title,,,Hum Immunol. 2012 Jun;73(6):692,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22222815/
+660,MED:22236442,10.3109/02770903.2011.637594,asthma_title,,,J Asthma. 2012 Apr;49(3):326,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22236442/
+661,MED:2226222,10.2165/00003495-199040030-00006,asthma_title,,,Drugs 1991 Feb;41(2):192,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2226222/
+662,MED:22272212,10.1155/2012/563760,other,,,Clin Dev Immunol. 2012;2012: 631847,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22272212/
+663,MED:22275077,10.1002/prot.24036,other,,,Proteins. 2012 Nov;80(11):2643,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22275077/
+664,MED:22301545,10.4049/jimmunol.1103049,other,,,J Immunol. 2012 Oct 15;189(8):4194,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22301545/
+665,MED:22305682,10.1016/j.jaci.2011.12.996,asthma_title,,,J Allergy Clin Immunol. 2013 Jun;131(6):1716,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22305682/
+666,MED:22314230,10.1016/j.intimp.2012.01.010,asthma_title,,,Int Immunopharmacol. 2013 Sep;17(1):154,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22314230/
+667,MED:22329608,10.2165/11630600-000000000-00000,asthma_title_trial,Randomized Controlled Trial,,Drugs R D. 2012 Mar 1;12(1):15,1,linked_metadata,,10.2165/11632060-000000000-00000,PMC:PMC3677271,direct,,PMC:PMC3677271,PMC:PMC3677271,https://pubmed.ncbi.nlm.nih.gov/22329608/
+668,MED:22336082,10.1016/j.jaci.2012.01.045,asthma_title,,,J Allergy Clin Immunol. 2013 Feb;131(2):618,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22336082/
+669,MED:2233761,,asthma_title,,,Monatsschr Kinderheilkd 1990 Dec;138(12):831,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2233761/
+670,MED:22341775,10.1016/j.anpedi.2011.12.008,asthma_title,,,An Pediatr (Barc). 2013 Jun;78(6):421,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22341775/
+671,MED:22354320,10.1038/mi.2012.14,asthma_title,,,Mucosal Immunol. 2012 Jul;5(4):468,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22354320/
+672,MED:22357106,10.1016/s0140-6736(11)61817-5,other_trial,Randomized Controlled Trial,,Lancet. 2012 Jun 16;379(9833):2242,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22357106/
+673,MED:22379148,10.1183/09031936.00096111,asthma_title,,,Eur Respir J. 2012 Jun;39(6):1553,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22379148/
+674,MED:22397465,10.3109/02770903.2012.663030,asthma_title,,,J Asthma. 2012 Nov;49(9):989,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22397465/
+675,MED:2244705,,other,,,Ann Allergy 1991 Jan;66(1):22,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2244705/
+676,MED:22465214,10.1016/j.jaci.2012.02.025,asthma_title_trial,Clinical Trial,,J Allergy Clin Immunol. 2012 Nov;130(5):1084,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22465214/
+677,MED:22519126,,other,,,Eur Ann Allergy Clin Immunol. 2012 Jun;44(3):112,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22519126/
+678,MED:22536577,10.1155/2012/471579,other,,,Can Respir J. 2012 May-Jun;19(3):186,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22536577/
+679,MED:22536582,10.1155/2012/635624,asthma_title_trial,,NCT04835961,Can Respir J. 2013 May-Jun;20(3):185,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22536582/
+680,MED:22546552,10.1016/j.biocel.2012.04.007,other,,,Int J Biochem Cell Biol. 2012 Nov;44(11):2094,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22546552/
+681,MED:22551143,10.1056/nejmc1203718,asthma_title,,,N Engl J Med. 2012 Sep 13;367(11):1073,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22551143/
+682,MED:22560894,10.1016/j.watres.2012.04.012,other,,,Water Res. 2014 Feb 1;49:484,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22560894/
+683,MED:22568730,10.2165/11206920-000000000-00000,asthma_title,,,Drugs. 2012 Jun 18;72(9):1242,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22568730/
+684,MED:22576978,10.1007/s10753-012-9475-0,asthma_title,,,Inflammation. 2012 Aug;35(4):1610,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22576978/
+685,MED:22586445,10.1371/journal.pone.0034967,asthma_title,,,PLoS One. 2013;8(1). doi:10.1371/annotation/8743031f-69a0-467b-8231-e74712f4c275,1,doi_in_reference,,10.1371/annotation/8743031f-69a0-467b-8231-e74712f4c275,,,DIR-U001,,,https://pubmed.ncbi.nlm.nih.gov/22586445/
+686,MED:22586497,10.4162/nrp.2012.6.2.97,other,,,Nutr Res Pract. 2012 Jun;6(3):270,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22586497/
+687,MED:2259825,,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Rev Paul Med 1990 May-Jun;108(3):98,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2259825/
+688,MED:2266071,10.3109/02770909009073358,asthma_title,,,J Asthma 1991;28(3):237,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2266071/
+689,MED:22697010,,other,,,J Investig Allergol Clin Immunol. 2012;22(5):393,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22697010/
+690,MED:22712878,10.1111/j.1398-9995.2012.02858.x,asthma_title,,,Allergy. 2015 Apr;70(4):465,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22712878/
+691,MED:22734814,10.3109/01902148.2012.699589,asthma_title,,,Exp Lung Res. 2012 Sep;38(7):374,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22734814/
+692,MED:22742898,10.1016/j.antiviral.2012.06.006,other,,,Antiviral Res. 2013 Mar;97(3):381,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22742898/
+693,MED:22771781,10.1016/j.resp.2012.06.031,other,,,Respir Physiol Neurobiol. 2013 Feb 1;185(3):665,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22771781/
+694,MED:22828813,,asthma_title,,,Diving Hyperb Med. 2012 Dec;42(4):236,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22828813/
+695,MED:22852111,10.2500/ar.2011.2.0005,asthma_title,,,Allergy Rhinol (Providence). 2011 Apr;2(2):e62,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22852111/
+696,MED:2294707,10.1001/archpedi.1990.02150250117047,other,,,Am J Dis Child 1990 Apr;144(4):490,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2294707/
+697,MED:22963594,10.1037/a0029909,other_trial,Randomized Controlled Trial,,J Consult Clin Psychol. 2013 Apr;81(2):230,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/22963594/
+698,MED:23038718,10.1136/emermed-2011-114546,asthma_title,,,Emerg Med J. 2013 Jul;30(7):602,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23038718/
+699,MED:23040884,10.1016/j.jaci.2012.07.053,asthma_title,,,J Allergy Clin Immunol. 2013 Feb;131(2):618,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23040884/
+700,MED:23040885,10.1016/j.jaci.2012.07.054,asthma_title_trial,,NCT00021840,J Allergy Clin Immunol. 2013 Nov;132(5):1259,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23040885/
+701,MED:23067334,10.1111/hel.12012,asthma_title,,,Helicobacter. 2013 Jun;18(3):248,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23067334/
+702,MED:23110946,10.1016/j.jpeds.2012.09.040,other,,,J Pediatr. 2013 Jun;162(6):1298,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23110946/
+703,MED:23130331,10.5415/apallergy.2012.2.4.256,asthma_title,,,Asia Pac Allergy. 2013 Jan;3(1):75,1,linked_metadata,,10.5415/apallergy.2013.3.1.75,PMC:PMC3563026,direct,,PMC:PMC3563026,PMC:PMC3563026,https://pubmed.ncbi.nlm.nih.gov/23130331/
+704,MED:23143589,10.1007/s11136-012-0309-1,asthma_title,,,Qual Life Res. 2013 Sep;22(7):1781-2,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23143589/
+705,MED:23144822,10.1371/journal.pone.0047526,asthma_title,,,PLoS One. 2014;9(3):e93454,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23144822/
+706,MED:23176889,10.1016/j.anai.2012.10.003,other_trial,"Clinical Trial|Clinical Trial, Phase I|Clinical Trial, Phase II|Randomized Controlled Trial",,Ann Allergy Asthma Immunol. 2013 Mar;110(3):216,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23176889/
+707,MED:23200594,10.1016/j.rmr.2012.09.009,asthma_title,,,Rev Mal Respir. 2013 Mar;30(3):248,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23200594/
+708,MED:23209423,10.1371/journal.pgen.1003029,asthma_title,,,PLoS Genet. 2012 Dec;8(12). doi: 10.1371/annotation/80d53ac6-4f5d-4c34-b92b-3fec00d514ac,1,doi_in_reference,,10.1371/annotation/80d53ac6-4f5d-4c34-b92b-3fec00d514ac,,,,,,https://pubmed.ncbi.nlm.nih.gov/23209423/
+709,MED:23222372,,other,,,MMWR Morb Mortal Wkly Rep. 2013 Jan 25;62(3):57,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23222372/
+710,MED:23222555,10.1097/ede.0b013e318276c1ea,asthma_title,,,Epidemiology. 2013 Mar;24(2):339,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23222555/
+711,MED:23227222,10.1371/journal.pone.0050949,asthma_title,,,PLoS One. 2013;8(6). doi:10.1371/annotation/a3275f00-6d75-4430-a0d6-5b4397ba501a,1,doi_in_reference,,10.1371/annotation/a3275f00-6d75-4430-a0d6-5b4397ba501a,,,,,,https://pubmed.ncbi.nlm.nih.gov/23227222/
+712,MED:23230073,10.1542/peds.2012-1055,asthma_title,,,Pediatrics. 2013 May;131(5):1013,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23230073/
+713,MED:23248807,10.1155/2012/214129,asthma_title,,,Can Respir J. 2013 May-Jun;20(3):185,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23248807/
+714,MED:23273955,10.1016/j.jaci.2012.10.043,asthma_title,,,J Allergy Clin Immunol. 2013 Oct;132(4):1015,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23273955/
+715,MED:23285270,10.1371/journal.pone.0053216,asthma_title,,,PLoS One. 2014;9(1). doi:10.1371/annotation/0dafbfa4-2289-40ec-9f21-35b24a9302c3,1,doi_in_reference,,10.1371/annotation/0dafbfa4-2289-40ec-9f21-35b24a9302c3,,,,,,https://pubmed.ncbi.nlm.nih.gov/23285270/
+716,MED:23312282,10.1016/j.cmet.2012.12.004,asthma_title,,,Cell Metab. 2013 Mar 5;17(3):463-4,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23312282/
+717,MED:23312366,10.1016/j.pedhc.2012.11.001,asthma_title,,,J Pediatr Health Care. 2014 Mar-Apr;28(2):185,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23312366/
+718,MED:2332993,10.1016/s0025-6196(12)60952-5,other,,,Mayo Clin Proc 1990 Jul;65(7):1032,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2332993/
+719,MED:23330094,10.1007/s10517-012-1878-2,asthma_title,,,Bull Exp Biol Med. 2013 Jun;155(2):293,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23330094/
+720,MED:23332463,10.1016/j.jpeds.2012.12.013,other,,,J Pediatr. 2015 Oct;167(4):943,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23332463/
+721,MED:23350994,10.3109/02770903.2012.757780,asthma_title,,,J Asthma. 2013 Jun;50(5):537-9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23350994/
+722,MED:23364286,10.1159/000346525,other,,,Respiration. 2013;86(4):294,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23364286/
+723,MED:23378776,10.2147/jaa.s14743,asthma_title,,,J Asthma Allergy. 2013;6:41,1,linked_metadata,,10.2147/jaa.s44293,PMC:PMC3616807,direct,,PMC:PMC3616807,PMC:PMC3616807,https://pubmed.ncbi.nlm.nih.gov/23378776/
+724,MED:23378776,10.2147/jaa.s14743,asthma_title,,,J Asthma Allergy. 2013;6:67,1,linked_metadata,,10.2147/jaa.s46134,PMC:PMC3669094,direct,,PMC:PMC3669094,PMC:PMC3669094,https://pubmed.ncbi.nlm.nih.gov/23378776/
+725,MED:23380156,10.1289/ehp.121-a59,asthma_title,,,Environ Health Perspect. 2013 Aug;121(8):A239,1,linked_metadata,,10.1289/ehp.121-a239,PMC:PMC3733677,direct,,PMC:PMC3733677,PMC:PMC3733677,https://pubmed.ncbi.nlm.nih.gov/23380156/
+726,MED:23390447,10.4046/trd.2013.74.1.7,other,,,Tuberc Respir Dis (Seoul). 2013 Apr;74(4):195,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23390447/
+727,MED:23392439,10.1164/rccm.201211-2116oc,asthma_title,,,Am J Respir Crit Care Med. 2013 Nov 1;88(9):1173,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23392439/
+728,MED:23413910,10.2217/imt.12.156,asthma_title_trial,Randomized Controlled Trial,,Immunotherapy. 2013 Jun;5(6):664,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23413910/
+729,MED:23420147,10.1001/jamapediatrics.2013.633,other,,,JAMA Pediatr. 2013 Sep;167(9):873,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23420147/
+730,MED:23420883,10.4049/jimmunol.1202675,asthma_title,,,J Immunol. 2013 Jun 15;190(12):6708,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23420883/
+731,MED:23428059,10.1080/19338244.2011.650798,other,,,Arch Environ Occup Health. 2013;68(3):186,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23428059/
+732,MED:23428283,10.1089/jwh.2012.3804,other,,,J Womens Health (Larchmt). 2013 May;22(5):469,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23428283/
+733,MED:23445737,10.1016/j.pedneo.2012.12.009,asthma_title,,,Pediatr Neonatol. 2013 Oct;54(5):350,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23445737/
+734,MED:23447132,10.1124/pr.110.003707,other,,,Pharmacol Rev. 2013 Jul;65(3):1134,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23447132/
+735,MED:23451376,10.5740/jaoacint.11-188,other,,,J AOAC Int. 2013 Sep-Oct;96(5):1164,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23451376/
+736,MED:23457164,10.1183/09059180.00007112,asthma_title,,,Eur Respir Rev. 2013 Jun 1;22(128):193,1,title_and_citation,,10.1183/09059180.50007112,PMC:PMC9487389,direct,,PMC:PMC9487389,PMC:PMC9487389,https://pubmed.ncbi.nlm.nih.gov/23457164/
+737,MED:23457669,10.1155/2013/615281,other,,,Can Respir J. 2013 Mar-Apr;20(2):122,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23457669/
+738,MED:23483898,10.1371/journal.pone.0057245,asthma_title,,,PLoS One. 2014;9(1). doi:10.1371/annotation/d2be9c62-8d74-4cfb-b49c-b900ea8cd17c,1,doi_in_reference,,10.1371/annotation/d2be9c62-8d74-4cfb-b49c-b900ea8cd17c,,,,,,https://pubmed.ncbi.nlm.nih.gov/23483898/
+739,MED:23484406,10.33073/pjm-2012-033,other,,,Pol J Microbiol. 2013;62(1):117,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23484406/
+740,MED:23530780,10.1111/1471-0528.12224,asthma_title,,,BJOG. 2014 Apr;121(5):652,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23530780/
+741,MED:23532243,10.1001/jama.2013.2049,asthma_title,,,JAMA. 2013 Aug 14;310(6):647,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23532243/
+742,MED:23544105,10.1371/journal.pone.0059872,asthma_title,,,PLoS One. 2013;8(6). doi: 10.1371/annotation/8da4be4b-2de1-4c51-9c40-0f49dc212579,1,doi_in_reference,,10.1371/annotation/8da4be4b-2de1-4c51-9c40-0f49dc212579,,,,,,https://pubmed.ncbi.nlm.nih.gov/23544105/
+743,MED:23546690,10.1007/s00439-013-1298-z,asthma_title,,,Hum Genet. 2013 Jul;132(7):823,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23546690/
+744,MED:23566898,10.1016/j.toxlet.2013.03.033,asthma_title,,,Toxicol Lett. 2013 Aug 29;221(3):237,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23566898/
+745,MED:23577891,10.1111/coa.12083,asthma_title,,,Clin Otolaryngol. 2013 Jun;38(3):284,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23577891/
+746,MED:23622000,10.1016/j.anai.2012.12.026,asthma_title,,,Ann Allergy Asthma Immunol. 2013 Aug;111(2):149,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23622000/
+747,MED:23622002,10.1016/j.anai.2013.01.022,asthma_title,,,Ann Allergy Asthma Immunol. 2013 Oct;111(4):309,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23622002/
+748,MED:23622008,10.1016/j.anai.2013.03.008,asthma_title,,,Ann Allergy Asthma Immunol. 2013 Dec;111(6):580,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23622008/
+749,MED:23628340,10.1016/j.jaci.2013.03.003,asthma_title,,,J Allergy Clin Immunol. 2013 Nov;132(5):1259,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23628340/
+750,MED:23639306,10.1016/j.jaci.2013.03.009,asthma_title,,,J Allergy Clin Immunol. 2013 Oct;132(4):1015,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23639306/
+751,MED:23639706,10.1016/j.iac.2012.11.002,other,,,Immunol Allergy Clin North Am. 2013 Aug;33(3):xi,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23639706/
+752,MED:2365036,10.1183/09031936.93.03040429,asthma_title,,,Eur Respir J 1990 Jul;3(7):846,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2365036/
+753,MED:23656743,10.7196/samj.6526,asthma_title,,,S Afr Med J. 2013 May;103(5):334,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23656743/
+754,MED:23662595,10.1111/cch.12073,asthma_title_trial,Randomized Controlled Trial,,Child Care Health Dev. 2015 May;41(3):503,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23662595/
+755,MED:23671893,10.4193/rhino12.029,other,,,Rhinology. 2013 Sep;51(3):248,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23671893/
+756,MED:23685824,10.1038/ni.2617,other,,,Nat Immunol. 2014 Jan;15(1):109,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23685824/
+757,MED:23698380,10.1126/scitranslmed.3005765,other,,,Sci Transl Med. 2013 Jul 3;5(192):192er7,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23698380/
+758,MED:23700152,10.1001/jamadermatol.2013.3049,other,,,JAMA Dermatol. 2014 Jun;150(6):674,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23700152/
+759,MED:23706710,10.1016/j.anai.2013.04.005,asthma_title,,,Ann Allergy Asthma Immunol. 2013 Aug;111(2):149,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23706710/
+760,MED:23750794,10.1586/erv.13.45,asthma_title,,,Expert Rev Vaccines. 2013 Aug;12(8):972,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23750794/
+761,MED:2380133,,other,,,J Assoc Physicians India 1990 Mar;38(3):220,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2380133/
+762,MED:23806454,10.1016/j.anai.2013.05.008,asthma_title,,,Ann Allergy Asthma Immunol. 2013 Oct;111(4):309,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23806454/
+763,MED:23857459,10.1007/s00259-013-2493-9,asthma_title,,,Eur J Nucl Med Mol Imaging. 2014 Feb;41(2):401,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23857459/
+764,MED:23866823,10.1016/j.jaci.2013.05.020,asthma_title_trial,"Clinical Trial, Phase I|Randomized Controlled Trial",,J Allergy Clin Immunol. 2014 Apr;133(4):1232,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23866823/
+765,MED:23880072,10.2196/jmir.2770,other,,,J Med Internet Res. 2013;15(11):e253,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23880072/
+766,MED:23924005,10.1056/nejmcp1214826,asthma_title,,,N Engl J Med. 2013 Nov 14;369(20):1970,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23924005/
+767,MED:23951195,10.1371/journal.pone.0071575,asthma_title,,,PLoS One. 2013;8(8). doi:10.1371/annotation/aade3c83-f488-446e-8b02-bca381d2fe60,1,doi_in_reference,,10.1371/annotation/aade3c83-f488-446e-8b02-bca381d2fe60,,,,,,https://pubmed.ncbi.nlm.nih.gov/23951195/
+768,MED:23966625,10.4049/jimmunol.1301360,other,,,J Immunol. 2013 Nov 15;191(10):5318,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23966625/
+769,MED:23998235,10.2500/aap.2013.34.3680,asthma_title_trial,Clinical Trial,,Allergy Asthma Proc. 2013 Nov-Dec;34(6):561,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/23998235/
+770,MED:24036998,10.1038/ni.2708,other,,,Nat Immunol. 2014 Feb;15(2):205,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24036998/
+771,MED:24039878,10.1371/journal.pone.0073157,asthma_title,,,PLoS One. 2013;8(9). doi:10.1371/annotation/4d0bcb4c-ade9-4393-918f-daa5e7e5f6f6,1,doi_in_reference,,10.1371/annotation/4d0bcb4c-ade9-4393-918f-daa5e7e5f6f6,,,,,,https://pubmed.ncbi.nlm.nih.gov/24039878/
+772,MED:24047004,,asthma_title,,,Indian J Chest Dis Allied Sci. 2013 Oct-Dec;55(4):246,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24047004/
+773,MED:24047895,10.1074/jbc.m113.498139,other,,,J Biol Chem. 2014 Apr 18;289(16):11569,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24047895/
+774,MED:2405344,10.1002/ppul.1950080112,asthma_title,,,Pediatr Pulmonol 1990;8(3):219-20,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2405344/
+775,MED:24111738,10.1111/sji.12118,other,,,Scand J Immunol. 2014 Feb;79(2):156,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24111738/
+776,MED:24134527,10.1111/ppe.12080,other,,,Paediatr Perinat Epidemiol. 2014 May;28(3):276,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24134527/
+777,MED:24170482,10.1002/2327-6924.12052,asthma_title,,,J Am Assoc Nurse Pract. 2013 Nov;25(11):631,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24170482/
+778,MED:24215165,10.3109/10717544.2013.853209,other,,,Drug Deliv. 2014 Nov;21(7):518,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24215165/
+779,MED:24229826,10.1016/j.jaip.2012.08.004,asthma_title_trial,Randomized Controlled Trial,,J Allergy Clin Immunol Pract. 2013 May-Jun;1(3):314,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24229826/
+780,MED:24251246,,other,,,Transl Med UniSa. 2014;8:80,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24251246/
+781,MED:24251558,10.1111/all.12319,other,,,Allergy. 2014 Oct;69(10):1428,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24251558/
+782,MED:24260547,10.1371/journal.pone.0081120,other,,,PLoS One. 2014;9(3):e91425,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24260547/
+783,MED:24268035,10.1111/resp.12217,other,,,Respirology. 2014 Apr;19(3):461,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24268035/
+784,MED:24290280,10.1016/j.jaci.2013.09.045,asthma_title,,,J Allergy Clin Immunol. 2014 Apr;133(4):1232,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24290280/
+785,MED:24293452,10.1093/pubmed/fdt107,other,,,J Public Health (Oxf). 2014 Mar;36(1):180,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24293452/
+786,MED:24295556,10.1016/j.rmed.2013.11.009,asthma_title_trial,Randomized Controlled Trial,,Respir Med. 2015 Jan;109(1):146,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24295556/
+787,MED:24303994,10.3109/02770903.2013.867973,asthma_title,,,J Asthma. 2014 Aug;51(6):667,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24303994/
+788,MED:24332263,10.1016/j.jaci.2013.10.041,other_trial,"Clinical Trial, Phase III|Randomized Controlled Trial",,J Allergy Clin Immunol. 2014 May;133(5):1502,1,citation_only_candidate,,,,,,,MED:24892183,https://pubmed.ncbi.nlm.nih.gov/24332263/
+789,MED:24333010,10.1016/j.intimp.2013.11.028,other,,,Int Immunopharmacol. 2014 Mar;19(1):191,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24333010/
+790,MED:24337046,10.1183/09031936.00202013,asthma_title_trial,,NCT02427503|NCT05189613|NCT07976033,Eur Respir J. 2014 Apr;43(4):1216,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24337046/
+791,MED:24341881,10.2217/imt.13.145,other,,,Immunotherapy. 2014;46(10):1160,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24341881/
+792,MED:24427261,10.1371/journal.pone.0078583,other,,,PLoS One. 2014;9(3):e93142,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24427261/
+793,MED:24429155,10.1016/s2213-2600(13)70037-7,asthma_title_trial,Randomized Controlled Trial,,Lancet Respir Med. 2013 Jun;1(4):285,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24429155/
+794,MED:24429203,10.1016/s2213-2600(13)70073-0,asthma_title,,,Lancet Respir Med. 2013 Jul;1(5):358,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24429203/
+795,MED:24437046,,other,,,J Environ Health. 2014 Sep;77(2):4,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24437046/
+796,MED:24461667,10.1016/s2213-2600(13)70128-0,asthma_title,,,Lancet Respir Med. 2013 Oct;1(8):592,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24461667/
+797,MED:24465480,10.1371/journal.pone.0085085,other,,,PLoS One. 2014;9(2):e91499,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24465480/
+798,MED:24468469,10.1136/bmj.g330,other,,,BMJ. 2014;349:g7730,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24468469/
+799,MED:24495433,10.1016/j.jaci.2013.11.025,asthma_title,,,J Allergy Clin Immunol. 2014 Nov;134(5):1217,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24495433/
+800,MED:24509059,10.1097/dbp.0000000000000029,asthma_title,,,J Dev Behav Pediatr. 2014 Apr;35(3):227,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24509059/
+801,MED:24528323,10.1164/rccm.201310-1792le,asthma_title,,,Am J Respir Crit Care Med. 2014 Sep 15;190(6):712,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24528323/
+802,MED:24530234,10.1016/j.jaut.2014.01.018,other,,,J Autoimmun. 2014 Dec;55:94,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24530234/
+803,MED:24550026,10.1007/s00482-013-1384-0,other,,,Schmerz. 2014 Apr;28(2)183,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24550026/
+804,MED:24559026,10.1513/annalsats.201309-298rm,other,,,Ann Am Thorac Soc. 2014 Mar;11(3):472,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24559026/
+805,MED:24569810,10.1093/annhyg/meu013,other,,,Ann Occup Hyg. 2014 Aug;58(7):931,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24569810/
+806,MED:24632481,10.1016/j.yebeh.2014.02.001,other,,,Epilepsy Behav. 2014 Jul;36:1,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24632481/
+807,MED:24637581,10.1371/journal.pone.0091996,asthma_title,,,PLoS One. 2014;9(8):e105924,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24637581/
+808,MED:24650836,10.1016/j.amepre.2013.11.010,other,,,Am J Prev Med. 2014 Jul;47(1):103,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24650836/
+809,MED:24752575,10.1371/journal.pone.0095668,asthma_title,,,PLoS One. 2014;9(8):e105447,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24752575/
+810,MED:24810165,10.1371/journal.pone.0096763,other,,,PLoS One. 2014;9(6):e99747,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24810165/
+811,MED:24831804,10.1371/journal.pone.0097236,asthma_title,,,PLoS One. 2014;9(9):e107414,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24831804/
+812,MED:24876172,10.1183/09031936.00172113,other,,,Eur Respir J. 2014 Aug;44(2):556,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24876172/
+813,MED:24918634,,other,,,MMWR Morb Wkly Rep. 2014 Jul 4;63(26):576,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24918634/
+814,MED:24921434,10.1517/17425247.2014.928282,asthma_title,,,Expert Opin Drug Deliv. 2014 Nov;11(11):1827,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24921434/
+815,MED:24963658,10.1371/journal.pone.0090460,asthma_title,,,PLoS One. 2014;9(10):e111818,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24963658/
+816,MED:24964093,10.1371/journal.pone.0099716,other,,,PLoS One. 2014;9(10):e112422,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24964093/
+817,MED:24980994,10.1136/bcr-2013-201589,asthma_title,,,BMJ Case Rep. 2014;2014:doi/10.1136/bcr-2013-201589.corr1,1,doi_in_reference,,10.1136/bcr-2013-201589.corr1,,,,,,https://pubmed.ncbi.nlm.nih.gov/24980994/
+818,MED:24986036,10.1016/j.anai.2014.05.030,asthma_title,,,Ann Allergy Asthma Immunol. 2014 Oct;113(4):497,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/24986036/
+819,MED:25081997,10.1016/j.jmbbm.2014.06.015,other,,,J Mech Behav Biomed Mater. 2015 May;45:193,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25081997/
+820,MED:2519889,,other,,,J Lipid Mediat 1989 Nov-Dec;1(6):361,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2519889/
+821,MED:25216725,10.1517/14656566.2014.959927,other,,,Expert Opin Pharmacother. 2014 Dec;15(18):2755,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25216725/
+822,MED:2531618,10.1136/bmj.299.6707.1081,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,BMJ 1990 Jan 6;300(6716):24,1,pmcid_lead_only,,,,,,PMC:PMC1661868,PMC:PMC1661868,https://pubmed.ncbi.nlm.nih.gov/2531618/
+823,MED:25386753,10.1371/journal.pone.0111831,asthma_title,,,PLoS One. 2014;9(11):e114879,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25386753/
+824,MED:25390624,10.1055/s-0033-1353926,asthma_title,,,Dtsch Med Wochenschr. 2014 Nov;139(47):e11,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25390624/
+825,MED:25420684,10.1016/j.jaci.2014.08.040,asthma_title,,,J Allergy Clin Immunol. 2015 Apr;135(4):1092,1,keyed_duplicate,33561933,10.1016/j.jaci.2015.02.001,J Allergy Clin Immunol. 2015 Apr;135(4):1092. doi: 10.1016/j.jaci.2015.02.001.,direct,,,,https://pubmed.ncbi.nlm.nih.gov/25420684/
+826,MED:25432937,10.1136/bmj.g6979,asthma_title,,,BMJ. 2014;349:g7395,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25432937/
+827,MED:25439354,10.1016/j.jaip.2014.09.011,asthma_title,,,J Allergy Clin Immunol Pract. 2015 Jan-Feb;3(1):147,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25439354/
+828,MED:25439357,10.1016/j.jaip.2014.09.008,asthma_title,,,J Allergy Clin Immunol Pract. 2015 Jan-Feb;3(1):147,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25439357/
+829,MED:25517806,10.5588/ijtld.14.0275,asthma_title,,,Int J Tuberc Lung Dis. 2015 Oct;19(10):1267,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25517806/
+830,MED:25526920,10.1016/j.humimm.2014.12.015,other,,,Hum Immunol. 2015 Jun;76(6):467,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25526920/
+831,MED:25605274,10.1016/j.jaci.2014.12.1866,asthma_title,,,J Allergy Clin Immunol. 2015 Dec;136(6):1710,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25605274/
+832,MED:25625665,10.1016/j.jsbmb.2015.01.017,other,,,J Steroid Biochem Mol Biol. 2015 Aug;152:193,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25625665/
+833,MED:25715236,10.2500/aap.2015.36.3828,asthma_title,,,Allergy Asthma Proc. 2015 Jul-Aug;36(4):312,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25715236/
+834,MED:25783161,10.1016/j.jaip.2015.01.023,asthma_title_trial,Randomized Controlled Trial,,J Allergy Clin Immunol Pract. 2015 Sep-Oct;3(5):793,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25783161/
+835,MED:25813919,10.1016/j.jaci.2014.12.1950,asthma_title,,,J Allergy Clin Immunol. 2016 Feb;137(2):649,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/25813919/
+836,MED:2590313,,asthma_title,,,N Z Med J 1989 Sep 13;102(875):483,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2590313/
+837,MED:26004227,10.1016/j.jpba.2015.04.035,other,,,J Pharm Biomed Anal. 2016 May 10;123:213,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26004227/
+838,MED:26100082,10.1016/j.jaci.2015.06.001,other,,,J Allergy Clin Immunol. 2015 Dec;136(6):1710,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26100082/
+839,MED:26106827,10.1097/aci.0000000000000187,asthma_title,,,Curr Opin Allergy Clin Immunol. 2015 Dec;15(6):596,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26106827/
+840,MED:26141840,10.1016/j.neuroscience.2015.06.049,asthma_title,,,Neuroscience. 2015 Oct 15;306():152,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26141840/
+842,MED:26302599,,other,,,Food Drug Law J. 2015;70(4):iii,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26302599/
+843,MED:26344076,10.1016/j.alit.2015.04.005,other,,,Allergol Int. 2016 Jan;65(1):120,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26344076/
+844,MED:26423011,10.1016/s2213-2600(15)00283-0,other,,,Lancet Respir Med. 2016 Jan;4(1):e4,1,keyed_duplicate,31283805,10.1016/s2213-2600(15)00512-3,Lancet Respir Med. 2016 Jan;4(1):e4. doi: 10.1016/S2213-2600(15)00512-3.,direct,,,,https://pubmed.ncbi.nlm.nih.gov/26423011/
+845,MED:26727762,,asthma_title_trial,Randomized Controlled Trial,,J Investig Allergol Clin Immunol. 2016;26(2):144,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/26727762/
+846,MED:2673177,10.1111/j.1445-5994.1989.tb00255.x,other,,,Aust N Z J Med 1990 Oct;20(5):753,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2673177/
+847,MED:2678074,10.1080/00325481.1989.11704458,other,,,Postgrad Med 1990 Feb 1;87(2):30,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2678074/
+848,MED:2679604,,asthma_title,,,Eur Respir J 1989 Nov;2(10):1022,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2679604/
+849,MED:2713796,,asthma_title,,,Can Med Assoc J 1989 Jul 15;141(2):104,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2713796/
+850,MED:2732408,10.1016/0091-6749(89)90449-1,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,J Allergy Clin Immunol 1990 Jan;85(1 Pt 1):139-40,1,title_and_citation,2299101,10.1016/0091-6749(90)90240-5,MED:2299101,direct|pubmed,,MED:2299101,MED:2299101,https://pubmed.ncbi.nlm.nih.gov/2732408/
+851,MED:2754147,10.1016/0091-6749(89)90181-4,other_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1989 Nov;84(5 Pt 1):677,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2754147/
+852,MED:2763227,10.1136/thx.44.4.258,asthma_title,,,Thorax 1989 Oct;44(10):833,1,pmcid_lead_only,,,,,,PMC:PMC1020862,PMC:PMC1020862,https://pubmed.ncbi.nlm.nih.gov/2763227/
+853,MED:2837106,10.1111/j.1398-9995.1988.tb00414.x,other_trial,Clinical Trial|Controlled Clinical Trial,,Allergy 1988 Jul;43(5):399,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2837106/
+854,MED:2868404,10.5694/j.1326-5377.1985.tb123138.x,asthma_title,,,Med J Aust 1985 Dec 14;291(6510):111,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2868404/
+855,MED:2871242,10.1016/s0140-6736(86)91045-7,asthma_title,,,Lancet 1987 Jun 6;1(8545):1321,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2871242/
+856,MED:2891047,,asthma_title,,,Ned Tijdschr Geneeskd 1987 Dec 5;131(49):2280,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2891047/
+857,MED:2891047,,asthma_title,,,Ned Tijdschr Geneeskd 1987 Nov 21;131(24):2168,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2891047/
+858,MED:2913892,10.1164/ajrccm/139.2.475,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,Am Rev Respir Dis 1989 Apr;139(4):1065,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2913892/
+859,MED:2929607,10.1002/ajim.4700150106,asthma_title,,,Am J Ind Med 1989;16(3):337,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2929607/
+860,MED:2958072,10.1016/0007-0971(87)90134-3,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Br J Dis Chest 1987 Oct;81(4):320,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2958072/
+861,MED:2973663,,asthma_title,,,S Afr Med J 1989 Feb 4;75(3):148,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2973663/
+862,MED:2983853,10.1007/bf02993042,asthma_title,,,Clin Rev Allergy 1986 Feb;4(1):139,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/2983853/
+863,MED:3013352,,other,,,Br J Hosp Med 1987 Mar;37(3):269,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3013352/
+864,MED:3040835,10.1016/0091-6749(87)90028-5,asthma_title_trial,Clinical Trial|Controlled Clinical Trial,,J Allergy Clin Immunol 1988 Feb;81(2):454,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3040835/
+865,MED:3040837,10.1016/0091-6749(87)90039-x,asthma_title,,,J Allergy Clin Immunol 1987 Dec;80(6):890,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3040837/
+866,MED:3053741,10.1080/21548331.1988.11703580,asthma_title,,,Hosp Pract (Off Ed) 1989 Jan 15;24(1):17,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3053741/
+867,MED:3083171,10.1007/bf02534296,asthma_title,,,Lipids 1990 Feb;25(2):124,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3083171/
+868,MED:3145060,10.1136/bmj.297.6658.1223,asthma_title,,,BMJ 1988 Dec 10;297(6662):1500,1,pmcid_lead_only,,,,,,PMC:PMC1835230,PMC:PMC1835230,https://pubmed.ncbi.nlm.nih.gov/3145060/
+869,MED:3182640,,asthma_title,,,J Assoc Physicians India 1988 Jul;36(7):448,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3182640/
+870,MED:3194881,10.1136/thx.43.9.731,asthma_title,,,Thorax 1988 Dec;43(12):1028,1,citation_only_candidate,,,,,,,PMC:PMC461651,https://pubmed.ncbi.nlm.nih.gov/3194881/
+871,MED:3202507,10.1164/ajrccm/138.6.1559,other,,,Am Rev Respir Dis 1989 Jun;139(6):1579,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3202507/
+873,MED:3231553,10.1097/00006565-198812000-00001,other,,,Pediatr Emerg Care 1989 Mar;5(1):21,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3231553/
+876,MED:3327908,10.1136/jech.41.3.185,asthma_title,,,J Epidemiol Community Health 1987 Dec;41(4):348,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3327908/
+877,MED:3345037,10.1164/ajrccm/137.3.548,other,,,Am Rev Respir Dis 1990 Feb;141(2):518,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3345037/
+880,MED:3533563,10.1007/bf00608211,asthma_title_trial,Clinical Trial|Controlled Clinical Trial|Randomized Controlled Trial,,Eur J Clin Pharmacol 1987; 31(6):744,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3533563/
+881,MED:3606493,,asthma_title,,,Aust Fam Physician 1987 Jun;16(6):73,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3606493/
+882,MED:3616977,10.1136/thx.42.3.165,other,,,Thorax 1987 Aug;42(8):640,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3616977/
+883,MED:3661573,10.1002/ajim.4700120209,asthma_title,,,Am J Med 1988;13(4):527,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3661573/
+885,MED:3739876,,other,,,Allergol Immunopathol (Madr) 1986 Sep-Oct;14(5):466,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3739876/
+886,MED:3745698,10.1016/s0735-1097(86)80179-6,asthma_title,,,J Am Coll Cardiol 1986 Nov;8(5):1244,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3745698/
+887,MED:3760403,10.1016/0091-6749(86)90031-x,other_trial,Clinical Trial|Controlled Clinical Trial,,J Allergy Clin Immunol 1987 Jan;79(1):15,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3760403/
+888,MED:3786218,10.1097/00006565-198606000-00009,asthma_title,,,Pediatr Emerg Care 1987 Mar;3(1):9,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3786218/
+889,MED:3949902,10.1111/j.1469-7610.1986.tb00617.x,asthma_title,,,J Child Psychol Psychiatry 1987 Jul;28(4):639,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/3949902/
+890,MED:4084702,,asthma_title,,,Br J Hosp Med 1986 Mar;35(3):205,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/4084702/
+891,MED:7525343,10.1183/09031936.94.07081439,asthma_title,,,Eur Respir J 1994 Oct;7(10):1910,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7525343/
+892,MED:7527762,10.2165/00003495-199448030-00009,other,,,Drugs 1994 Nov;48(5):793,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7527762/
+893,MED:7552921,,asthma_title,,,Ann Allergy Asthma Immunol 1995 Dec;75(6 Pt 1):474,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7552921/
+894,MED:7580438,10.1136/bmj.311.7008.776,other,,,BMJ 1995 Nov 4;311(7014):1196,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7580438/
+895,MED:7587422,10.1378/chest.108.5.1235,other_trial,Clinical Trial|Randomized Controlled Trial,,Chest 1996 Feb;109(2):592,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7587422/
+896,MED:7601246,,other,,,Epidemiol Prev 1995 Jun;19:220,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7601246/
+897,MED:7621356,10.1139/y95-028,other,,,Can J Physiol Pharmacol 1995 Jun;73(6):747,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7621356/
+898,MED:7653431,,other,,,Am Fam Physician 1996 Dec;54(8):2377,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7653431/
+899,MED:7670910,10.1097/00043764-199506000-00004,asthma_title,,,J Occup Environ Med 1995 Aug;37(8):965,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7670910/
+900,MED:7680188,10.1164/ajrccm/147.3.684,asthma_title,,,Am Rev Respir Dis 1993 Jul;148(1):following 264,4,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7680188/
+901,MED:7691501,10.2165/00003495-199345060-00007,other,,,Drugs 1993 Sep;46(3):377,1,keyed_duplicate,28474316,10.1007/bf03259110,Drugs. 1993 Sep;46(3):377. doi: 10.1007/BF03259110.,direct,,,,https://pubmed.ncbi.nlm.nih.gov/7691501/
+902,MED:7693506,,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1993 Nov;6(10):1578,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7693506/
+903,MED:7704168,10.1001/archpedi.1995.02170160052008,other,,,Arch Pediatr Adolesc Med 1995 Jul;149(7):763,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7704168/
+904,MED:7717768,10.1080/00039896.1995.9955011,other,,,Arch Environ Health 1996 Jan-Feb;51(1):87,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7717768/
+905,MED:7744189,10.1183/09031936.95.08010022,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1995 Aug;8(8):1435,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7744189/
+906,MED:7774317,10.1378/chest.106.2.440,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Chest 1995 May;107(5):1480,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7774317/
+907,MED:7849885,10.1001/archpedi.1995.02170140083015,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Arch Pediatr Adolesc Med 1995 May;149(5):545,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7849885/
+908,MED:7874930,10.1378/chest.107.3.642,asthma_title,,,Chest 1996 Jun;109(6):1668,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7874930/
+909,MED:7909049,10.1016/s0140-6736(94)90127-9,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Lancet 1994 Jun 11;343(8911):1512,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7909049/
+910,MED:7912155,10.1111/j.1476-5381.1994.tb14065.x,asthma_title,,,Br J Pharmacol 1995 Nov;116(6):2785,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7912155/
+911,MED:7912155,10.1111/j.1476-5381.1994.tb14065.x,asthma_title,,,Br J Pharmacol 1996 Apr;117(8):1809,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7912155/
+912,MED:7914480,10.2165/00003088-199426050-00006,asthma_title,,,Clin Pharmacokinet 1994 Aug;27(2):149,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7914480/
+913,MED:7915091,,asthma_title,,,Ann Allergy. 2012 Sep;109(3):229,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7915091/
+914,MED:7942023,,asthma_title_trial,Clinical Trial,,Acta Paediatr Sin 1994 Nov-Dec;35(6):565,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7942023/
+915,MED:7952636,10.1164/ajrccm.150.6.7952636,other,,,Am J Respir Crit Care Med 1995 Mar;151(3 Pt 1):927,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/7952636/
+916,MED:8013612,10.1183/09031936.94.07030544,asthma_title,,,Eur Respir J 1995 Apr;8(4):667,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8013612/
+917,MED:8037401,10.1016/s0196-0644(94)70146-6,other,,,Ann Emerg Med 1995 Jan;25(1):119,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8037401/
+918,MED:8045443,10.1093/hsw/19.2.103,asthma_title,,,Health Soc Work 1994 Aug;19(3):232,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8045443/
+919,MED:8049823,10.1164/ajrccm.150.2.8049823,asthma_title,,,Am J Respir Crit Care Med 1994 Oct;150(4):1205,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8049823/
+920,MED:8092438,10.1111/j.1398-9995.1994.tb02286.x,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Allergy 1994 Dec;49(10):908,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8092438/
+921,MED:8097079,,asthma_title,,,Am J Nurs 1993 Mar;93(3):16,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8097079/
+922,MED:8102844,10.1001/archinte.1993.00410170119012,other,,,Arch Intern Med 1993 Nov 8;153(21):2412,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8102844/
+923,MED:8160572,,other,,,Allergol Immunopathol (Madr) 1994 Jan-Feb;22(1):42,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8160572/
+924,MED:8177105,10.5694/j.1326-5377.1994.tb127409.x,other,,,Med J Aust 1994 Jul 18;161(2):176,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8177105/
+925,MED:8205867,10.1378/chest.105.6.1728,asthma_title,,,Chest 1995 Jan;107(1):296,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8205867/
+926,MED:8240851,10.1177/096032719301200509,other,,,Hum Exp Toxicol 1994 May;13(5):371,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8240851/
+927,MED:8268744,,asthma_title,,,Can Fam Physician 1994 Feb;40:225,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8268744/
+928,MED:8283586,10.1001/jama.271.5.363,asthma_title,,,JAMA 1994 Sep 21;272(11):852,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8283586/
+929,MED:8322228,10.1136/thx.48.2_suppl.s1,asthma_title,,,Thorax 1994 Apr;49(4):386,1,citation_only_candidate,,,,,,,PMC:PMC475387,https://pubmed.ncbi.nlm.nih.gov/8322228/
+930,MED:8322228,10.1136/thx.48.2_suppl.s1,asthma_title,,,Thorax 1994 Jan;49(1):96,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8322228/
+931,MED:8324443,10.1136/bmj.306.6893.1676,asthma_title,,,BMJ 1993 Jul 24;307(6898):254,1,citation_only_candidate,,,,,,,PMC:PMC1678152,https://pubmed.ncbi.nlm.nih.gov/8324443/
+932,MED:8334539,10.1111/j.1365-2222.1993.tb00348.x,other,,,Clin Exp Allergy 1993 Aug;23(8):712,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8334539/
+933,MED:8348883,10.1136/dtb.31.6.23,asthma_title,,,Drug Ther Bull 1993 Apr 26;31(9):36,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8348883/
+934,MED:8355028,10.1097/00005072-199307000-00006,other,,,J Neuropathol Exp Neurol 1993 Nov;52(6):666,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8355028/
+935,MED:8358180,10.1006/pulp.1993.1016,other_trial,Clinical Trial|Randomized Controlled Trial,,Pulm Pharmacol 1993 Dec;6(4):287,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8358180/
+936,MED:8359197,10.1016/0014-2999(93)90475-w,other,,,Eur J Pharmacol 1993 Aug 3;239(1-3):277,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8359197/
+937,MED:8362695,,other,,,Am Fam Physician 1993 Nov 15;48(7):1236,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8362695/
+938,MED:8362695,,other,,,Am Fam Physician 1994 Feb 1;49(2):339,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8362695/
+939,MED:8368640,10.1164/ajrccm/148.3.675,asthma_title,,,Am Rev Respir Dis 1993 Oct;148(4 Pt 1):following 1149,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8368640/
+940,MED:8387254,10.1164/ajrccm/147.5.1122,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Am Rev Respir Dis 1993 Jul;148(1):following 264,4,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8387254/
+941,MED:8397773,10.1016/0167-5699(93)90052-m,asthma_title,,,Immunol Today. 2008 Apr;29(4):149,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8397773/
+942,MED:8413696,,other,,,Ned Tijdschr Geneeskd 1993 Dec 25;137(52):2744,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8413696/
+943,MED:8413696,,other,,,Ned Tijdschr Geneeskd 1993 Nov 6;137(45):2344,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8413696/
+944,MED:8442590,10.1164/ajrccm/147.3.579,asthma_title,,,Am Rev Respir Dis 1993 Jul;148(1):following 264,4,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8442590/
+945,MED:8478855,,other,,,J Rheumatol 1994 Jan;21(1):177,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8478855/
+946,MED:8488769,,other,,,Acta Med Port 1993 May;6(5):229-30,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8488769/
+947,MED:8490344,10.1136/bmj.306.6880.776,asthma_title,,,BMJ 1993 Oct 23;307(6911):1054,1,citation_only_candidate,,,,,,,PMC:PMC1679229,https://pubmed.ncbi.nlm.nih.gov/8490344/
+948,MED:8503553,10.1164/ajrccm/147.6_pt_1.1419,other,,,Am Rev Respir Dis 1993 Jul;148(1):following 264,4,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8503553/
+949,MED:8527955,10.1159/000237235,asthma_title,,,Int Arch Allergy Immunol 1998 Feb;115(2):120,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8527955/
+950,MED:8551213,10.1084/jem.183.1.109,other,,,J Exp Med 1997 May 5;185(9):1715,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8551213/
+951,MED:8556570,10.1111/j.1365-2222.1995.tb00401.x,other,,,Clin Exp Allergy 1996 Oct;26(10):1220,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8556570/
+952,MED:8568145,10.1016/s0091-6749(96)80214-4,other,,,J Allergy Clin Immunol 1996 Sep;98(3):718,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8568145/
+953,MED:8590309,10.1089/jir.1995.15.973,other,,,J Interferon Cytokine Res 1996 Jan;16(1):92,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8590309/
+954,MED:8603216,10.1001/archpedi.1996.02170280019003,other,,,Arch Pediatr Adolesc Med 1996 Jun;150(6):592,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8603216/
+955,MED:8634885,10.1016/s1081-1206(10)63442-4,asthma_title,,,Ann Allergy Asthma Immunol 1996 Oct;77(4):262,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8634885/
+956,MED:8635308,10.1097/00003081-199603000-00007,asthma_title,,,Clin Obstet Gynecol 1997 Mar;40(1):256,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8635308/
+957,MED:8657541,10.1542/peds.98.4.672,asthma_title,,,Pediatrics 1996 Oct;98(4 Pt 1):672,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8657541/
+958,MED:8707779,10.3109/02770909609055365,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Asthma 1997;34(3):261,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8707779/
+959,MED:8725990,10.1177/030006059602400308,other,,,J Int Med Res 1996 Jul-Aug;24(4):387,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8725990/
+960,MED:8730003,10.1183/09031936.96.09030449,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1996 Oct;9(10):2190,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8730003/
+961,MED:8733500,10.1136/thx.51.4.433,asthma_title,,,Thorax 1996 Oct;51(10):4068,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8733500/
+962,MED:8738525,10.1111/j.1398-9995.1996.tb04575.x,asthma_title,,,Allergy 1997 Mar;52(3):358,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8738525/
+963,MED:8765926,,asthma_title,,,Rev Mal Respir 1996 Oct;13(5):536,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8765926/
+964,MED:8773647,10.5694/j.1326-5377.1996.tb124923.x,asthma_title,,,Med J Aust 1996 Sep 16;165(6):308,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8773647/
+965,MED:8774571,10.1016/s0140-6736(95)10244-2,other,,,Lancet 1997 Jan 4;349(9044):64,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8774571/
+966,MED:8781541,10.1016/0925-4439(96)00028-2,other,,,Biochim Biophys Acta. 2003 Jan 20;1637(1):133,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8781541/
+967,MED:8784166,,asthma_title,,,Am Fam Physician 1997 Feb 1;55(2):448,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8784166/
+968,MED:8797047,10.2169/internalmedicine.35.362,asthma_title,,,Intern Med 1996 Aug;35(8):674,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8797047/
+969,MED:8816423,10.4049/jimmunol.157.7.3122,other,,,J Immunol 1999 Mar 1;162(5):3105,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8816423/
+970,MED:8834856,10.1289/ehp.9610422,asthma_title,,,Environ Health Perspect 1996 Jun;104(6):610,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8834856/
+971,MED:8874281,10.1378/chest.110.4.1117,asthma_title,,,Chest 1997 Jan;111(1):259,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8874281/
+972,MED:8902473,10.1183/09031936.96.09102099,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Eur Respir J 1997 Jan;10(1):256,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8902473/
+973,MED:8939269,,other_trial,Clinical Trial|Randomized Controlled Trial,,Allergol Immunopathol (Madr) 1996 Nov-Dec;24(6):262,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8939269/
+974,MED:8970342,10.1164/ajrccm.154.6.8970342,other_trial,Clinical Trial|Randomized Controlled Trial,,Am J Respir Crit Care Med 1997 Apr;155(4):1491,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8970342/
+975,MED:8992566,,asthma_title,,,Schweiz Rundsch Med Prax 1997 Jan 14;86(3):64,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/8992566/
+976,MED:9034188,10.1038/385721a0,asthma_title,,,Nature 1997 Nov 27;390(6658):424,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9034188/
+977,MED:9087943,10.1007/pl00007563,other,,,Lung 1997;175(5):337,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9087943/
+978,MED:9105065,10.1164/ajrccm.155.4.9105065,asthma_title,,,Am J Respir Crit Care Med 1997 Aug;156(2 Pt 1):674,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9105065/
+979,MED:9105078,10.1164/ajrccm.155.4.9105078,other,,,Am J Respir Crit Care Med 1997 Aug;156(2 Pt 1):675,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9105078/
+980,MED:9105406,10.1016/s0006-2952(96)00771-x,other,,,Biochem Pharmacol 1997 Jun 15;53(12):1945,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9105406/
+981,MED:9109695,,other,,,Semin Gastrointest Dis 1997 Oct;8(4):210,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9109695/
+982,MED:9141764,,asthma_title,,,Ceylon Med J 1997 Mar;42(1):29,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9141764/
+983,MED:9158265,10.1111/j.1742-1241.1997.tb09618.x,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Br J Clin Pract 1997 Mar;51(2):124,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9158265/
+984,MED:9161933,,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Investig Allergol Clin Immunol 1998 Jan-Feb;8(1):68,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9161933/
+985,MED:9168847,10.3109/02770909709068190,asthma_title,,,J Asthma 1997;34(6):567,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9168847/
+986,MED:9193981,10.1136/emj.14.3.163,other,,,J Accid Emerg Med 1997 Jul;14(4):271,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9193981/
+987,MED:9196081,10.1164/ajrccm.155.6.9196081,asthma_title,,,Am J Respir Crit Care Med 1997 Nov;156(5):1707,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9196081/
+988,MED:9205420,10.1042/cs0920593,other,,,Clin Sci (Colch) 1997 Dec;93(6):611,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9205420/
+989,MED:9212027,10.1016/s0091-6749(97)70041-1,other,,,J Allergy Clin Immunol 1997 Oct;100(4):510,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9212027/
+990,MED:9212028,,other,,,Otolaryngol Head Neck Surg 1997 Sep;117(3 Pt 1):187,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9212028/
+991,MED:9229050,10.1136/jech.51.3.233,asthma_title,,,J Epidemiol Community Health 1998 May;52(5):340,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9229050/
+992,MED:9231490,,asthma_title,,,Br J Gen Pract 1997 Aug;47(421):529,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9231490/
+993,MED:9232036,10.1001/archpedi.1997.02170440010002,other,,,Arch Pediatr Adolesc Med 1997 Oct;151(10):988,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9232036/
+994,MED:9245948,10.1136/oem.54.6.416,other,,,Occup Environ Med 1997 Sep;54(9):696,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9245948/
+995,MED:9245948,10.1136/oem.54.6.416,other,,,Occup Environ Med 1998 Apr;55(4):288,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9245948/
+996,MED:9257788,10.1016/s0091-6749(97)70195-7,asthma_title,,,J Allergy Clin Immunol 1997 Nov;100(5):720,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9257788/
+997,MED:9351593,10.1164/ajrccm.156.4.12tac-10,asthma_title,,,Am J Respir Crit Care Med 1998 Feb;157(2):671,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9351593/
+998,MED:9358137,10.1056/nejm199711133372001,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,N Engl J Med 1998 Jan 8;338(2):139,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9358137/
+999,MED:9363112,,asthma_title,,,Curr Opin Pulm Med 1996 May;2(3):259,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9363112/
+1000,MED:9378842,10.1002/j.1552-4604.1997.tb04357.x,other,,,J Clin Pharmacol 1997 Nov;37(11):1000,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9378842/
+1001,MED:9395603,10.1089/acm.1995.1.57,other,,,J Altern Complement Med 1995 Summer;1(2):219,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9395603/
+1002,MED:9396652,10.1001/jama.1997.03550220113015,other,,,JAMA 1998 Jun 10;279(22):1788,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9396652/
+1003,MED:9396981,10.1016/s1081-1206(10)63043-8,asthma_title,,,Ann Allergy Asthma Immunol 1998 Aug;81(2):126,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9396981/
+1004,MED:9404326,10.1136/oem.54.10.762,asthma_title,,,Occup Environ Med 1997 Dec;54(12):895,1,pmcid_lead_only,,,,,,PMC:PMC1128971,PMC:PMC1128971,https://pubmed.ncbi.nlm.nih.gov/9404326/
+1005,MED:9416528,,asthma_title,,,H Unvestug Allergol Clin Immunol 1998 Jan-Feb;8(1):68,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9416528/
+1006,MED:9432408,10.1111/j.1440-1843.1996.tb00012.x,other,,,Respirology 1996 Jun;1(2):152,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9432408/
+1007,MED:9438487,10.1016/s0091-6749(97)70274-4,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1998 Jun;101(6 Pt 1):792,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9438487/
+1008,MED:9463657,10.1016/s0035-9203(97)90010-9,asthma_title,,,Trans R Soc Trans R Soc Trop Med Hyg 1997 Nov-Dec;91(6):728,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9463657/
+1009,MED:9463800,10.1159/000022782,other,,,Hum Hered 1998 Mar-Apr;48(2):91,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9463800/
+1010,MED:9467413,,asthma_title,,,J Allergy Clin Immunol 1998 Apr;101(4 Pt 1):456,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9467413/
+1011,MED:9506248,10.2165/00003495-199855020-00016,asthma_title,,,Drugs 1998 Apr;55(4):517,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9506248/
+1012,MED:9506490,10.1016/s0196-0644(98)70343-9,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,Ann Emerg Med 1998 Jun;31(6):795,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9506490/
+1013,MED:9519652,10.1016/s1086-5802(16)30233-9,asthma_title,,,J Am Pharm Assoc (Wash) 1997 Sep-Oct;NS37(5):484,1,nonstandard_locator,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9519652/
+1014,MED:9563382,10.2106/00004623-199804000-00009,other,,,J Bone Joint Surg Am 1999 Feb;81(2):296,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9563382/
+1015,MED:9564797,10.1016/s0091-6749(98)70353-7,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Allergy Clin Immunol 1998 Sep;102(3):511,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9564797/
+1016,MED:9564817,10.1016/s0091-6749(98)70369-0,asthma_title,,,J Allergy Clin Immunol 1998 Sep;102(3):448,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9564817/
+1017,MED:9564978,10.1016/s1081-1206(10)62973-0,asthma_title,,,Ann Allergy Asthma Immunol 1998 Aug;81(2):126,2,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9564978/
+1018,MED:9615559,,other,,,J Am Osteopath Assoc 1998 Dec;98(12):676,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9615559/
+1019,MED:9623112,,asthma_title,,,Ned Tijdschr Geneeskd 1998 Apr 4;142(14):824,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9623112/
+1020,MED:9624297,10.1136/thx.53.2.117,other,,,Thorax 1999 Apr;54(4):366,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9624297/
+1021,MED:963870,10.1111/j.1365-2222.1976.tb01923.x,asthma_title,,,Clin Allergy 1990 Nov;20(6):727-8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/963870/
+1022,MED:9654257,10.1016/s0140-6736(97)11419-2,asthma_title_trial,,NCT02558127,Lancet 1998 Oct 10;352(9135):1230,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9654257/
+1023,MED:9672866,,asthma_title,,,Med Clin (Barc) 1998 Nov 21;111(17):662,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9672866/
+1024,MED:9673591,,asthma_title,,,J Allergy Clin Immunol 1998 Aug;102(2):264,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9673591/
+1025,MED:9673591,,asthma_title,,,J Allergy Clin Immunol 1998 Sep;102(3):413,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9673591/
+1026,MED:9677605,10.1111/j.1399-3038.1998.tb00309.x,asthma_title,,,Pediatr Allergy Immunol 1998 Aug;9(3):169,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9677605/
+1027,MED:9693274,10.1159/000023953,asthma_title,,,Int Arch Allergy Immunol 1999 May;119(2):37,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9693274/
+1028,MED:9731038,10.1164/ajrccm.158.3.9711092,asthma_title,,,Am J Respir Crit Care Med 1998 Nov;158(5 Pt 1):1692,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9731038/
+1029,MED:9752839,10.1016/s0140-6736(05)61538-3,asthma_title,,,Lancet 1998 Nov 21;352(9141):1712,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9752839/
+1030,MED:9774870,,other,,,Pneumologie 1998 Oct;52(10):540,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9774870/
+1031,MED:9789513,,asthma_title_trial,Clinical Trial|Randomized Controlled Trial,,J Fam Pract 1999 Jan;48(1):67,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9789513/
+1032,MED:9802957,10.1006/pupt.1998.0110,other,,,Pulm Pharmacol Ther 1998 Apr-Jun;11(2-3):243,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9802957/
+1033,MED:9821944,10.1097/00005650-199811000-00006,asthma_title,,,Med Care 2000 Aug;38(8):880-5,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9821944/
+1034,MED:9850610,10.1016/s0165-6147(98)01261-9,other,,,Trends Pharmacol Sci 1999 Jan;20(1):8,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9850610/
+1035,MED:9895400,10.1056/nejm199901213400306,asthma_title,,,N Engl J Med 1999 Feb 25;340(8):663,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9895400/
+1036,MED:9895400,10.1056/nejm199901213400306,asthma_title,,,N Engl J Med 1999 Nov 18;341(21):1632,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9895400/
+1037,MED:9919959,10.1016/s0731-7085(98)00264-7,other,,,J Pharm Biomed Anal 1999 Sep;20(5):829,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9919959/
+1038,MED:9926137,10.1016/s0954-6111(98)90225-6,other,,,Respir Med 1999 Mar;93(3):224,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9926137/
+1039,MED:9950442,10.1016/s0140-6736(98)06128-5,asthma_title,,,Lancet 1999 Feb 27;353(9154):758,1,no_local_match,,,,,,,,https://pubmed.ncbi.nlm.nih.gov/9950442/

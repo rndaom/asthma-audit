@@ -1,0 +1,94 @@
+{
+  "broad": {
+    "pages": 275,
+    "records": 275000,
+    "uncompressed_sha256": "40d0b9893a45c418d4a19679483cb8ba196c9ccf06cb74a7986b698fa7a6a9be"
+  },
+  "by_status": {
+    "citation_only_candidate": 12,
+    "doi_in_reference": 19,
+    "keyed_duplicate": 6,
+    "linked_metadata": 7,
+    "no_local_match": 940,
+    "nonstandard_locator": 16,
+    "pmcid_lead_only": 12,
+    "title_and_citation": 17
+  },
+  "direct": {
+    "pages": 225,
+    "records": 223698,
+    "uncompressed_sha256": "7c1ebbf0ebce365a4d4cb98841af90e2503fe98bfd852b8b69d3b00cf831a00d"
+  },
+  "distinct_reference_texts": 998,
+  "inputs_sha256": {
+    "data/direct/index-0000.csv": "bf10671d7573b63f8da6c9d46e3079444c1a747518c64660b18247c2ce6e601d",
+    "data/direct/index-0025.csv": "9563047228ada05a26028a84c84dfd71a3c1466a09184187983239c50440fb3a",
+    "data/direct/index-0050.csv": "a32627a53bbb4a4370f784fd28e364314748a3d00cdea57220b8cfab3ad18fba",
+    "data/direct/index-0075.csv": "25573f4e01b9e8843f24b707c6a73cda6484d80a042efe6403f3485415950ce6",
+    "data/direct/index-0100.csv": "725290b49f2c2c1ab8ac013d413cd6227341ed97e3530a30f37e6426e26ba1bf",
+    "data/direct/index-0125.csv": "db75d9e24406bad2ef2c3050c0df6454427dfaf2cbed7aba91e39972f30cbcc7",
+    "data/direct/index-0150.csv": "1ec68c6f2fc8fb61d3a63351684f8ec402ea2b129d5cf21ff7a55045d56ad72b",
+    "data/direct/index-0175.csv": "259bee1c8af2c5a8e8435604e7499eeb040879291c8c9ba417e7a3d9d324ca51",
+    "data/direct/index-0200.csv": "097d3453338788e90ce520f6149ef34e4ae45b8becebb675fee394eaf4428ec1",
+    "research/notices/extension/ext_broad_part3_audit.csv": "0b4190cec34fe33cf7f2383af3e0fbf26f8cd7b3fda7af4f07a57fcad64406b0",
+    "research/notices/extension/ext_direct_audit.csv": "274c84d983bd09ee33c5c158bd2a51499cf70687095e20c4183c5ce81e122e18",
+    "research/notices/reconciliation/reconciliation_master.csv": "30ca282d1e83677f5e30189817c6841eccaae8e7626d755c43bcfc89fd09ba06",
+    "research/registries/links.csv": "bdce74480fd58924486f6287a3a2ddf7dd36bcc6803345e4125bbd7af5bac5dd",
+    "research/relations/actions.csv": "7998fcb08008d5a39d95eb6565c01614ef742fccef33e41f40f7c886fbe4845d",
+    "research/relations/unresolved.csv": "b7577d183da6bcdfc01262a0502ddb48cad2b2fa6d3ab48fe121c93ffb6feaff"
+  },
+  "priority": {
+    "asthma_title": {
+      "by_status": {
+        "citation_only_candidate": 10,
+        "doi_in_reference": 15,
+        "keyed_duplicate": 1,
+        "linked_metadata": 5,
+        "no_local_match": 429,
+        "nonstandard_locator": 6,
+        "pmcid_lead_only": 7,
+        "title_and_citation": 13
+      },
+      "rows": 486,
+      "targets": 465
+    },
+    "asthma_title_trial": {
+      "by_status": {
+        "citation_only_candidate": 1,
+        "linked_metadata": 2,
+        "no_local_match": 118,
+        "nonstandard_locator": 1,
+        "pmcid_lead_only": 4,
+        "title_and_citation": 4
+      },
+      "rows": 130,
+      "targets": 127
+    },
+    "other": {
+      "by_status": {
+        "doi_in_reference": 4,
+        "keyed_duplicate": 5,
+        "no_local_match": 358,
+        "nonstandard_locator": 9,
+        "pmcid_lead_only": 1
+      },
+      "rows": 377,
+      "targets": 368
+    },
+    "other_trial": {
+      "by_status": {
+        "citation_only_candidate": 1,
+        "no_local_match": 35
+      },
+      "rows": 36,
+      "targets": 34
+    }
+  },
+  "pubmed": {
+    "files": 99,
+    "records": 3742,
+    "sha256": "4838b87d7f429cff9897828bb3472428e327c7de2b896a25cd947db880abec06"
+  },
+  "references": 1029,
+  "targets": 994
+}
