@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import io
+import json
 import re
 import sys
 from collections import Counter, defaultdict
@@ -57,10 +58,15 @@ def join():
             if key:
                 by_key[key].add((r["source"], r["doi"]))
     output = []
-    for index, last, expected in [("direct", 200, 223698), ("broad", 275, 299986)]:
+    direct_summary = json.loads((root / "data" / "direct" / "summary.json").read_text()) if (root / "data" / "direct" / "summary.json").exists() else {}
+    broad_summary = json.loads((root / "data" / "broad" / "summary.json").read_text()) if (root / "data" / "broad" / "summary.json").exists() else {}
+    configs = [
+        ("direct", direct_summary.get("unique_records", 223698)),
+        ("broad", broad_summary.get("unique_records", 733039)),
+    ]
+    for index, expected in configs:
         count = 0
-        for part in range(0, last + 1, 25):
-            path = root / "data" / index / f"index-{part:04}.csv"
+        for path in sorted((root / "data" / index).glob("index-*.csv")):
             with path.open() as handle:
                 for r in csv.DictReader(handle):
                     count += 1
@@ -70,9 +76,9 @@ def join():
                         pair = source, ref
                         via = "+".join(k for k, ids in [("doi", a), ("pmcid", b)] if pair in ids)
                         output.append(dict(index=index, source=source, ref=ref, via=via,
-                                           **{key:r[key] for key in ("id", "doi", "pmcid", "match", "notice")}, database=r["source"]))
+                                           **{key: r[key] for key in ("id", "doi", "pmcid", "match", "notice")}, database=r["source"]))
         if count != expected:
-            raise ValueError((index, count))
+            raise ValueError((index, count, expected))
         print(index, count)
     save("hits.csv", "index source ref via database id doi pmcid match notice", output)
 
