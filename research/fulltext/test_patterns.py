@@ -46,6 +46,12 @@ class Patterns(unittest.TestCase):
     def test_signs(self):
         self.assertEqual([patterns.number(x) for x in ('-.250','+.000','-0','007.50')],['-0.25','0','0','7.5'])
 
+    def test_non_ascii_digits_ignored(self):
+        base = patterns.scan(doc(self.values), True)['signatures'][0]
+        mixed = list(self.values)
+        mixed[0] = mixed[0] + ' ١٢.٥ １.５'
+        self.assertEqual(patterns.scan(doc(mixed), True)['signatures'][0], base)
+
 
 class CrossDocument(unittest.TestCase):
     def test_grouping_ignores_repeated_versions_without_second_document(self):

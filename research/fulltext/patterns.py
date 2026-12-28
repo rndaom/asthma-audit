@@ -3,7 +3,7 @@ from collections import Counter
 from hashlib import sha256
 import re
 
-_VALUE = re.compile(r'(?<![a-zA-Z0-9_.])([+-]?(?:\d{1,9}(?:\.\d{1,10})?|\.\d{1,10}))(?![a-zA-Z0-9_.])')
+_VALUE = re.compile(r'(?<![a-zA-Z0-9_.])([+-]?(?:\d{1,9}(?:\.\d{1,10})?|\.\d{1,10}))(?![a-zA-Z0-9_.])', re.ASCII)
 _INDIVIDUAL = re.compile(
     r'\b(?:patient|subject|participant|individual|case|person|child|donor|proband)\s*'
     r'(?:#|no\.?\b|number\b|id\b|identifier\b|\d+\b|[a-z]\b)|'
