@@ -1,0 +1,114 @@
+{
+  "mode": "self_contained_offline",
+  "pmc12763992": {
+    "meta": {
+      "pmid": "41299451",
+      "doi": "10.1186/s12890-025-04044-7",
+      "journal": "BMC Pulmonary Medicine",
+      "year": 2025,
+      "sha256": "c977e1482001c716f72acb2a0794abab33b962a8d27d0ea91be7b70abdd20af0",
+      "discovery_versions_csv": "1",
+      "in_discovery_current_csv": false,
+      "pubmed_notices": [],
+      "crossref_updated_by": null,
+      "pubmed_citedin_n": 5,
+      "crossref_cited_by": 6
+    },
+    "analysis": {
+      "rows": 12,
+      "raw_or_crs_switch_vs_cont": 2.7444,
+      "raw_or_np_switch_vs_cont": 2.7273,
+      "minus_b_rows": [
+        "CRS (ref: absent)",
+        "NP (ref: absent)",
+        "FVC (L)",
+        "FEV1 (L)"
+      ],
+      "plus_b_rows": [
+        "Gender (Ref: female)",
+        "BiologicTime",
+        "BEC",
+        "Exacerbation",
+        "Hospitalisations",
+        "FEV1 (L)",
+        "BEC",
+        "Exacerbation"
+      ],
+      "prose_terminology_note": "Results prose reads OR 18.2 as an approximately 18-fold decrease in switching likelihood; strictly, odds ratios describe relative odds rather than absolute probability/likelihood, and observational associations are not causal effects."
+    }
+  },
+  "pmc12634400": {
+    "meta": {
+      "pmid": "41278227",
+      "doi": "10.3389/falgy.2025.1691886",
+      "journal": "Frontiers in Allergy",
+      "year": 2025,
+      "sha256": "6f0a0d134ba021837176414c87af9f4e2ccdb4cb990c64b06c2993bb2c757ef9",
+      "discovery_versions_csv": "1",
+      "in_discovery_current_csv": false,
+      "pubmed_notices": [],
+      "crossref_updated_by": null,
+      "pubmed_citedin_n": 1,
+      "crossref_cited_by": 3
+    },
+    "analysis": {
+      "rows": 7,
+      "k10_rounding_vs_truncation": {
+        "Monocyte": {
+          "OR_10x": 1.034,
+          "round2": 1.03,
+          "trunc2": 1.03,
+          "reported": 1.03,
+          "implied_k_OR": 8.85
+        },
+        "PLT": {
+          "OR_10x": 1.0411,
+          "round2": 1.04,
+          "trunc2": 1.04,
+          "reported": 1.04,
+          "implied_k_OR": 9.74
+        },
+        "NER": {
+          "OR_10x": 1.0798,
+          "round2": 1.08,
+          "trunc2": 1.07,
+          "reported": 1.07,
+          "implied_k_OR": 8.82,
+          "note": "1.00770^10=1.0798 rounds to 1.08 (not 1.07); 1.07 matches 2-dp truncation."
+        }
+      },
+      "ner_wald_scale_invariance": {
+        "assumption": "Symmetric log-scale Wald (normal) 95% CI; profile-likelihood/exact/score tests can differ slightly.",
+        "z_ci": 1.091,
+        "z_ci_half_ulp_range": "1.083-1.098",
+        "p_ci": 0.2755,
+        "p_ci_half_ulp_range": "0.2724-0.2786",
+        "p_table4_reported": 0.04,
+        "p_table3_bivariate": 0.04,
+        "ci_1x_spans_null": true,
+        "ci_10x_spans_null": true
+      }
+    }
+  },
+  "citing_paper_check_pmid_42027631": {
+    "pmid": "42027631",
+    "pmcid": "PMC13099925",
+    "doi": "10.3389/falgy.2026.1789783",
+    "journal": "Frontiers in Allergy",
+    "year": 2026,
+    "title": "Impact of sputum neutrophilia on the efficacy of biologics in severe asthma",
+    "cites_pmc12763992": {
+      "ref_label": "3",
+      "section": "Introduction",
+      "relies_on_flagged_table_numbers": false,
+      "context_paraphrase": "Qualitative background only: states high blood eosinophils and exacerbations characterize patients switching from omalizumab to anti-IL-5/IL-5R therapy; does not cite Table 3 ORs/CIs."
+    },
+    "cites_pmc12634400": {
+      "ref_label": "32",
+      "section": "Discussion",
+      "relies_on_flagged_table_numbers": false,
+      "context_paraphrase": "Qualitative comparison only: states persistent elevated blood neutrophils after biologic therapy associate with poor control and exacerbation risk; does not cite Table 4 ORs, CIs, or NER p=0.04."
+    }
+  },
+  "checked_date": "2026-12-28"
+}
