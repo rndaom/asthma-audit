@@ -1,0 +1,14 @@
+study_label,pmid,doi,role,pub_year,journal,pubmed_comments_corrections,crossref_updates,crossref_cited_by,openalex_cited_by,openalex_is_retracted,pubmed_cited_in,access_notes,access_date
+PMC12133172,40460338,10.1371/journal.pone.0325150,review,2025,PLoS One,none,none,2,4,False,0,OpenAlex citing-works list HTTP 429; aggregate counts retrieved HTTP 200,2026-12-28
+Kim 2024/2025,39608752,10.1016/j.jaip.2024.11.013,primary_included,2025,J Allergy Clin Immunol Pract,none,none,13,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Chen 2024,39182318,10.1016/j.psychres.2024.116087,primary_included,2024,Psychiatry Res,none,none,4,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Hoffman 2022,36552062,10.3390/brainsci12121602,primary_included,2022,Brain Sci,none,none,12,NA,NA,NA,PMC9775696 full XML + PubMed + CrossRef HTTP 200,2026-12-28
+Huh 2021,33418459,10.1016/j.psychres.2020.113694,primary_included,2021,Psychiatry Res,none,none,12,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Bolton 2015,25032807,10.1017/S0033291714001639,primary_included,2015,Psychol Med,none,none,94,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Crawford 2015,25596956,10.1016/j.psychres.2014.12.012,primary_included,2015,Psychiatry Res,none,none,8,NA,NA,NA,PMC4326175 full XML + PubMed + CrossRef HTTP 200,2026-12-28
+Crump 2014,23611178,10.1017/S0033291713000810,primary_included,2014,Psychol Med,none,none,185,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Singhal 2014,24526464,10.1177/0141076814522033,primary_included,2014,J R Soc Med,none,none,254,NA,NA,NA,PMC4023515 full HTML + PubMed + CrossRef HTTP 200,2026-12-28
+Schumock 2012,22698520,10.1016/j.jaci.2012.04.035,primary_included,2012,J Allergy Clin Immunol,none,none,57,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Christiansen 2012,20947873,10.1136/jech.2009.103887,primary_included,2012,J Epidemiol Community Health,none,none,38,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Kuo 2010,20634368,10.1176/appi.ajp.2010.09101455,primary_included,2010,Am J Psychiatry,CommentIn:20826851,none,83,NA,NA,NA,PubMed XML + CrossRef HTTP 200,2026-12-28
+Goodwin 2005,15798135,10.2105/AJPH.2003.019109,primary_included,2005,Am J Public Health,none,none,92,NA,NA,NA,PMC1449246 full HTML + PubMed + CrossRef HTTP 200,2026-12-28
