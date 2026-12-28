@@ -1,0 +1,13 @@
+review_id,doi,outcome,scenario,metric,k,model,reported_est,reported_ci_lo,reported_ci_hi,recalc_est,recalc_ci_lo,recalc_ci_hi,i2_pct,tau2,p_value
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),As printed (k=9 rows; 3 trials repeated across W4/12/24/52),MD (L),9,FE,0.15,0.12,0.17,0.147,0.122,0.172,19.8,0.00000,0
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),As printed (k=9 rows; 3 trials repeated across W4/12/24/52),MD (L),9,REML,0.15,0.12,0.17,0.152,0.117,0.187,19.8,0.00087,0
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),"Unique trials at W52 only (k=3: PATHWAY, NAVIGATOR, SOURCE)",MD (L),3,FE,0.15,0.12,0.17,0.159,0.105,0.213,11.8,0.00000,8.583e-09
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),"Unique trials at W52 only (k=3: PATHWAY, NAVIGATOR, SOURCE)",MD (L),3,REML,0.15,0.12,0.17,0.177,0.081,0.272,11.8,0.00278,0.0002886
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),Unique trials at W24 (PATHWAY/NAVIGATOR) + W52 (SOURCE) (k=3),MD (L),3,FE,0.15,0.12,0.17,0.196,0.150,0.241,0.0,0.00000,0
+PMC9680989,10.2147/JAA.S378062,Fig 3: Change in FEV1 (L),Unique trials at W24 (PATHWAY/NAVIGATOR) + W52 (SOURCE) (k=3),MD (L),3,REML,0.15,0.12,0.17,0.196,0.150,0.241,0.0,0.00000,0
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,As printed (k=8 rows; PATHWAY repeated 7x + CASCADE),Rate Ratio,8,FE,0.60,0.51,0.70,0.598,0.514,0.696,0.0,0.00000,2.505e-11
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,As printed (k=8 rows; PATHWAY repeated 7x + CASCADE),Rate Ratio,8,REML,0.60,0.51,0.70,0.598,0.514,0.696,0.0,0.00000,2.505e-11
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,Deduplicated: 1 PATHWAY overall (ref 15) + CASCADE (k=2),Rate Ratio,2,FE,0.60,0.51,0.70,0.614,0.458,0.825,0.0,0.00000,0.001198
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,Deduplicated: 1 PATHWAY overall (ref 15) + CASCADE (k=2),Rate Ratio,2,REML,0.60,0.51,0.70,0.614,0.458,0.825,0.0,0.00000,0.001198
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,Deduplicated: 1 PATHWAY 210mg (ref 15) + CASCADE (k=2),Rate Ratio,2,FE,0.60,0.51,0.70,0.569,0.390,0.832,20.7,0.00000,0.00364
+PMC9680989,10.2147/JAA.S378062,Fig 4: Exacerbation rate ratio,Deduplicated: 1 PATHWAY 210mg (ref 15) + CASCADE (k=2),Rate Ratio,2,REML,0.60,0.51,0.70,0.579,0.374,0.897,20.7,0.02236,0.01439
