@@ -52,7 +52,7 @@ Raw candidate links must not be conflated with confirmed post-retraction citatio
 | `reference_only` (paywalled / restricted body — acknowledgment **unascertainable**) | 560 | 55.6% | — |
 | `index_only` *(unverified candidate — NOT a verified citation; acknowledgment **unascertainable**)* | 242 | 24.0% | — |
 
-### 2.1 Separate Context-Review Layer for Primary `supporting_text` Rows (`n = 201`)
+### Context review of the 201 provisional text matches
 
 Because automated XML parsers defaulted non-critical full-text mentions to `supporting_text`, all **201** primary confirmed `supporting_text` rows were re-reviewed individually against cached PMC XMLs using a 6-label taxonomy (merged table: [`supporting_text_context_review.csv`](supporting_text_context_review.csv); all summaries non-verbatim and ≤127 characters; original heuristic labels preserved in `downstream_master_citations.csv`).
 
@@ -72,8 +72,11 @@ SR/MA subset inside the 201 reviewed rows (`n=17` edges, `16` distinct DOIs): `p
 - **`EXC-031` (`PMC6867319`, external):** Cites two retracted ORI-linked Potts-Kant papers together without disclosing either retraction.
 
 **What can be counted.** Of the 206 initial text classifications, two have a reference but no attributable text. The remaining 204 links span 201 works. Three links were classified as explicitly critical. This search cannot establish that every other citing paper failed to mention retraction. Of 77 links with affirmative context, three cite the notice DOI. A 74-link subset excludes these three. This classification describes what a paper said, without judging whether its conclusions depend on that statement.
-**Systematic reviews / meta-analyses / position papers (primary confirmed `n = 38` review-citation edges, `37` distinct citing review works; raw `42` edges):** `quantitatively_pooled` = **1**, `supporting_text` = **17** (16 affirmative + 1 explicit exclusion `IDX-112-C010`; note `10.7759/cureus.71052` / `PMC11541161` accounts for **2** edges across `IDX-145` and `IDX-148`, so distinct citing review works = **37**), `critical_mention` = **1**, `reference_only` = **14**, `index_only` = **5**.
+
+**Systematic reviews / meta-analyses / position papers (timing-screened `n = 38` review-citation edges, `37` distinct citing review works; raw `42` edges):** `quantitatively_pooled` = **1**, `supporting_text` = **17** (16 affirmative + 1 explicit exclusion `IDX-112-C010`; note `10.7759/cureus.71052` / `PMC11541161` accounts for **2** edges across `IDX-145` and `IDX-148`, so distinct citing review works = **37**), `critical_mention` = **1**, `reference_only` = **14**, `index_only` = **5**.
+
 **Same-year / same-month timing audit (`effective_timing` across 1,069 raw candidate links):** Of `146` rows initially tagged `same_year_post_notice`, **143** are strictly confirmed after the notice date (`strict_post_year` = **882**, total timing-confirmed raw = **1,025**), while **3** self-notice rows are reclassified `same_month_date_uncertain` (`EXC-003`: `2017-12` vs `2017-12-01`; `EXC-017`: `2016-04-01` vs `2016-04-01`; `EXC-035`: `2016-03-01` vs `2016-03-01`), joining `33` `unknown_notice_date` (`EXT-051`) and `8` `same_year_date_uncertain` (`44` total uncertain-timing raw rows; zero impact on the `1,008` primary confirmed set because those 3 were already excluded as exact self-notices).
+
 **Overlap with 5-seed baseline (`research/citations/inventory.csv`):** Three `IDX-112` citing works overlap with earlier 5-seed baseline rows (`IDX-112-C008` = `H4`, `10.1002/14651858.cd010391.pub2`, Cochrane `retraction_recognized`; `IDX-112-C035` = `H6`, `10.29262/ram.v65i1.306`, newly resolved `supporting_text`; `IDX-112-C055` = `H8`, `10.14238/sp16.6.2015.416-20`, `supporting_text`). Do not double-count these 3 citing works when aggregating across phases.
 
 ---
@@ -81,11 +84,11 @@ SR/MA subset inside the 201 reviewed rows (`n=17` edges, `16` distinct DOIs): `p
 ## 2. Classification Definitions & Key Distinctions
 
 - **`supporting_text`** is a first-pass text match. For the 201 included links use the separate [context review](supporting_text_context_review.csv) to distinguish specific support, grouped citations, neutral descriptions, methods and exclusions.
-- **`supporting_text` (`n=201` confirmed; `206` raw):** Public full text uses the retracted paper affirmatively to support a scientific, clinical, or narrative claim (including unpooled Table 1 inclusions) without mentioning retraction.
+- **`quantitatively_pooled`** indicates that the review combined numerical data from the retracted article in a pooled estimate. The one identified example involves a consent-related retraction.
 - **`methods_only` (`n=1` confirmed):** Retracted paper cited solely to adopt a questionnaire, assay, or methodological protocol without reporting its retraction.
 - **`critical_mention` (`n=3` confirmed; `5` raw):** Explicitly acknowledges retraction, compromised validity, or bias correction (`EPI-C0166`, `PREC-0206`, `EXC-119`). Of the other 2 raw rows, `EXC-040` is excluded as `EXT-032`'s own Hindawi retraction notice (`IDX-172`), and `EXC-115` cites the 2021 replacement notice (`EXT-057`) rather than the retracted 2019 article.
 - **`reference_only` (`n=560` confirmed; `576` raw):** Exact seed DOI/citation verified in the citing article's Crossref or PMC reference list, but body-text context could not be retrieved due to paywalls or restricted PMC stubs. Does **not** establish affirmative citation or non-acknowledgment (unascertainable).
-- **`index_only` (`n=242` confirmed; `278` raw):** Reported as a citing edge by a bibliographic index (OpenAlex, Semantic Scholar, OpenCitations, or PubMed `elink`), without open full text or Crossref reference-array confirmation.
+- **`index_only` (`n=242` retained candidates; `278` raw):** Reported as a citing edge by a bibliographic index (OpenAlex, Semantic Scholar, OpenCitations, or PubMed `elink`), without open full text or Crossref reference-array confirmation.
 - **`link_disputed` (`n=2` raw, excluded from primary confirmed):** Seed DOI/PMID/author+year absent from the citing article's full PMC reference list despite an upstream index citation edge (`IDX-013-C011` `PMC12525747`, `IDX-105-C005` `PMC10626048`).
 
 ---

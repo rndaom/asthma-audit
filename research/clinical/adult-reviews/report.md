@@ -87,14 +87,14 @@ Automated reference-list cross-check: all 72 downloaded XMLs were checked by DOI
 - Raising e to the printed rounded logarithm instead of raising 10 reproduces each displayed estimate. QUEST 200 mg illustrates the consequence. A rate ratio of 0.523 appears as 0.76. The precise data-entry process is unknown.
 - The reported standard errors cannot all be reconstructed from the trial intervals. Changing the base alone will not recover the weights.
 - **Sensitivity analyses.** These alternative pools also change the included comparisons and standard errors. Differences from the published estimate cannot be attributed entirely to the logarithm base.
-       - **Phase 3 only (`QUEST 200/300 mg + VENTURE`, `k=3`):** FE-IV / DL / REML = **`0.515 [0.442, 0.601]`** (`I^2 = 0.0%`); **REML-HKSJ = `0.515 [0.367, 0.723]`**.
-       - **Deduplicated (`Phase 3 + Wenzel 2016 300 mg q2w`, `k=4`):** FE-IV / DL / REML = **`0.500 [0.430, 0.580]`** (`I^2 = 24.0%`); **REML-HKSJ = `0.500 [0.378, 0.660]`**.
-       - *(For reference, as-printed `log10` values shift only slightly on deduplication: `0.727 [0.669, 0.790]` -> `0.734 [0.674, 0.799]` excl. Weinstein -> `0.747 [0.674, 0.828]` Phase 3 only.)*
-       - Fig 10 adverse events shift from MH-RR `0.997 [0.960, 1.036]` to `0.989 [0.950, 1.029]`.
-     - **Note on primary label:** Primary trials report annualized rate ratios (ARR), labeled `Risk Ratio` in `PMC6544936`.
-     - *(Caveat: `Weinstein 2018` g1/g2 rows `-0.70`/`-0.31` map via `10^x` to `0.200`/`0.490`, consistent with `log10`, though the post-hoc subgroup table was not directly retrieved from CT.gov.)*
+  - **Phase 3 only (`QUEST 200/300 mg + VENTURE`, `k=3`):** FE-IV / DL / REML = **`0.515 [0.442, 0.601]`** (`I^2 = 0.0%`); **REML-HKSJ = `0.515 [0.367, 0.723]`**.
+  - **Deduplicated (`Phase 3 + Wenzel 2016 300 mg q2w`, `k=4`):** FE-IV / DL / REML = **`0.500 [0.430, 0.580]`** (`I^2 = 24.0%`); **REML-HKSJ = `0.500 [0.378, 0.660]`**.
+  - *(For reference, as-printed `log10` values shift only slightly on deduplication: `0.727 [0.669, 0.790]` -> `0.734 [0.674, 0.799]` excl. Weinstein -> `0.747 [0.674, 0.828]` Phase 3 only.)*
+  - Fig 10 adverse events shift from MH-RR `0.997 [0.960, 1.036]` to `0.989 [0.950, 1.029]`.
+- **Note on primary label:** Primary trials report annualized rate ratios (ARR), labeled `Risk Ratio` in `PMC6544936`.
+
   5. **Inverted x-axis labels** in Figs 3 and 8 (`Favours [dupilumab]` printed on `<0` left side for positive FEV1/AQLQ outcomes) and **figure-numbering mismatch** (Results text cites Fig 9 for AQLQ, which is Fig 8).
-- **Caveat:** Converting `SE * sqrt(n)` for `Wenzel 2016` (pooled across 4 active dose arms) is an approximation; direction and clinical benefit of dupilumab are unchanged by these errors, while standardized magnitudes were overstated ~5x–20x. Ordinary explanation: routine extraction confusion between NEJM/Lancet reported SEs and RevMan SD input fields, plus failure to link secondary post-hoc publications via NCT identifier.
+- **Limits.** Converting standard errors to SDs is approximate for adjusted means and combined dose arms. The trial results still favor dupilumab for exacerbation rate in these comparisons. The [later review calculation](../dupilumab-citations/README.md) checks what happens when the disputed result is removed from a broader synthesis.
 
 ### 2.2 PMC9680989 (Biologics — Tezepelumab): Repeated-measures and post-hoc cohort duplication
 
