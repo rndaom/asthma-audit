@@ -1,0 +1,103 @@
+pmid,batch,status,pmcid,year,language,title_term,abstract_term,subject_term,trial,action,nct_ids,ratio,count,partition,probability,signed,significance,flags,query_type,doi,pub_types,mesh,expected_targets,matched_targets
+1436253,0,abstract,,1992,ger,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|English Abstract|Journal Article,Status Asthmaticus,,
+1471778,0,no_abstract,,1992,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,,Retraction Notice,,1324627,1324627
+1555439,0,abstract,,1992,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1378/chest.101.4.1154,Case Reports|Journal Article,Status Asthmaticus,,
+1555448,0,abstract,,1992,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1378/chest.101.4.1176,Case Reports|Journal Article,Status Asthmaticus,,
+1687424,0,abstract,,1991,fre,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,English Abstract|Journal Article,Status Asthmaticus,,
+1812567,0,no_abstract,,1991,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+1864119,0,abstract,,1991,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1378/chest.100.2.445,Journal Article,Status Asthmaticus,,
+2255663,0,abstract,,1990,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1111/j.1600-0773.1990.tb00796.x,Comparative Study|Journal Article,Status Asthmaticus,,
+2709567,0,no_abstract,,1989,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Journal Article,Status Asthmaticus,,
+3157235,0,no_abstract,,1985,rus,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+3329979,0,no_abstract,,1987,chi,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article|Review,Status Asthmaticus,,
+3595240,0,no_abstract,,1987,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1378/chest.92.1.190,Letter,Status Asthmaticus,,
+3698865,0,no_abstract,,1986,ger,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1055/s-2008-1068540,Journal Article,Status Asthmaticus,,
+3773680,0,abstract,,1986,fre,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,English Abstract|Journal Article,Status Asthmaticus,,
+3994901,0,no_abstract,PMC1463816,1985,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1111/j.1365-2125.1985.tb02683.x,Case Reports|Journal Article,Status Asthmaticus,,
+5006730,0,no_abstract,,1968,ger,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Journal Article,Status Asthmaticus,,
+6164834,0,no_abstract,,1981,rus,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,English Abstract|Journal Article,Asthma,,
+6493304,0,no_abstract,,1984,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1056/nejm198411293112213,Letter,Status Asthmaticus,,
+8092439,0,abstract,,1994,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1111/j.1398-9995.1994.tb02287.x,Case Reports|Journal Article,Status Asthmaticus,,
+8256945,0,no_abstract,,1993,spa,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Editorial|Review,Status Asthmaticus,,
+8601866,0,abstract,,1996,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/00005373-199603000-00022,Case Reports|Journal Article,Status Asthmaticus,,
+8622732,0,no_abstract,,1996,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1002/(SICI)1097-4598(199604)19:4<516::AID-MUS11>3.0.CO;2-N,"Journal Article|Research Support, Non-U.S. Gov't",Status Asthmaticus,,
+9264231,0,abstract,,1997,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1177/002580249703700309,Journal Article,Status Asthmaticus,,
+9294318,0,abstract,,1997,jpn,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|English Abstract|Journal Article,Status Asthmaticus,,
+9472200,0,no_abstract,,1998,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1001/archinte.158.3.219,Case Reports|Journal Article,Status Asthmaticus,,
+10177893,0,no_abstract,,1998,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Journal Article,Status Asthmaticus,,
+10453242,0,no_abstract,,1999,rus,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+10764340,0,no_abstract,,2000,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1164/ajrccm.161.4.16147c,Comment|Letter,Status Asthmaticus,,
+10918267,0,abstract,,2000,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1002/1097-4598(200008)23:8<1270::aid-mus18>3.0.co;2-e,Journal Article,Status Asthmaticus,,
+10988082,0,no_abstract,,2000,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1164/ajrccm.162.3.retraction_a,Retraction Notice,,9655725,9655725
+10988083,0,no_abstract,,2000,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1164/ajrccm.162.3.retraction_b,Retraction Notice,,9032197,9032197
+10995157,0,no_abstract,,1999,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1046/j.1365-2044.1999.0907j.x,Case Reports|Comment|Letter,Status Asthmaticus,,
+11029129,0,no_abstract,,2000,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1046/j.1365-2346.2000.00748.x,Letter,Status Asthmaticus,,
+11188052,0,abstract,,2000,dan,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,English Abstract|Journal Article|Review,Status Asthmaticus,,
+11437880,0,no_abstract,,2001,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1046/j.1365-2346.2001.0867c.x,Comment|Letter,Status Asthmaticus,,
+11810748,0,no_abstract,,2002,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.3810/pgm.2002.01.1096,Case Reports|Journal Article,Status Asthmaticus,,
+11990946,0,no_abstract,,2002,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/00003246-200203000-00043,Editorial|Comment,Status Asthmaticus,,
+12226961,0,no_abstract,,2002,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+12797506,0,no_abstract,,2003,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1183/09031936.03.00115802,Case Reports|Letter,Status Asthmaticus,,
+14557835,0,no_abstract,,2003,por,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1590/s0021-75572003000500002,Comment|Editorial,Status Asthmaticus,,
+14557840,0,abstract,,2003,por,0,0,1,1,0,,0,0,0,0,0,0,0,subject_heading,,Clinical Trial|Comparative Study|English Abstract|Journal Article|Randomized Controlled Trial,Status Asthmaticus,,
+14997114,0,no_abstract,,2004,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+15023002,0,no_abstract,,2004,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Comment|Letter,Status Asthmaticus,,
+15074317,0,abstract,,2004,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1177/0885066603262066,Case Reports|Journal Article|Review,Status Asthmaticus,,
+15329169,0,no_abstract,,2004,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/01.PCC.0000137985.37061.0E,Comment|Comparative Study|Letter,Status Asthmaticus,,
+15929946,0,no_abstract,,2005,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1183/09031936.05.00038705,Editorial,Asthma,,
+16240745,0,no_abstract,,2005,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Journal Article|Legal Case,Status Asthmaticus,,
+16536715,0,abstract,,2006,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+16820743,0,no_abstract,,2006,fre,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Comment|Editorial,Status Asthmaticus,,
+16880057,0,abstract,,2006,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1016/j.ccm.2006.04.007,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Review",Status Asthmaticus,,
+17288729,0,abstract,,2007,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1308/135576107779398192,Journal Article,Status Asthmaticus,,
+17567366,0,no_abstract,,2007,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1111/j.1365-2044.2007.05161.x,Comment|Letter,Status Asthmaticus,,
+18055643,0,no_abstract,,2007,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1542/pir.28-12-455,Case Reports|Journal Article|Review,Status Asthmaticus,,
+18330392,0,abstract,,2008,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.7748/en2008.02.15.9.16.c8175,Journal Article,Status Asthmaticus,,
+18447148,0,no_abstract,,2008,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+18759266,0,no_abstract,,2008,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1002/art.24044,Retraction Notice,,17265502,17265502
+18938645,0,no_abstract,,2008,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,,Retraction Notice,,16478859,16478859
+19058349,0,no_abstract,PMC2633241,2008,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1111/j.1365-2249.2008.03824.x,Retraction Notice,,17437420,17437420
+19059093,0,abstract,,2008,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1016/j.emc.2008.08.002,Journal Article,Status Asthmaticus,,
+19204625,0,no_abstract,,2009,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/SMJ.0b013e318196768a,Comment|Editorial,Status Asthmaticus,,
+19238689,0,no_abstract,,2009,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,,Retraction Notice,,18327875,18327875
+19671884,0,no_abstract,,2010,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1177/0009922809342583,Case Reports|Journal Article,Status Asthmaticus,,
+20053970,0,no_abstract,,2010,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1164/ajrccm.181.2.194,Comment|Letter,Status Asthmaticus,,
+21288870,0,no_abstract,,2011,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1164/ajrccm.183.3.418,Retraction Notice,,16840747|17962642,16840747|17962642
+21822085,0,abstract,,2011,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PEC.0b013e318226df00,Case Reports|Journal Article,Status Asthmaticus,,
+21866585,0,no_abstract,,2011,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1016/j.ijcard.2011.06.057,Retraction Notice,,19464740,19464740
+22391827,0,no_abstract,,2012,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PCC.0b013e31823db213,Editorial|Comment,Status Asthmaticus,,
+22679637,0,no_abstract,,2012,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1016/j.ejphar.2012.04.003,Retraction Notice,,16469308,16469308
+22984703,0,no_abstract,,2012,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,,Retraction Notice,,20857854,20857854
+23295851,0,no_abstract,,2013,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PCC.0b013e3182677319,Letter|Comment,Status Asthmaticus,,
+23714756,0,abstract,,2013,eng,0,0,1,0,0,,0,0,0,2,0,0,0,subject_heading,10.1097/PEC.0b013e3182949042,Evaluation Study|Journal Article,Status Asthmaticus,,
+23736076,0,no_abstract,,2013,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PEC.0b013e31829662ed,Case Reports|Journal Article|Legal Case,Status Asthmaticus,,
+24133790,0,no_abstract,,2013,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,,Case Reports|Journal Article,Status Asthmaticus,,
+25530431,0,no_abstract,,2015,spa,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1016/j.redar.2014.09.010,Case Reports|Journal Article,Status Asthmaticus,,
+25647133,0,no_abstract,,2015,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PCC.0000000000000346,Editorial|Comment,Status Asthmaticus,,
+26078437,0,no_abstract,PMC5224902,2015,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1152/japplphysiol.zdg-1482-retr.2015,Journal Article|Retraction Notice,,22241062,22241062
+27350438,0,no_abstract,,2017,eng|spa,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1016/j.arbres.2016.05.008,Case Reports|Journal Article,Status Asthmaticus,,
+27789310,0,abstract,,2017,eng,0,0,1,0,0,,0,0,0,1,0,0,0,subject_heading,10.1016/j.ajog.2016.10.029,Journal Article,Status Asthmaticus,,
+28146382,0,no_abstract,,2017,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1513/AnnalsATS.201606-494CC,Case Reports|Journal Article,Status Asthmaticus,,
+29042420,0,no_abstract,,2017,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1542/peds.2017-3005,Journal Article|Retraction Notice,,28193790,28193790
+29985291,0,no_abstract,,2018,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1097/PCC.0000000000001570,Editorial|Comment,Status Asthmaticus,,
+30885298,0,no_abstract,,2019,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1016/j.antiviral.2019.02.010,Journal Article|Retraction Notice,,28356234,28356234
+31126866,0,no_abstract,,2020,spa,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1016/j.anpedi.2019.04.003,Case Reports|Journal Article,Status Asthmaticus,,
+31796505,0,no_abstract,,2020,eng,0,0,1,0,0,,0,0,0,0,0,0,0,subject_heading,10.1542/peds.2019-2524,Case Reports|Journal Article,Status Asthmaticus,,
+34037344,0,no_abstract,,2021,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.33594/000000348,Retraction Notice,,30423573,30423573
+34727432,0,no_abstract,,2021,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.33594/000000448,Retraction Notice,,30463065,30463065
+34727433,0,no_abstract,,2021,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.33594/000000449,Retraction Notice,,29949788,29949788
+37358827,0,no_abstract,,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.15586/aei.v51i3.944,Journal Article|Retraction Notice,,37169565,37169565
+37388334,0,abstract,PMC10307025,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9830847,Retraction Notice,,36845635,36845635
+37416220,0,abstract,PMC10322494,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9782054,Retraction Notice,,35082915,35082915
+37547637,0,abstract,PMC10397465,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9835238,Retraction Notice,,36043146,36043146
+37658543,0,no_abstract,,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1177/09603271231192805,Retraction Notice,,34219538,34219538
+38075733,0,abstract,PMC10700822,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9869782,Retraction Notice,,36262999,36262999
+38124924,0,abstract,PMC10732797,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9832018,Retraction Notice,,36277008,36277008
+38124979,0,abstract,PMC10732805,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1155/2023/9864531,Retraction Notice,,36158122,36158122
+38219058,0,no_abstract,,2023,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.33594/000000678,Retraction Notice,,29940571,29940571
+38491355,0,no_abstract,PMC10943871,2024,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1186/s12890-024-02963-5,Retraction Notice,,37803281,37803281
+40924190,0,no_abstract,PMC12420543,2025,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1007/s00432-025-06313-8,Journal Article|Retraction Notice,,37665406,37665406
+42204790,0,no_abstract,,2026,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1177/10815589261453801,Journal Article|Retraction Notice,,37052242,37052242
+42740362,0,no_abstract,,2026,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1080/08923973.2026.2732394,Journal Article|Retraction Notice,,31039648,31039648
+42837348,0,no_abstract,PMC13641367,2026,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1371/journal.pone.0359897,Journal Article|Retraction Notice,,32673344,32673344
+42987344,0,no_abstract,PMC13757614,2026,eng,0,0,0,0,1,,0,0,0,0,0,0,0,linked_notice,10.1080/21655979.2026.2745578,Journal Article|Retraction Notice,,35000533,35000533

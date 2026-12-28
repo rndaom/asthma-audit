@@ -1,0 +1,21 @@
+{
+  "records": {
+    "abstract": 29,
+    "flags": 0,
+    "has_action_link_or_type": 32,
+    "has_flag": 0,
+    "has_test": 2,
+    "has_trial_id": 0,
+    "no_abstract": 73,
+    "records": 102
+  },
+  "scope": "subject",
+  "tests": {
+    "count": 0,
+    "partition": 0,
+    "probability": 3,
+    "ratio": 0,
+    "signed": 0,
+    "significance": 0
+  }
+}
