@@ -1,0 +1,55 @@
+source,id,version,label,estimate,lower,upper,screen
+MED,42270087,joined,OR,1.87,1.12,3.12,in_range_or_rounding
+MED,42121185,original,RR,1.11,1.02,1,in_range_or_rounding
+MED,42121185,joined,RR,1.11,1.02,1.20,in_range_or_rounding
+MED,40607418,joined,OR,1.23,1.08,1.40,in_range_or_rounding
+MED,40607418,joined,OR,1.24,1.10,1.41,in_range_or_rounding
+PPR,PPR1201798,joined,OR,1.151,1.066,1.258,in_range_or_rounding
+MED,40161469,original,AHR,1.53,1.10,2,in_range_or_rounding
+MED,40161469,joined,AHR,1.53,1.10,2.13,in_range_or_rounding
+MED,28668240,joined,aOR,1.65,1.05,2.58,in_range_or_rounding
+MED,26550171,joined,OR,0.51,0.27,0.96,in_range_or_rounding
+MED,20857034,joined,PR,1.84,1.19,2.86,in_range_or_rounding
+MED,12537592,joined,OR,3.17,0.98,10.28,in_range_or_rounding
+MED,11112134,joined,OR,1.39,1.00,1.92,in_range_or_rounding
+MED,11027520,original,OR,5.71,1.63,19,in_range_or_rounding
+MED,11027520,joined,OR,5.71,1.63,19.8,in_range_or_rounding
+MED,10980797,joined,OR,2.3,1.0,5.4,in_range_or_rounding
+MED,10862161,joined,relative risk,1.52,1.06,2.19,in_range_or_rounding
+MED,10835056,joined,AOR,3.08,1.27,7.47,in_range_or_rounding
+MED,10807819,joined,OR,2.1,1.2,3.8,in_range_or_rounding
+MED,10722767,joined,OR,0.46,0.27,0.81,in_range_or_rounding
+MED,10712325,joined,RR,7.8,1.4,41.7,in_range_or_rounding
+MED,10769359,joined,odds ratio,1.91,1.36,2.67,in_range_or_rounding
+MED,10769359,joined,odds ratio,1.60,1.11,2.31,in_range_or_rounding
+MED,10651770,joined,adjusted odds ratio,0.52,0.28,0.99,in_range_or_rounding
+MED,10908552,joined,OR,0.46,0.19,1.11,in_range_or_rounding
+MED,10796685,original,OR,0.35,0.21,0,in_range_or_rounding
+MED,10796685,joined,OR,0.35,0.21,0.59,in_range_or_rounding
+MED,10796600,original,odds ratio,0.55,0.38,0,above
+MED,10796600,joined,odds ratio,0.55,0.38,0.79,in_range_or_rounding
+MED,10588624,joined,PR,4.2,1.8,9.8,in_range_or_rounding
+MED,10588624,joined,PR,2.7,1.05,7.1,in_range_or_rounding
+MED,10588599,joined,RR,3.90,2.05,7.40,in_range_or_rounding
+MED,10587412,original,OR,1.6,1.0,2,in_range_or_rounding
+MED,10587412,joined,OR,1.6,1.0,2.6,in_range_or_rounding
+MED,10550735,original,OR,1.29,1.11,1,in_range_or_rounding
+MED,10550735,joined,OR,1.29,1.11,1.50,in_range_or_rounding
+MED,10518819,joined,adjusted odds ratio,4.89,2.05,12.90,in_range_or_rounding
+MED,10491309,joined,odds ratio,2.00,1.00,4.07,in_range_or_rounding
+MED,10452748,joined,OR,13.3,6.7,26.5,in_range_or_rounding
+MED,10447665,original,OR,3.1,1.3,7,in_range_or_rounding
+MED,10447665,joined,OR,3.5,1.6,7.7,in_range_or_rounding
+MED,10447665,joined,OR,3.1,1.3,7.0,in_range_or_rounding
+MED,10390409,joined,OR,5.06,2.11,12.13,in_range_or_rounding
+MED,10336592,joined,OR,1.86,1.06,3.26,in_range_or_rounding
+MED,10336592,joined,OR,1.99,0.93,4.26,in_range_or_rounding
+MED,10103298,original,adjusted odds ratio,1.89,1.34,2,in_range_or_rounding
+MED,10103298,joined,adjusted odds ratio,1.89,1.34,2.67,in_range_or_rounding
+MED,10085278,original,OR,1.44,1.01,2,in_range_or_rounding
+MED,10085278,joined,OR,1.44,1.01,2.06,in_range_or_rounding
+MED,9769265,original,OR,2.18,1.68,2,in_range_or_rounding
+MED,9769265,joined,OR,1.32,1.10,1.58,in_range_or_rounding
+MED,9769265,joined,OR,2.18,1.68,2.83,in_range_or_rounding
+MED,9731022,joined,odds ratio,2.3,1.0,5.2,in_range_or_rounding
+MED,9655726,joined,OR,4.6,1.1,19.0,in_range_or_rounding
