@@ -1,0 +1,44 @@
+{
+  "multi_version_direct_pmcids": 821,
+  "later_version_jobs": 830,
+  "skipped_non_standard_version_tokens": [
+    {
+      "pmcid": "PMC10481638",
+      "versions": "2|3046",
+      "skipped_token": "3046"
+    },
+    {
+      "pmcid": "PMC10582143",
+      "versions": "1|319",
+      "skipped_token": "319"
+    },
+    {
+      "pmcid": "PMC10786403",
+      "versions": "1|319",
+      "skipped_token": "319"
+    },
+    {
+      "pmcid": "PMC10857872",
+      "versions": "1|319",
+      "skipped_token": "319"
+    },
+    {
+      "pmcid": "PMC11144468",
+      "versions": "1|358",
+      "skipped_token": "358"
+    }
+  ],
+  "status_counts": {
+    "parsed": 809,
+    "case_report_skipped": 21
+  },
+  "total_later_version_flags": 10,
+  "diff_counts": {
+    "persisted_unchanged": 6,
+    "later_version_unavailable": 1,
+    "new_in_later_version": 4
+  },
+  "unique_pmcids_with_resolved_flags": 0,
+  "unique_pmcids_with_new_flags": 1,
+  "unique_pmcids_with_persisted_flags": 3
+}
