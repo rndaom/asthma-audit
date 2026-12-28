@@ -1,5 +1,6 @@
 import unittest
 from math import log
+from figure import aggregate, headlines, records, risks
 from audit import chi, contrasts, matches, read, tail
 from rounding import bounds, count_limits
 
@@ -51,6 +52,22 @@ class Checks(unittest.TestCase):
         self.assertFalse(matches(1.2366,'1.236'))
         self.assertFalse(matches(.05,'< 0.05'))
         self.assertNotEqual(count_limits(10000,'0.5'),count_limits(10000,'5.0'))
+
+    def test_multiple_denominators(self):
+        nodes=records()
+        t=read()['T1']
+        self.assertEqual(aggregate(nodes,'....'),(t['total']['cases'],t['total']['listed_total']))
+        cases,at_parent=aggregate(nodes,'.M')
+        leaf_cases,at_leaves=aggregate(nodes,'.M..')
+        self.assertEqual(cases,leaf_cases)
+        self.assertEqual(at_parent-at_leaves,1)
+        self.assertGreater(at_leaves,t['multiple']['listed_total'])
+        minimum=sum(v[-1] for v in headlines(nodes) if 'multiple' in v[0])
+        self.assertGreater(minimum,t['multiple']['listed_total'])
+        for _,a,b,c,d,_,_,q,lower,upper in risks(nodes,t):
+            by_rates=(a/(b-a))/(c/(d-c))
+            self.assertAlmostEqual(q,by_rates,places=7)
+            self.assertTrue(lower<by_rates<upper)
 
     def test_group_total_bound(self):
         d=read()

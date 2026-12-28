@@ -2,7 +2,9 @@
 
 [Lim et al., Allergy Asthma & Immunology Research, 2024](https://pubmed.ncbi.nlm.nih.gov/39155741/) studied 1,381,845 deliveries in South Korean insurance records. The overall fraction meeting the paper's definition of an asthma flare-up reproduces. Dividing 103,126 by 1,381,845 gives 7.46%, which rounds to 7.5%. The published comparison of pregnancy outcomes, several age estimates and the relationship between samples need clarification.
 
-**The most consequential discrepancy is in [Table 2 on page 439](https://pmc-oa-opendata.s3.amazonaws.com/PMC11331189.1/PMC11331189.1.pdf#page=6).** The paper says four outcomes did not differ between the groups. Applying the ordinary chi-square test to the printed counts gives much smaller probabilities for all four. This finding concerns the published comparisons. It cannot establish the underlying risks, a causal effect or deliberate misconduct.
+**[Figure 2 and Table 1 disagree about 41,455 deliveries](figure.md).** The numbers of flare-ups are identical. Table 1 implies 21.34% among multiple pregnancies. The figure implies 7.42%. The difference changes the crude comparison with single pregnancies. See also [the independent checks of the table and spreadsheet](../pregnancy-challenge/README.md).
+
+**Four outcome comparisons also fail to reproduce in [Table 2 on page 439](https://pmc-oa-opendata.s3.amazonaws.com/PMC11331189.1/PMC11331189.1.pdf#page=6).** The paper says four outcomes did not differ between the groups. Applying the ordinary chi-square test to the printed counts gives much smaller probabilities for all four. This finding concerns the published comparisons. It cannot establish the underlying risks, a causal effect or deliberate misconduct.
 
 ## Four outcomes and one comparison that holds up
 
@@ -48,4 +50,4 @@ Checked 28 December 2026 UTC. [Related reports and publication notices](../birth
 
 Run `python -B source.py` here to reconstruct [the aggregate input](input.csv) from four public files after checking their SHA-256 hashes. It uses the repository's [static spreadsheet reader](../../supplements/content/static_cells.py). The 100 rows cover the two main tables, S2, S3 and S4. They omit the S1 subgroup study. The journal PDF used to check the main rows had SHA-256 `93863fb27164a51ee34e8144d74d4ad3d4951d58146ea0079e1dae0102ced54c`.
 
-From this directory, `python -B audit.py`, `python -B rounding.py` and `python -B test_audit.py` run offline. The odds ratio is the cross product of the two by two counts. The log standard error is the square root of the sum of their reciprocals. The interval is a normal approximation. Rounding bounds use the closest possible event proportions, the largest possible pooled binomial variance and a continuity correction, which gives a conservative test. The tests independently enumerate small examples.
+From this directory, `python -B audit.py`, `python -B rounding.py` `python -B figure.py` and `python -B test_audit.py` run offline. The odds ratio is the cross product of the two by two counts. The log standard error is the square root of the sum of their reciprocals. The interval is a normal approximation. Rounding bounds use the closest possible event proportions, the largest possible pooled binomial variance and a continuity correction, which gives a conservative test. The tests independently enumerate small examples.

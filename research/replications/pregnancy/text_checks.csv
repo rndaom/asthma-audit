@@ -1,0 +1,5 @@
+group,cases,total,printed_pct,computed_pct,rounds,minimum_denominator
+older_multiple_first,1529,6728,22.7,22.72592,True,6721
+younger_multiple_first,750,21304,3.5,3.52047,True,21127
+older_high_visits,9913,43113,23.0,22.99306,True,43007
+younger_high_visits,32910,135245,24.3,24.33362,True,135155
