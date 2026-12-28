@@ -1,0 +1,32 @@
+{
+  "all_rows": 74980,
+  "source_counts": {
+    "Retraction": 69481,
+    "Correction": 1581,
+    "Expression of concern": 3751,
+    "Reinstatement": 167
+  },
+  "direct": {
+    "last_shard": 200,
+    "rows": 223698,
+    "title_pages": 225
+  },
+  "broad": {
+    "last_shard": 275,
+    "rows": 299986,
+    "title_pages": 300
+  },
+  "matched": {
+    "Retraction": 457,
+    "Correction": 10,
+    "Expression of concern": 23,
+    "Reinstatement": 2
+  },
+  "history_endpoints": {
+    "original/notice": 455,
+    "original/-": 19,
+    "-/-": 15,
+    "-/notice": 3
+  },
+  "source_revision": "fd02de51641b7a45082217e496bbc7122b53c9c9"
+}
