@@ -1,0 +1,11 @@
+.local/
+**/scratch/
+**/__pycache__/
+*.pyc
+.env*
+*.pdf
+*.xlsx
+*.xml
+*.sqlite*
+*.part
+*.log
