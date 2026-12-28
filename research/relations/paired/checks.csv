@@ -1,0 +1,30 @@
+pmid,assessment,evidence,note
+26151279,data,https://jamanetwork.com/journals/jama/fullarticle/2382950,Table 4 eight-year apnea index and BMI change means and intervals corrected. Separate manuscript percentage discrepancy detailed in report.
+32716085,eligibility,https://pmc.ncbi.nlm.nih.gov/articles/PMC8097622/,Section 2.2 removed an incorrect age restriction of 12 to 45. Other inclusion and exclusion criteria still apply.
+35583874,comparator,https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792385,Figure 2B same-step comparator covers GINA steps 3 or 4 rather than only step 3. No revised effect estimate given.
+31682721,table,https://jamanetwork.com/journals/jamapediatrics/fullarticle/2754139,Table 2 row 14 columns 8 and 15 should read NA. No new effect estimate given.
+23776812,design,https://pmc.ncbi.nlm.nih.gov/articles/PMC3657990/,The spirometry abstract drops cross-sectional from the case-control study design description.
+35916396,image,https://pmc.ncbi.nlm.nih.gov/articles/PMC9344821/,Vimentin image for the TGF-beta1-NC group replaced in Figure 5F. Authors say results and conclusions unchanged.
+26744561,copyright,https://oup.silverchair-cdn.com/article-minimal/2647400,Attribution of copyright to Canadian Paediatric Society across articles.
+26852882,disclosure,https://pmc.ncbi.nlm.nih.gov/articles/PMC5674204/,Acknowledgments and financial and competing interests disclosures corrected.
+27143617,language,https://pmc.ncbi.nlm.nih.gov/articles/PMC4902086/,Portuguese questionnaire wording replaces English text on page 3. No inference about actual language administered.
+30083411,typography,https://pmc.ncbi.nlm.nih.gov/articles/PMC6077011/,Notice describes typing errors in text and affiliations. Precise edits unspecified.
+31565745,affiliation,https://pmc.ncbi.nlm.nih.gov/articles/PMC6766436/,Corrected one author affiliation.
+33083510,disclosure,https://pmc.ncbi.nlm.nih.gov/articles/PMC7560639/,Batch notice concerning missing declarations of interest. No inference about any specific conflict.
+37496959,disclosure,https://pmc.ncbi.nlm.nih.gov/articles/PMC10369509/,Editorial board membership and nonparticipation in evaluation and decisions declared.
+42112425,authorship,https://pmc.ncbi.nlm.nih.gov/articles/PMC13156925/,Added two omitted authors. Nonasthmatic bronchitis.
+42853573,byline_prior,https://pmc.ncbi.nlm.nih.gov/articles/PMC13653272/,Academic degree corrected according to RECON-B2-136.
+35913493,author_title_only,https://pubmed.ncbi.nlm.nih.gov/35913493/,Notice title identifies an author name error. Europe PMC full text HTTP 500 and PMC public XML object HTTP 404. Exact edit unverified.
+18028101,methods_title_only,https://doi.org/10.1111/j.1365-2222.2007.02881.x,Notice title flags methods in several studies. Wiley page HTTP 403. Specific change unverified.
+32289212,access_limited,https://doi.org/10.1002/ppul.24731,Wiley page HTTP 403.
+32578363,access_limited,https://doi.org/10.1111/ped.14313,Wiley page HTTP 403.
+40825604,access_limited,https://www.bmj.com/content/390/bmj.r1735,BMJ notice HTTP 403. No verified change to guidance.
+31700445,missing_record,https://europepmc.org/article/MED/21103802,Original points to notice. Europe PMC returned zero matches for SRC:MED AND EXT_ID:31700445 in batch and single search.
+29268999,access_limited,https://doi.org/10.1016/j.annemergmed.2017.11.023,Elsevier DOI yielded a JavaScript redirect page without notice text.
+29856328,access_limited,https://doi.org/10.1016/s2213-2600(18)30208-x,Elsevier DOI yielded a JavaScript redirect page without notice text.
+29747979,access_limited,https://doi.org/10.1016/j.jaip.2018.02.016,Elsevier DOI yielded a JavaScript redirect page without notice text.
+37164579,access_limited,https://doi.org/10.1016/j.chest.2023.03.020,Elsevier DOI yielded a JavaScript redirect page without notice text.
+34627545,access_limited,https://doi.org/10.1016/j.jaip.2021.07.041,Elsevier DOI yielded a JavaScript redirect page without notice text.
+37030933,access_limited,https://doi.org/10.1016/j.jaip.2023.03.001,Elsevier DOI yielded a JavaScript redirect page without notice text.
+38986639,access_limited,https://doi.org/10.1016/j.chest.2024.05.002,Elsevier DOI yielded a JavaScript redirect page without notice text.
+42753763,access_limited,https://doi.org/10.1016/s0140-6736(26)01874-x,Elsevier DOI yielded a JavaScript redirect page without notice text.
