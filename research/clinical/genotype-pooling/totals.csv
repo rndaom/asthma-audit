@@ -1,0 +1,5 @@
+section,reported_n,reported_cases,reported_controls,imbalance,n_column,cases,controls,controls_once
+AT,5292,2258,3182,148,5233,2146,4149,3164
+CPD,4960,2773,2187,0,4963,2697,1962,1962
+AUD,18642,6550,12239,147,18642,6478,19191,12198
+CT,10316,4464,5704,-148,10316,4382,5490,5490
