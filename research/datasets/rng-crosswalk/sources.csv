@@ -1,0 +1,4 @@
+source,url,sha256,rows
+Blacklight,https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv,5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d,500
+Observatory,https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv,09bc4a90100b5ba64f2020f337a34a24344228ba9d0ffedf6ec97efe8de70551,567
+Supplementary,https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-supplementary-files-scan/csv,03a4546c2e23755d5f3a7907cadb0860ff8237d8abd304dac0afb6169922c8f8,8
