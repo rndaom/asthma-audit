@@ -1,0 +1,6 @@
+item,pmcid,rule,cell,severity,detail
+34,PMC3285155,followup_loss_matches_unexamined,R9C18:C19,note,Shaheen: printed loss=0.421 vs 1-examined/cases=0.474 (subset may have completed follow-up without sequelae examination)
+34,PMC3285155,followup_loss_matches_unexamined,R11C18:C19,note,Puchalski-Ritchie: printed loss=0.563 vs 1-examined/cases=0.642 (subset may have completed follow-up without sequelae examination)
+34,PMC3285155,followup_loss_le_unexamined,R12C18:C19,high,"Wesley: No_examined=62 == Pneumonia_cases=62 (unexamined fraction 0.000), yet Followup_loss_proportion=0.435 (approx 27/62; examined + lost exceeds enrolled)"
+34,PMC3285155,followup_loss_matches_unexamined,R13C18:C19,note,Ceruti: printed loss=0.267 vs 1-examined/cases=0.400 (subset may have completed follow-up without sequelae examination)
+34,PMC3285155,quality_legend_bounds,R6C28,note,"quality rating legend overlaps at 4-4.5 stars ('Moderate quality = 3.5-4.5 stars, High quality = 4-5 stars')"

@@ -1,0 +1,17 @@
+item,pmcid,rule,comparisons,flags
+20,PMC3128042,het_df_eq_n_minus_1,7273,0
+20,PMC3128042,ns_le_n,7273,0
+20,PMC3128042,rr_ci_containment,14546,0
+20,PMC3128042,rr_log_ci_symmetry,14546,0
+34,PMC3285155,examined_le_cases,13,0
+34,PMC3285155,followup_loss_le_unexamined,13,1
+34,PMC3285155,followup_loss_matches_unexamined,13,3
+34,PMC3285155,quality_legend_bounds,1,1
+129,PMC4629286,mean_median_within_range,61,0
+129,PMC4629286,partition_sum_100,10,0
+133,PMC4721864,gmc_ci_containment,234,0
+133,PMC4721864,gmc_log_symmetry,234,0
+146,PMC4844149,nos_star_sum,9,0
+147,PMC4844149,nos_star_sum,8,0
+161,PMC4962351,or_ci_containment,318,0
+161,PMC4962351,wald_p_consistency,318,0
