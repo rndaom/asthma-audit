@@ -1,0 +1,8 @@
+batch,item,pmcid,key,expected_bytes,bytes_read,http_status,sha256,parser,zip_entries,uncompressed_bytes,bin_entries,sheets_parsed,guard_status
+batch4000,162,PMC10809163,PMC10809163.1/mhealth_v12i1e47295_app3.xlsx,271700,271700,cached,6e8bd154c5cb13e2277ceb50d6ab939e40da634d834e616762cda0df1fd81068,static_cells.modern,30,2182280,xl/printerSettings/printerSettings1.bin,19,ok
+batch4000,465,PMC12133172,PMC12133172.1/pone.0325150.s002.xls,3969536,3969536,cached,6879d611215b10fbc6d2b85c79f063dc7b6b01a3be95ac1e236e8d13b41e636d,remainder.continued,,,n/a,4,ok_continued_sst
+batch6000,367,PMC8662898,PMC8662898.1/40101_2021_273_MOESM4_ESM.xlsx,181072,181072,cached,6ad3e6ee949166f94ced921d1efe58cbad40bf7edee2922ffacc00df4371fc87,static_cells.modern,12,862653,xl/printerSettings/printerSettings1.bin,1,ok
+batch6000,433,PMC9079688,PMC9079688.1/mmc2.xlsx,498094,498094,cached,8fbb3ce705660acafa7b6c91575e40a7f8aaa35131f6894cf68168cb49213bf0,static_cells.modern,10,3443662,none,1,ok
+batch8000,240,PMC3508803,PMC3508803.1/1745-6673-7-19-S3.xlsx,292077,292077,cached,5d231b4d652d7c5a67a1bcffd98664201f1e016f6aa9b8d589ef6787677c339f,static_cells.modern,15,1599803,xl/printerSettings/printerSettings1.bin;xl/printerSettings/printerSettings2.bin,1,ok
+batch8000,300,PMC4391129,PMC4391129.1/12916_2015_303_MOESM2_ESM.xlsx,729430,729430,cached,3786b404bbd1817fd67e6547cedbeaeece086289431978623a701e8f250c6d5d,static_cells.modern,19,4795131,none,7,ok
+batch8000,310,PMC4575194,PMC4575194.1/pone.0138146.s003.xls,185344,185344,cached,54d2307bc63e811c42703678f292d02fd71c120fd250d51fe586c54eec126391,static_cells.legacy,,,n/a,6,ok
