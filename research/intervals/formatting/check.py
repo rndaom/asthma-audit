@@ -30,7 +30,7 @@ def compare(abstract):
 def run():
     index = ROOT / 'data/direct'
     ids = set()
-    for part in sorted(index.glob('index-*.csv'))[:8]:
+    for part in sorted(index.glob('index-*.csv')):
         with part.open() as file:
             ids.update((r['source'],r['id']) for r in csv.DictReader(file))
     needed = len(ids)

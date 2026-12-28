@@ -4,9 +4,9 @@ The strongest finding is in a Korean health insurance study. **Seven of 42 inter
 
 ## Screening scope
 
-The December 28, 2026 snapshot used all six local `data/direct/ratios-*.csv` exports through 0125 and their matching index files. Running `python screen.py` here regenerates `queue.csv` from the currently available exports. The upstream metadata search is incomplete. Additional exports can change the totals.
+The December 28, 2026 snapshot used all nine local `data/direct/ratios-*.csv` exports through 0200 and their matching index files. Running `python screen.py` here regenerates `queue.csv` from the currently available exports. The direct cursor ended at 223,698 records. The last three exports yielded no new candidates.
 
-Of 26,209 extracted associations, 19,072 were labeled odds ratios, including adjusted, crude, unadjusted and pooled labels. I skipped 63 already flagged by the ordering check and 12 with a nonpositive lower rounding boundary. For each remaining row I expanded each limit by half the final printed unit and used the point estimate nearest 1 within its rounding range. The screen retained 40 rows with maximum log width ≤0.025 and a conservative absolute Wald score of at least 20. One further record had no positive width left after expanding the reversed limits. These 41 rows cover 23 source records. Some records describe the same study. Rows and source records are not counts of errors.
+Of 27,967 extracted associations, 20,519 were labeled odds ratios, including adjusted, crude, unadjusted and pooled labels. I skipped 76 already flagged by the ordering check and 15 with a nonpositive lower rounding boundary. For each remaining row I expanded each limit by half the final printed unit and used the point estimate nearest 1 within its rounding range. The screen retained 40 rows with maximum log width ≤0.025 and a conservative absolute Wald score of at least 20. One further record had no positive width left after expanding the reversed limits. These 41 rows cover 23 source records. Some records describe the same study. Rows and source records are not counts of errors.
 
 For reproducibility, log width is ln(upper/lower) after expansion. The screening score is 3.91993 times the absolute log of the estimate nearest 1 divided by that width. It is a ranking heuristic assuming a two-sided 95% log-Wald interval. Cutoffs followed exploratory inspection and carry no inferential error rate. The screen cannot detect all decimal errors or attribute an interval to the right outcome. It inherits the abstract parser’s coverage limits. I prioritized asthma-title records, including a preprint and corrected versions, and reviewed ten leads below. Remaining records are pending.
 
@@ -47,7 +47,7 @@ The [preprint](https://doi.org/10.21203/rs.3.rs-4182358/v1) indexed as [PPR87690
 - [Preterm delivery and subsequent asthma](https://pubmed.ncbi.nlm.nih.gov/17030233/). The fixed-effect estimate is 1.074 (1.072–1.075), while the reported random-effects interval is much wider. The abstract reports substantial heterogeneity. These are different models, and the discrepancy alone does not identify a decimal error.
 - [Asthma and obesity during pregnancy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12152584/). The preterm birth estimate is a pooled adjusted OR from two studies, 1.26 (1.25–1.27). The number of studies cannot substitute for the number of people. The numerical identity with the vaping study does not link the studies.
 
-## Remaining records in the first six exports
+## Follow-up on the remaining records
 
 The initial ten checks cover eleven records because the electronic cigarette paper has a separate correction. The remaining 22 estimates from 12 records are covered in three follow-ups. The follow-ups also examine related outcomes in their tables.
 
