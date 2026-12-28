@@ -1,0 +1,24 @@
+id,group,type,test,calculation,url
+NCT02452190,,flow,death withdrawals exceed deaths,1 vs 0,https://clinicaltrials.gov/study/NCT02452190?tab=results#AdverseEvents
+NCT05091385,EG000,deaths,deaths exceed serious,2 vs 1,https://clinicaltrials.gov/study/NCT05091385?tab=results#AdverseEvents
+NCT02130986,EG000,other,fatal wording outside mortality count or in other,"2 Death NOS affected=1, at risk=826, events=1, deaths=16",https://clinicaltrials.gov/study/NCT02130986?tab=results#AdverseEvents
+NCT02130986,EG000,deaths,deaths exceed serious,16 vs 14,https://clinicaltrials.gov/study/NCT02130986?tab=results#AdverseEvents
+NCT02130986,EG001,deaths,deaths exceed serious,10 vs 9,https://clinicaltrials.gov/study/NCT02130986?tab=results#AdverseEvents
+NCT04512547,EG000,deaths,deaths exceed serious,6 vs 0,https://clinicaltrials.gov/study/NCT04512547?tab=results#AdverseEvents
+NCT04512547,EG001,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT04512547?tab=results#AdverseEvents
+NCT02253433,EG000,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT02253433?tab=results#AdverseEvents
+NCT02253433,EG001,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT02253433?tab=results#AdverseEvents
+NCT05440097,,flow,death withdrawals exceed deaths,2 vs 0,https://clinicaltrials.gov/study/NCT05440097?tab=results#AdverseEvents
+NCT01603368,EG000,serious,fatal wording outside mortality count or in other,"2 Severe morbidity or death affected=55, at risk=68, events=None, deaths=5",https://clinicaltrials.gov/study/NCT01603368?tab=results#AdverseEvents
+NCT01603368,EG001,serious,fatal wording outside mortality count or in other,"2 Severe morbidity or death affected=52, at risk=66, events=None, deaths=5",https://clinicaltrials.gov/study/NCT01603368?tab=results#AdverseEvents
+NCT03769519,EG001,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT03769519?tab=results#AdverseEvents
+NCT00920621,EG002,serious,fatal wording outside mortality count or in other,"9 Still birth or intrauterine fetal death affected=13, at risk=440, events=13, deaths=3",https://clinicaltrials.gov/study/NCT00920621?tab=results#AdverseEvents
+NCT00920621,EG003,serious,fatal wording outside mortality count or in other,"9 Still birth or intrauterine fetal death affected=11, at risk=436, events=11, deaths=3",https://clinicaltrials.gov/study/NCT00920621?tab=results#AdverseEvents
+NCT03137303,EG000,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT03137303?tab=results#AdverseEvents
+NCT03300752,EG001,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT03300752?tab=results#AdverseEvents
+NCT03451630,EG000,deaths,deaths exceed serious,15 vs 0,https://clinicaltrials.gov/study/NCT03451630?tab=results#AdverseEvents
+NCT03451630,EG001,deaths,deaths exceed serious,17 vs 0,https://clinicaltrials.gov/study/NCT03451630?tab=results#AdverseEvents
+NCT03451630,EG002,deaths,deaths exceed serious,11 vs 0,https://clinicaltrials.gov/study/NCT03451630?tab=results#AdverseEvents
+NCT03357341,EG001,deaths,deaths exceed serious,1 vs 0,https://clinicaltrials.gov/study/NCT03357341?tab=results#AdverseEvents
+NCT01456494,EG001,deaths,deaths exceed serious,3 vs 0,https://clinicaltrials.gov/study/NCT01456494?tab=results#AdverseEvents
+NCT04375761,,flow,death withdrawals exceed deaths,3 vs 0,https://clinicaltrials.gov/study/NCT04375761?tab=results#AdverseEvents

@@ -1,0 +1,4 @@
+nct,index,status,enrollment,measure,timeframe,reporting,disposition,note,article,api
+NCT00359801,14,COMPLETED,1976,Time to Persistent Decline in FEV1 Exceeding 20% From Baseline,Baseline to 5 years,POSTED,early closeout,Timing unavailable. Outcomes 1 and 7 persistent counts match paper abstract under both definitions.,https://pubmed.ncbi.nlm.nih.gov/32478195/,https://clinicaltrials.gov/api/v2/studies/NCT00359801
+NCT01486758,1,COMPLETED,40,IL-8 Concentrations,Day 8,POSTED,comma grouped number and time mismatch,Registry day 8 values match baseline in Results near Figure 3. See README for cross-check.,https://pubmed.ncbi.nlm.nih.gov/25458910/,https://clinicaltrials.gov/api/v2/studies/NCT01486758
+NCT05545072,1,TERMINATED,5,Modified Lund-Kennedy (mLK) Score,Baseline and End of Treatment at Week 52,POSTED,early stop,Funding ended before scoring. No replacement established.,,https://clinicaltrials.gov/api/v2/studies/NCT05545072

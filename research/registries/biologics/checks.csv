@@ -1,0 +1,44 @@
+nct_number,label,pmid,assessment,paper_finding_and_check
+05398263,SUNRISE,42150582,aligned,Week 28 cumulative OCS OR 2.93 [1.43–6.03] p .0034 rounds to .003. Exacerbations 25/83 vs 23/39. Site exclusions and stopping examined separately.
+02452190,SC reslizumab 1,32066536,aligned,Study 1 ITT RR 0.79 [0.56–1.12] p .19. Distinguish subgroup RR 0.64.
+03562195,Mepolizumab China,38770009,aligned,Modified ITT 300. Annual rates 0.45 vs 1.31 and RR 0.35 [0.24–0.50]. Use RR analysis and not posterior probability.
+03468790,CMAB007,41345745,protocol only,24-week mean exacerbations. Efficacy n392 vs 393 enrolled. Abstract 0.45 vs 0.66 and HR 0.68. Raw ratio 0.682 is no independent verification of a hazard ratio.
+01113437,Omalizumab non-atopic,27824606,hierarchy,Paper names IgE cells and FEV1 through week 20 as primary. Registered exacerbation during treatment reduction not identified as primary in paper. See EU cross-check.
+02075255,ZONDA,28530840,aligned,OCS medians 75% both arms vs 25%. Of 369 consented 220 randomized. Marginal medians differ by 50 points. Do not equate this with reported estimates of median differences.
+02414854,QUEST,29782217,aligned,200 mg annual rates 0.46 vs 0.87. RR 0.523 gives 47.7% lower. Adjusted FEV1 contrast 0.14 L aligns. Arm increase 0.32 vs registry mean 0.28 reflects LS vs descriptive mean. Higher dose qualitative only in abstract.
+02948959,VOYAGE,34879449,aligned,Type 2 subgroup 0.31 vs 0.75. RR 0.407 gives 59.3% reduction. Eosinophil ≥300 subgroup described qualitatively. Populations overlap.
+03186209,Benralizumab Asia,38570145,aligned,Eosinophil ≥300 group 236+237=473 of 695. RR 0.26 [0.19–0.36] gives 74% reduction.
+01875003,Adolescent lebrikizumab,35846226,aligned,RR 0.60 [0.35–1.03] and 0.49 [0.28–0.83] for 37.5 and 125 mg. Only 224/346 completed 52 weeks.
+01928771,SIROCCO,27609408,aligned,RR 0.55 and 0.49 in 809 with high eosinophils. Registry enrollment 2681 consented vs 1205 randomized. Flow explains both.
+02161757,STRATOS 1,29792288,aligned,All-comers every 2 weeks RR 0.93 [0.72–1.21]. FeNO-high 0.56 exploratory biomarker selection distinct from overall.
+02528214,VENTURE,29782224,aligned,Signed changes −70.1% vs −41.9% agree with positive reductions after rounding. LS difference 70.09−41.85=28.24 points. Medians are distinct.
+03170271,ANDHI,33357499,aligned,Corrected per PMID 33508240. 24-week RR 0.51 [0.39–0.65] equals 49% lower rate. Treated 427+229=656.
+00046748,INNOVATE,15679715,protocol only,A2306 identified via linked pooled study and 28-week design. Adjusted rates 0.68 vs 0.91 p .042. Unadjusted reduction 19% nonsignificant. No NCT in abstract.
+01285323,IV reslizumab 2,25736990,aligned,Study 2 n464. Overall RR 0.41 [0.28–0.59] agrees on rounding. Components not checked.
+04719832,SWIFT-1,39248309,aligned,0.46 vs 1.11 RR 0.42 [0.30–0.59]. See 382 full analysis vs 381 contributing.
+05813470,P043,39136011,equivalence gap,Table 2 PP difference −.041 [−.146 to .065] passes ±.20. ITT −.138 [−.286 to .011] misses lower limit by .086. No CTgov results.
+01947946,Benralizumab D3250C00016,,unlinked,13 randomized 0 completed 9 analyzed with zero events. Sponsor termination. 48-week label does not imply full follow-up. No PubMed NCT hit.
+00314574,EXTRA,21536936,aligned,0.66/0.88=0.75 over 48 weeks. Abstract Design cites NCT00314575 vs indexed NCT00314574. Registry flow 850 started 848 received drug.
+06750289,BRISOTE,,unlinked,Completed 2026-09-21. No PubMed NCT hit or posted results at snapshot. Reporting lag plausible.
+03927157,DIRECTION,40782846,aligned,RR 0.26 [0.17–0.39] gives 74% reduction [61–83]. Treated 201+199=400. NAVIGATOR ID in abstract background and indexed field is not study identity.
+01868061,LAVOLTA II,27616196,numeric gap,Biomarker-high 37.5 and 125 mg both RR 0.74. Paper p .0609 and .0626 vs registry .0560 and .0571. No .05 threshold reversal.
+00079937,IA05,19910033,aligned,24-week rates 0.45 vs 0.64. Paper adjusted RR 0.69. MITT 384+192=576 after 51 exclusions from 627 randomized. See FDA review.
+01691508,SIRIUS,25199060,aligned,OCS reduction category OR 2.39 [1.25–4.56] p .008. Median dose reduction 50% vs 0% is separate.
+02135692,COSMEX,31447130,aligned,Open extension 0.93 [0.81–1.06] per year. 340 enrolled in paper and 339 treated. No concurrent comparator.
+02501629,SC reslizumab 2,32066536,aligned,Study 2 OCS reduction OR 1.23 [0.70–2.16] p .47. Different endpoint from study 1.
+03347279,NAVIGATOR,33979488,aligned,RR 0.44 overall and 0.59 below 300 eosinophils. Both pairs of rates agree. Flow explains 1061 randomized vs 1059 treated.
+02281357,TROPOS,30442714,aligned,Week 40 reductions 37.62% vs 29.85% p .271. Registry expresses signed changes. Match via background reference and design.
+02555371,COMET,34172470,aligned,Stopping vs continuing HR 1.61 [1.17–2.22] p .004. Reciprocal gives 0.621 [0.450–0.855] in registry orientation.
+03557307,PONENTE,34619104,aligned,Single arm OCS elimination 376/598=62.88%. Elimination or ≤5 mg due to adrenal insufficiency 490/598=81.94%.
+02194699,STRATOS 2,29792288,aligned,FeNO high group RR 0.84 [0.53–1.34] p .47. Discovery signal from STRATOS 1 did not replicate.
+01691521,MENSA,25199059,corrected,PubMed abstract IV and SC reductions 47% [29–61] and 53% [37–65]. PMID 25860645 corrects intervals to [28–60] and [36–65] matching registry.
+03406078,SOURCE,35364018,aligned,Week 48 cumulative OCS OR 1.28 [0.69–2.35] p .43. Overall endpoint not met. Distinguish eosinophil stratum.
+05274815,WAYFINDER,41317738,aligned,Single arm n298. Week 28 and 52 OCS stopped 96/298=32.2% and 150/298=50.3%. ≤5 mg 265/298=88.9% and 268/298=89.9%.
+04718103,SWIFT-2,39248309,aligned,0.56 vs 1.08 RR 0.52 [0.36–0.73]. Full analysis 380.
+04718389,NIMBLE,41738176,aligned,0.57 vs 0.49 RR 1.16 [0.98–1.38]. Upper 1.38 exceeds noninferiority margin 1.28 by 0.10. See denominator review.
+01287039,IV reslizumab 1,25736990,aligned,Study 1 n489. Overall RR 0.50 [0.37–0.67] agrees on rounding. Components not checked.
+01867125,LAVOLTA I,27616196,numeric gap,Biomarker-high 125 mg RR 0.70 [0.51–0.95] p .0232 vs registry 0.69 [0.51–0.94] p .0198. 37.5 mg RR 0.49 lower CI 0.34 vs 0.35.
+01914757,CALIMA,27609406,aligned,RR 0.64 and 0.72. Enrollment field 2508 vs flow and paper 2505 consented. Difference 3 unresolved. Randomized 1306 and primary 728 match.
+01976208,AA007,,unlinked,No PubMed NCT hit. 32-week proportion and 630 enrollment distinct from 24-week CMAB007 NCT03468790.
+03654976,MAPIT,41064908,aligned,RR 0.89 [0.60–1.31]. Superiority not established.
+01433523,MITRA,27115376,EU aligned,EU MT-04 synopsis FAS-MI HRs 0.72 [0.52–0.99] and 0.69 [0.50–0.96] agree. No CTgov results.

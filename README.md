@@ -15,3 +15,20 @@ The goal is to examine every discoverable asthma research record, record which c
 Keep the source link, identifier, precise location, inputs, method, disputed claim, possible ordinary explanations and unresolved evidence for each case. Independent calculations should be reproducible. A mismatch can justify a correction request. Intent requires separate evidence. Retraction, missing results, poor reporting and criminal misconduct are different categories. Do not generalize selected findings to the entire field or use these checks to change medical care.
 
 Keep public metadata, aggregate calculations and original commentary here. Exclude patient-level records, credentials, private communications, downloaded articles and unreviewed working material. A publisher access flag alone does not establish that every copy is inaccessible. Record a failed source, reason and recovery route before closing any access question.
+
+## Findings to read first
+
+| Question | What the evidence shows |
+|---|---|
+| [Why do 43 responders reappear?](research/registries/PERFORM.md) | A trial team reported falsification evidence at one site. An alternative analysis adds 113 lung-function records and 43 responders despite reported early withdrawal. [Timing and visit definitions](research/enforcement/perform-timing.md) remain unresolved. The main analysis excluded this site. |
+| [What happened at VESTRI?](research/enforcement/us.md) | A criminal case is linked to one participating clinic. Removing a [109-participant center](research/enforcement/vestri-site.md) did not change the event counts. Its identity remains unconfirmed. |
+| [Did a review overstate a benefit?](research/intervals/40535465.md) | A prenatal vitamin D review prints an estimate outside its own interval. That number leads to 125 fewer cases per thousand in its table. The results section implies about 13 fewer, with uncertainty spanning benefit and harm. |
+| [Do pediatric study results add up?](research/replications/column-c/README.md) | In one study 45 of 46 reported test pairs disagree under standard assumptions. [Three more studies](research/ratios/report.md) passed a separate immune ratio check, while one had a different statistical problem. |
+| [Did retracted findings travel?](research/citations/README.md) | In a selected set of 44 citation links, one review counted a retracted study in a narrative synthesis. Some citations could only be checked at reference level. |
+| [Does the FDA briefing agree with its slides?](research/montelukast/README.md) | The montelukast denominator is unclear in one passage. [A subgroup](research/montelukast/challenge.md) could explain the discrepancy. Two events are insufficient to infer a drug effect. |
+
+## Sources and scope
+
+[Search methods and coverage](data/README.md) · [Registry inventory](research/registries/inventory.csv) · [Published interval checks](research/intervals) · [Dataset overlap](research/datasets) · [Inhaler identifiers](research/product)
+
+[US federal findings](research/enforcement/ori.md) · [Canada](research/enforcement/canada.md) · [UK](research/enforcement/uk.md) · [Japan](research/japan) · [Spanish and Portuguese records](research/latam) · [Financial disclosures](research/disclosures-gina) · [Selective reporting studies](research/disclosure)

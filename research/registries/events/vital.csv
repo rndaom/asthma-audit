@@ -1,0 +1,382 @@
+study,field,margin,cell1,cell2,reported,part1,part2,delta
+NCT01728571,deathsNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,deathsNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,deathsNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,deathsNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,deathsNumAffected,EG000,EG004,EG005,485,241,244,0
+NCT01728571,deathsNumAffected,EG001,EG006,EG007,493,252,241,0
+NCT01728571,deathsNumAffected,EG002,EG004,EG006,493,241,252,0
+NCT01728571,deathsNumAffected,EG003,EG005,EG007,485,244,241,0
+NCT01728571,seriousNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,seriousNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,seriousNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,seriousNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,seriousNumAffected,EG000,EG004,EG005,1673,791,782,100
+NCT01728571,seriousNumAffected,EG001,EG006,EG007,1659,822,837,0
+NCT01728571,seriousNumAffected,EG002,EG004,EG006,1613,791,822,0
+NCT01728571,seriousNumAffected,EG003,EG005,EG007,1619,782,837,0
+NCT01728571,otherNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherNumAffected,EG000,EG004,EG005,10086,5101,5027,-42
+NCT01728571,otherNumAffected,EG001,EG006,EG007,10098,5037,5101,-40
+NCT01728571,otherNumAffected,EG002,EG004,EG006,10094,5101,5037,-44
+NCT01728571,otherNumAffected,EG003,EG005,EG007,10090,5027,5101,-38
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAffected,EG000,EG004,EG005,341,170,171,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAffected,EG001,EG006,EG007,403,200,203,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAffected,EG002,EG004,EG006,370,170,200,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAffected,EG003,EG005,EG007,374,171,203,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,seriousEvents.Hypercalcemia.numAffected,EG000,EG004,EG005,147,77,70,0
+NCT01728571,seriousEvents.Hypercalcemia.numAffected,EG001,EG006,EG007,143,74,69,0
+NCT01728571,seriousEvents.Hypercalcemia.numAffected,EG002,EG004,EG006,151,77,74,0
+NCT01728571,seriousEvents.Hypercalcemia.numAffected,EG003,EG005,EG007,139,70,69,0
+NCT01728571,seriousEvents.Hypercalcemia.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,seriousEvents.Hypercalcemia.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,seriousEvents.Hypercalcemia.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,seriousEvents.Hypercalcemia.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAffected,EG000,EG004,EG005,793,408,385,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAffected,EG001,EG006,EG007,824,412,412,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAffected,EG002,EG004,EG006,820,408,412,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAffected,EG003,EG005,EG007,797,385,412,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,seriousEvents.Invasive cancer of any type.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAffected,EG000,EG004,EG005,396,186,210,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAffected,EG001,EG006,EG007,409,200,209,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAffected,EG002,EG004,EG006,386,186,200,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAffected,EG003,EG005,EG007,419,210,209,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,seriousEvents.Major cardiovascular event.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Easy bruising.numAffected,EG000,EG004,EG005,3434,1737,1697,0
+NCT01728571,otherEvents.Easy bruising.numAffected,EG001,EG006,EG007,3408,1706,1702,0
+NCT01728571,otherEvents.Easy bruising.numAffected,EG002,EG004,EG006,3443,1737,1706,0
+NCT01728571,otherEvents.Easy bruising.numAffected,EG003,EG005,EG007,3399,1697,1702,0
+NCT01728571,otherEvents.Easy bruising.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Easy bruising.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Easy bruising.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Easy bruising.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.frequent nosebleeds.numAffected,EG000,EG004,EG005,466,224,242,0
+NCT01728571,otherEvents.frequent nosebleeds.numAffected,EG001,EG006,EG007,490,241,249,0
+NCT01728571,otherEvents.frequent nosebleeds.numAffected,EG002,EG004,EG006,465,224,241,0
+NCT01728571,otherEvents.frequent nosebleeds.numAffected,EG003,EG005,EG007,491,242,249,0
+NCT01728571,otherEvents.frequent nosebleeds.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.frequent nosebleeds.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.frequent nosebleeds.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.frequent nosebleeds.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Blood in urine.numAffected,EG000,EG004,EG005,911,469,442,0
+NCT01728571,otherEvents.Blood in urine.numAffected,EG001,EG006,EG007,882,450,432,0
+NCT01728571,otherEvents.Blood in urine.numAffected,EG002,EG004,EG006,919,469,450,0
+NCT01728571,otherEvents.Blood in urine.numAffected,EG003,EG005,EG007,874,442,432,0
+NCT01728571,otherEvents.Blood in urine.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Blood in urine.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Blood in urine.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Blood in urine.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Parathyroid conditions.numAffected,EG000,EG004,EG005,50,24,26,0
+NCT01728571,otherEvents.Parathyroid conditions.numAffected,EG001,EG006,EG007,62,28,34,0
+NCT01728571,otherEvents.Parathyroid conditions.numAffected,EG002,EG004,EG006,52,24,28,0
+NCT01728571,otherEvents.Parathyroid conditions.numAffected,EG003,EG005,EG007,60,26,34,0
+NCT01728571,otherEvents.Parathyroid conditions.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Parathyroid conditions.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Parathyroid conditions.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Parathyroid conditions.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Stomach upset or pain.numAffected,EG000,EG004,EG005,4860,2439,2421,0
+NCT01728571,otherEvents.Stomach upset or pain.numAffected,EG001,EG006,EG007,4870,2443,2422,5
+NCT01728571,otherEvents.Stomach upset or pain.numAffected,EG002,EG004,EG006,4887,2439,2443,5
+NCT01728571,otherEvents.Stomach upset or pain.numAffected,EG003,EG005,EG007,4843,2421,2422,0
+NCT01728571,otherEvents.Stomach upset or pain.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Stomach upset or pain.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Stomach upset or pain.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Stomach upset or pain.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Nausea.numAffected,EG000,EG004,EG005,3519,1748,1771,0
+NCT01728571,otherEvents.Nausea.numAffected,EG001,EG006,EG007,3589,1810,1779,0
+NCT01728571,otherEvents.Nausea.numAffected,EG002,EG004,EG006,3558,1748,1810,0
+NCT01728571,otherEvents.Nausea.numAffected,EG003,EG005,EG007,3550,1771,1779,0
+NCT01728571,otherEvents.Nausea.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Nausea.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Nausea.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Nausea.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Constipation.numAffected,EG000,EG004,EG005,5133,2567,2566,0
+NCT01728571,otherEvents.Constipation.numAffected,EG001,EG006,EG007,5163,2617,2545,1
+NCT01728571,otherEvents.Constipation.numAffected,EG002,EG004,EG006,5184,2567,2617,0
+NCT01728571,otherEvents.Constipation.numAffected,EG003,EG005,EG007,5111,2566,2545,0
+NCT01728571,otherEvents.Constipation.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Constipation.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Constipation.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Constipation.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Diarrhea.numAffected,EG000,EG004,EG005,5511,2781,2730,0
+NCT01728571,otherEvents.Diarrhea.numAffected,EG001,EG006,EG007,5668,2818,2850,0
+NCT01728571,otherEvents.Diarrhea.numAffected,EG002,EG004,EG006,5599,2781,2818,0
+NCT01728571,otherEvents.Diarrhea.numAffected,EG003,EG005,EG007,5580,2730,2850,0
+NCT01728571,otherEvents.Diarrhea.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Diarrhea.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Diarrhea.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Diarrhea.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Increased burping.numAffected,EG000,EG004,EG005,2168,1107,1061,0
+NCT01728571,otherEvents.Increased burping.numAffected,EG001,EG006,EG007,2207,1110,1097,0
+NCT01728571,otherEvents.Increased burping.numAffected,EG002,EG004,EG006,2217,1107,1110,0
+NCT01728571,otherEvents.Increased burping.numAffected,EG003,EG005,EG007,2158,1061,1097,0
+NCT01728571,otherEvents.Increased burping.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Increased burping.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Increased burping.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Increased burping.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Bad taste in mouth.numAffected,EG000,EG004,EG005,2195,1109,1186,-100
+NCT01728571,otherEvents.Bad taste in mouth.numAffected,EG001,EG006,EG007,2290,1131,1159,0
+NCT01728571,otherEvents.Bad taste in mouth.numAffected,EG002,EG004,EG006,2240,1109,1131,0
+NCT01728571,otherEvents.Bad taste in mouth.numAffected,EG003,EG005,EG007,2245,1186,1159,-100
+NCT01728571,otherEvents.Bad taste in mouth.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Bad taste in mouth.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Bad taste in mouth.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Bad taste in mouth.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Kidney stones.numAffected,EG000,EG004,EG005,477,233,244,0
+NCT01728571,otherEvents.Kidney stones.numAffected,EG001,EG006,EG007,426,197,229,0
+NCT01728571,otherEvents.Kidney stones.numAffected,EG002,EG004,EG006,430,233,197,0
+NCT01728571,otherEvents.Kidney stones.numAffected,EG003,EG005,EG007,473,244,229,0
+NCT01728571,otherEvents.Kidney stones.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Kidney stones.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Kidney stones.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Kidney stones.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAffected,EG000,EG004,EG005,85,42,43,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAffected,EG001,EG006,EG007,88,43,45,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAffected,EG002,EG004,EG006,85,42,43,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAffected,EG003,EG005,EG007,88,43,45,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Kidney failure or dialysis.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,otherEvents.Skin rash.numAffected,EG000,EG004,EG005,3268,1629,1639,0
+NCT01728571,otherEvents.Skin rash.numAffected,EG001,EG006,EG007,3331,1702,1728,-99
+NCT01728571,otherEvents.Skin rash.numAffected,EG002,EG004,EG006,3331,1629,1702,0
+NCT01728571,otherEvents.Skin rash.numAffected,EG003,EG005,EG007,3367,1639,1728,0
+NCT01728571,otherEvents.Skin rash.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01728571,otherEvents.Skin rash.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01728571,otherEvents.Skin rash.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01728571,otherEvents.Skin rash.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,deathsNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,deathsNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,deathsNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,deathsNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,deathsNumAffected,EG000,EG004,EG005,485,241,244,0
+NCT01169259,deathsNumAffected,EG001,EG006,EG007,493,252,241,0
+NCT01169259,deathsNumAffected,EG002,EG004,EG006,493,241,252,0
+NCT01169259,deathsNumAffected,EG003,EG005,EG007,485,244,241,0
+NCT01169259,seriousNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousNumAffected,EG000,EG004,EG005,1673,791,782,100
+NCT01169259,seriousNumAffected,EG001,EG006,EG007,1659,822,837,0
+NCT01169259,seriousNumAffected,EG002,EG004,EG006,1613,791,822,0
+NCT01169259,seriousNumAffected,EG003,EG005,EG007,1619,782,837,0
+NCT01169259,otherNumAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherNumAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherNumAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherNumAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherNumAffected,EG000,EG004,EG005,10086,5101,5027,-42
+NCT01169259,otherNumAffected,EG001,EG006,EG007,10098,5037,5101,-40
+NCT01169259,otherNumAffected,EG002,EG004,EG006,10094,5101,5037,-44
+NCT01169259,otherNumAffected,EG003,EG005,EG007,10090,5027,5101,-38
+NCT01169259,seriousEvents.Invasive cancer of any type.numAffected,EG000,EG004,EG005,793,408,385,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAffected,EG001,EG006,EG007,824,412,412,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAffected,EG002,EG004,EG006,820,408,412,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAffected,EG003,EG005,EG007,797,385,412,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Invasive cancer of any type.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAffected,EG000,EG004,EG005,396,186,210,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAffected,EG001,EG006,EG007,409,200,209,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAffected,EG002,EG004,EG006,386,186,200,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAffected,EG003,EG005,EG007,419,210,209,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Major cardiovascular event.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Death from cancer.numAffected,EG000,EG004,EG005,154,75,79,0
+NCT01169259,seriousEvents.Death from cancer.numAffected,EG001,EG006,EG007,187,93,94,0
+NCT01169259,seriousEvents.Death from cancer.numAffected,EG002,EG004,EG006,168,75,93,0
+NCT01169259,seriousEvents.Death from cancer.numAffected,EG003,EG005,EG007,173,79,94,0
+NCT01169259,seriousEvents.Death from cancer.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Death from cancer.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Death from cancer.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Death from cancer.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAffected,EG000,EG004,EG005,124,60,64,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAffected,EG001,EG006,EG007,122,57,65,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAffected,EG002,EG004,EG006,117,60,57,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAffected,EG003,EG005,EG007,129,64,65,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAtRisk,EG000,EG004,EG005,6547,3276,3271,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAtRisk,EG001,EG006,EG007,6538,3271,3267,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAtRisk,EG002,EG004,EG006,6547,3276,3271,0
+NCT01169259,seriousEvents.Breast cancer (in women).numAtRisk,EG003,EG005,EG007,6538,3271,3267,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAffected,EG000,EG004,EG005,192,100,83,9
+NCT01169259,seriousEvents.Prostate cancer (in men).numAffected,EG001,EG006,EG007,219,110,109,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAffected,EG002,EG004,EG006,219,100,110,9
+NCT01169259,seriousEvents.Prostate cancer (in men).numAffected,EG003,EG005,EG007,192,83,109,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAtRisk,EG000,EG004,EG005,6380,3187,3193,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAtRisk,EG001,EG006,EG007,6406,3199,3207,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAtRisk,EG002,EG004,EG006,6386,3187,3199,0
+NCT01169259,seriousEvents.Prostate cancer (in men).numAtRisk,EG003,EG005,EG007,6400,3193,3207,0
+NCT01169259,seriousEvents.Colorectal cancer.numAffected,EG000,EG004,EG005,51,28,23,0
+NCT01169259,seriousEvents.Colorectal cancer.numAffected,EG001,EG006,EG007,47,26,21,0
+NCT01169259,seriousEvents.Colorectal cancer.numAffected,EG002,EG004,EG006,54,28,26,0
+NCT01169259,seriousEvents.Colorectal cancer.numAffected,EG003,EG005,EG007,44,23,21,0
+NCT01169259,seriousEvents.Colorectal cancer.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Colorectal cancer.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Colorectal cancer.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Colorectal cancer.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Myocardial infarction.numAffected,EG000,EG004,EG005,169,72,97,0
+NCT01169259,seriousEvents.Myocardial infarction.numAffected,EG001,EG006,EG007,176,73,103,0
+NCT01169259,seriousEvents.Myocardial infarction.numAffected,EG002,EG004,EG006,145,72,73,0
+NCT01169259,seriousEvents.Myocardial infarction.numAffected,EG003,EG005,EG007,200,97,103,0
+NCT01169259,seriousEvents.Myocardial infarction.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Myocardial infarction.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Myocardial infarction.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Myocardial infarction.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Stroke.numAffected,EG000,EG004,EG005,141,66,75,0
+NCT01169259,seriousEvents.Stroke.numAffected,EG001,EG006,EG007,149,82,67,0
+NCT01169259,seriousEvents.Stroke.numAffected,EG002,EG004,EG006,148,66,82,0
+NCT01169259,seriousEvents.Stroke.numAffected,EG003,EG005,EG007,142,75,67,0
+NCT01169259,seriousEvents.Stroke.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Stroke.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Stroke.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Stroke.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAffected,EG000,EG004,EG005,152,74,78,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAffected,EG001,EG006,EG007,138,68,70,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAffected,EG002,EG004,EG006,142,74,68,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAffected,EG003,EG005,EG007,148,78,70,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Death from cardiovascular causes.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Hypercalcemia.numAffected,EG000,EG004,EG005,147,77,70,0
+NCT01169259,seriousEvents.Hypercalcemia.numAffected,EG001,EG006,EG007,143,74,69,0
+NCT01169259,seriousEvents.Hypercalcemia.numAffected,EG002,EG004,EG006,151,77,74,0
+NCT01169259,seriousEvents.Hypercalcemia.numAffected,EG003,EG005,EG007,139,70,69,0
+NCT01169259,seriousEvents.Hypercalcemia.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Hypercalcemia.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Hypercalcemia.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Hypercalcemia.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAffected,EG000,EG004,EG005,341,170,171,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAffected,EG001,EG006,EG007,403,200,203,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAffected,EG002,EG004,EG006,370,170,200,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAffected,EG003,EG005,EG007,374,171,203,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,seriousEvents.Gastrointestinal bleeding.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Kidney stones.numAffected,EG000,EG004,EG005,477,233,244,0
+NCT01169259,otherEvents.Kidney stones.numAffected,EG001,EG006,EG007,426,197,229,0
+NCT01169259,otherEvents.Kidney stones.numAffected,EG002,EG004,EG006,430,233,197,0
+NCT01169259,otherEvents.Kidney stones.numAffected,EG003,EG005,EG007,473,244,229,0
+NCT01169259,otherEvents.Kidney stones.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Kidney stones.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Kidney stones.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Kidney stones.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Parathyroid condition.numAffected,EG000,EG004,EG005,50,24,26,0
+NCT01169259,otherEvents.Parathyroid condition.numAffected,EG001,EG006,EG007,62,28,34,0
+NCT01169259,otherEvents.Parathyroid condition.numAffected,EG002,EG004,EG006,52,24,28,0
+NCT01169259,otherEvents.Parathyroid condition.numAffected,EG003,EG005,EG007,60,26,34,0
+NCT01169259,otherEvents.Parathyroid condition.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Parathyroid condition.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Parathyroid condition.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Parathyroid condition.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAffected,EG000,EG004,EG005,85,42,43,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAffected,EG001,EG006,EG007,88,43,45,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAffected,EG002,EG004,EG006,85,42,43,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAffected,EG003,EG005,EG007,88,43,45,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Kidney failure or dialysis.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Easy bruising.numAffected,EG000,EG004,EG005,3434,1737,1697,0
+NCT01169259,otherEvents.Easy bruising.numAffected,EG001,EG006,EG007,3408,1706,1702,0
+NCT01169259,otherEvents.Easy bruising.numAffected,EG002,EG004,EG006,3443,1737,1706,0
+NCT01169259,otherEvents.Easy bruising.numAffected,EG003,EG005,EG007,3399,1697,1702,0
+NCT01169259,otherEvents.Easy bruising.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Easy bruising.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Easy bruising.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Easy bruising.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Stomach upset or pain.numAffected,EG000,EG004,EG005,4860,2439,2421,0
+NCT01169259,otherEvents.Stomach upset or pain.numAffected,EG001,EG006,EG007,4870,2448,2422,0
+NCT01169259,otherEvents.Stomach upset or pain.numAffected,EG002,EG004,EG006,4887,2439,2448,0
+NCT01169259,otherEvents.Stomach upset or pain.numAffected,EG003,EG005,EG007,4843,2421,2422,0
+NCT01169259,otherEvents.Stomach upset or pain.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Stomach upset or pain.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Stomach upset or pain.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Stomach upset or pain.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Nausea.numAffected,EG000,EG004,EG005,3519,1748,1771,0
+NCT01169259,otherEvents.Nausea.numAffected,EG001,EG006,EG007,3589,1810,1779,0
+NCT01169259,otherEvents.Nausea.numAffected,EG002,EG004,EG006,3558,1748,1810,0
+NCT01169259,otherEvents.Nausea.numAffected,EG003,EG005,EG007,3550,1771,1779,0
+NCT01169259,otherEvents.Nausea.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Nausea.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Nausea.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Nausea.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Constipation.numAffected,EG000,EG004,EG005,5133,2567,2566,0
+NCT01169259,otherEvents.Constipation.numAffected,EG001,EG006,EG007,5162,2617,2545,0
+NCT01169259,otherEvents.Constipation.numAffected,EG002,EG004,EG006,5184,2567,2617,0
+NCT01169259,otherEvents.Constipation.numAffected,EG003,EG005,EG007,5111,2566,2545,0
+NCT01169259,otherEvents.Constipation.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Constipation.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Constipation.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Constipation.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Diarrhea.numAffected,EG000,EG004,EG005,5511,2781,2730,0
+NCT01169259,otherEvents.Diarrhea.numAffected,EG001,EG006,EG007,5668,2818,2850,0
+NCT01169259,otherEvents.Diarrhea.numAffected,EG002,EG004,EG006,5599,2781,2818,0
+NCT01169259,otherEvents.Diarrhea.numAffected,EG003,EG005,EG007,5580,2730,2850,0
+NCT01169259,otherEvents.Diarrhea.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Diarrhea.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Diarrhea.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Diarrhea.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Skin rash.numAffected,EG000,EG004,EG005,3268,1629,1639,0
+NCT01169259,otherEvents.Skin rash.numAffected,EG001,EG006,EG007,3430,1702,1728,0
+NCT01169259,otherEvents.Skin rash.numAffected,EG002,EG004,EG006,3331,1629,1702,0
+NCT01169259,otherEvents.Skin rash.numAffected,EG003,EG005,EG007,3367,1639,1728,0
+NCT01169259,otherEvents.Skin rash.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Skin rash.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Skin rash.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Skin rash.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAffected,EG000,EG004,EG005,466,224,242,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAffected,EG001,EG006,EG007,490,241,249,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAffected,EG002,EG004,EG006,465,224,241,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAffected,EG003,EG005,EG007,491,242,249,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Frequent nosebleeds.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Bad taste in mouth.numAffected,EG000,EG004,EG005,2195,1109,1086,0
+NCT01169259,otherEvents.Bad taste in mouth.numAffected,EG001,EG006,EG007,2290,1131,1159,0
+NCT01169259,otherEvents.Bad taste in mouth.numAffected,EG002,EG004,EG006,2240,1109,1131,0
+NCT01169259,otherEvents.Bad taste in mouth.numAffected,EG003,EG005,EG007,2245,1086,1159,0
+NCT01169259,otherEvents.Bad taste in mouth.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Bad taste in mouth.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Bad taste in mouth.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Bad taste in mouth.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Increased burping.numAffected,EG000,EG004,EG005,2168,1107,1061,0
+NCT01169259,otherEvents.Increased burping.numAffected,EG001,EG006,EG007,2207,1110,1097,0
+NCT01169259,otherEvents.Increased burping.numAffected,EG002,EG004,EG006,2217,1107,1110,0
+NCT01169259,otherEvents.Increased burping.numAffected,EG003,EG005,EG007,2158,1061,1097,0
+NCT01169259,otherEvents.Increased burping.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Increased burping.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Increased burping.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Increased burping.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01169259,otherEvents.Blood in urine.numAffected,EG000,EG004,EG005,911,469,442,0
+NCT01169259,otherEvents.Blood in urine.numAffected,EG001,EG006,EG007,882,450,432,0
+NCT01169259,otherEvents.Blood in urine.numAffected,EG002,EG004,EG006,919,469,450,0
+NCT01169259,otherEvents.Blood in urine.numAffected,EG003,EG005,EG007,874,442,432,0
+NCT01169259,otherEvents.Blood in urine.numAtRisk,EG000,EG004,EG005,12927,6463,6464,0
+NCT01169259,otherEvents.Blood in urine.numAtRisk,EG001,EG006,EG007,12944,6470,6474,0
+NCT01169259,otherEvents.Blood in urine.numAtRisk,EG002,EG004,EG006,12933,6463,6470,0
+NCT01169259,otherEvents.Blood in urine.numAtRisk,EG003,EG005,EG007,12938,6464,6474,0
+NCT01728571,outcome 1 participants,OG000+OG001,OG002,OG003,1977,950,2027,-1000
+NCT01728571,outcome 2 participants,OG000+OG001,OG002,OG003,1625,821,804,0
+NCT01728571,outcome 3 participants,OG000+OG001,OG002,OG003,1625,821,804,0
+NCT01728571,outcome 4 participants,OG000+OG001,OG002,OG003,25176,12575,12601,0
+NCT01728571,outcome 5 participants,OG000+OG001,OG002,OG003,1654,801,853,0
