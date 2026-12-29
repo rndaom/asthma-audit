@@ -4,6 +4,15 @@
 
 The goal is to examine every discoverable asthma research record, record which checks were possible and document each unresolved limit. The initial inventory uses records indexed through 28 December 2026. Newly discovered sources and later updates get separate counts. A search result, a substantive review and a finding are three different things.
 
+## Latest work done
+
+**29 December 2026**
+
+- [Broader literature screen](research/fulltext/broad-review-205000/README.md) — Reached 210,000 retrieval attempts. The latest 5,000 yielded 213 flags in 69 articles. Three flags remain unresolved. None of the 69 articles focused directly on asthma. A [pediatric intensive care follow-up](research/replications/admission-tables-7212209/README.md) checked how group size affects the comparisons after a table reported a p value of 2.25.
+- [Additional article versions](research/fulltext/listed-broad/README.md#files-25201-to-26400) — This separate screen reached 26,400 file requests. The latest 1,200 yielded 24 flags in 18 papers. None of the flagged entries measured asthma separately.
+- [Supplement inventory](research/supplements/README.md) — Of 4,397 listed spreadsheets, 306 were opened and 303 had at least one check. [Rounding twice](research/supplements/content/regression/README.md) can explain a borderline result in one table. In another, the [reported p-value cutoff](research/supplements/content/event-counts/README.md) remains incompatible with two rank-sum calculations under the stated assumptions.
+- [3Mg trial follow-up](research/abstracts/context-recheck/nebulized.md) — Reproduced two different pooled estimates by distinguishing any hospital admission within seven days from a subsequent admission. Both confidence intervals include one.
+
 ## Check the findings
 
 Start with [pregnancy counts in Table 1 and Figure 2](research/replications/pregnancy/figure.md) or [annual inhaler prescriptions](research/replications/canisters/README.md). Both checks use published aggregate numbers. Discrepancies alone cannot establish intent.
@@ -128,7 +137,7 @@ The [trial follow-up](research/relations/trial-gaps/README.md) examines 58 corre
 
 Dataset checks cover [student ratings](research/replications/student-ratings/README.md), the [full random-number crosswalk](research/datasets/rng-crosswalk/README.md) (22 rows, 18 unique papers) and [Kaggle synthetic asthma dataset reuse](research/datasets/synthetic-kaggle/README.md).
 
-[Review of larger spreadsheets](research/supplements/size-review/README.md). Supplement batches with newly listed spreadsheets include [10000](research/supplements/batch10000/README.md) · [12000](research/supplements/batch12000/README.md) · [14000](research/supplements/batch14000/README.md) · [16000](research/supplements/batch16000/README.md) · [18000](research/supplements/batch18000/README.md) · [20000](research/supplements/batch20000/README.md) · [26000](research/supplements/batch26000/README.md) · [32000](research/supplements/batch32000/README.md). Batch labels refer to inventory checkpoints and do not count downloaded spreadsheets.
+[Review of larger spreadsheets](research/supplements/size-review/README.md). Supplementary spreadsheet reviews by inventory checkpoint include [4000](research/supplements/batch4000/README.md) · [6000](research/supplements/batch6000/README.md) · [8000](research/supplements/batch8000/README.md) · [10000](research/supplements/batch10000/README.md) · [12000](research/supplements/batch12000/README.md) · [14000](research/supplements/batch14000/README.md) · [16000](research/supplements/batch16000/README.md) · [18000](research/supplements/batch18000/README.md) · [20000](research/supplements/batch20000/README.md) · [26000](research/supplements/batch26000/README.md) · [32000](research/supplements/batch32000/README.md) · [34000](research/supplements/batch34000/README.md). Batch labels refer to inventory checkpoints and do not count downloaded spreadsheets.
 
 ## License
 
