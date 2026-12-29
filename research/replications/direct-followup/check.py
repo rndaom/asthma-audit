@@ -98,6 +98,8 @@ def compare(label, totals, counts):
     obs = ways(counts)
     exact = sum(w for w in map(ways, possibilities) if w <= obs)/comb(sum(totals), k)
     print(label, totals, counts, f"Pearson {pearson:.6g} exact {exact:.6g}", end="")
+    if len(totals) == 3:
+        print(f" Cramer V {sqrt(chi/sum(totals)):.6g}", end="")
     if len(totals) == 2:
         delta = max(0, abs(counts[0]-p*totals[0])-0.5)
         yates = erfc(delta*sqrt(sum(1/n for n in totals)/(2*p*(1-p))))
@@ -126,11 +128,16 @@ def later(n):
     if n >= 35:
         contrast("PMC13067144 yes and no", 7, 42, 121, 361)
         compare("PMC13067144 percentage scenario", [42, 361], [7, 247])
-        compare("PMC13842024", [102, 64], [23, 6])
+        for count in (23, 26, 27):
+            compare("PMC13842024", [102, 64], [count, 6])
         compare("PMC10294341", [46, 631], [18, 299])
         print("PMC13404525 log ORs", log(.92), log(3.74))
         print("PMC12124554 OR from B", exp(.729))
         print("PMC10297620 IRR and Wald P from B, SE", exp(.273), erfc(.273/.09/sqrt(2)))
+    if n >= 55:
+        for first, count in [(169, 128), (169, 80), (169, 81), (267, 127), (269, 128)]:
+            compare("PMC10768388", [first, 57, 64], [count, 26, 38])
+        compare("PMC6896598", [155, 327], [66, 174])
 
 
 def main():

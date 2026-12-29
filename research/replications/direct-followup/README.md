@@ -2,7 +2,7 @@
 
 [Paper-by-paper findings](papers.csv) · [Fixed queue](queue.csv) · [Original index](https://github.com/rndaom/asthma-audit/tree/05606c68a085120e06a4fbd26d923c6f8fb6fb0a/research/replications/direct-index)
 
-This review covers **35 papers and 50 discrepancies**. All had a frozen conclusion-impact label of “no”. Some individual comparisons deserve qualification. The checks below do not establish a change in a clinical outcome.
+This review covers **55 papers and 70 discrepancies**. All had a frozen conclusion-impact label of “no”. Some individual comparisons deserve qualification. The checks below do not establish a change in a clinical outcome.
 
 ## Adherence in adolescents
 
@@ -45,11 +45,23 @@ The chest CT row uses the same convention. A continuity-corrected comparison of 
 
 [One citing review](https://doi.org/10.1007/s12016-026-09194-y) appeared in Europe PMC. Its abstract gives no matching admission comparison. Full-text reuse remains unknown.
 
+## When the denominator changes between rows
+
+In a [severe asthma cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC10540395/), Table 2 gives 57, five and one patient with one, two and three previous lines of treatment. These sum to the 63 previously treated patients. The last row’s 1.6% is consistent with 1/63, while the first two rows use all 204.
+
+In [Table 2 of the oral steroid analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9234857/), six of 16 patients in one group had a reduction. The ten without a reduction make up 62.5%, compared with 53.3% printed. The six with a reduction still give the reported 37.5%. The two rows are complements.
+
+## Two denominators under the same heading
+
+A [study of children with asthma and COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC10768388/) shows why checking the other tables matters. Table 1 gives 128/169 (47.6%) male in its first group. With the other groups held at 26/57 and 38/64, that fraction gives 75.7%, Pearson P below .001 and Cramér’s V of .256. **Using 128/269 reproduces all three printed values** at 47.6%, P=.199 and V=.091.
+
+Table 3 lists 269 for both age rows under a heading of 169. The text also reports 57/290 vaccinated, consistent with the smaller grouping because 169 + 57 + 64 = 290. Different subsets could contribute to the conflict. If both numerator and denominator can change, 127/267 also fits the three rounded summaries. The calculation assumes three independent groups and does not identify membership. A [later citation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12521845/) discusses the larger cohort without reproducing this disputed comparison.
+
 ## Later uses and limits
 
 On 29 December 2026 UTC, Europe PMC listed six citations for [the adherence paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36043978/citations?format=json) and four for [the rehabilitation paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33059650/citations?format=json). Citation passages in five accessible articles for the first paper (PMC13714473, PMC12391683, PMC12293435, PMC12176870, PMC10525469) and two for the second (PMC11084422, PMC9843883) showed no clear reuse of these disputed comparisons. Three records lacked linked full text in this check. Citation coverage and indexing can change.
 
-The [queue](queue.csv) gives the row numbers used here. In a targeted search for later uses, we checked available citing abstracts for rows 8–10, 13, 16, 19, 22, 33 and 35. Searches for distinctive numbers and descriptions did not establish reuse of the disputed comparisons. Some citing articles lack an abstract or accessible text. The search cannot rule out reuse of rounded or reformatted values.
+The [queue](queue.csv) gives the row numbers used here. In a targeted search for later uses, we checked available citing abstracts for rows 8–10, 13, 16, 19, 22, 33 and 35, plus row 49. Searches for distinctive numbers and descriptions did not establish reuse of the disputed comparisons. Some citing articles lack an abstract or accessible text. The search cannot rule out reuse of rounded or reformatted values.
 
 ## Scope and reproduction
 
@@ -59,4 +71,4 @@ The CSV keeps one row per paper. T, R and C count XML tables, rows and cells fro
 
 Run `python3 research/replications/direct-followup/check.py` from the repository root with Python 3.9 or later. It checks the queue, IDs and calculations offline. Odds ratio checks use unadjusted two-by-two counts with log Wald limits unless otherwise specified. The exact tests sum tables with the same margins and probability no greater than observed. Use `--write` to refresh calculated fields or `--check-xml` to compare the cached version 1 XML digests and source cells. Interpretations require reading the linked papers.
 
-We also matched selected entries to the published PDFs for queue rows 5, 11, 16, 19, 22, 33, 35. The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. No linked correction surfaced in this batch. This check cannot exclude unlinked changes.
+We also matched selected entries to the published PDFs for queue rows 5, 11, 16, 19, 22, 33, 35, 39, 49. The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. No linked correction surfaced in this batch. This check cannot exclude unlinked changes.
