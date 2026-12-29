@@ -357,11 +357,25 @@ Two other ratios in that table miss by one unit in the last decimal place under 
 
 Eleven files had PubMed identifiers and all eleven matched. One linked [correction](https://doi.org/10.1017/S0950268812003081) reports a programming error and revised rates. The notice states that Tables 1–4 had no substantive changes. The intended limits for the flagged Table 3 cell remain uncertain. The remaining conference file had no PMID in the XML, so its PubMed links were not checked. Eight files carried manuscript identifiers.
 
+## Files 34,801 to 36,000
+
+The 1,200 requests covered 1,196 PMCIDs. The screen skipped four case reports and parsed 1,196 files. Of the 908 parsed files with tables, 212 contributed 5,143 comparisons. The review found **22 discrepancies in 15 papers** and four plausible explanations among 26 flags in 16 papers.
+
+**The asthma and COPD estimate falls outside its interval.** [Table 46 in the XML](https://pmc.ncbi.nlm.nih.gov/articles/PMC5391321/#Tabat) groups asthma and COPD together. Its last row gives a hazard ratio of 0.967 with limits 0.937 to 0.948. The same upper limit appears in row 4. If the estimate and lower limit are correct and the interval is symmetric on the log scale, the upper limit would be about 0.998. This calculation cannot establish the intended value or a separate asthma result.
+
+**A separate asthma row illustrates a limit of the percentage screen.** In [Table 1, row 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11976676/#T1), 0/141 and 2/438 reproduce 0% and 0.5%. Neither triggered a flag. The row also gives P = 0.22. Treating the two fractions as independent groups gives an uncorrected Pearson P of 0.422 and a two-sided Fisher P of 1. With only two events the asymptotic approximation is weak. These comparisons do not identify the analysis used. The eight flags in this paper concern other rows.
+
+**Subgroup counts help distinguish two percentage discrepancies.** In [Table 1, row 37 of the same paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11976676/#T1), the counts 228, 105 and 69 add to 402. The percentages 67, 26 and 17 add to 110. Using 228/402 gives 56.72%, bringing the rounded total to 100%. In [Table 2, rows 48–51](https://pmc.ncbi.nlm.nih.gov/articles/PMC11976676/#T2), the four counts 371, 45, 2 and 46 add to 464 against a denominator of 426. Changing just the last count to balance the total would leave 371/426 (87.1%) inconsistent with the printed 86%.
+
+**An interval and the study summary point in different directions.** [Printed Table 3, XML table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC3706565/#T4) gives an odds ratio of 1.20 (0.73 to 0.97) for death or rehospitalization by 30 days in the second versus first poverty quintile. The estimate exceeds one, both limits are below one and the Results report no significant association. With 1.20 and 0.73 fixed, log symmetry would give an upper limit of 1.97. The other three quintile intervals for that outcome include one.
+
+All 16 papers matched PubMed. Two had linked comments and none had a linked correction or retraction in the records checked. Fourteen files carried manuscript identifiers. Findings apply to the versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 34800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 36000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
