@@ -30,3 +30,16 @@ Asthma scope uses the source title, abstract when present, subject headings, key
 All three direct asthma records were [previously indexed](../master_notices_audit.csv). IDX-145 is a [preclinical study in mice](https://pubmed.ncbi.nlm.nih.gov/18802477/). EXT-045 concerns asthma control in Algeria. Its current title is unavailable and PubMed assigns both notice and retracted publication types. The earlier self-pair does not resolve the missing partner. For IDX-134 the [meeting record](https://pubmed.ncbi.nlm.nih.gov/24674104/) limits the retraction to **AB67 only** in the relation note. The [notice title](../../relations/markers.csv) identifies airway hyperreactivity in patients with asthma.
 
 Run `python3 research/notices/pubmed-links/check.py` to compare the directed rows with the inventory through this cutoff and verify prior identifiers. Scope and interpretation require reading the records. The [inventory instructions](../../abstracts/pubmed-coverage/README.md) describe source replay.
+
+## Separate recheck of records previously missing text
+
+The [35 recheck batches](../../abstracts/pubmed-recheck/links.csv) requested 6,192 PMIDs from an earlier search and returned 6,191 on 29 December 2026. Their request list is disjoint from the 2,072 batches above. The [separate ledger](recheck.csv) records eight non-erratum links, all from notices to articles. Its page numbers start again at zero. The earlier totals stay fixed.
+
+- All five retractions were already paired in the public reviews. The two COPD trials have different targets and different notices.
+- Three expressions of concern had notice records without linked target identifiers at the same [5f63f5a baseline](https://github.com/rndaom/asthma-audit/tree/5f63f5a07f99bb31b6b92a1850521b234ddac71b). Two now supply the reverse directions of the COPD links on pages 284 and 1229 above. The third, [BRD1-074](../reconciliation/broad_only_part1_audit.csv), explicitly links [notice 39367923](https://pubmed.ncbi.nlm.nih.gov/39367923/) to [article 24718781](https://pubmed.ncbi.nlm.nih.gov/24718781/). This adds an identifier to a known notice.
+
+In this ledger `history` compares with the frozen reviews and `reverse_page` refers only to the earlier PubMed ledger. Seven titles indicate respiratory or allergy topics, including allergic rhinitis and loss of smell in chronic rhinosinusitis. The remaining title concerns insulin-producing cells. None identifies a direct asthma outcome. All eight notice records lack abstracts. We checked the PubMed relationships and prior identifiers without reassessing notice reasons or the full articles.
+
+Run `python3 research/notices/pubmed-links/check_recheck.py` from the repository root to verify the recheck inventory, prior references and reverse links.
+
+Errata are excluded here. In particular, [PMID 42561158](https://pubmed.ncbi.nlm.nih.gov/42561158/) has one entry with no partner PMID in the link inventory. The [separate correction ledger](../../abstracts/pubmed-recheck/abstract_targets.csv) preserves all 99 DOI targets.

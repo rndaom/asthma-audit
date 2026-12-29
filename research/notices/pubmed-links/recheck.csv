@@ -1,0 +1,9 @@
+page,pmid,relation,other_pmid,notice_doi,target_doi,prior,history,reverse_page,asthma_scope,basis
+2,41721099,RetractionOf,41261303,10.1007/s11882-026-01259-4,10.1007/s11882-025-01235-4,RECON-B2-061,known_pair,,adjacent,Smell in chronic rhinosinusitis with nasal polyps. The earlier audit used incidental mention.
+8,39748234,RetractionOf,27471520,10.1186/s13223-024-00946-z,10.1186/s13223-016-0135-z,B300-P1-029,known_pair,,adjacent,Pollen allergy. The original article review records an adjacent allergy outcome.
+16,39367923,ExpressionOfConcernFor,24718781,10.1007/s11033-024-09974-9,10.1007/s11033-014-3349-5,BRD1-074,known_notice_new_link,,broad,The earlier public notice row has no target identifier. The title concerns insulin-producing cells.
+16,40668782,ExpressionOfConcernFor,25330334,10.1371/journal.pone.0328264,10.1371/journal.pone.0108974,BRD1-133,known_notice_new_link,1229,adjacent,Guinea pig study of COPD. Reverse of the earlier article-to-notice link on page 1229.
+17,37316883,RetractionOf,33676551,10.1186/s13223-023-00807-1,10.1186/s13223-021-00527-4,BRD1-034,known_pair,,adjacent,Allergic rhinitis in mice. The earlier audit used incidental mention.
+19,40739462,RetractionOf,35657073,10.1177/17534666251362671,10.1177/17534666221099729,RECON-B2-004,known_pair,,adjacent,Antibiotic course length in COPD. RECON-B2-004 pairs the retraction. B400-P4-009 lists a different related PMID.
+25,38745138,ExpressionOfConcernFor,35177065,10.1186/s12890-024-03049-y,10.1186/s12890-022-01859-6,BRD1-055,known_notice_new_link,284,adjacent,Rat study of COPD. PubMed classifies the notice as an expression of concern despite its Correction title. Reverse of page 284.
+31,38236909,RetractionOf,34015041,10.1371/journal.pone.0297557,10.1371/journal.pone.0251716,B400-P3-039,known_pair,,adjacent,Antibiotic duration guided by C-reactive protein in COPD. A different trial from PMID 35657073.
