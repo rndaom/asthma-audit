@@ -28,7 +28,6 @@ Europe PMC lists an “Erratum in” link for five records. For two of them, cac
 * For **9 and 19**, [PMID 39696262](https://pubmed.ncbi.nlm.nih.gov/39696262/) links to [PMID 40055629](https://pubmed.ncbi.nlm.nih.gov/40055629/). The [corrected Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11889820/) includes the two gallstone subgroup estimates in the abstract, for men and non-Hispanic Black participants.
 
 For the other three pairs, [10](https://pubmed.ncbi.nlm.nih.gov/36342478/), [28](https://pubmed.ncbi.nlm.nih.gov/36169981/) and [40](https://pubmed.ncbi.nlm.nih.gov/37612697/), we have **Europe PMC index links only**. We could not independently verify those notices or establish their impact on the printed numbers.
-REMOVE [10](https://pubmed.ncbi.nlm.nih.gov/36342478/), [28](https://pubmed.ncbi.nlm.nih.gov/36169981/) and [40](https://pubmed.ncbi.nlm.nih.gov/37612697/), lack independent confirmation here. Their impact on the printed numbers is unknown.
 
 We used cached abstracts, author and relationship metadata, the two notices above and the second article in 81. Where the selected source lacked a publication year we used the repository index. We made no new requests. The cache may omit later versions and notices. Identical numbers do not establish the same underlying observations or imply intent. The screen can miss reordered, rounded or shorter sequences. Numeric tokens can include dates, scale names, test thresholds and fragments of decimal commas.
 
