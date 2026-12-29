@@ -1,0 +1,50 @@
+record,pmcid,doi,year,link,indexed_links
+MED:10448319,PMC1757697,10.1136/oem.56.2.134,1999,https://pubmed.ncbi.nlm.nih.gov/10448319/,
+MED:10463046,PMC1230501,,1999,https://pubmed.ncbi.nlm.nih.gov/10463046/,CommentIn 10463048 | CommentIn 11216189 | CommentIn 11216190
+MED:10796666,,10.1002/14651858.CD001744,2000,https://pubmed.ncbi.nlm.nih.gov/10796666/,UpdateIn 11034726
+MED:11034726,,10.1002/14651858.CD001744,2000,https://pubmed.ncbi.nlm.nih.gov/11034726/,UpdateOf 10796666 | UpdateIn 16235285
+MED:11421499,,10.1053/rmed.2001.1064,2001,https://pubmed.ncbi.nlm.nih.gov/11421499/,
+MED:14985513,PMC1740723,10.1136/oem.2003.007476,2004,https://pubmed.ncbi.nlm.nih.gov/14985513/,CommentIn 15477279
+MED:16107620,PMC2805130,10.1056/NEJMsa032214,2005,https://pubmed.ncbi.nlm.nih.gov/16107620/,CommentIn 16107626 | CommentIn 16282186 | CommentIn 16285158
+MED:16235285,PMC6464709,10.1002/14651858.CD001744.pub2,2005,https://pubmed.ncbi.nlm.nih.gov/16235285/,UpdateOf 11034726
+MED:16449530,PMC1895277,10.1182/blood-2005-10-4160,2006,https://pubmed.ncbi.nlm.nih.gov/16449530/,
+MED:17826810,PMC2367232,10.1016/j.puhe.2007.06.003,2008,https://pubmed.ncbi.nlm.nih.gov/17826810/,
+MED:18820272,,10.1093/aje/kwn322,2008,https://pubmed.ncbi.nlm.nih.gov/18820272/,ReprintIn 8015569
+MED:19460803,PMC2685438,10.1136/bmj.b1574,2009,https://pubmed.ncbi.nlm.nih.gov/19460803/,CommentIn 19460810 | CommentIn 19736673
+MED:19588449,PMC8941848,10.1002/14651858.MR000008.pub4,2009,https://pubmed.ncbi.nlm.nih.gov/19588449/,UpdateOf 17443629 | UpdateIn 38032037
+MED:19737330,PMC2798148,10.1111/j.1532-5415.2009.02464.x,2009,https://pubmed.ncbi.nlm.nih.gov/19737330/,
+MED:19914911,PMC3226939,10.1136/oem.2008.045096,2010,https://pubmed.ncbi.nlm.nih.gov/19914911/,
+MED:20473855,PMC2962873,10.1002/ijc.25362,2011,https://pubmed.ncbi.nlm.nih.gov/20473855/,
+MED:20522851,PMC3949324,10.1136/thx.2009.119347,2010,https://pubmed.ncbi.nlm.nih.gov/20522851/,
+MED:20687075,,10.1002/14651858.CD004127.pub2,2010,https://pubmed.ncbi.nlm.nih.gov/20687075/,UpdateOf 14584005 | UpdateIn 24323843
+MED:20884793,PMC3667158,10.1136/oem.2010.057448,2011,https://pubmed.ncbi.nlm.nih.gov/20884793/,
+MED:21700916,PMC3208652,10.1164/rccm.201102-0227OC,2011,https://pubmed.ncbi.nlm.nih.gov/21700916/,CommentIn 21965013
+MED:22522642,PMC3627760,10.1093/schbul/sbs065,2013,https://pubmed.ncbi.nlm.nih.gov/22522642/,CommentIn 23486749
+MED:23148921,,10.1016/j.fertnstert.2012.10.034,2013,https://pubmed.ncbi.nlm.nih.gov/23148921/,
+MED:23744578,PMC4473359,10.1002/14651858.CD007760.pub2,2013,https://pubmed.ncbi.nlm.nih.gov/23744578/,CommentIn 24052578 | CommentIn 24531630 | CommentIn 24618968 | CommentIn 26786605
+MED:23883548,PMC4057447,10.1186/cc12836,2013,https://pubmed.ncbi.nlm.nih.gov/23883548/,
+MED:24323843,PMC6516851,10.1002/14651858.CD004127.pub3,2013,https://pubmed.ncbi.nlm.nih.gov/24323843/,UpdateOf 20687075
+MED:24324020,PMC3928231,10.1503/cmaj.130974,2014,https://pubmed.ncbi.nlm.nih.gov/24324020/,CommentIn 24935514
+MED:25534771,,10.1136/jech-2014-204783,2015,https://pubmed.ncbi.nlm.nih.gov/25534771/,
+MED:26562680,PMC4679563,10.1016/j.addbeh.2015.10.022,2016,https://pubmed.ncbi.nlm.nih.gov/26562680/,
+MED:26786605,PMC10496588,10.1590/1516-3180.20161341T2,2016,https://pubmed.ncbi.nlm.nih.gov/26786605/,CommentOn 23744578
+MED:27132058,PMC7076288,10.1002/14651858.CD012179,2016,https://pubmed.ncbi.nlm.nih.gov/27132058/,
+MED:27629283,PMC6457580,10.1002/14651858.CD009837.pub2,2016,https://pubmed.ncbi.nlm.nih.gov/27629283/,UpdateIn 28004389
+MED:28004389,PMC6463845,10.1002/14651858.CD009837.pub3,2016,https://pubmed.ncbi.nlm.nih.gov/28004389/,UpdateOf 27629283
+MED:28732836,PMC5607946,10.1016/j.rmed.2017.06.002,2017,https://pubmed.ncbi.nlm.nih.gov/28732836/,
+MED:29271473,PMC6486304,10.1002/14651858.CD007471.pub3,2017,https://pubmed.ncbi.nlm.nih.gov/29271473/,UpdateOf 23076935 | UpdateIn 32378735
+MED:32378735,PMC7203602,10.1002/14651858.CD007471.pub4,2020,https://pubmed.ncbi.nlm.nih.gov/32378735/,UpdateOf 29271473 | CommentIn 34523891
+MED:33234554,,10.1136/thoraxjnl-2020-215540,2021,https://pubmed.ncbi.nlm.nih.gov/33234554/,
+MED:33334939,,10.1183/13993003.03338-2020,2021,https://pubmed.ncbi.nlm.nih.gov/33334939/,CommentIn 34112714
+MED:34036208,PMC8137270,10.1029/2020gh000349,2021,https://pubmed.ncbi.nlm.nih.gov/34036208/,
+MED:37322569,PMC10567254,10.1093/eurpub/ckad095,2023,https://pubmed.ncbi.nlm.nih.gov/37322569/,
+MED:37748421,PMC10615876,10.1016/j.drugalcdep.2023.110963,2023,https://pubmed.ncbi.nlm.nih.gov/37748421/,
+MED:38032037,PMC10687884,10.1002/14651858.MR000008.pub5,2023,https://pubmed.ncbi.nlm.nih.gov/38032037/,UpdateOf 19588449
+MED:38489391,PMC10980219,10.1371/journal.pmed.1004362,2024,https://pubmed.ncbi.nlm.nih.gov/38489391/,
+MED:39828957,PMC12003941,10.1111/jpc.16782,2025,https://pubmed.ncbi.nlm.nih.gov/39828957/,
+MED:39927153,PMC11803636,10.1002/joa3.70013,2025,https://pubmed.ncbi.nlm.nih.gov/39927153/,
+MED:39930511,PMC11808944,10.1186/s13075-025-03496-w,2025,https://pubmed.ncbi.nlm.nih.gov/39930511/,
+MED:41708045,,10.1016/j.yrtph.2026.106061,2026,https://pubmed.ncbi.nlm.nih.gov/41708045/,
+MED:8015569,,10.1056/NEJM199407283310403,1994,https://pubmed.ncbi.nlm.nih.gov/8015569/,ReprintOf 18820272
+MED:9275353,,,1996,https://pubmed.ncbi.nlm.nih.gov/9275353/,
+MED:9387637,,,1996,https://pubmed.ncbi.nlm.nih.gov/9387637/,

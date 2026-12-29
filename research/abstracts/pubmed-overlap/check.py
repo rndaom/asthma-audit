@@ -72,7 +72,7 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
         omit = {"same_doi", "probable_index_copy", "parallel_records", "indexed_update",
                 "retracted_record", "pending_review", "unresolved", "indexed_comment",
-                "shared_codes", "shared_cutoffs"}
+                "shared_codes", "shared_cutoffs", "withdrawn_update"}
         if folder.name == "1080" and i == 10:
             assert cat == "likely_related" and not r["six_numbers"]
         elif cat == "companion_case" or (folder.name != "120" and cat in omit):
@@ -129,6 +129,12 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert cross == dict(short_match=16)
         assert sources == dict(pubmed=135, extra=20, direct=16, first=3)
         assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 15
+    if folder.name == "2072":
+        assert counts == dict(short_match=15, indexed_update=4, likely_related=2, shared_project=2,
+                              parallel_records=1, indexed_comment=1, withdrawn_update=1)
+        assert cross == dict(short_match=6)
+        assert sources == dict(pubmed=43, direct=6, extra=2, first=1)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 0
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)
@@ -162,6 +168,11 @@ def verify(run):
         pools["pubmed"].update(ids)
         check_pairs(folder, summary, ids, pools, earlier, seen, archive)
         start = end
+    if start == 2072:
+        assert len(seen) == 539 and len({key for pair in seen for key in pair}) == 935
+        assert len(pools["pubmed"]) == 372798
+        request_bytes = "".join(key[4:] + "\n" for key in pools["pubmed"]).encode()
+        assert sha(request_bytes) == "6ec6dcf576b738f58cbac34c4353e7b565bbd207a3a18e387dedc7c2350b8bdc"
     assert start >= 120
 
 

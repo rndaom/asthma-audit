@@ -1,6 +1,6 @@
 # Repeated numerical results in additional PubMed abstracts
 
-Through 1,800 files, 324,000 requests yielded 323,995 records and **300,833 article abstracts**. We found 513 pairs, including 142 with direct records. The [source inventory](../pubmed-coverage/README.md) also counts 87 book abstracts. Combining the article abstracts with earlier searches gives text for 395,556 of the 509,346 original broad-only IDs.
+Through 2,072 files, 372,798 requests yielded 372,793 records and **323,863 article abstracts**. We found 539 pairs, including 148 with direct records. The [source inventory](../pubmed-coverage/README.md) also counts 87 book abstracts. Combining the article abstracts with earlier searches gives text for 418,586 of the 509,346 original broad-only IDs.
 
 | PubMed files | New article abstracts | Added pairs | With a direct record |
 |---|---:|---:|---:|
@@ -10,8 +10,15 @@ Through 1,800 files, 324,000 requests yielded 323,995 records and **300,833 arti
 | [720 to 1,079](1080/README.md) | 60,688 | 95 | 25 |
 | [1,080 to 1,439](1440/README.md) | 60,832 | 106 | 19 |
 | [1,440 to 1,799](1800/README.md) | 57,961 | 87 | 16 |
+| [1,800 to 2,071](2072/README.md) | 23,030 | 26 | 6 |
 
 [Batch counts and hashes](batches.csv) · [Reproduction](#reproduction) · [Kidney and fracture comparisons from files 360 to 719](../pubmed-comparisons/README.md)
+
+## Across all seven batches
+
+The 539 pairs involve 935 distinct records. Of the 148 pairs involving the direct search, 135 are short matches between different measures. The other 13 comprise six likely related reports, three linked preprints, two shared projects, a shared cohort and a comment on a review. These are record pairs, so a single study can contribute more than once.
+
+Five requests returned no record. The screen uses the main article abstract only. Across the combined searches, 90,760 original broad-only IDs still lack text under this rule. Missing text, reordered numbers and different rounding can all prevent detection. The matches alone cannot establish why results recur.
 
 ## Files 0 to 119
 
@@ -66,7 +73,7 @@ A full offline replay requires the retained PubMed request list and XML files, t
 ```sh
 p=research/abstracts/pubmed-overlap
 out=$(mktemp -d)
-python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 1800
+python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 2072
 python3 -B "$p/check.py" --run "$out"
 ```
 
