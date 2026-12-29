@@ -62,12 +62,20 @@ Several denominator choices can be tested using the published tables.
 - [The preterm infant study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5860938/), gives 9%, 7% and 4% for multiple gestation. Dividing each count by all 70 infants reproduces those percentages. The denominators beside the counts yield about 21%, 23% and 15% within the three groups.
 - [The emergency care study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5117360/), prints `P=084` for nebulizer use by emergency department preference. Assuming two exhaustive subgroups, 115 valid responses and ordinary rounding, the printed percentages imply 38/38 and 71/77. A one-sided Fisher test gives 0.08426, consistent with a missing decimal. A two-sided test gives 0.17574. The test choice is unconfirmed. Neither calculation crosses 0.05.
 
-Across 3,600 files (3,573 distinct PMCIDs), 716 files contributed 16,475 comparisons. All 61 flags in 36 manuscripts have review rows. Some filenames represent different versions of the same article.
+## Versions 3,601–4,800
+
+The next 1,200 files produced 23 flags in 13 manuscripts. Nineteen entries show reporting or arithmetic inconsistencies under the stated checks. Four percentages fit rounding in two stages. The [review rows](adjudications.csv) distinguish small precision differences and reversed displays from unusable intervals. None of these 23 items alone establishes a change in a main conclusion.
+
+- [Table III of the five-cohort childhood study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4931969/) has three flagged percentages. For example, rounding 15/38 to 39.5% and then to a whole percentage gives the printed 40%. Separately, the PACMAN row for combined inhaled corticosteroid and leukotriene receptor antagonist use shows 1/0 (11%) in the GG column. Tables I and II list 23 participants. If the first two groups of 5 and 9 are disjoint and complete apart from the third group, 9 remain and 1/9 rounds to 11%. This cell was outside the flag count.
+- In the [glioma study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4454363/), the text assigns two pairs of atopy counts and percentages to the opposite sites from the table. Exchanging site denominators reduces all four discrepancies but leaves differences of 0.06 to 0.56 percentage points. Missing responses could account for those residuals. The exposure combines asthma with other conditions.
+- In the [study of seasonal exacerbations, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461505/), 27 of 188 is 14.36%. The text and table both give 14.5%. A denominator of 186 would fit that percentage. Summer remains the season with the lowest proportion.
+
+Across 4,800 files (4,771 distinct PMCIDs), 942 files contributed 21,892 comparisons. All 84 flags in 49 manuscripts have review rows. Some filenames represent different versions of the same article.
 
 ```sh
 python3 -B research/fulltext/listed-direct/additional_counts.py
 python3 -B research/fulltext/listed-direct/denominators.py
 python3 -B research/fulltext/listed-direct/emergency_checks.py
 python -B research/fulltext/listed.py direct verify
-python -B research/fulltext/verify_reviews.py listed-direct 0 3600 listed-direct
+python -B research/fulltext/verify_reviews.py listed-direct 0 4800 listed-direct
 ```
