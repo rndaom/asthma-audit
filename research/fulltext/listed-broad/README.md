@@ -150,11 +150,23 @@ The hypertension entry sits on the absence row. The comparison shown here follow
 
 All 11 PMID and DOI pairs matched the indexed records. Two articles had linked comments. The [dengue manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC10760980/) links to two corrections, [PMID 37459620](https://pubmed.ncbi.nlm.nih.gov/37459620/) and [PMID 37579313](https://pubmed.ncbi.nlm.nih.gov/37579313/). Both records link back. Their scope remains unverified. The flagged 5/11 in Appendix Table 2 gives 45.45% and can round first to 45.5% and then to 46%.
 
+## Files 18,001 to 19,200
+
+These 1,200 files cover 1,187 PMCIDs. We parsed 1,192 and skipped eight case reports. Of 959 files with tables, 221 contributed 5,417 comparisons. All 25 flags in 13 papers were checked. Fifteen entries in 11 papers have discrepancies. Seven likely compare quantities on different scales and three percentages fit rounding in two steps. None of the flags tests an asthma variable separately.
+
+* In [Table 1 of the Belgian cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7691970/), 17/137 gives 12.41% for nursing home residence among those discharged. Using 237 gives the printed 7.17% and reconciles the denominators with 318 overall and 81 deaths. The [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7734606/) changes the caption of Figure 2.
+* [Table 1 and Results in the respiratory infection study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5712433/) repeat 48% for supplemental oxygen use. The printed count of 155/329 gives 47.11%. Using the denominator of 325 from the adjacent ventilation result would give 47.69%.
+* [Table 6 in the survey of depressive symptoms](https://pmc.ncbi.nlm.nih.gov/articles/PMC9196153/) labels its estimates β. A standardized coefficient paired with a standard error for the raw coefficient can explain all seven flags. For each predictor, multiply the printed t by the standard error to infer a raw coefficient. Multiplying that result by the predictor standard deviation and dividing by β gives an implied outcome standard deviation. Using the larger Table 1 sample as a rough check gives 5.94 from age, 5.91 from risk group and 5.80 from the male indicator. The regression uses 1,875 observations. The exact scales in that subset are unknown. The text describes linear regression and the table caption says logistic.
+* In [Table 2 of the heart failure registry](https://pmc.ncbi.nlm.nih.gov/articles/PMC9878039/), 37/83 gives 44.58% against a printed 45.1%. A possible explanation is that a smaller subset had glucose measurements. For example, 98/402 and 32/71 would give the displayed 24.4% and 45.1% and a crude odds ratio of 2.545 (1.513–4.281). These are hypothetical counts. The table gives 114/467 and 37/83.
+* In [Table 5 on infant eczema](https://pmc.ncbi.nlm.nih.gov/articles/PMC5447366/), an odds ratio of 1.80 exceeds its limits of 1.03 and 1.35. Their geometric midpoint is 1.179. The direction agrees with Results, but the size of this association remains uncertain.
+
+All 13 PMID and DOI pairs matched the PubMed records. One paper had the linked correction above and another had two linked comments.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 18000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 19200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
