@@ -341,11 +341,27 @@ This supports missing minus signs over a simple reversal of limits. The original
 
 All 12 records matched PubMed. Two had linked comments and one had the erratum above. Ten files carried manuscript identifiers. Findings apply to the versions checked.
 
+## Files 33,601 to 34,800
+
+The 1,200 requests covered 1,195 PMCIDs. The screen skipped five case reports and parsed 1,195 files. Of the 916 parsed files with tables, 196 contributed 6,128 comparisons. The review found **28 discrepancies in 11 papers**, ten plausible explanations and four parsing errors among 42 flags in 12 papers. None of the flagged entries measured asthma separately.
+
+**The subgroup totals suggest a different denominator.** In [Table 2 of the hospital study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7716804/#gfaa271-T2), the ventilation row gives 198/251 (77.0%). The four group counts add to 20 + 73 + 14 + 91 = 198. Their denominators add to 34 + 94 + 17 + 112 = 257. That gives 77.0%, compared with 78.9% using 251. The preceding row counts 266 intensive care admissions. The table alone cannot establish why these totals differ.
+
+**Two intervals exclude odds ratios that agree with the coefficients.** In [Table 4 of the attachment study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3480992/#T4), the resistant versus avoidant comparison gives 3.10 (0.09 to 1.72) for physical illness and 1.93 (0.10 to 1.25) for non-specific symptoms. Exponentiating the coefficients 1.13 and 0.66 gives 3.096 and 1.935 to three decimals. The reciprocal estimates would fall inside the intervals. In the same table, all four negative coefficients give the printed odds ratios to two decimals if their signs are reversed. These observations cannot establish which direction the intervals represent.
+
+**The printed P value disagrees with the time slope interval at 0.05.** In [Table 3 of the resource use study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4000746/#T3), the avoidant features row in the time block gives an odds ratio of 0.94 (0.90 to 0.99) and P = 0.072. The table’s t = −2.12 with 1,382 degrees of freedom gives a two-sided P of 0.0342. That agrees with the interval excluding one. An odds ratio of 0.94 also lies outside the nearest-rounding range for the reported coefficient of −0.05. This checks one term in a multivariable analysis.
+
+Two other ratios in that table miss by one unit in the last decimal place under nearest rounding. The row for schizoid features can be reconciled by truncating the odds ratio. The row for dependent features can be reconciled by truncating the coefficient instead. We counted these as small discrepancies and recorded both alternatives in the review ledger.
+
+**Four flags came from a stage label.** In [Table 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC4626363/#T7), P stands for precontemplation. The entries describe mean durations and their confidence limits. For example, the difference between the group means is 1.457 − 0.705 = 0.752.
+
+Eleven files had PubMed identifiers and all eleven matched. One linked [correction](https://doi.org/10.1017/S0950268812003081) reports a programming error and revised rates. The notice states that Tables 1–4 had no substantive changes. The intended limits for the flagged Table 3 cell remain uncertain. The remaining conference file had no PMID in the XML, so its PubMed links were not checked. Eight files carried manuscript identifiers.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 33600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 34800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
