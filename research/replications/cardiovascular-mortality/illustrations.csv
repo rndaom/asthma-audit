@@ -1,0 +1,6 @@
+row,source,reference_deaths,reference_total,source_hr,source_lower,source_upper,illustration_ratio,illustration_lower,illustration_upper,upper_if_hr_limit_plus_0.005
+1,He Figures 1 and 2,800,32221,1.27,0.99,1.64,1.265717,0.990124,1.626931,1.631789
+3,Strand Table 2 CVD,2763,431429,1.13,0.97,1.31,1.129529,0.970093,1.308698,1.313672
+4,Lemmetyinen thesis Study III and Table 9,136,1889,1.23,0.93,1.63,1.219622,0.932406,1.592697,1.597290
+8,Strand Table 2 CHD,730,431429,1.09,0.82,1.45,1.089917,0.820125,1.449448,1.454440
+12,Tupper Tables 1 and 2 prior infarction absent,72,772,2.87,1.04,7.89,2.626520,1.037999,5.769912,5.772336

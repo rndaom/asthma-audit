@@ -33,6 +33,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 | Question | What the evidence shows |
 |---|---|
+| [Which deaths did the review count?](research/replications/cardiovascular-mortality/README.md) | Five of 14 entries appear to measure whether heart conditions predict death from any cause among people with asthma. The review asked whether people with asthma were more likely to die of cardiovascular disease than people without asthma. Removing the five leaves a positive association, with more uncertainty in some comparisons. |
 | [Are these two independent studies?](research/replications/vitamin-d-overlap/README.md) | Two vitamin D reports describe different sites and years. All 40 numbers across eight distinct comparisons match, including a p-value above 1. The later report cites the earlier one. |
 | [Can a subgroup be larger than the whole?](research/replications/childhood-exacerbations/README.md) | One childhood asthma cohort has 95 children without a recent attack overall but 107 in a single subgroup. The main association still appears when we leave that cohort out. |
 | [Why do 43 responders reappear?](research/registries/PERFORM.md) | A trial team reported falsification evidence at one site. An alternative analysis adds 113 lung-function records and 43 responders despite reported early withdrawal. [Timing and visit definitions](research/enforcement/perform-timing.md) remain unresolved. The main analysis excluded this site. |

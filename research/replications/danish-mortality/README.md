@@ -43,7 +43,7 @@ On 29 December 2026 [PubMed](https://pubmed.ncbi.nlm.nih.gov/34607861/) showed n
 
 - [PMID 40599545, ref 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209392/), [PMID 40192932, ref 106](https://pmc.ncbi.nlm.nih.gov/articles/PMC11977067/) and [PMID 39890876, ref 30](https://pmc.ncbi.nlm.nih.gov/articles/PMC11785945/) discuss physical activity.
 - [PMID 35350274, ref 18](https://pmc.ncbi.nlm.nih.gov/articles/PMC8958218/) discusses comorbidities.
-- [PMID 40272211, ref 46 and Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12035221/#fig4-17534666251333965) shows 2.87 (1.04–7.90) for myocardial infarction. The Danish estimate of 2.87 (1.04–7.89) compares people with and without a previous infarction within the asthma cohort for death from any cause. That is a separate question from the review’s comparison of cardiovascular deaths in people with and without asthma.
+- [PMID 40272211, ref 46 and Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12035221/#fig4-17534666251333965) shows 2.87 (1.04–7.90) for myocardial infarction. The Danish estimate of 2.87 (1.04–7.89) compares people with and without a previous infarction within the asthma cohort for death from any cause. That is a separate question from the review’s comparison of cardiovascular deaths in people with and without asthma. The [Figure 4 reconstruction](../cardiovascular-mortality/README.md) follows this estimate and the other 13 entries through the pooled analysis.
 
 ## Reproduction
 
