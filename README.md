@@ -83,7 +83,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 | Which papers triggered a table check? | [Paper index](research/replications/direct-index/papers.md) and [downloadable table](research/replications/direct-index/papers.csv) |
 | What does a flag mean? | [Methods and limits](research/fulltext/README.md) and [direct review totals](research/fulltext/direct/reviewed.csv) |
 | How far has the broader search progressed? | [Retrieval totals](research/fulltext/broad/summary.json) and [reviewed batches](research/fulltext/broad/reviewed.csv) |
-| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) · [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) · [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) |
+| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) · [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) · [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) · [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) |
 | Which abstract results were checked? | [Original interval checklist](research/intervals/queue.csv), [estimates recovered after text cleanup](research/abstracts/markup-recovery/README.md) and [broad-only text coverage](research/abstracts/pubmed-recheck-overlap/README.md) |
 | What does the P value next to an interval test? | [Abstract context](research/abstracts/context-recheck/README.md) and [meta-analysis figures and endpoints](research/abstracts/context-recheck/meta.md) |
 | What if a notice lacks a PubMed identifier? | [Reference checks](research/abstracts/pubmed-unkeyed/README.md), [Thorax](research/relations/thorax-16055613/README.md) and [European Respiratory Journal](research/relations/erj-corrections/README.md) |
@@ -93,15 +93,18 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 The first direct pass raised 1,093 flags in 399 papers. Source checks classified 554 as numerical or table discrepancies, 231 as having plausible explanations and 268 as misread tables. The initial review left 40 unresolved. The 554 discrepancies appeared in 303 papers, including the 187 directly related to asthma. One table can trigger several checks.
 
-Through 200,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 7,975 flags in 2,429 articles. Of these flags, 4,738 were numerical or table discrepancies in 1,970 articles, 1,033 had plausible explanations, 2,159 were parsing errors and 45 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
+Through 215,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 8,646 flags in 2,619 articles. Of these flags, 5,107 were numerical or table discrepancies in 2,126 articles, 1,104 had plausible explanations, 2,379 were parsing errors and 56 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
 
-**Asthma variables account for 39 flagged cells in 35 papers.** Of those, 26 cells in 24 papers had discrepancies, five had plausible explanations and eight were parsing errors. Only one flagged regression used asthma as the outcome.
+**Asthma variables account for 44 flagged cells in 39 papers.** Of those, 30 cells in 27 papers had discrepancies, six had plausible explanations and eight were parsing errors. Only one flagged regression used asthma as the outcome.
 
 | Retrieval attempts | All flags | Cells reporting asthma separately | Discrepancies | Plausible explanations | Parsing errors |
 |---|---:|---:|---:|---:|---:|
 | [1–100,000](research/replications/broad-asthma-cells/README.md) | 3,852 | 24 | 16 | 3 | 5 |
 | [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) | 3,137 | 9 | 8 | 0 | 1 |
 | [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) | 986 | 6 | 2 | 2 | 2 |
+| [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) | 671 | 5 | 4 | 1 | 0 |
+
+The latest 15,000 attempts added five flagged asthma percentages. In the [maternal age comparison](research/fulltext/broad-review-200000/README.md#clinical-asthma-variables), 10/29 gives 34.48% versus 15.9% printed. The other group had 29/154 (18.83%). Using the count instead of the printed percentage reverses which group has the higher observed proportion. The counts give a two-sided Fisher P of 0.0814, consistent with the reported 0.08.
 
 The 986 flags in 341 articles from attempts 170,001 to 200,000 include six cells in five rows reporting asthma separately. Two cells have discrepancies. In the [surgical risk table](research/fulltext/broad-review-170000/README.md), a positive coefficient appears alongside an odds ratio below one. A reversed sign or contrast could reconcile the figures. In the [anaphylaxis study](research/fulltext/broad-review-185000/README.md), the table and Results give 10.2% for asthma while 137/1,411 gives 9.71%. Neither row estimates a treatment effect on asthma.
 
