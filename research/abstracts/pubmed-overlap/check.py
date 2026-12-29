@@ -72,7 +72,7 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
         omit = {"same_doi", "probable_index_copy", "parallel_records", "indexed_update",
                 "retracted_record", "pending_review", "unresolved", "indexed_comment",
-                "shared_codes"}
+                "shared_codes", "shared_cutoffs"}
         if folder.name == "1080" and i == 10:
             assert cat == "likely_related" and not r["six_numbers"]
         elif cat == "companion_case" or (folder.name != "120" and cat in omit):
@@ -123,6 +123,12 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert cross == dict(short_match=18, likely_related=1)
         assert sources == dict(pubmed=176, direct=19, extra=16, first=1)
         assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 10
+    if folder.name == "1800":
+        assert counts == dict(short_match=58, indexed_update=16, likely_related=6, shared_cutoffs=3,
+                              shared_cohort=1, parallel_records=1, same_doi=1, attributed_result=1)
+        assert cross == dict(short_match=16)
+        assert sources == dict(pubmed=135, extra=20, direct=16, first=3)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 15
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)
