@@ -1,0 +1,4 @@
+item,pmcid,key,bytes,xml_status,article_topic_class,caption_matched,triage_status,skip_or_select_reason
+1,PMC10284065,PMC10284065.1/ERJ-01667-2022.Tables.xlsx,106603,200,experimental_omics_or_mr,yes,skip_experimental_omics_or_mr,gwas_chronic_sputum_uk_biobank_genetics
+2,PMC10578710,PMC10578710.1/medi-102-e35281-s001.xlsx,175320,200,evidence_synthesis,yes,skip_vague_caption,caption_empty_and_vague_original_data_statistics_cue
+3,PMC10884267,PMC10884267.1/bmjgh-2023-013376supp003.xlsx,390960,200,evidence_synthesis,yes,skip_vague_caption,caption_generic_and_unverified_all_data_code_workbook
