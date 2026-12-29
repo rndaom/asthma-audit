@@ -4,7 +4,7 @@ This is a metadata screen of open-access records in the [direct asthma inventory
 
 ## Which spreadsheets were tested?
 
-The [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/ecb0eea7f89a647d467b1fbd62d381ac5ed38574/research/supplements/article-status.csv) covers 38,563 prefix checks, including 54 empty responses. The latest 4,000 checks added no table keys after [batch 34,000](batch34000/README.md). Reviewers assigned **4,397 table keys** from 1,668 articles. They opened 306, recorded at least one numerical or structural comparison for 302 and left 4,091 unopened. Four opened files had only a general screen or no applicable comparison.
+The [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/007336a8584a2a9db735979ee585e8579c6fd0c8/research/supplements/article-status.csv) covers 40,563 prefix checks, including 57 empty responses. Another 869 valid PMCIDs remain queued. The latest 6,000 checks added no table keys after [batch 34,000](batch34000/README.md). Reviewers assigned **4,397 table keys** from 1,668 articles. They opened 306, recorded at least one numerical or structural comparison for 302 and left 4,091 unopened. Four opened files had only a general screen or no applicable comparison.
 
 Each row below includes later checks of the same keys. Tested files are a subset of opened files. A test may cover just one structural property. These purposive checks cannot estimate how often discrepancies occur or establish that a file is reliable.
 
