@@ -1,0 +1,59 @@
+source_row,pmid,trial_types,result_links,role,basis,reference,frozen_status,prior_context,index_note,article_pmcid,article_oa,article_pdf,page
+58,11167376,Clinical Trial|Controlled Clinical Trial,,background_or_other,"Dermatology trial, asthma context.",Allergy 2001 May;56(5):451,no_local_match,,,,N,N,160
+71,11421506,Clinical Trial|Randomized Controlled Trial,,asthma_treatment,Randomized crossover during regular treatment for asthma. Exercise-induced bronchoconstriction.,Respir Med 2001 Sep;95(9):769,no_local_match,,,,N,N,158
+143,12814142,Clinical Trial|Randomized Controlled Trial,,background_or_other,COPD trial. Asthma excluded.,Respir Med. 2003 Nov;97(11):1243,no_local_match,,name or credit indexing only,,N,N,148
+150,1346562,Clinical Trial|Randomized Controlled Trial,,acute_or_challenge,"Adult asthma. Acute randomized crossover, lung function and tolerability.",Ann Allergy 1992 May;68(5):390,no_local_match,,,,N,N,189
+157,1430708,Clinical Trial|Controlled Clinical Trial|Randomized Controlled Trial,,allocation_unclear,"Asthma. Multiple challenge groups with placebo. RCT type present, allocation unclear from abstract.",J Allergy Clin Immunol 1993 Apr;91(4):966,no_local_match,,,,N,N,187
+159,14515063,Clinical Trial|Randomized Controlled Trial,,other_design,"Genetic association with atopy, no asthma treatment comparison.",Pharmacogenetics. 2003 Nov;13(11):704,no_local_match,,,,N,N,147
+160,14515063,Clinical Trial|Randomized Controlled Trial,,other_design,"Genetic association with atopy, no asthma treatment comparison.",Pharmacogenetics. 2007 Jul;17(7):569,no_local_match,,,,N,N,147
+165,14587536,Clinical Trial,,other_design,Diagnostic testing for occupational allergy.,Int J Occup Med Environ Health. 2003;16(4):328,no_local_match,,name or credit indexing only,,N,N,151
+172,14712884,Clinical Trial|Randomized Controlled Trial,,asthma_treatment,Pediatric asthma. Randomized formoterol versus placebo with morning peak flow as the primary variable.,Int J Clin Pract. 2004 Jul;58(7):728,no_local_match,,,,N,N,146
+180,14767439,Clinical Trial,NCT03372473,other_design,Biomarker comparison across asthma groups. Chronology mismatch with registry.,J Allergy Clin Immunol. 2004 Apr;113(4):676,no_local_match,,,,N,N,145
+196,15215002,Clinical Trial|Randomized Controlled Trial,,mixed_or_followup,"Randomized crossover for acute lower airway obstruction, including asthma. Mixed population without isolated asthma estimate here.",Pediatr Crit Care Med. 2004 Nov;5(6):590,no_local_match,,,,N,N,143
+197,1533595,Clinical Trial|Randomized Controlled Trial,,other_design,Asthma and COPD trial methods and baseline characteristics.,Eur Respir J 1992 Jul;5(7):904,no_local_match,,,,N,N,189
+251,16081622,Clinical Trial,,other_design,Ventilation and physiological challenge study.,J Appl Physiol. 2006 Feb;100(2):752,no_local_match,,name or credit indexing only,,N,N,137
+252,16081622,Clinical Trial,,other_design,Ventilation and physiological challenge study.,J Appl Physiol. 2006 Mar;100(3):1096,no_local_match,,,,N,N,137
+263,16176400,Randomized Controlled Trial,,mixed_or_followup,Asthma symptoms tracked during mite immunotherapy. Randomized first year followed by two years of active treatment for both groups.,Pediatr Allergy Immunol. 2006 Jun;17(4):318,no_local_match,,,,N,N,136
+294,16571616,Clinical Trial,,other_design,Psychosocial associations with asthma.,Eur Respir J. 2009 May;33(5):1240,no_local_match,,,,N,N,133
+323,16948990,Randomized Controlled Trial,,background_or_other,"COPD exacerbations, asthma background.",Arch Bronconeumol. 2006 Oct;42(10):491,no_local_match,,,,N,N,131
+339,1715268,Clinical Trial,,background_or_other,"Drug review, asthma background.",Drugs 1991 Oct;42(4):639,no_local_match,,,,N,N,190
+340,1715268,Clinical Trial,,background_or_other,"Drug review, asthma background.",Drugs 1992 Feb;43(2):145,no_local_match,,,,N,N,190
+346,17291990,Clinical Trial,,other_intervention,Dietary intervention in asthma. No randomized comparison established.,Free Radic Biol Med. 2007 Nov 1;43(9):1348,no_local_match,,name or credit indexing only,PMC1859864,N,Y,129
+348,17301299,Randomized Controlled Trial,,background_or_other,"Vaccine trial, asthma exclusion or safety context.",N Engl J Med. 2007 Mar 22;356(12):1283,no_local_match,,,,N,N,128
+355,17346301,"Clinical Trial, Phase II",,other_design,Atopy and attributable asthma.,Pediatr Allergy Immunol. 2007 Jun;18(4):368,no_local_match,,,,N,N,127
+363,17432997,Clinical Trial,,other_design,Population trends in asthma and sensitization.,Pediatr Allergy Immunol. 2012 Mar;23(2):207,no_local_match,EXTD-019 target only,name or credit indexing only,,N,N,127
+364,17432999,Clinical Trial,,other_design,Population trends in asthma and sensitization.,Pediatr Allergy Immunol. 2007 May;18(3):272,no_local_match,,name or credit indexing only,,N,N,127
+373,1755876,Clinical Trial|Randomized Controlled Trial,,background_or_other,Adolescent smoking and related health conditions.,BMJ 1991 Nov 9;303(6811):1176,no_local_match,,,PMC1671366,N,Y,189
+374,17573730,Randomized Controlled Trial,,mixed_or_followup,"Cat allergy with or without asthma, includes peak flow. No isolated asthma comparison established.",Allergy. 2007 Sep;62(9):1100,no_local_match,,name or credit indexing only,,N,N,126
+395,17983880,,NCT04566835,other_design,Practice guideline.,J Allergy Clin Immunol. 2008 Jun;121(6):1330,no_local_match,,,,N,N,124
+396,18031559,Clinical Trial,,other_intervention,"Genetic and response analysis in asthma. Treatment association, no randomized comparator established.",Clin Exp Allergy. 2008 Feb;38(2):383,no_local_match,,,,N,N,124
+417,18544207,"Clinical Trial, Phase III",,other_design,Epidemiological risk factors for childhood symptoms.,Int J Tuberc Lung Dis. 2009 Jan;13(1):150,no_local_match,,,,N,N,120
+469,1929255,Clinical Trial,,other_intervention,Pharmacokinetic interaction study in asthma.,Antimicrob Agents Chemother 1991 Nov;35(11):2456,pmcid_lead_only,HIST-S2-05,,PMC284300,N,Y,190
+477,19409095,Randomized Controlled Trial,,prevention_or_process,Medication error intervention protocol. Includes an asthma prescribing measure.,Trials. 2010;11:23,no_local_match,,,PMC2685134,Y,Y,116
+492,19576566,,NCT00021840,other_design,Genetic association study of asthma and body mass index.,Am J Hum Genet. 2009 Aug;85(2):302,title_and_citation,EXTD-060 title match,,PMC2706964,N,Y,115
+504,19740126,Randomized Controlled Trial,,background_or_other,Persistent rhinitis. Asthma named in criteria.,Allergy. 2010 Mar;65(3):412,no_local_match,,,,N,N,114
+577,20858152,Clinical Trial,,other_intervention,Subgroup analysis of open-label add-on treatment for asthma.,J Asthma. 2011 Aug;48(6):650-2,no_local_match,,,,N,N,108
+596,21211642,"Clinical Trial, Phase III|Randomized Controlled Trial",NCT00550550,mixed_or_followup,Grass immunotherapy for rhinoconjunctivitis with or without asthma. Registry result link.,J Allergy Clin Immunol. 2011 Aug;128(2):436,no_local_match,,,,N,N,107
+605,21333346,Randomized Controlled Trial,NCT00200850,mixed_or_followup,Mite immunotherapy for rhinitis with or without asthma. Bronchial challenge among endpoints.,J Allergy Clin Immunol. 2011 Jun;127(6):1561,no_local_match,,name or credit indexing only,,N,N,106
+610,21367593,,NCT04203446|NCT04349735,other_design,Observational inhaler technique report.,Respir Med. 2012 May;106(5):757,no_local_match,,name or credit indexing only,,N,N,106
+621,21492424,Clinical Trial,,other_design,Diagnosis of acute dyspnea in a mixed population.,Crit Care. 2011;15(6):450,linked_metadata,EXTD-069,,PMC3219397,Y,Y,105
+625,21586508,Randomized Controlled Trial,,dose_subgroup,Comparison by baseline treatment strata within a randomized asthma study. Frozen registry inventory says candidate only. Publisher abstract names NCT00463866.,Ther Adv Respir Dis. 2012 Aug;6(4):247,no_local_match,,,,N,N,105
+656,22188824,Clinical Trial,,other_design,Small-airway physiology in asthma.,J Allergy Clin Immunol. 2012 Dec;130(6):1441,no_local_match,,,,N,N,102
+672,22357106,Randomized Controlled Trial,,prevention_or_process,Medication safety intervention. Includes prescribing for patients with an asthma history.,Lancet. 2012 Jun 16;379(9833):2242,no_local_match,,,PMC3328846,Y,N,100
+676,22465214,Clinical Trial,,other_design,Diagnostic challenge characteristics.,J Allergy Clin Immunol. 2012 Nov;130(5):1084,no_local_match,,,,N,N,100
+679,22536582,,NCT04835961,other_design,Clinical practice guideline.,Can Respir J. 2013 May-Jun;20(3):185,no_local_match,HB-014 metadata only,,PMC3373283,N,Y,100
+697,22963594,Randomized Controlled Trial,,mixed_or_followup,"Behavioral program across multiple trials, including an asthma population.",J Consult Clin Psychol. 2013 Apr;81(2):230,no_local_match,,,PMC3578179,N,Y,97
+700,23040885,,NCT00021840,other_design,Replication of asthma genetic associations.,J Allergy Clin Immunol. 2013 Nov;132(5):1259,no_local_match,,name or credit indexing only,PMC3666859,N,Y,97
+706,23176889,"Clinical Trial|Clinical Trial, Phase I|Clinical Trial, Phase II|Randomized Controlled Trial",,prevention_or_process,Fear of injections during immunotherapy. Randomized indexing does not establish a treatment comparison in this report.,Ann Allergy Asthma Immunol. 2013 Mar;110(3):216,no_local_match,,,PMC4529059,N,Y,96
+769,23998235,Clinical Trial,,other_design,Biomarker and disease severity.,Allergy Asthma Proc. 2013 Nov-Dec;34(6):561,no_local_match,,,,N,N,92
+788,24332263,"Clinical Trial, Phase III|Randomized Controlled Trial",,mixed_or_followup,"Ragweed immunotherapy, rhinoconjunctivitis with or without asthma. Citation-only candidate insufficient.",J Allergy Clin Immunol. 2014 May;133(5):1502,citation_only_candidate,candidate for a different paper,,,N,N,90
+790,24337046,,NCT02427503|NCT05189613|NCT07976033,other_design,Severe asthma guideline.,Eur Respir J. 2014 Apr;43(4):1216,no_local_match,2014 citation distinct from 2018 and 2022,dosage indexing only,,N,N,90
+851,2754147,Clinical Trial|Randomized Controlled Trial,,prevention_or_process,Allergy prevention study. Asthma among the conditions assessed.,J Allergy Clin Immunol 1989 Nov;84(5 Pt 1):677,no_local_match,,,,N,N,194
+853,2837106,Clinical Trial|Controlled Clinical Trial,,other_intervention,Pharmacodynamic experiment in asthma and controls. No randomized asthma efficacy design established.,Allergy 1988 Jul;43(5):399,no_local_match,,,,N,N,196
+887,3760403,Clinical Trial|Controlled Clinical Trial,,other_design,"Allergy sensitivity testing, no asthma treatment comparison.",J Allergy Clin Immunol 1987 Jan;79(1):15,no_local_match,,,,N,N,199
+895,7587422,Clinical Trial|Randomized Controlled Trial,,acute_or_challenge,Asthma volunteers. Random-order crossover with placebo. Bronchoprotection and tolerance.,Chest 1996 Feb;109(2):592,no_local_match,,,,N,N,179
+914,7942023,Clinical Trial,,other_intervention,"Acute asthma. Sequential therapy comparison, no random allocation established.",Acta Paediatr Sin 1994 Nov-Dec;35(6):565,no_local_match,,,,N,N,182
+935,8358180,Clinical Trial|Randomized Controlled Trial,,acute_or_challenge,Asthma. Double-blind randomized histamine challenge comparison.,Pulm Pharmacol 1993 Dec;6(4):287,no_local_match,,,,N,N,185
+973,8939269,Clinical Trial|Randomized Controlled Trial,,mixed_or_followup,Open randomized immunotherapy study for pollen allergy with or without asthma.,Allergol Immunopathol (Madr) 1996 Nov-Dec;24(6):262,no_local_match,,,,N,N,177
+974,8970342,Clinical Trial|Randomized Controlled Trial,,acute_or_challenge,"Asthma. Randomized crossover, bronchoprotection and tolerance.",Am J Respir Crit Care Med 1997 Apr;155(4):1491,no_local_match,,,,N,N,176
+1022,9654257,,NCT02558127,other_design,Genetic susceptibility to asthma.,Lancet 1998 Oct 10;352(9135):1230,no_local_match,,,,N,N,171
