@@ -1,0 +1,7 @@
+source,id,page,offset,estimate,lower,upper,p,context,assessment
+PPR,PPR790865,23,1960,0.391,0.173,0.883,0.224,heterogeneity,unresolved_threshold
+PPR,PPR790865,23,2099,0.465,0.230,0.938,0.019,heterogeneity,secondary_width_check
+PPR,PPR790865,23,2245,1.826,1.106,3.016,0.032,heterogeneity,secondary_width_check
+MED,37271300,27,1367,0.87,0.35,2.19,0.038,interaction,interaction
+MED,24711060,87,2043,2.8,1.01,8.5,0.066,interactions,test_uncertain
+MED,21717196,104,1227,0.63,0.37,1.08,0.03,trend,trend
