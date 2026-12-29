@@ -1,0 +1,15 @@
+column,trial,arm,header_n,printed,denominator_basis,denominator,percent_or_minimum,arithmetic,exceeds_header,comparator_count,comparator_tested,comparator_percent
+2,COSMOS,100 mg,651,31 (5),header bound,651,4.762,compatible,0,,,
+3,COLUMBA,100 mg,347,1/346 (8),printed,346,0.289,conflict,0,27,346,7.803
+4,COSMEX,100 mg,339,6/335 (2),printed,335,1.791,compatible,0,,,
+5,MIRRA,300 mg,68,0,header bound,68,,no percentage,0,,,
+6,MIRRA,placebo,68,0,header bound,68,,no percentage,0,,,
+7,200622,300 mg,54,1 (<1),header bound,54,1.852,conflict,0,1,53,1.887
+8,200622,placebo,54,0,header bound,54,,no percentage,0,,,
+9,SYNAPSE,100 mg,206,6 (3),header bound,206,2.913,compatible,0,6,196,3.061
+10,SYNAPSE,placebo,201,3 (<1),header bound,201,1.493,conflict,0,4,187,2.139
+11,METREX,100 mg,233,14/395 (4),printed,395,3.544,compatible,1,14,395,3.544
+12,METREX,placebo,229,2/395 (2),printed,395,0.506,conflict,1,2,395,0.506
+13,METREO,100 mg,223,13/220 (6),printed,220,5.909,compatible,0,13,220,5.909
+14,METREO,300 mg,225,4/220 (2),printed,220,1.818,compatible,0,4,220,1.818
+15,METREO,placebo,226,3/217 (1),printed,217,1.382,compatible,0,3,217,1.382
