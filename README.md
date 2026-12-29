@@ -33,6 +33,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 | Question | What the evidence shows |
 |---|---|
+| [Are these two independent studies?](research/replications/vitamin-d-overlap/README.md) | Two vitamin D reports describe different sites and years. All 40 numbers across eight distinct comparisons match, including a p-value above 1. The later report cites the earlier one. |
 | [Why do 43 responders reappear?](research/registries/PERFORM.md) | A trial team reported falsification evidence at one site. An alternative analysis adds 113 lung-function records and 43 responders despite reported early withdrawal. [Timing and visit definitions](research/enforcement/perform-timing.md) remain unresolved. The main analysis excluded this site. |
 | [What happened at VESTRI?](research/enforcement/us.md) | A criminal case is linked to one participating clinic. Removing a [109-participant center](research/enforcement/vestri-site.md) did not change the event counts. Its identity remains unconfirmed. |
 | [Did a review overstate a benefit?](research/intervals/40535465.md) | A prenatal vitamin D review prints an estimate outside its own interval. That number leads to 125 fewer cases per thousand in its table. The results section implies about 13 fewer, with uncertainty spanning benefit and harm. |
