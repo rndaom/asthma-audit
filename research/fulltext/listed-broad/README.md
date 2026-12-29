@@ -66,11 +66,17 @@ Twenty-seven flags in eight papers repeat the same entries in earlier versions (
 
 In the [childhood pneumonia study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9150047/), Table 1 gives inconsistent denominators for the sex comparison. Using 40 of 82 and 35 of 63 reproduces P = 0.418. The separate asthma history counts are 6 of 82 and 11 of 63. The sex row alone gives no reason to alter those counts.
 
+## Files 8,401 to 9,600
+
+Of 1,200 files, 1,176 were parsed and 24 case reports skipped. Of 954 files with tables, 242 contributed 5,292 comparisons. We checked all 33 flags in ten papers. Twenty-seven were reporting discrepancies and six have plausible formatting or rounding explanations. Seventeen entries also appeared in previous versions in the [120,000](../broad-review-120000/adjudications.csv) and [125,000](../broad-review-125000/adjudications.csv) groups. One possible rounding explanation involves a [veterinary survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC9743080/). Two age groups with 22 of 153 responses show 14% and 15%. Adjusting one percentage to make the column sum to 100% would explain the difference. No flagged entry measures a human asthma outcome.
+
+In a [study of patients with and without tuberculosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11600724/), Table 2 gives worst severity counts of 17, 77 and 6 versus 10, 44 and 1. A two-sided exact test summing all tables with the same margins and probability no greater than the observed table gives P = 0.6385, matching the reported 0.64. The percentages suggest 10, 43 and 2 in the second group, which would give P = 0.9013. The Results describe seven severe cases across the two groups. The abstract gives six, all in the first group. These differences persist in version 2.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 8400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 9600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
