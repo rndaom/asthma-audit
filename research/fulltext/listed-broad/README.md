@@ -383,11 +383,23 @@ In [Appendix Table A4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5712450/#T9), ro
 
 All 13 papers matched PubMed. The [publisher correction](https://pubmed.ncbi.nlm.nih.gov/38082295/) for the first paper concerns omitted collaborators and specifies no table change. Eleven files carried manuscript identifiers. Findings apply to the versions checked.
 
+## Files 37,201 to 38,400
+
+The 1,200 requests covered 1,195 PMCIDs. The screen skipped three case reports and parsed 1,197 files. Of the 914 parsed files with tables, 189 contributed 4,647 comparisons. Eight flags in eight papers yielded **seven discrepancies in seven papers** and one plausible explanation.
+
+**Two rows use different denominators.** In [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3219015/#Tab2), the combined asthma or COPD row gives 73/278 (26%) and 297/915 (32.5%). Both percentages round as printed. The flag concerns secondary bacterial pneumonia in the same table. The fraction 177/896 gives 19.754%, which rounds to 19.8% or truncates to 19.7% against the printed 19.6%. This check uses version 2. The inventory marked version 1 as current.
+
+**The sign of one coefficient matters.** In [Table 3, row 14](https://pmc.ncbi.nlm.nih.gov/articles/PMC3110976/#T3), the estimate 0.016 lies above the interval −0.041 to 0.009. Its midpoint is −0.016. A missing minus sign could explain the difference, though the interval includes zero either way.
+
+In [Table 2, row 65](https://pmc.ncbi.nlm.nih.gov/articles/PMC3099470/#T2), t = −1.141 appears with P = 0.159. Even allowing for rounding of t, the two-sided normal tail exceeds 0.253. Using a Student t distribution would increase that probability.
+
+All eight papers matched PubMed. One had a linked comment and none had a linked correction or retraction in the records checked. Seven files carried manuscript identifiers.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 37200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 38400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
