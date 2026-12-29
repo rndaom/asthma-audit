@@ -88,7 +88,7 @@ def parse(pid, raw):
     return str(len(items)), versions, objects
 
 
-def check(raw_dir):
+def check(raw_dirs):
     expected = scope()
     prefixes = list(read(HERE / "prefixes.csv"))
     assert [r["pmcid"] for r in prefixes] == sorted(expected)
@@ -117,7 +117,7 @@ def check(raw_dir):
             assert not any((r["checked_utc"], r["sha256"], r["keys"], versions[pid]))
             continue
         assert date.fromisoformat(r["checked_utc"])
-        if r["status"] == "connection_reset":
+        if r["status"] == "transport_error" or re.fullmatch("http_[45][0-9]{2}", r["status"]):
             assert not any((r["sha256"], r["keys"], versions[pid]))
             continue
         assert r["status"] in ("listed", "empty_prefix")
@@ -141,18 +141,24 @@ def check(raw_dir):
                     counts[v["version"], kind] += num
         assert n == int(r["keys"])
         assert counts == Counter((o["version"], o["type"]) for o in objects[pid])
-        if raw_dir:
-            raw = (raw_dir / (pid + ".p1.xml")).read_bytes()
+        if raw_dirs:
+            paths = [d / (pid + ".p1.xml") for d in raw_dirs]
+            path, = [p for p in paths if p.exists()]
+            raw = path.read_bytes()
             assert hashlib.sha256(raw).hexdigest() == r["sha256"]
             assert parse(pid, raw) == (r["keys"], versions[pid], objects[pid])
     pilot = [r for r in prefixes if r["batch"] == "pilot"]
     assert len(pilot) == 25 and sum("|" in r["versions"] for r in pilot) == 6
     assert all(r["status"] == "listed" for r in pilot)
-    assert checks == dict(listed=45, pending=6926, connection_reset=1)
-    assert totals == dict(primary=237, image=65, other=13, table=0, archive=0)
-    assert sum(map(bool, objects.values())) == 10
-    assert all(o["version"] == expected[k]["current"] for k, group in objects.items() for o in group)
-    assert Counter(key.rsplit(".", 1)[1] for key in seen) == dict(pdf=6, docx=6, doc=1)
+    assert checks == {'listed': 143, 'pending': 6827, 'transport_error': 2}
+    assert totals == {'primary': 556, 'image': 101, 'table': 4, 'archive': 1, 'other': 21}
+    assert sum(map(bool, objects.values())) == 16
+    multi = {pid for pid, r in expected.items() if "|" in r["versions"]}
+    assert len(multi) == 31 and all(len(versions[pid]) == 2 for pid in multi)
+    assert sum(len(objects[pid]) for pid in multi) == 19
+    assert all(o["version"] == expected[pid]["current"] for pid in multi for o in objects[pid])
+    assert {r["pmcid"] for r in prefixes if r["status"] == "transport_error"} == {"PMC4900169", "PMC10018700"}
+    assert Counter(key.rsplit(".", 1)[1].lower() for key in seen) == {'doc': 1, 'docx': 10, 'pdf': 10, 'xlsx': 4, 'zip': 1}
     assert sum(r["supplement"] == "Y" and "|" not in r["versions"] for r in pilot) == 10
     assert all("|".join(v["version"] for v in rows) == expected[pid]["versions"]
                for pid, rows in versions.items() if rows)
@@ -182,7 +188,7 @@ def plan(path, singles, matches):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--raw", type=Path, help="Directory containing saved listing responses")
+    parser.add_argument("--raw", type=Path, nargs="+", help="Directories containing saved listing responses")
     parser.add_argument("--plan", type=Path, help="Write the single-version block assignments to a new CSV")
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
