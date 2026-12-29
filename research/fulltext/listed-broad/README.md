@@ -421,11 +421,23 @@ The flag in that paper concerns a different row. Rounding 115/123 first to 93.5%
 
 All 14 files carried manuscript identifiers and matched PubMed. Four records had linked comments and one was a comment on another article. None had a linked correction or retraction in the records checked.
 
+## Files 40,801 to 42,000
+
+The 1,200 requests covered 1,199 PMCIDs and all 1,200 files parsed. Of the 930 files with tables, 209 contributed 6,093 comparisons. The review found **six discrepancies in four papers**, 19 plausible coding or rounding explanations and four screening mismatches among 29 flags in seven papers.
+
+**One coding convention can account for 17 flags.** In [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC3808838/#T3), the screen compared each odds ratio with the exponential of the coefficient on its row. Under sum-to-zero coding, the omitted category has a coefficient equal to the negative sum of the other coefficients in that block. A comparison against it uses the exponential of the difference.
+
+For example, the first block has one displayed coefficient, −0.23. With a reference coefficient of +0.23, exp(−0.46) gives 0.631, matching the printed 0.63. In the last block, −0.26, −0.17 and 0.09 imply a reference of 0.34. The three contrasts give 0.55, 0.60 and 0.78 after rounding. Allowing half a last digit in the coefficients and ratios gives a simultaneous fit within each of the eight blocks. The [review table](adjudications.csv) gives example values in LB-1052 through LB-1068. The arithmetic establishes compatibility only. The coding and the tests behind the P values remain unverified.
+
+**An interval endpoint repeats the P value.** In [Table 3, row 10 of the lung cancer study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3834966/#T3), the odds ratio is 1.01, the limits are 0.99 and 0.33, and P = 0.33. If 1.01 and 0.99 are correct, log symmetry would put the upper limit near 1.03. The table cannot establish which number was intended.
+
+All seven papers matched PubMed. Two had linked comments and none had a linked correction or retraction in the records checked. Six files carried manuscript identifiers.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 40800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 42000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
