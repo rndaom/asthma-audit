@@ -90,11 +90,19 @@ We parsed 1,177 files and skipped 23 case reports. Of 948 files with tables, 231
 
 All 18 identifiers matched PubMed. One [review of topical corticosteroids](https://pubmed.ncbi.nlm.nih.gov/29508432/) had four linked comments. Its six flags all read the placebo label as a P value. We found no linked correction in these records. In the five articles where versions 1 and 2 were both listed, the flagged rows were unchanged.
 
+## Files 12,001 to 13,200
+
+Among 1,200 requests for 1,182 distinct PMCIDs, 1,187 parsed and 13 were skipped as case reports. Of 953 documents with tables, 233 contributed 6,827 comparisons. The 25 flags in 12 articles comprise ten discrepancies, nine screening mismatches, four plausible rounding effects and two unresolved entries. None involves a separate asthma measurement. All ten flagged cells from five second versions repeat entries from the first versions, so they should not be counted as new studies.
+
+* In [Table 1 on pulse oximetry](https://pmc.ncbi.nlm.nih.gov/articles/PMC8487905/) the displayed specificity fraction 558/556 exceeds one. Subtracting 102 from 668 gives 566, also the denominator in the other windows. Using it gives 98.59%, consistent with the printed 99%.
+* In [Table 1 on winter depression](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609469/), row 7 changes the test heading from t to chi-square. All nine flagged pairs reproduce using the latter test with group sizes 76 and 77.
+* The [PDF of the cirrhosis study, printed page 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC9045869.2/PMC9045869.2.pdf#page=5) shows 1.002 in ordinary type twice in Table 2, as do both XML versions. Two-sided Fisher tests on the printed counts both give 1.00. Table 3 mentions Fisher and likelihood ratio tests. Table 2 has no key confirming whether the final 2 is a lost footnote marker. We retain both as unresolved.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 12000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 13200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
