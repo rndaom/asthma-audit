@@ -1,0 +1,23 @@
+{
+  "comparisons": {
+    "aggregate_counts": 550,
+    "intervals": 2219,
+    "regression": 5,
+    "scales": 2071,
+    "t_pairs": 21
+  },
+  "remaining_eligible_in_supplied_index": 43804,
+  "scope": "listed-broad",
+  "statuses": {
+    "case_report_skipped": 5,
+    "parsed": 1195
+  },
+  "summary": {
+    "compared_documents": 185,
+    "documents_with_failed_methods": 0,
+    "files": 1200,
+    "flag_records": 10,
+    "flagged_documents": 7,
+    "table_documents": 886
+  }
+}
