@@ -1,0 +1,23 @@
+xml_row,label,total,alive,dead,alive_plus_dead_minus_total
+2,Age 50–55,50,44,6,0
+3,Age 55–60,155,136,19,0
+4,Age 60–65,580,529,51,0
+5,Men,290,136,19,-135
+8,Never smoked,351,318,33,0
+9,Previous smoker,260,241,33,14
+10,Current smoker,174,150,19,-5
+13,Environmental smoke,449,403,46,0
+14,Active,432,404,28,0
+16,Employed,612,559,53,0
+18,Single,45,35,10,0
+19,Married,558,507,51,0
+20,Divorced,136,125,11,0
+21,Widowed,46,42,4,0
+23,Schooling under 8 years,223,198,25,0
+24,Schooling 8–10 years,395,361,34,0
+25,Schooling 10 or more years,167,150,23,6
+27,Prior myocardial infarction,13,9,4,0
+28,Stroke,4,3,1,0
+29,Diabetes,13,8,5,0
+30,Hypertension,155,126,29,0
+31,High cholesterol,46,45,1,0
