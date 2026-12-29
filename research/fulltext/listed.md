@@ -1,5 +1,7 @@
 # Additional PMC versions
 
+[Direct coverage and reviews](listed-direct/README.md)
+
 [PMC Cloud](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/) can list files for articles without a positive open-access flag in Europe PMC. It can also list several different versions or skip version 1. Access, publication status and the right to redistribute an article are separate questions. This screen retains aggregate comparisons, locations and file fingerprints. It does not redistribute articles.
 
 ## Scope
