@@ -73,13 +73,15 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 | Which papers triggered a table check? | [Paper index](research/replications/direct-index/papers.md) and [downloadable table](research/replications/direct-index/papers.csv) |
 | What does a flag mean? | [Methods and limits](research/fulltext/README.md) and [direct review totals](research/fulltext/direct/reviewed.csv) |
 | How far has the broader search progressed? | [Retrieval totals](research/fulltext/broad/summary.json) and [reviewed batches](research/fulltext/broad/reviewed.csv) |
-| Which flagged cells actually involve asthma? | [Asthma variables in the first 100,000 broad records](research/replications/broad-asthma-cells/README.md) |
-| What about manuscripts and later versions? | [First 830 additional paths](research/fulltext/direct-versions/README.md), [expanded inventory](research/fulltext/listed.md) and [additional manuscript checks](research/fulltext/listed-direct/README.md) |
+| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) and [records 100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) |
+| Which abstract results were checked? | [Original interval checklist](research/intervals/queue.csv), [estimates recovered after text cleanup](research/abstracts/markup-recovery/README.md) and [broad-only text coverage](research/abstracts/pubmed-recheck-overlap/README.md) |
+| What if a notice lacks a PubMed identifier? | [Reference and correction checks](research/abstracts/pubmed-unkeyed/README.md) |
+| What about manuscripts and later versions? | [First 830 additional paths](research/fulltext/direct-versions/README.md), [expanded inventory](research/fulltext/listed.md), [direct checks](research/fulltext/listed-direct/README.md) and [broader checks](research/fulltext/listed-broad/README.md) |
 | Which supplementary tables were checked? | [File listing status](research/supplements/article-status.csv), [spreadsheet inventory](research/supplements/objects.csv) and [review methods](research/supplements/README.md) |
 
 The first direct pass raised 1,093 flags in 399 papers. Source checks classified 554 as numerical or table discrepancies, 231 as having plausible explanations and 268 as misread tables. The initial review left 40 unresolved. The 554 discrepancies appeared in 303 papers, including the 187 directly related to asthma. One table can trigger several checks.
 
-The broader search brings in papers about other conditions. Of 3,852 flags in the first 100,000 broad retrieval attempts, 24 concerned an asthma variable. Sixteen of those were classified as discrepancies in 14 papers. Only one flagged regression used asthma as the outcome. Counting every broad flag as an asthma result would substantially overstate the findings.
+The broader search brings in papers about other conditions. Of 3,852 flags in the first 100,000 broad retrieval attempts, 24 concerned an asthma variable. Sixteen of those were classified as discrepancies in 14 papers. Only one flagged regression used asthma as the outcome. In the next 70,000 retrievals, nine of 3,137 flags concerned asthma status or a comparison involving asthma. Eight were discrepancies and one was a screening mismatch.
 
 ## Further source comparisons
 
