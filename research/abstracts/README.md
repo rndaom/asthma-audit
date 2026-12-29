@@ -1,5 +1,7 @@
 # Checking the numbers in asthma abstracts
 
+The [ratio screen update](markup-recovery/README.md) adds 21 flagged estimates in 20 records after recovering text lost at inequality signs. The revised total is 118 estimates in 99 records. That screen and the five checks below can overlap.
+
 Five focused screens of the direct search raised 484 questions. Combining repeat flags for one method and record left [383 checks on 382 records](crosswalk.csv). One record appears under two methods. A preprint and journal article can describe the same study. Each screen has its own eligibility rules, so dividing the number of flags by all abstracts would give a misleading error rate.
 
 | What was checked | Records checked after a flag |
