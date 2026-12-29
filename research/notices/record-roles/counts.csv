@@ -1,0 +1,11 @@
+field,category,b600_before,b600_amended,part2_before,part2_amended
+disposition_group,false_positive_notice_flag,30,29,15,14
+disposition_group,unknown_or_access_limited,70,71,12,13
+notice_subtype,not_a_notice,30,29,15,14
+notice_subtype,unknown_erratum_or_notice,70,71,12,13
+primary_publication_status,verified_original_article_not_a_notice,15,14,15,14
+primary_publication_status,published_erratum_front_only_xml,43,44,0,1
+access_status_detail,not_applicable_metadata_sufficient,15,14,15,14
+access_status_detail,xml_body_absent_pdf_unchecked_or_unavailable,64,65,12,13
+error_pertains_to_asthma,not_applicable_non_notice,30,29,15,14
+error_pertains_to_asthma,unknown_unrecovered,70,71,12,13

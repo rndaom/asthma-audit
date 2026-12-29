@@ -1,0 +1,4 @@
+prior_row,pmid,pubmed_page,role,relation,indexed_partner_pmid,notice_pmcid,corrected_pmid,corrected_pmcid,prior_subtype,archive_subtype
+B500-P4-005,12376451,638,corrected letter,CommentOn,11991916,PMC139496,12376451,PMC1124337,unknown_erratum_or_notice,unknown_erratum_or_notice
+B400-P1-003,19463210,1128,corrected letter,ErratumIn,,,19463210,,unknown_erratum_or_notice,unknown_erratum_or_notice
+B600-P2-036,9522785,1778,correction,ErratumFor,,PMC56723,9437273,PMC2127964,not_a_notice,unknown_erratum_or_notice
