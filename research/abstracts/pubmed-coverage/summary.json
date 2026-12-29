@@ -1,0 +1,23 @@
+{
+  "queue": 372798,
+  "queue_sha256": "6ec6dcf576b738f58cbac34c4353e7b565bbd207a3a18e387dedc7c2350b8bdc",
+  "pages": 360,
+  "requested": 64800,
+  "remaining": 307998,
+  "received": 64797,
+  "not_returned": 3,
+  "with_text": 60660,
+  "without_text": 4137,
+  "article_abstracts": 60642,
+  "book_abstracts": 18,
+  "identifiers_with_selected_links": 955,
+  "distinct_relations": {
+    "ErratumFor": 58,
+    "ErratumIn": 895,
+    "ExpressionOfConcernFor": 1,
+    "ExpressionOfConcernIn": 7,
+    "RetractionIn": 4,
+    "RetractionOf": 3
+  },
+  "relations_without_target_pmid": 19
+}
