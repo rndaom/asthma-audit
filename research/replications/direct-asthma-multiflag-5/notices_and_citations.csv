@@ -1,0 +1,37 @@
+target_pmcid,record_role,record_pmcid,record_pmid,record_doi,journal,year,notice_or_citation_type,flagged_numbers_present,mentions_or_uses_target,evidence_limit
+PMC4341338.1,target_status,PMC4341338.1,25729624,10.4168/aair.2015.7.2.167,Allergy Asthma Immunol Res,2015,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=14; CrossRef=22; OpenAlex=25; is_retracted=False,11/14 PMC OA XMLs fetched (PMC8661061 HTTP 404; 2 PMIDs lack PMCID); 8 CrossRef and 11 OpenAlex citations absent from PubMed citedin
+PMC7574932.1,target_status,PMC7574932.1,33077557,10.1136/bmjopen-2019-034136,BMJ Open,2020,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=4; CrossRef=11; OpenAlex=13; is_retracted=False,4/4 PMC OA XMLs fetched; 7 CrossRef and 9 OpenAlex citations absent from PubMed citedin
+PMC9410399.1,target_status,PMC9410399.1,36013110,10.3390/jcm11164865,J Clin Med,2022,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=6; CrossRef=9; OpenAlex=9; is_retracted=False,5/6 PMC OA XMLs fetched (PMID:42047719 lacks PMCID); 3 CrossRef/OpenAlex citations absent from PubMed citedin
+PMC13297123.1,target_status,PMC13297123.1,42353904,10.3390/children13060734,Children,2026,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=0; CrossRef=0; OpenAlex=2; is_retracted=False,2 OpenAlex citations absent from PubMed citedin
+PMC11937007.1,target_status,PMC11937007.1,40145001,10.3389/fpubh.2025.1507882,Front Public Health,2025,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=7; CrossRef=25; OpenAlex=38; is_retracted=False,7/7 PMC OA XMLs fetched; 18 CrossRef and 31 OpenAlex citations absent from PubMed citedin
+PMC4341338.1,citing_article,PMC13326466.1,42106720,10.1186/s12889-026-27640-6,BMC Public Health,2026,Systematic Review,none_flagged (0.20/0.94 from unrelated rows),"Table 2 extracts father smoking aORs (1.02, 0.99); lists TLR4 subsample n=1,395 instead of 7,389/6,434",Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC12911682.1,41710083,10.1136/bmjph-2025-003442,BMJ Public Health,2026,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC12263361.1,40672946,10.3389/fimmu.2025.1605185,Front Immunol,2025,Review,none,Table 2 qualitative rs1927911 entry only,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC9987135.1,36879341,10.1186/s13223-023-00773-8,Allergy Asthma Clin Immunol,2023,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC8661061,34934469,10.1016/j.waojou.2021.100607,World Allergy Organ J,2021,Journal Article,none_in_abstract,PubMed abstract scanned only,PMC OA S3 .1.xml returned HTTP 404 (no access inference)
+PMC4341338.1,citing_article,PMC8166632.1,34049905,10.1136/bmjopen-2020-043956,BMJ Open,2021,Meta-Analysis,none,"Table 1 extracts bronchiolitis aOR 3.27 (2.32-4.60), n=7,389 (unflagged row); lists year 2014 vs 2015",Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC7320596.1,32593308,10.1186/s12887-020-02042-8,BMC Pediatr,2020,Journal Article,none,Reference entry CR52 present; no inline xref match,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC6790574.1,30891811,10.1111/all.13788,Allergy,2019,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC5904155.1,29666383,10.1038/s41598-018-24348-5,Sci Rep,2018,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC7127094.1,29253610,10.1016/j.gene.2017.12.022,Gene,2018,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC5585642.1,28912808,10.1155/2017/2304218,Int J Endocrinol,2017,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,PMC6511884.1,28601683,10.1016/j.jaci.2017.05.018,J Allergy Clin Immunol,2018,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC4341338.1,citing_article,,28456910,10.1007/s11882-017-0701-6,Curr Allergy Asthma Rep,2017,Review,none_in_abstract,PubMed abstract scanned only,No PMCID assigned in PubMed
+PMC4341338.1,citing_article,,26801504,10.1007/s11938-016-0083-1,Curr Treat Options Gastroenterol,2016,Journal Article,none_in_abstract,PubMed abstract scanned only,No PMCID assigned in PubMed
+PMC7574932.1,citing_article,PMC13343214.1,42419777,10.1183/16000617.0326-2025,Eur Respir Rev,2026,Review,none,Narrative citation,Full PMC OA XML inspected
+PMC7574932.1,citing_article,PMC12152583.1,40500128,10.1183/16000617.0264-2024,Eur Respir Rev,2025,Meta-Analysis,none,"Table 1 extracts N=5,216, age, sex, traffic PM10/PM2.5/BC (no flagged Table 1/3 rows)",Full PMC OA XML inspected
+PMC7574932.1,citing_article,PMC10308777.1,37386634,10.1186/s12940-023-00996-7,Environ Health,2023,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC7574932.1,citing_article,PMC8476356.1,34570284,10.1007/s10661-021-09447-7,Environ Monit Assess,2021,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC9410399.1,citing_article,,42047719,10.1007/s11882-026-01275-4,Curr Allergy Asthma Rep,2026,Review,none_in_abstract,PubMed abstract scanned only,No PMCID assigned in PubMed
+PMC9410399.1,citing_article,PMC13105850.1,42025449,10.1111/pai.70326,Pediatr Allergy Immunol,2026,Systematic Review,none,Narrative citation,Full PMC OA XML inspected
+PMC9410399.1,citing_article,PMC13072162.1,41972685,10.3390/cells15070594,Cells,2026,Review,none,Narrative citation,Full PMC OA XML inspected
+PMC9410399.1,citing_article,PMC12704933.1,41417529,10.1590/1984-0462/2025/43/2025111,Rev Paul Pediatr,2025,Systematic Review / Meta-Analysis,none,"Table 2 lists 103/85, HRNR/FLG2/FLG variants (no flagged cells reused)",Full PMC OA XML inspected
+PMC9410399.1,citing_article,PMC10379179.1,37510360,10.3390/genes14071456,Genes (Basel),2023,Systematic Review / Meta-Analysis,none,"Table 1 lists rs877776, n=188 (no flagged cells reused)",Full PMC OA XML inspected
+PMC9410399.1,citing_article,PMC10299550.1,37373692,10.3390/jcm12124000,J Clin Med,2023,Review,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC13637267.1,42316070,10.1186/s12889-026-27236-0,BMC Public Health,2026,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC13128426.1,42079829,10.3389/fneur.2026.1775957,Front Neurol,2026,Validation Study,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC13094770.1,42016796,10.2147/IJGM.S594165,Int J Gen Med,2026,Review,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC12908270.1,41566341,10.1186/s12889-026-26318-3,BMC Public Health,2026,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC12860128.1,41457211,10.1186/s12889-025-26062-0,BMC Public Health,2025,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC12310005.1,40737244,10.1371/journal.pgph.0004982,PLOS Glob Public Health,2025,Journal Article,none,Narrative citation,Full PMC OA XML inspected
+PMC11937007.1,citing_article,PMC12294415.1,40724696,10.3390/healthcare13141671,Healthcare (Basel),2025,Journal Article,none,Narrative citation,Full PMC OA XML inspected
