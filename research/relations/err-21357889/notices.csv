@@ -1,0 +1,3 @@
+source_row,target_pmid,target_pmcid,reference,prior_status,notice_pmcid,notice_doi,notice_title,prior_id,prior_group,index_note,xml_body
+607,21357889,PMC9487720,Eur Respir Rev. 2011 Jun;20(120):123,pmcid_lead_only,PMC9487790,10.1183/09059180.50010410,Errata,EXB3-062,genuine_previously_missed_action,Dosage error in article text,absent
+608,21357889,PMC9487720,Eur Respir Rev. 2011 Jun;20(120):124,no_local_match,PMC9487791,10.1183/09059180.60010410,Author Correction,B400-P4-053,unknown_or_access_limited,,absent
