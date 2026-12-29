@@ -1,5 +1,7 @@
 # Broad Full-Text Numerical Audit Review (Rows `45001..50000`: `52` Articles, `272` Items)
 
+**29 December 2026 update.** The [later comparison](../listed-broad/README.md) supersedes the interpretation of [BREV45000-177](adjudications.csv) in the original counts below. [LB-0031](../listed-broad/adjudications.csv#L32) treats it as a screening mismatch. In [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12309626/#Tab2), the next interaction has standardized beta 0.121 and limits centered at 0.3375, matching the raw coefficient 0.337 in the text. For the flagged row, converting beta 0.189 using Table 1 gives an approximate raw coefficient of 0.189 × 2.28 / 0.52 = 0.829, inside 0.272–1.409. The original ledger retains its 28 December classifications.
+
 Check date: `2026-12-28`
 Input: 1-based data rows `45001..50000` of [`../broad/files.csv`](../broad/files.csv) matched against [`../broad/candidates.csv`](../broad/candidates.csv), yielding **52** unique flagged documents and **272** exact candidates (**257** `flags` + **15** `pairs`).
 Deliverables: [`adjudications.csv`](adjudications.csv) (**272** rows, `BREV45000-001`..`BREV45000-272`, exact **25** columns matching `review-2500`–`broad-review-40000`; `52/52` S3 OA `.1` XMLs `sha256_verified = true`, plus `PMC12309626.2.xml`; exact `272/272` closure; zero patient-identifying data).

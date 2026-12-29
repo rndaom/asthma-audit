@@ -1,5 +1,7 @@
 # Broad Full-Text Numerical Audit Review (Rows `50001..55000`: `43` Articles, `137` Items)
 
+**29 December 2026 update.** The [later comparison](../listed-broad/README.md) supersedes six interpretations in the original counts below. For [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908512/), [LB-0033 through LB-0037](../listed-broad/adjudications.csv#L34-L38) give examples that reproduce BREV50000-005 through 009 by truncating both t and P. [BREV50000-004 remains unresolved](../listed-broad/adjudications.csv#L33). Truncation can produce −0.07 and .93, but the prose gives .9326. If the same test is intended, even the normal two-sided lower bound for |t| below 0.08 is 0.9362. The original ledger retains its 28 December classifications.
+
 Check date: `2026-12-28`
 Input: 1-based data rows `50001..55000` of [`../broad/files.csv`](../broad/files.csv) matched against [`../broad/candidates.csv`](../broad/candidates.csv), yielding **43** unique flagged documents and **137** exact candidates (**124** `flags` + **13** `pairs`).
 Deliverables: [`adjudications.csv`](adjudications.csv) (**137** rows, `BREV50000-001`..`BREV50000-137`, exact **25** columns matching `review-2500`–`broad-review-45000`; `43/43` S3 OA `.1` XMLs `sha256_verified = true`, plus `PMC9908512.2.xml`; exact `137/137` closure; zero patient-identifying data).
