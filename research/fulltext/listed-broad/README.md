@@ -22,11 +22,23 @@ Outside asthma, two [frailty estimates in Table 3](https://pmc.ncbi.nlm.nih.gov/
 
 The thirteen PMID and DOI pairs matched PubMed. The check found linked correspondence for PMID 37495014 and no linked correction for the thirteen. The version inventory covers deposited files only. Publisher updates could be missing.
 
+## Files 2,401 to 3,600
+
+There were 1,181 PMCIDs in 1,200 files, including 13 case reports skipped. Of 949 files with tables, 199 contributed 5,468 comparisons. Across nine flagged files from eight papers, nine entries have numerical discrepancies, seven allow rounding or truncation, one appears to compare unlike scales and one remains unresolved. The nine discrepancies represent eight distinct questions in five papers. The hypoxia row in [Table 2 of the South African respiratory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10348638/) is the same in two versions. The eight PMID and DOI pairs matched PubMed without a linked correction on 29 December 2026.
+
+Nine entries in this batch have already appeared in the broader first-version screen. We checked the same cells in both versions. The following interpretations refine the earlier screening decisions.
+
+- [Table 2 of the metabolic syndrome study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12309626/#Tab2) has an estimate below its interval (BREV45000-177). The next row and corresponding prose distinguish an unstandardized coefficient from a standardized one. The limits fit the former. The ratio of standard deviations from Table 1 supports a similar explanation for the flagged row. Comparing those scales directly can create a false alarm.
+- [Table 3 of the symptom duration study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9908512/) repeats BREV50000-004 through 009. All six pairs fail conventional rounding but could be displayed by truncating both the statistic and its two-sided probability. The [entry notes](adjudications.csv) give numerical examples. These are possible values, not recovered estimates. Five pairs have a plausible display explanation. For the sixth, the text also gives 0.9326, which truncation alone does not reconcile with a t statistic of −0.07 for the same test. The fatigue model also shows 0.55 for R² in the table and 0.30 in prose. Squaring 0.55 gives 0.3025. We cannot identify the intended label without the fitted output.
+- [The respiratory disease review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9242042/) repeats BREV65000-017 and 018. The obstructive disease percentage can be explained by adding two separately rounded percentages. The lung cancer subgroup still displays 2/4 as 40%.
+
+[Table 2 in the pediatric voice therapy study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11816249/) raises a different question. The reflux row shows a positive interval excluding zero but a test statistic and probability indicating no clear association. The abstract takes the latter position. We cannot determine which values are correct. This is a secondary question about therapy duration.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 2400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 3600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
