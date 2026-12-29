@@ -20,23 +20,36 @@ def evaluate(t,p):
     limit=math.erfc((abs(float(t))+half(t))/math.sqrt(2))
     return limit, float(p)+half(p)<limit-1e-12
 
+def spans(row):
+    try:
+        widths = [int(cell.get('colspan', '1')) for cell in row]
+    except ValueError:
+        return None
+    return widths if all(width > 0 for width in widths) else None
+
 def candidates(table):
     rows=[list(row) for row in table.iter('tr')]
     for i,row in enumerate(rows):
-        if not row:continue
-        if kind(row[0])=='t' and i+1<len(rows) and len(rows[i+1])==len(row) and kind(rows[i+1][0])=='p':
+        labels = [kind(cell) for cell in row]
+        if 't' not in labels:
+            continue
+        widths = spans(row)
+        if not widths:
+            continue
+        if (labels[0]=='t' and i+1<len(rows) and len(rows[i+1])==len(row)
+                and kind(rows[i+1][0])=='p' and spans(rows[i+1])==widths):
             for j in range(1,len(row)):
                 yield (i+1,j+1,'down',number(row[j]),number(rows[i+1][j]))
         col=0
-        for j,v in enumerate(row):
-            if kind(v)=='t' and j+1<len(row) and kind(row[j+1])=='p':
-                width=sum(int(x.get('colspan','1')) for x in row)
+        for j,label in enumerate(labels):
+            if label=='t' and j+1<len(row) and labels[j+1]=='p':
+                width=sum(widths)
                 for k in range(i+1,len(rows)):
                     data=rows[k]
                     if len(data)!=width or any(x.get('colspan','1')!='1' for x in data):continue
                     if col+1<len(data):
                         yield (k+1,col+1,'across',number(data[col]),number(data[col+1]))
-            col+=int(v.get('colspan','1'))
+            col+=widths[j]
 def summarize(raw):
     if b'<!ENTITY' in raw:raise ValueError('entity')
     root=ET.fromstring(raw)

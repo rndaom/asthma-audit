@@ -23,6 +23,12 @@ Positions count from one in the XML. The individual methods describe merged cell
 
 The [Nagasaki study follow-up](../replications/dust-visit-check/README.md) resolves the direct screen’s failed t-column check and examines 176 estimates under multirow headings. These additional checks are separate from the frozen screen totals.
 
+### Rechecking two interrupted table scans
+
+The frozen file lists record a failed t and p check for [PMC5083323](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/) and [PMC6614076](https://pmc.ncbi.nlm.nih.gov/articles/PMC6614076/). Both version 1 XML files use `colspan="NaN"` in empty formatting cells. In the LEAD cohort article, the affected cell is in the second header row of Table 4. This used to interrupt the whole article even when the row had no test statistic.
+
+The [table reader](../../scripts/tables.py) now skips a possible heading with an invalid width and preserves other readable rows. It never assigns a width to the malformed cell. On 29 December 2026 we rechecked both files against the original SHA-256 digests. Each had four tables and no eligible t and p pairs. The result agrees with inspection of both articles. The first-pass errors remain visible in the file lists. To repeat the follow-up, run `python3 -B scripts/tables.py PATH_TO_XML` on each saved version. Both should give `4 0 0` for tables, pairs and flags.
+
 ## Reproduction
 
 From the project root, run `python -B -m unittest discover -s research/fulltext`. Use `python -B research/fulltext/collect.py direct --limit 2500` for the first 2,500 documents on a fresh checkout. The limit counts new requests, so omit it to finish or resume. Then run `python -B research/fulltext/export.py direct --upto 2500` for the corresponding snapshot. Omit the export cutoff to include all completed entries. To extend to the broad index, substitute `broad --last 0725` for `direct` in both commands, using the final fully indexed segment available.

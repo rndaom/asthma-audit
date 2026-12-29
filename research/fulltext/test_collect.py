@@ -25,6 +25,25 @@ class Integration(unittest.TestCase):
         self.assertEqual(row['pairs'][0][-1],1)
         self.assertNotIn('errors',row)
 
+    def test_invalid_span_is_local_to_the_row(self):
+        malformed = """<table-wrap><table>
+          <tr><td colspan="NaN"/></tr>
+          <tr><th colspan="NaN">t</th><th>p</th></tr>
+          <tr><td>3.20</td><td>0.04</td></tr>
+          <tr><th>t</th><td>2.00</td></tr>
+          <tr><th>p</th><td colspan="0">0.03</td></tr>
+          <tr><th colspan="2">t</th><td>1.20</td></tr>
+          <tr><th>p</th><td colspan="2">0.18</td></tr>
+          <tr><th colspan="2">Group</th><th>t</th><th colspan="2">p</th></tr>
+          <tr><td>A</td><td>B</td><td>1.21</td><td>0.25</td><td>NS</td></tr>
+        </table></table-wrap>"""
+        raw = article(TABLE.replace('</body>', malformed + '</body>'))
+        result = collect.analyze("PMC90210", raw)
+        self.assertNotIn('errors', result)
+        self.assertEqual([pair[:6] for pair in result['pairs']], [
+            [1, 2, 1, 'across', '1.00', '0.001'],
+            [2, 9, 3, 'across', '1.21', '0.25']])
+
     def test_case_report(self):
         row = collect.analyze('PMC90210', article(TABLE,'Unusual asthma case report'))
         self.assertEqual(row['status'],'case_report_skipped')
