@@ -52,12 +52,12 @@ def wald(r):
     return min(values), max(values)
 
 
-def replay(cache, records):
+def replay(cache, records, reviews):
     flags = list(rows(HERE.parent/'significance/flags.csv'))
     original = {(r['source'], r['id'], int(r['page_zero_based']), int(r['normalized_offset'])) for r in flags}
     found = set()
     excluded = set()
-    meta = set()
+    meta = {}
     hits = set()
     total = n = skipped = 0
     for page in rows(HERE.parent/'markup-recovery/pages.csv'):
@@ -83,12 +83,14 @@ def replay(cache, records):
                     if not context:
                         found.add(loc)
                     elif META.search(title+' '+types):
-                        meta.add(loc)
+                        meta[loc] = (measure, est, lo, hi, op, p, category)
                     else:
                         excluded.add(loc)
     assert (n, total, skipped) == (223698, 7030, 2017)
     assert found == original and len(found) == 26
-    assert len(meta) == 15
+    assert meta == {('MED', r['pmid'], int(r['page']), int(r['offset'])):
+                    (r['measure'], r['estimate'], r['lower'], r['upper'], r['op'], r['p'], r['category'])
+                    for r in reviews}
     expected = set()
     for r in records:
         loc = (r['source'], r['id'], int(r['page']), int(r['offset']))
@@ -96,7 +98,7 @@ def replay(cache, records):
         if r['assessment'] != 'secondary_width_check':
             expected.add(loc)
     assert excluded == expected
-    print('Verified 26 original, 15 set aside and 4 context pairs.')
+    print('Verified 26 original, 15 meta-analysis and 4 context pairs.')
 
 
 def main():
@@ -105,7 +107,9 @@ def main():
     args = parser.parse_args()
     records = list(rows(HERE/'rows.csv'))
     paths = [*sorted((ROOT/'data/direct').glob('ratios-*.csv')), HERE.parent/'markup-recovery/added.csv']
-    public = {key(r) for path in paths for r in rows(path) if r['measure'] == 'OR'}
+    ratios = [(key(r), r['measure']) for path in paths for r in rows(path)]
+    public = {k for k, measure in ratios if measure == 'OR'}
+    all_ratios = {k for k, measure in ratios}
     assert len(records) == 6 and {key(r) for r in records} <= public
     for r in records:
         category = classify(*key(r)[2:], '=', r['p'])
@@ -121,8 +125,14 @@ def main():
                 a, b = map(float, interval(other))
                 assert low < b and high > a
             print(r['estimate'], f'{low:.6f}', f'{high:.6f}')
+    reviews = list(rows(HERE/'meta.csv'))
+    assert len(reviews) == 15 and len({r['pmid'] for r in reviews}) == 8
+    for r in reviews:
+        assert ('MED', r['pmid'], r['estimate'], r['lower'], r['upper']) in all_ratios
+        assert classify(r['estimate'], r['lower'], r['upper'], r['op'], r['p']) == r['category']
+        assert r['category'].endswith('_p')
     if args.cache:
-        replay(args.cache, records)
+        replay(args.cache, records, reviews)
 
 
 if __name__ == '__main__':

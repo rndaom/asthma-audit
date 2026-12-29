@@ -1,6 +1,6 @@
-# Four pairs excluded by abstract context
+# Pairs excluded by abstract context
 
-Checked 29 December 2026. The [original screen](../significance/) skipped every pair in an abstract if the title or abstract mentioned a possible alternative test. Among 2,017 skipped pairs, 19 had a 95% ratio interval and an adjacent P value on opposite sides of the 0.05 decision rule after allowing for rounding. Fifteen were in records with a meta-analysis term in the title or publication type and remain outside this review. The other four are below. The original 26 flags are unchanged.
+Checked 29 December 2026. The [original screen](../significance/) skipped every pair in an abstract if the title or abstract mentioned a possible alternative test. Among 2,017 skipped pairs, 19 had a 95% ratio interval and an adjacent P value on opposite sides of the 0.05 decision rule after allowing for rounding. Fifteen were in records with a meta-analysis term in the title or publication type and are [reviewed separately](meta.md). The other four are below. The original 26 flags are unchanged.
 
 ## Childhood asthma preprint
 

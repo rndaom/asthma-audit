@@ -1,0 +1,16 @@
+pmid,page,offset,measure,estimate,lower,upper,op,p,category,location,i_squared_percent,likely_test
+40625390,12,1167,OR,1.56,0.99,2.12,<,0.001,includes_one_low_p,Fig 3,96.4,heterogeneity
+40625390,12,1498,OR,1.08,1.06,1.10,=,0.156,excludes_one_high_p,Fig 5B,42.6,heterogeneity
+40625390,12,1691,OR,1.52,1.32,1.73,=,0.298,excludes_one_high_p,Fig 6B,17.5,heterogeneity
+38094093,25,1151,OR,1.48,1.14,1.93,=,0.37,excludes_one_high_p,Table 2 recessive total,8,heterogeneity
+36466392,31,1365,RR,1.70,1.20,2.41,=,0.171,excludes_one_high_p,Fig 3,43.4,heterogeneity
+36466392,31,1699,RR,1.40,0.49,3.98,=,0.018,includes_one_low_p,Fig 4,82.1,heterogeneity
+35873428,34,1021,RR,0.46,0.30,0.70,=,0.83,excludes_one_high_p,Fig 6A children,0,heterogeneity
+35873428,34,1104,RR,0.45,0.32,0.63,=,0.95,excludes_one_high_p,Fig 6B shorter follow-up,0,heterogeneity
+34872272,39,1310,OR,0.29,0.22,0.38,=,0.33,excludes_one_high_p,Fig 6,13,heterogeneity
+34872272,39,1487,OR,0.29,0.22,0.38,=,0.33,excludes_one_high_p,Figs 6 and 7,13,heterogeneity
+32308092,52,818,OR,0.84,0.74,0.96,=,0.238,excludes_one_high_p,abstract,,unclear
+32308092,52,903,OR,0.68,0.51,0.91,=,0.213,excludes_one_high_p,abstract,,unclear
+32308092,52,992,OR,0.75,0.60,0.94,=,0.149,excludes_one_high_p,abstract,,unclear
+23242126,94,1270,odds ratio,0.73,0.41,1.28,=,0.03,includes_one_low_p,Fig 2,66.6,heterogeneity_secondary_copy
+17234901,128,1538,OR,1.68,1.45,1.94,=,0.232,excludes_one_high_p,abstract,,between_groups
