@@ -44,9 +44,17 @@ The [journal manuscript, p. 19](https://www.jabfm.org/sites/default/files/COVID_
 
 The [atopy study, Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10012391/) reports 5.35% for one death in 23. The counts give 4.35% and reproduce the printed two-sided Fisher test against 31 deaths in 177 controls. [Recheck both examples](denominators.py) from the counts.
 
+## Versions 1,801–2,400
+
+The next 600 files contributed seven discrepancies in six manuscripts. Two came from a [study of peer-led asthma education](https://pmc.ncbi.nlm.nih.gov/articles/PMC7047519/). The displayed t statistics in Table 2 (session 1) and Table 4 (skills) are too small in absolute value to produce the accompanying two-sided probabilities, even allowing rounding. Both comparisons remain above 0.05. Table 2’s group summaries are consistent with the printed probability if a Welch test was used.
+
+The [influenza cohort, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7612747/) reports 30.1% next to 8 of 26. The counts yield 30.77% and reproduce the reported odds ratio and Fisher test. This discrepancy concerns a descriptive percentage.
+
+Across 2,400 files (2,374 distinct PMCIDs), 476 files contributed 10,834 comparisons. All 39 flags in 25 manuscripts have review rows. Some filenames represent different versions of the same article.
+
 ```sh
 python3 -B research/fulltext/listed-direct/denominators.py
 python3 -B research/fulltext/listed-direct/emergency_checks.py
 python -B research/fulltext/listed.py direct verify
-python -B research/fulltext/verify_reviews.py listed-direct 0 1800 listed-direct
+python -B research/fulltext/verify_reviews.py listed-direct 0 2400 listed-direct
 ```
