@@ -85,6 +85,10 @@ The first direct pass raised 1,093 flags in 399 papers. Source checks classified
 
 The broader search brings in papers about other conditions. Of 3,852 flags in the first 100,000 broad retrieval attempts, 24 concerned an asthma variable. Sixteen of those were classified as discrepancies in 14 papers. Only one flagged regression used asthma as the outcome. In the next 70,000 retrievals, nine of 3,137 flags concerned asthma status or a comparison involving asthma. Eight were discrepancies and one was a screening mismatch.
 
+Through 190,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 7,677 flags in 2,320 articles. Of these flags, 4,546 were numerical or table discrepancies in 1,884 articles, 991 had plausible explanations, 2,095 were parsing errors and 45 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
+
+The 688 flags in 232 articles from attempts 170,001 to 190,000 include two standalone asthma rows. In the [surgical risk table](research/fulltext/broad-review-170000/README.md), a positive coefficient appears alongside an odds ratio below one. A reversed sign or contrast could reconcile the figures. In the [anaphylaxis study](research/fulltext/broad-review-185000/README.md), the table and Results give 10.2% for asthma while 137/1,411 gives 9.71%. Neither row estimates a treatment effect on asthma.
+
 ## Further source comparisons
 
 - [Regression column checks](research/replications/regression-columns/README.md) distinguish a transformed univariate SE column in `PMC8339740` (leaving 12/12 multivariate rows consistent) from irreconcilable multi-column contradictions in `PMC7027329` Table V. See also [immunotherapy and later versions](research/replications/scit-rct-review/README.md) and [screening and smoking-group labels](research/replications/lung-screening/README.md).
