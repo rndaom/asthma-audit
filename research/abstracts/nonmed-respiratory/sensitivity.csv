@@ -1,0 +1,9 @@
+scope,rule,records,different_tokens,different_windows,eligible,starts,gained,lost
+all,original,12255,0,0,2153,19144,0,0
+all,sign,12255,24,15,2153,19145,0,0
+all,markup,12255,0,0,2153,19144,0,0
+all,both,12255,24,15,2153,19145,0,0
+new_broad,original,9874,0,0,1613,14265,0,0
+new_broad,sign,9874,15,8,1613,14266,0,0
+new_broad,markup,9874,0,0,1613,14265,0,0
+new_broad,both,9874,15,8,1613,14266,0,0
