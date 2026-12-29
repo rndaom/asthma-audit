@@ -1,0 +1,21 @@
+{
+  "queue": 6192,
+  "queue_sha256": "0489a702a0426ff314805f55770a3ddc7a4220862e632fac7618e8da6c0c2dc4",
+  "pages": 35,
+  "requested": 6192,
+  "remaining": 0,
+  "received": 6191,
+  "not_returned": 1,
+  "with_text": 322,
+  "without_text": 5869,
+  "article_abstracts": 322,
+  "book_abstracts": 0,
+  "identifiers_with_selected_links": 168,
+  "distinct_relations": {
+    "ErratumFor": 119,
+    "ErratumIn": 41,
+    "ExpressionOfConcernFor": 3,
+    "RetractionOf": 5
+  },
+  "relations_without_target_pmid": 1
+}
