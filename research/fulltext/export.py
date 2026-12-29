@@ -2,6 +2,7 @@
 from collections import Counter
 import argparse
 import csv
+from itertools import islice
 import json
 from pathlib import Path
 import re
@@ -53,9 +54,13 @@ def check(r):
 
 
 def export(scope, upto, last, out):
-    out.mkdir(parents=True,exist_ok=True)
     actual=collect.records(collect.CACHE/(scope+'.jsonl'))
-    expected=collect.candidates(scope,last)
+    expected=((pmc,part,1) for pmc,part in collect.candidates(scope,last))
+    export_rows(scope, upto, out, actual, expected)
+
+
+def export_rows(scope, upto, out, actual, expected):
+    out.mkdir(parents=True,exist_ok=True)
     summary=Counter()
     methods=Counter()
     reasons=Counter()
@@ -64,11 +69,9 @@ def export(scope, upto, last, out):
         detail=csv.writer(flags,lineterminator='\n')
         index.writerow(HEADER)
         detail.writerow(DETAIL)
-        for ix,r in enumerate(actual,1):
-            if upto and ix>upto:
-                break
+        for ix,r in enumerate(islice(actual,upto),1):
             key=[r['pmcid'],r['version']]
-            if (r['pmcid'],r['part'])!=next(expected,None) or r['version']!=1:
+            if (r['pmcid'],r['part'],r['version'])!=next(expected,None):
                 raise ValueError(f'Unexpected article at {ix}')
             check(r)
             counts=r.get('checks',{})
