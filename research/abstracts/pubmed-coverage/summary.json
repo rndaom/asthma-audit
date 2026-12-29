@@ -1,23 +1,24 @@
 {
   "queue": 372798,
   "queue_sha256": "6ec6dcf576b738f58cbac34c4353e7b565bbd207a3a18e387dedc7c2350b8bdc",
-  "pages": 1080,
-  "requested": 194400,
-  "remaining": 178398,
-  "received": 194395,
+  "pages": 1440,
+  "requested": 259200,
+  "remaining": 113598,
+  "received": 259195,
   "not_returned": 5,
-  "with_text": 182113,
-  "without_text": 12282,
-  "article_abstracts": 182040,
-  "book_abstracts": 73,
-  "identifiers_with_selected_links": 2985,
+  "with_text": 242956,
+  "without_text": 16239,
+  "article_abstracts": 242872,
+  "book_abstracts": 84,
+  "identifiers_with_selected_links": 4066,
   "distinct_relations": {
-    "ErratumFor": 126,
-    "ErratumIn": 2860,
+    "ErratumFor": 128,
+    "ErratumIn": 3961,
     "ExpressionOfConcernFor": 3,
-    "ExpressionOfConcernIn": 33,
+    "ExpressionOfConcernIn": 41,
+    "RetractedandRepublishedFrom": 1,
     "RetractionIn": 10,
-    "RetractionOf": 12
+    "RetractionOf": 13
   },
-  "relations_without_target_pmid": 105
+  "relations_without_target_pmid": 334
 }
