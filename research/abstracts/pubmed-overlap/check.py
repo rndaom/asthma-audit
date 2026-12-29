@@ -71,7 +71,8 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert 4 <= int(r["uncommon"]) <= n and 1 <= int(r["offset"]) <= n-5
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
         omit = {"same_doi", "probable_index_copy", "parallel_records", "indexed_update",
-                "retracted_record", "pending_review", "unresolved", "indexed_comment"}
+                "retracted_record", "pending_review", "unresolved", "indexed_comment",
+                "shared_codes"}
         if folder.name == "1080" and i == 10:
             assert cat == "likely_related" and not r["six_numbers"]
         elif cat == "companion_case" or (folder.name != "120" and cat in omit):
@@ -115,6 +116,13 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert sources == dict(pubmed=141, direct=25, extra=18, first=6)
         assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 10
         assert "CommentOn 24718923" in links["MED:25055075"]
+    if folder.name == "1440":
+        assert counts == dict(short_match=84, indexed_update=11, parallel_records=5,
+                              likely_related=1, shared_project=1, shared_codes=1,
+                              attributed_result=1, same_doi=1, linked_preprint=1)
+        assert cross == dict(short_match=18, likely_related=1)
+        assert sources == dict(pubmed=176, direct=19, extra=16, first=1)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 10
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)
