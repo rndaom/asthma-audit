@@ -319,11 +319,33 @@ The same survey's [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4978752/#Ta
 
 All 22 records matched PubMed. Four had linked comments. The check found no linked correction or retraction. Seventeen files were deposited manuscripts. Findings apply to the versions checked.
 
+## Files 32,401 to 33,600
+
+All 1,200 files parsed, covering 1,197 PMCIDs. Of 906 files with tables, 216 contributed 5,044 comparisons. Among 19 flags in 12 papers, the review found **18 discrepancies in 11 papers** and one parsing error. None of the flagged entries measured asthma separately.
+
+**A denominator can be checked two ways.** In [Table 2 of a rehospitalization study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2842450/#T2), the third row of rates ends with 30/132 (20%). That fraction gives 22.7%. Subtracting the other subgroup from the overall denominator gives 189 − 37 = 152. The two denominators farther down the table also give 27 + 125 = 152, and their numerators give 7 + 23 = 30. Using 30/152 gives 19.7%, consistent with 20%. Comparing 9/58, 31/151 and 30/152 by Pearson’s test gives P = 0.707, consistent with the reported 0.71. Using 30/132 gives P = 0.526. The arithmetic supports 152 as a possible reading. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20145583/) lists a [May 2012 erratum](https://doi.org/10.1097/FPC.0b013e32835382ae) without a linked PMID. Its effect on this table remains unverified.
+
+**The order of the limits matters.** [Table 3 of the ventricular volume study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3111939/#T3) gives −3.9 (−6.3 to −1.5) for one comparison among men, followed by 5.5 (7.9 to 3.0) and 3.7 (5.5 to 1.8) after adjustment. Swapping the last two pairs of limits puts each interval in increasing order but leaves positive estimates. Restoring minus signs to the estimates and both endpoints would also put the limits in order and would agree with the smaller volume described in Results.
+
+The same table gives a second check. If the contrasts refer to the same fitted means at age 62, the group difference among men equals the group difference among women plus the difference between the two male–female contrasts. Using XML rows 24, 10 and 7 in that order gives the following comparison.
+
+| Model | Row 24 + row 10 − row 7 (mL) | Printed in row 19 (mL) |
+|---|---:|---:|
+| Limited | 0.5 + 11.4 − 15.8 = −3.9 | −3.9 |
+| Adjusted | −0.97 + 12.1 − 16.6 = −5.47 | 5.5 |
+| Further adjusted for left ventricular volume | 0.9 + 6.7 − 11.3 = −3.7 | 3.7 |
+
+This supports missing minus signs over a simple reversal of limits. The original fitted output was unavailable.
+
+**A statistic may have a different label.** [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4769966/#T4) labels a column as t, including 0.34 with P = 0.562 and 0.01 with P = 0.939. Neither pair fits a conventional two-sided t test at the displayed precision. All nine numerical pairs are compatible with a squared t statistic allowing for rounding and using 30 illustrative residual degrees of freedom. For example, t = 0.58639 gives P near 0.562 and its square rounds to 0.34. This checks a possible explanation without establishing the test used.
+
+All 12 records matched PubMed. Two had linked comments and one had the erratum above. Ten files carried manuscript identifiers. Findings apply to the versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 32400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 33600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
