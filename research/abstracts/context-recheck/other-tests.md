@@ -24,6 +24,6 @@ Two further checks concern that section of Table 2.
 
 ## Respiratory infections
 
-In the [delivery-mode review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7662709/), the respiratory infection odds ratio is 1.30 (1.06–1.60). Figure 3 gives Z = 2.54 and P = 0.01, consistent with a two-sided P near 0.011. The abstract and Results give 0.001. The figure's heterogeneity P is below 0.00001. This discrepancy concerns respiratory infections only. Asthma has a separate plot.
+In the [delivery-mode review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7662709/), the respiratory infection odds ratio is 1.30 (1.06–1.60). Figure 3 gives Z = 2.54 and P = 0.01, consistent with a two-sided P near 0.011. The abstract and Results give 0.001. The figure's heterogeneity P is below 0.00001. This discrepancy concerns respiratory infections only. Asthma has a [separate plot and denominator check](delivery.md).
 
 Run `python3 -B research/abstracts/context-recheck/other-tests.py` from the repository root.
