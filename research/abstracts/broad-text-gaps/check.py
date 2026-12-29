@@ -48,7 +48,7 @@ def main():
     pmcids = set(missing.values()) - {''}
     stages = defaultdict(set)
     matches = []
-    for scope, limit in [('broad', 175000), ('listed-broad', 15600)]:
+    for scope, limit in [('broad', 200000), ('listed-broad', 24000)]:
         flags = Counter()
         count = 0
         for row in islice(rows(FULL / scope / 'files.csv'), limit):
