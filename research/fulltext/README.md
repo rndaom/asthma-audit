@@ -31,6 +31,18 @@ The local line-oriented files retain results and checksums only. A lock prevents
 
 [Reviewed batches](direct/reviewed.csv) lists the exact file ranges, articles with flags, adjudications and distinct articles with at least one discrepancy. Each folder links a group of checks to the corresponding XML location, values and source hash in its `adjudications.csv`. Run `python -B research/fulltext/review_summary.py direct` to verify those links and reproduce the ledger. Add `--through 22500` to rebuild the first nine batches from their folders.
 
-Among the first 25,000 retrievals, 24,154 files were parsed, 783 case reports were skipped and 63 paths returned HTTP 404. Only 4,705 documents had at least one comparison. Of 805 flags in 274 articles, 404 were classified as numerical or table discrepancies, 146 had plausible explanations, 215 came from software misreading the tables and 40 remained unresolved. The 404 discrepancies occurred in 208 articles, of which 130 directly concerned asthma. Some are minor display defects. A discrepancy alone establishes neither the intended value nor its effect on the conclusions.
+The first direct search produced 41,432 eligible version 1 paths. Of these, 40,293 files were parsed, 1,023 case reports were skipped and 116 paths returned HTTP 404. Only 6,938 documents yielded one or more numerical comparisons. Of 1,093 flags in 399 articles, 554 were classified as numerical or table discrepancies, 231 had plausible explanations, 268 came from software misreading the tables and 40 remained unresolved in the initial review. The discrepancies occurred in 303 articles, of which 187 directly concerned asthma. The [paper index](../replications/direct-index/README.md) links follow-ups and separates possible changes to a conclusion from minor display defects. These counts describe screening results and cannot establish intent.
+
+The [broad review ledger](broad/reviewed.csv) records completed ranges independently of [files retrieved](broad/files.csv). Many of those papers mention asthma in passing.
+
+## Overlap with the earlier t screen
+
+The [earlier file list](../../data/tables/checks.csv) covers the first two direct segments, 0000 and 0025. Its 23,720 identifiers are a subset of the 41,432 above. The two screens differ in their handling of case reports. The earlier pass read 762 of these that the main screen skipped. None yielded a t and p pair.
+
+Every one of the [1,092 earlier pairs](../../data/tables/pairs.csv), including all 68 flags, recurs in the [complete direct list](direct/pairs.csv). The remaining 17,712 files contributed another 416 pairs and 21 flags. The combined figures are 1,508 pairs from 172 articles and 89 flags. All 89 are already in the 1,093 flags above. These lists include only pairs the software could read.
+
+Three version 1 files had different SHA-256 values in the two retrievals (PMC13658142, PMC9813361, PMC9818172). Table counts agreed and none contributed a pair. The digests establish a difference in file bytes. They cannot establish what text changed or why.
+
+Run `python -B research/fulltext/pair_overlap.py` offline to recalculate the bounds from both lists, compare the shared observations and match the flags to the candidate locations and values. Add `--rebuild` only with the complete local direct collection to regenerate the direct pair list.
 
 The article type field records the XML tag when collected. The first 5,769 direct files predate this field. A blank means the tag is unknown. The checks for case reports ran throughout. Before resuming, the collector checks the saved sequence against the requested inventory.

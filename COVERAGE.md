@@ -13,7 +13,7 @@ The two searches overlap on 223,693 source and identifier pairs. There are **733
 
 Of 223,698 direct records, 185,293 had abstract text and 10,340 yielded at least one extractable ratio and interval. The inventory includes 12,408 patent records. An indexed record is not necessarily a medical paper.
 
-The archive screen can attempt 41,432 records marked open access with a valid PMC identifier. A record can share an archive identifier with another entry. See [retrieval attempts](data/tables/checks.csv), [alternate versions](research/recovery/README.md) and [supplement checks](research/supplements/README.md).
+The archive screen can attempt 41,432 records marked open access with a valid PMC identifier. A record can share an archive identifier with another entry. See [version 1 retrieval attempts](research/fulltext/direct/files.csv), [numerical checks](research/fulltext/README.md), [alternate versions](research/recovery/README.md) and [supplement checks](research/supplements/README.md).
 
 Of 27,967 ratio estimates extracted from abstracts, 97 in 80 records triggered the numerical check. Notes mention 80 flagged record IDs. 0 have no linked note. The [checklist](research/intervals/queue.csv) links each candidate by identifier. A linked note can still describe a false match, a different disease or an unresolved result.
 
