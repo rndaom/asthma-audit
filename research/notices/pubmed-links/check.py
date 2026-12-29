@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NOTICES = HERE.parent
 INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
-PAGES = 1800
+PAGES = 2072
 SOURCES = [
     'master_notices_audit.csv',
     'reconciliation/broad_only_part1_audit.csv',
@@ -82,6 +82,11 @@ def main():
                     'ExpressionOfConcern') else 'Retraction'), code)
             else:
                 check(earlier[code] in {target, notice} - {''}, code)
+    additions = [r for r in links if r['history'] == 'candidate_addition']
+    check(all(r['relation'] == 'ExpressionOfConcernIn' for r in additions),
+          'check the type and direction of additions')
+    print('New links, targets, notices', len(additions), len({r['target'] for r in additions}),
+          len({r['notice'] for r in additions}))
     print('Links beyond the first direction', len(links) - len(actions))
     print('Identified notice PMIDs', len({n for _, _, n in actions if n}))
     print('Distinct actions with both keys', sum(bool(t and n) for _, t, n in actions))
