@@ -162,11 +162,21 @@ These 1,200 files cover 1,187 PMCIDs. We parsed 1,192 and skipped eight case rep
 
 All 13 PMID and DOI pairs matched the PubMed records. One paper had the linked correction above and another had two linked comments.
 
+## Files 19,201 to 20,400
+
+The next 1,200 files cover 1,179 PMCIDs. The screen parsed 1,193 files and skipped seven case reports. Of 971 files with tables, 225 contributed 5,707 comparisons. We reviewed all 33 flags in 15 files from 14 papers. We found 28 numerical or table discrepancies, two plausible rounding explanations and three parsing errors. The urban residence entry in [Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7794051/) appears in both versions 2 and 3 and counts twice here. None of the flagged entries measures an asthma outcome.
+
+* [Table 3 of the COPD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9770021/) reports 81.1% and 74.6% for bronchodilators or corticosteroids. The displayed fractions give 3,164/3,318 = 95.36% and 14,559/16,590 = 87.76%. Using the full groups of 3,903 and 19,515 gives the reported percentages. The table does not establish which denominators entered the adjusted analysis.
+* [Table 3 of the particulate matter study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7092684/) uses P as a constituent label. The three flagged values are the estimated percentage and its confidence limits. The test probability is 0.02 in the next column.
+* [Table 2 of the COVID-19 cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC9356575/) gives 43/152 (65.4%) for intensive care admissions and 10/151 (15.1%) for acute respiratory distress syndrome. The fractions give 28.29% and 6.62%. The asthma entry in that table, 16/151 (10.6%), rounds correctly.
+
+All 14 PMIDs matched PubMed. The 13 available article DOIs matched as well. The linked records included six comments and one update relationship. No linked correction was found in those fields.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 19200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 20400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
