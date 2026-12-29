@@ -121,7 +121,28 @@ def contrast(label, a, n, b, m):
     se = sqrt(sum(1/x for x in (a, n-a, b, m-b)))
     print(label, "crude OR and 95% Wald limits", *(round(v, 5) for v in
           (ratio, ratio*exp(-1.96*se), ratio*exp(1.96*se))))
+    print(label, "two-sided Wald P", erfc(abs(log(ratio))/se/sqrt(2)))
     compare(label, [n, m], [a, b])
+
+
+def pooled():
+    # PMC5270317, Tables 1 and 2. CT and CC in cases, then CT and CC in controls.
+    strata = [(27, 65, 27, 64), (45, 72, 77, 120), (199, 422, 213, 516),
+              (167, 278, 578, 1247), (3558, 6306, 5156, 10310)]
+    weights = [1/sum(1/x for x in row) for row in strata]
+    effects = [log(a*d/(b*c)) for a, b, c, d in strata]
+    center = sum(w*y for w, y in zip(weights, effects))/sum(weights)
+    delta = 1.96/sqrt(sum(weights))
+    print("PMC5270317 fixed inverse-variance OR and 95% limits",
+          *(round(exp(z), 6) for z in (center, center-delta, center+delta)))
+    terms = [((a+d)/(a+b+c+d), a*d/(a+b+c+d), b*c/(a+b+c+d)) for a, b, c, d in strata]
+    u = sum(r for _, r, _ in terms)
+    v = sum(s for _, _, s in terms)
+    variance = sum(p*r/u**2 + (p*s+(1-p)*r)/(u*v) + (1-p)*s/v**2
+                   for p, r, s in terms)/2
+    delta = 1.96*sqrt(variance)
+    print("PMC5270317 Mantel-Haenszel OR and 95% limits",
+          *(round((u/v)*exp(z), 6) for z in (0, -delta, delta)))
 
 
 def later(n):
@@ -138,6 +159,17 @@ def later(n):
         for first, count in [(169, 128), (169, 80), (169, 81), (267, 127), (269, 128)]:
             compare("PMC10768388", [first, 57, 64], [count, 26, 38])
         compare("PMC6896598", [155, 327], [66, 174])
+    if n >= 75:
+        for events in (15, 13):
+            compare("PMC7889250", [11, 20, 9], [7, events, 8])
+        for events in (41, 48):
+            contrast("PMC8615363", 111, 405, events, 98)
+        compare("PMC7062758", [48, 83], [27, 56])
+        print("PMC7695122 OR from coefficient", exp(-1.848))
+        contrast("PMC6155548", 128, 476, 11, 43)
+        for users, others, events in [(80, 42, 24), (80, 42, 27), (80, 42, 28), (81, 41, 28)]:
+            compare("PMC6966973", [users, others], [63, events])
+        pooled()
 
 
 def main():
@@ -170,6 +202,15 @@ def main():
         require(int(entry["batch"]) == (1 if i <= 15 else 2+(i-16)//20), key+" batch")
         paper["locations"] = " ".join(f"T{r['table_num']}R{r['row_num']}C{r['col_num']}" for r in rows)
         paper["calculation"] = " / ".join(map(compute, rows))
+        if not rows[0]["rule"].startswith("ci_"):
+            parts = paper["source_cells"].split(" / ")
+            require(len(parts) == len(rows), key+" cell count")
+            for r, cell in zip(rows, parts):
+                values = r["flagged_numbers"].split("|")
+                if r["rule"] == "partition_percent":
+                    values = values[::2]
+                observed = re.findall(r"\d*\.?\d+", cell.replace(",", ""))
+                require(list(map(Decimal, observed)) == list(map(Decimal, values)), key+" fraction")
         if args.check_xml:
             cells = " / ".join(source_row(p, r) for p, r in pairs)
             require(cells == paper["source_cells"], key+" "+cells)
