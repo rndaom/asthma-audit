@@ -1,0 +1,490 @@
+pair,a,b,start_a,start_b,length,uncommon,sha256,same_doi,same_title,shared_surnames,same_abstract,relation,category,basis
+1,AGR:IND607095518,MED:32939414,1,1,38,23,d90e896a348909e48d812027bbd4e51350c0585c8ef52846f329c7421082b7c6,0,1,3,0,,index,AGR and MED share a title and first surname.
+2,AGR:IND607305160,MED:33993937,1,1,30,23,99cc2c1e96d95798e3d15a3739f21e1f05960d94b0c23cec3b7dff7c22cf944b,0,1,8,1,,index,AGR and MED share a title and first surname.
+3,AGR:IND607759717,MED:35508265,1,1,12,6,052a43e1bbb36b584929f457d8d78443ef357870be53af7759a11183695217af,0,1,6,0,,index,AGR and MED share a title and first surname.
+4,AGR:IND608041284,MED:37025820,1,1,46,18,b01b67b784c98279b91ece17d69b2021299fd7b70949ac413472ffe3c69b16c8,0,1,4,0,,index,AGR and MED share a title and first surname.
+5,AGR:IND608042378,MED:37159703,1,1,13,6,2a73c7f3c2d9f6bdf907cc83eb22df6bc1cae0ae98bcdbc7ea7b6705632c142c,0,1,4,0,,index,AGR and MED share a title and first surname.
+6,AGR:IND608318402,MED:38423374,1,1,24,15,2d13d17ad8637f3297d73d2707d9e95e83861f1101e43dd1399546e0fb9106bb,0,1,12,1,,index,AGR and MED share a title and first surname.
+7,AGR:IND608434815,MED:38531505,1,1,21,9,7fcaa6d640887d730025445ae5e00c90031c9728d54192411ffb819141d77fab,0,1,6,1,,index,AGR and MED share a title and first surname.
+8,AGR:IND608556112,MED:37867812,1,1,19,6,42c864184084b1b4389d070ab956d66b564652838c060cd2834ca4f02bd3e9d0,0,1,4,0,,index,AGR and MED share a title and first surname.
+9,AGR:IND608564692,MED:38192831,1,1,66,39,c467cb9b8924c9348cada238476f7049ae7dad245b3b827dc86ae67d49fa76bb,0,1,9,0,,index,AGR and MED share a title and first surname.
+10,AGR:IND608565206,MED:38223709,1,1,16,12,871530e69e793fc5b8ac408da0982b4e9ecc13abdbd1f659d5639efb78cf8c42,0,1,2,0,,index,AGR and MED share a title and first surname.
+11,AGR:IND608565255,MED:38268596,1,1,66,29,001b3c481cdf04e1f4be8bb0720fd97ebbf8c5829c6c6ff3517c99783dd6bbe4,0,1,4,0,,index,AGR and MED share a title and first surname.
+12,AGR:IND608566267,MED:38317969,1,1,44,22,b8e6d4a30c801904d474d370c0583e7a6383699b5f6ab9762f89ec43f11ddb1a,0,1,3,0,,index,AGR and MED share a title and first surname.
+13,AGR:IND608566535,MED:38318021,1,1,22,12,807101fec8a55672544ddaa1ecaef0baff75fbba7c65628b26d825327678eb1b,0,1,3,0,,index,AGR and MED share a title and first surname.
+14,AGR:IND608570618,MED:38027642,2,5,13,5,c849b552eb4a48ab9748d74ae57c3da46d535b69ba238fa4f84ff228c4a228a3,0,1,4,0,,index,AGR and MED share a title and first surname.
+15,AGR:IND608682184,MED:39263078,1,1,28,8,524591ad6826d300601013577ff4595b128b493fc1c987b6289c4240e3bc99d9,0,1,3,1,,index,AGR and MED share a title and first surname.
+16,AGR:IND608683663,MED:39403479,1,1,48,13,dae22eca8dbed0b5565b845b9708765624290b8550bc4239bd678ee5ed195e7c,0,1,2,1,,index,AGR and MED share a title and first surname.
+17,AGR:IND608844890,MED:39920965,1,1,19,11,197360594e5bb0120599888bd2d5c0b9793e502e2eaa65a2f6b7b54fb6e7ce78,0,1,7,0,,index,AGR and MED share a title and first surname.
+18,AGR:IND608908657,MED:39906855,1,1,6,4,851a18cf48b101c69c44393d3a2fd67746b7b852c5f7a9fd9d7450f72189a194,0,1,4,0,,index,AGR and MED share a title and first surname.
+19,AGR:IND609153177,MED:40280374,1,1,16,7,9d4920afd044a12c702a8ee73a2d20fe98e7ef48c4184a91c581b7f640721d05,0,1,7,0,,index,AGR and MED share a title and first surname.
+20,AGR:IND609246384,MED:40480103,3,10,15,9,576192c834217bf101fb35f494992c73dca6bc5c69bf74a30961a8b277dbeed9,0,0,7,0,,index,AGR and MED share authors and title apart from encoded subscript formatting.
+21,AGR:IND609270978,MED:40381410,1,1,30,16,b09acfa83dacaf1fb418fbe9c0ba353a5eb6c7597a942f1d5abc8976d3b10bd4,0,1,14,0,,index,AGR and MED share a title and first surname.
+22,AGR:IND609286411,MED:40651278,9,16,12,8,a37b9a9eee9c7e5bee969c04745abeac4e0098f16394898853cd46c6023da035,0,1,12,0,,index,AGR and MED share a title and first surname.
+23,AGR:IND609286424,MED:40779943,1,1,37,16,2a168d084aba5a5614631b3ca50a85da02ec56b7a3b02a3a14a60c214084e6fb,0,1,11,0,,index,AGR and MED share a title and first surname.
+24,AGR:IND609286424,PPR:PPR965134,14,6,24,12,21575b73446f23bb09755d9c1cc2f6e0754c4cbe94c4f2e50b2f8f52328c3e91,0,0,11,0,,preprint,Similar title and first surname. Version link unverified.
+25,AGR:IND609286746,MED:40482456,1,1,24,9,a6fb50a6668fce75e76b223148c24b539236bde418d71907578cc52347a49cc3,0,1,5,0,,index,AGR and MED share a title and first surname.
+26,AGR:IND609297430,MED:40311892,1,1,27,6,7ebfcb76d13f62a8b6020577359bc07684ceaf5e638287e30b62336957e3e85f,0,1,13,0,,index,AGR and MED share a title and first surname.
+27,AGR:IND609297485,MED:40409449,1,1,38,12,4fcc37b0911cea460410a0d23a0317135256ef5e92897b9d3e8c7799e105b019,0,1,26,0,,index,AGR and MED share a title and first surname.
+28,AGR:IND609299043,MED:40414468,1,1,9,4,a703e7286ed94174d7f96d9a06fc236de0a5be9b1de5d4da576edb97393b76c5,0,1,7,0,,index,AGR and MED share a title and first surname.
+29,AGR:IND609308078,MED:40347369,1,1,19,9,576340d3cd5d22a7b31a9c52d9b5ec6bb6bc7306c01aed78bc7ebad5266ff2c5,0,1,3,0,,index,AGR and MED share a title and first surname.
+30,AGR:IND609503540,MED:42219810,1,1,35,18,4f04f716afbefcebfbf73cba24d9777028f95565a51efb7d61f595558f67d9fa,0,1,9,0,,index,AGR and MED share a title and first surname.
+31,CBA:363513,MED:15315330,1,8,10,6,eba46e407c16b17eed7c53f858a0a23caaba2ecd88d6e99dd93074cdcd8c42b0,0,1,0,0,,parallel,Same translated title and similar author initials in Chinese and English records. Different journals. Translation status unverified.
+32,CBA:641752,MED:18038805,42,30,13,11,857cffeb642743fd1d6237235d88fa86dc6ee234d094015d42f8f364fad365d9,0,1,0,0,,index,"Same Chinese journal, page range and title, with different rendering of author names."
+33,CTX:C1814,MED:18629290,1,1,21,11,d08fb05a71ac2b5a128ae2366b9d8c5cffc1ec1a2ae1e04ef42b0d117a7eca5b,1,1,4,0,,same-doi,Identical DOI across records.
+34,ETH:499959,MED:17133524,9,8,17,9,82ac50e6bb703ef7ef40cf307175919968bfde63cd5d6ce1a38e2280d3d86789,0,0,1,0,,thesis,Dissertation and article share the first author and changes in sex ratios for wheeze and asthma.
+35,ETH:663847,MED:9093337,13,12,18,8,fc2049099a0aeffc7f9804738bc93c2889d4a850d19f0ff9910259c76605a95c,0,0,1,0,,thesis,Thesis and article report the same 58 of 90 dwellings and share a first author.
+36,MED:10212854,MED:8871737,19,10,6,6,3ab41a2c46ef5ee41ebcd97e53cdb4cdf3f45a0b8cc63febbba5fa668d7504ec,0,0,5,0,,related,Same first author and severity-specific ECP values. Extent of sample overlap unknown.
+37,MED:10496824,MED:10842574,21,15,6,6,23299706a095dcfed5cf9f4a1b2f743d56d155c0329839d8f5723294506f3be3,0,0,1,0,,related,Same first author and hazard ratios for diagnosis and wheeze. Possible summary of the earlier study.
+38,MED:10697443,MED:10796617,12,4,8,5,2fd5a44282935090e1fafe75e961d8fb693b52b17b534da344b06a3e7466c755,0,0,0,0,,review,Danish and Cochrane reviews of immunotherapy share pooled symptom measures and a 1997 search horizon. Trial sets not reconciled.
+39,MED:10796506,MED:11279682,1,1,36,13,eb63f96634d788df6d504ae037110f2ffde3f42c3d7f81fdadaf2cd816ed9844,1,1,5,1,Update in|Update of,update,Indexed review update.
+40,MED:10796506,MED:17636617,23,21,11,6,e5d4bf9d8efbe29325d51f8649285229d3e4358dacee3f8b891f3e4f41af243d,0,1,5,0,,update,Same review identifier CD000195 with different publication suffixes.
+41,MED:10796634,MED:12804402,8,8,10,6,2a966c9e786cb5d7c42ca5803a63d496a2313209ddde6b5ac56f422c5d066b38,1,1,2,0,Update in|Update of,update,Indexed review update.
+42,MED:10796650,MED:10969218,16,6,8,5,23a2cf1d5a6959f339286660ad60b444698a0eca054308cf464f3e660c4f0125,0,0,5,0,,review,"Reviews share authors, intervention and pooled results. Possible parallel review reports."
+43,MED:11034750,MED:11307752,17,11,12,9,1c7f25605cf3cac9ac10112ffb3439f99b539be60b046970eb1ac30b3c8d3a39,0,0,3,0,,review,Same author group and drug comparison under two titles. Overlap in review results.
+44,MED:11083885,MED:11923549,1,2,16,7,78e189dbbc5b2048f5d42871c4e126511126e9e0d5471daed91330781ea9fb84,0,0,4,0,,related,"Shared authors, blood gas values and 239 controls in severe asthma reports."
+45,MED:11279682,MED:17636617,23,21,11,6,e5d4bf9d8efbe29325d51f8649285229d3e4358dacee3f8b891f3e4f41af243d,0,1,5,0,Update in|Update of,update,Indexed review update.
+46,MED:11284174,MED:18604079,2,1,12,8,2701fe57b267d4982368daae0db3f757db034150130f16259c46189f5d5d125f,0,0,2,0,,different-sites,Different school settings and case totals despite two matching author names. Three odds ratios and their limits align. See report.
+47,MED:11405979,MED:11686981,17,12,8,6,92e6959b64ddefb61d14df325aa1768ed5cce7d4205b749ef8209223c92b13e5,1,1,4,0,,same-doi,Identical DOI across records.
+48,MED:11406056,MED:11869646,1,1,16,8,501059b528230279880e3b5cae73911279b6d6642e5487ecc1ad8c98d0ad51fe,1,0,2,0,Update in|Update of,update,Indexed review update.
+49,MED:11677765,MED:11803001,13,15,8,8,f8324adf1415d5df79b204fe63621e465c9712dfb5d1e5a7002cf05897fe8471,0,0,3,0,,parallel,Chinese and English reports share authors and steroid sensitivity group measurements. Translation unverified.
+50,MED:12076378,MED:12917881,5,12,8,5,450e6e437ff052e02ca25b4aa9840a06ff482d420f2b8f1168e635a4bfdf0265,1,1,3,0,Update in|Update of,update,Indexed review update.
+51,MED:12583324,MED:12776444,8,13,15,12,a8d5ea5dd68e472f2689a941df774d9d8bf6bc09b03ada5ad64a40901330288a,0,0,3,0,,parallel,Hungarian and English records share authors and group measurements. Translation unverified.
+52,MED:12917881,MED:16625527,16,11,12,5,1f489fa398c025ae37fd725a78e64b3095ac3977edcd438703f1d4e62caf5216,0,0,3,0,Update in|Update of,update,Indexed review update.
+53,MED:12917905,MED:17636663,13,28,11,5,1412ef1540160b870a2cc1286bb86a6ef01085a8dbd378c628fc5e52ec72d74d,0,0,2,0,Update in|Update of,update,Indexed review update.
+54,MED:1306650,MED:2030921,42,18,8,4,2362a6bbb5b29bb816cb81490a5441561381e0029e33002b9380121cd1aaa15a,0,0,3,0,,related,Shared authors and before-and-after respiratory measurements in passive smoking studies.
+55,MED:15106238,MED:15563702,12,11,8,6,c7a13bca2f774dceee8958959a142fcb0a37b29b8320dd50dcd33ce6c113da41,0,0,2,0,,review,Shared authors and starting dose comparison in reviews of inhaled steroids.
+56,MED:1550258,MED:7767877,1,1,14,7,9030326188bd908f394b0e7d3e1e3eb2d11fe38242da9970d1a7e8f5e0b47014,0,0,2,0,,related,Shared authors and smooth muscle relaxation measures. No independent sample established.
+57,MED:15674901,MED:17054161,41,45,12,4,a92501eda795338c9d51fd5c577b83b6c8eb8bf933ce3ba18fc06dd6a5192eed,0,1,2,0,Update in|Update of,update,Indexed review update.
+58,MED:15840881,MED:21929596,6,20,6,4,46fc9804fa030a19e5c31c84e812e17c6ad553d83acab78486ee6e9b466079cc,0,0,0,0,,short,Lymphoma odds and a dietary exposure hazard ratio.
+59,MED:16105367,MED:37302263,12,1,8,4,d0747d679a580dd6f0db46b6328e2f3fd0152dec0d60321d49124fd38073b49d,0,0,0,0,,short,Respiratory time trends and genetic association estimates near one.
+60,MED:16235392,MED:20464737,1,24,8,4,a0be93bfa1b78f49ffaa81157293a9e9759343f6c69dbb94158327fffac75d13,0,0,3,0,Update in|Update of,update,Indexed review update.
+61,MED:16235400,MED:16625634,3,3,13,6,56c03246851a1abba1d9e9a58f3663ead2d67b12d83403ce065e4db7cc68c4a1,0,1,5,0,Update in|Update of,update,Indexed review update.
+62,MED:16424559,MED:16465007,1,1,9,4,b3a0da15bb1feca696cd1c1a31be01304c1a42a317f9ce48aad0393a16547f1e,0,0,6,0,,related,"Shared authors, parent and child interviews and follow-up schedule."
+63,MED:16677481,MED:17961405,12,21,9,8,7dfc75b58fefe9fdab49781f666b0159393bd31af606bbec3fc76d6c7053f163,0,0,3,0,,related,Shared authors and comparison group measurements in two experimental reports. Reuse of controls possible.
+64,MED:17349684,MED:25050834,19,11,6,4,a788b1641ee5082bb198db80a4f4263b7342c5fd91e30f782f587b206c03b5af,0,0,0,0,,short,Silage use and asthma self-efficacy subgroups.
+65,MED:18425868,MED:18445182,5,4,17,7,4e3f96db8d3b0605f204f99336d394bd54566c0bdde6c5ed638d98581ba3e844,0,0,2,0,,review,Review reports with matching author names on mite control. Shared source trials plausible.
+66,MED:18425956,MED:19160290,3,3,9,5,4faed13bead2eeb3fd6018a31eb54e121229c00f2bcca5c68d6a0e04a3647f08,0,1,5,0,Update in|Update of,update,Indexed review update.
+67,MED:18425956,MED:19370643,3,3,9,5,4faed13bead2eeb3fd6018a31eb54e121229c00f2bcca5c68d6a0e04a3647f08,0,1,5,0,,update,Same review identifier CD006580 with different publication suffixes.
+68,MED:19160290,MED:19370643,1,1,15,7,2c3dc4c46abd236fa0f513e685748e02be66726f74754cbbe93304f34be7b3e9,0,1,6,1,Update in|Update of,update,Indexed review update.
+69,MED:19201767,MED:20298392,11,25,12,4,de814edcc3051c359bcacdfcc25f0750ef9b09e2cb62e5491f90c4b7f80f7e4f,0,0,1,0,,related,Shared author and airway response measurements in elite athlete reports.
+70,MED:19254297,MED:20446489,1,1,8,7,574759cf3ac2896e33eb2aae0678b88a3a208aced7d9c3de0f2950f9076309e4,0,1,1,0,Reprint in|Reprint of,reprint,Indexed reprint.
+71,MED:19370682,MED:23633340,18,31,9,6,0ebdf1264b3a731cb75b8848fec0edd0a89d0004189fcbe1943042f7ca91878a,0,0,1,0,Update in|Update of,update,Indexed review update.
+72,MED:19821436,MED:22419326,1,1,15,6,e87fe65e35451af8dae544cce1a73ef2e38ded49eb419ac7defa071caa115028,0,1,2,0,Update in|Update of,update,Indexed review update.
+73,MED:20064771,MED:21987327,1,1,9,4,31a6bc84ed0882e16854bd8970da1f418bd00038fafe65b685d8d65c3e7a93f3,0,1,3,0,,review,Same formaldehyde review title and author names across journals. Second record has an unkeyed erratum link.
+74,MED:20186291,MED:35752691,12,20,6,4,073744cf3db583fde6386bb8ea627e7d882c600aba61a43df531192da11b736e,0,0,0,0,,short,Child subgroup in a polymorphism analysis and infertility.
+75,MED:20836838,MED:22321178,17,24,9,9,0d03f8dd8ab395da596a14e9f0677e0715653da8bcd6426e4c2484fd9605926e,0,0,8,0,,parallel,Chinese and English reports share authors and the three city prevalence estimates.
+76,MED:21703952,MED:42777917,9,9,6,4,bd42dc4d5b2e7816446148af9da12d0e4f853dc5be265e633315e2e7abc3ef28,0,0,0,0,,short,Diagnostic correlation and breastfeeding risk ratio.
+77,MED:21828369,MED:22722409,3,3,8,6,a6fe737050fb0f4dec431d4a07baca740adc4814c3acd16aefda45fab94225d9,0,0,0,0,Comment in|Comment on,comment,Indexed commentary on the paired article.
+78,MED:21901714,MED:23877912,1,1,18,9,061e0fc3a469342f8ff8383b0e2361ffd4acc4178cbc82dda163475c32833635,0,0,6,0,,review,Shared authors and building remediation review results in two outlets.
+79,MED:21901714,MED:25715323,7,8,8,6,971112106e97dc71b68b92a0f6a0085f2f1f33cec76df6649ea17e7c7b55067f,0,1,6,0,Update in|Update of,update,Indexed review update.
+80,MED:22258949,MED:22513907,1,1,35,6,5fa36d740934788ecb1d93d9bbd344ada1fe293c561e55c0220dcb554d984165,0,0,5,0,Update in|Update of,update,Indexed review update.
+81,MED:22819885,MED:30309974,7,10,6,4,775f0014a63028706060e763f5aafd90720c2a7f2bdacf2880aef66ef868a517,0,0,0,0,,short,Dust storm admissions and a maternal blood pressure association.
+82,MED:22916148,MED:23809981,7,13,6,4,2bb1f8bdb240c03ef807b22110a29971052fdf3c486f17af337f2e4557aa92d9,0,0,1,0,,related,Both identify COPSAC and 411 children. One report covers a broader set of risk factors.
+83,MED:23072155,MED:26667733,25,11,23,11,c56cdce60211c7a4f74d28e9de4cbf87eac5fb14813cbc3663aa65df9b8e2c20,0,0,3,0,,parallel,Chinese and English reports share author names and measured group values. Translation unverified.
+84,MED:23235678,MED:23450606,12,15,26,13,e277ac1dd2e8b99ca81557fab1afce082503a0a39db5e692cab410eb5aec6153,0,1,3,0,Update in|Update of,update,Indexed review update.
+85,MED:23267209,MED:28942984,4,2,19,10,6d1970b6851f07b5abb8dcbd87f1d1da7c80482011412467f29563e189447b24,1,0,11,0,,same-doi,Identical DOI across records.
+86,MED:23290189,MED:29780025,12,21,6,5,e7e01f2a89484330173acb94a8c60030ab08ec6deaa5d82666816ca54613ab0d,0,0,0,0,,short,"Magnesium review and neighbourhood study, including flanking P values."
+87,MED:23724245,MED:23802216,1,3,11,4,d6094e432e84fa6ca35a9ebd0f7cf9f374c3febf343332b57fcc4509e1a882e1,0,0,3,0,,related,The second report describes a study with the same 64 and 36 children and a shared first author.
+88,MED:23793506,MED:28942816,1,1,11,4,ab4c187c1f39e210818779ac7f0d56f68251440c918009a1e00fc6ea5342609f,1,1,8,0,,same-doi,Identical DOI across records.
+89,MED:23877912,MED:25715323,7,8,8,6,971112106e97dc71b68b92a0f6a0085f2f1f33cec76df6649ea17e7c7b55067f,0,0,6,0,,review,Building remediation review in another outlet and a later Cochrane update.
+90,MED:23965869,MED:26835311,5,6,31,6,58776ff207a7e164f8bd438fbc3531a9231a9240f860da29b1b995f518cfa566,0,0,6,0,,parallel,"Chinese and English records have similar titles, shared authors and parallel results."
+91,MED:24085631,MED:25272000,1,1,15,6,63b89f1468318606f7a9b983639f38477d58f0ecedf4f6edbe750d3eb9a1c7c4,0,1,0,0,Comment in|Comment on,comment,Indexed commentary on the paired article.
+92,MED:24089325,MED:25414582,7,9,32,11,6f54257a82ad34184200ab516cbd5d87124df8662d27bd00a49465fd7b4ea838,0,1,1,0,,review,Same review title. A separate journal report discusses the Cochrane comparison.
+93,MED:24274214,MED:29021073,1,1,7,4,f6b5ee8b322f55faec862dcb52ffb7b3f2deaf007488d689b7e751e59a35ecee,1,1,6,1,,same-doi,Identical DOI across records.
+94,MED:24464827,MED:26126439,7,29,7,5,fea1f9e1c404f10544b2afcbc7b78192869c983ec09d9b7c8fbf6a380a05030e,0,0,0,0,,short,Heart rate and questionnaire-based estimates near one.
+95,MED:25030198,MED:25504972,22,23,28,11,99254e373d33c64b573c5124f36bcba1f1b7f165c7b7c5dbaa6a4593307ebe5d,0,1,3,0,Reprint in|Reprint of,reprint,Indexed reprint.
+96,MED:25030199,MED:25504973,1,1,30,9,c4c07d1a5e31dff1839be4708dca463e71f976cd39e3ca2ce0169ec0ac3e6db9,0,1,5,0,Reprint in|Reprint of,reprint,Indexed reprint.
+97,MED:25448751,MED:25644204,1,1,64,16,5e41e5736cad8a1cb5debc4c00cb13d5872fdd92895f9760095aeb0ef3207c90,0,0,6,0,,reprint,The second title explicitly labels the report a reprint.
+98,MED:25640664,MED:40710443,13,16,15,9,1932b9c456330ec0b2c519781d800a1848b9e6972625d94be8c956dd622469eb,0,0,0,0,,different-designs,"Oral crossover trial and inhaled pilot. Three estimates, intervals and P values match. Later Table 2 differs from its text."
+99,MED:25724829,MED:38849153,4,14,6,4,ca31ef8921e7be83fd928d9e45079020540ca1a871e318048d9c7c06b8496a0f,0,0,0,0,,short,Pre-eclampsia odds and family income.
+100,MED:25879303,MED:39994770,12,19,8,4,2e5242e3e7108c6650fca45796ea09230e7c39286e6e43a7fc06cfa6b18966a0,0,0,0,0,,short,Advertising rate ratios and pregnancy exposure odds near one.
+101,MED:25889673,MED:26915945,23,13,8,6,c162503e48362b0bcff523a71f6455f4e256bbe54fc4c1570db2819ab626d6f8,0,0,3,0,,different-outcomes,Same survey setting and authors. Table 3 and Table 7 repeat both crude and adjusted rows for different endpoints.
+102,MED:26064381,MED:27097480,1,1,6,4,be9711e5b4b0fd69f01d3a2eba562c2a8e2e3b09499dca58e8929a0fc723809f,0,0,2,0,,parallel,"English and Chinese reports share authors, filter samples and allergen measurements."
+103,MED:26404109,MED:33510830,5,16,10,9,85073f654fc49673a5695811954a38292c69b6c53fb7049d2d5daddd125af991,0,0,1,0,,related,Shared author and mite sensitization results. CEAS and TCEAS reports have different totals. Participant overlap unverified.
+104,MED:27523960,MED:9888276,9,15,7,4,cd9d6daf954067424015660b7471396ff7a1c0f63f7031c000f6e36a32af75fc,0,0,0,0,,short,"Fungal spores and particulate pollution, first point estimates differ."
+105,MED:27634770,MED:31713043,21,5,6,4,53fc1ced8222db8f35c96d39ee2362f4e4bf7af0a6e9d5abbff1f50765602250,0,0,0,0,,short,Ethnicity odds ratio and age prevalence ratio.
+106,MED:27686218,PMC:PMC3537383,8,14,6,5,2dd8595cc44557d4abe8e526506f322bb828dc1744fb9f45ea97c32d7ff5d028,0,0,0,0,,conference,AB 81 and subsequent article share paired diagnostic test results. Conference record lacks author metadata.
+107,MED:28105733,MED:32462740,13,5,25,12,7ec91ae165f6398a9974351940e47c1bb3ce1e747c914e8ffc7fbc46717055aa,0,1,7,0,Update in|Update of,update,Indexed review update.
+108,MED:28219854,MED:33007273,8,26,6,4,90cd1d49ab6dba5ac829a7da6393d045745c19b9bc5f5153dd813180be56a840,0,0,0,0,,short,Neighbourhood analysis and an eye disease study.
+109,MED:28232118,MED:29474935,28,12,10,6,4e175b9fbc337e6fc20cfa57b7e66aaa030140ae67f01c25dc1ce66660f20b3f,0,0,2,0,,related,Same device comparisons and shared authors. Possible secondary analysis.
+110,MED:28293923,MED:28542713,1,1,23,9,85b2cb208662efeb5a3ccafa2874f7118a205e2a58ee6e3bc14b2447c603673b,0,0,3,0,Update in|Update of,update,Indexed review update.
+111,MED:28634020,MED:31738182,17,29,6,4,0ca3eaf9ac80c31244d1a40e22faea83f34e9e7d45a93d95bb07eaf16c7232e1,0,0,0,0,,short,Infection review and noncardiovascular mortality.
+112,MED:28634020,MED:37639269,13,30,6,4,b64f198a20185af8f8684c1f67d4cc7de42653190887c52c63dec4b4d082503c,0,0,0,0,,short,Case-control subgroup and childhood opportunity index.
+113,MED:28872981,MED:39720783,15,15,6,4,a134068830384b38ecdf12af68848cc90b5bab6632ffb913439dbb4260a0a6e3,0,0,0,0,,short,Discharge hazard ratio and genetic association odds ratio.
+114,MED:28922715,MED:40520482,15,11,6,4,d25eb4db02212c3ce465dbc3bcdff9c90504dda8ca5b26c1b5e795a335fd8063,0,0,0,0,,short,"Pollution studies, preceding estimates differ (1.18 versus 1.19)."
+115,MED:29261336,MED:33757617,4,8,7,4,51eb6a4830410cbfda5bcf6b4f034d2c96053c8af9f22eb72d75511749f64b0b,0,0,0,0,,short,"Poverty and mental health, preceding estimates differ (1.01 versus 1.02)."
+116,MED:30345375,PPR:PPR56721,1,1,26,11,b65ae41bbea6f8f27d58ced78c81accd7a6f5538a978285121453c57c9dc24ed,1,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+117,MED:30428493,MED:32143231,1,1,10,5,7be6ad2ed835f8b1085c1afa7edf5a90f7b60474f395179819e3c8cfe9dcf884,0,1,8,0,,parallel,"Same German title, authors and numerical results in two journals. First record links to an erratum."
+118,MED:30463252,PPR:PPR58166,1,1,8,4,a96feb5263cc774c7d835da0e0e9c5ac880bdc63b7a1a82ae720f0d1366661df,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+119,MED:30478022,MED:38796103,49,21,6,4,782a3f246647f180cfe76b08124b82dc11596fb52c4f958b965bbc0c6e286648,0,0,0,0,,short,"Residence and respiratory support, including flanking P values."
+120,MED:30550187,MED:30550188,1,1,15,6,fc2a92177d116fa8c46c52c22724514a68bd5a89b1f220e984978241aa849b34,0,0,1,1,,index-mismatch,Exact abstract text on adjacent records. The journal shows a different abstract for the second. See report.
+121,MED:30883908,MED:33158387,10,5,10,5,dfabe497aa3b82539797c08403bf30851dc1ac8fb1aae42cae16b32f0686ceeb,0,0,2,0,,related,Same two authors and echocardiographic results. Samples differ (99 and 97 versus 83 and 83). A subset is possible.
+122,MED:31033249,MED:34812525,23,40,6,4,56be55881a20bdf4c9ae01d58ea10a4b20968bb17928517cdfe0a95712c48357,0,0,0,0,,short,Girls in an obesity study and childhood dermatitis onset.
+123,MED:31113992,PPR:PPR62456,3,4,10,7,f6f063c4888ec11190b32b95a27310ee304f8c42f72d2826f9b98314c3bf9814,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+124,MED:31237054,MED:40189246,12,6,6,4,bf8683a86f71a5784322808004febeb51707da1c0c8e08495cc15fd54c1f4a00,0,0,0,0,,short,"Controller medication and area deprivation, confidence versus credible limits."
+125,MED:31600408,MED:42128025,10,12,6,4,0fb57233286e8976f7a4cd78128cb371f2086e218a37f953da97a03de2228bea,0,0,0,0,,short,Age and particulate concentration.
+126,MED:31623024,MED:33120860,16,7,6,4,b9a4f13739158a16f4133a4e0bb78726c36fe057a96d93661b23b909d7994bad,0,0,1,0,,short,Psoriasis hazard ratio and oral health odds ratio with matching P thresholds.
+127,MED:31699732,PPR:PPR55551,6,10,14,8,2ba31a434ce8df0035314d89d4d3c159407efa94dea2b7c211585e25f6448870,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+128,MED:31721778,PPR:PPR76722,1,1,18,5,1c47cd1f79e6f5ef17abe2822a3e24d07ae825119652f2870a53a26f194ba881,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+129,MED:31892440,MED:34658694,1,1,26,15,5228e87e8936e74f6a52fe90d258e0c7d73117d4544c39ccdc017b1286891783,0,0,0,0,,review,"Separate author lists, four trials each, same search month and pooled summaries. Exact trial overlap unverified."
+130,MED:31937272,PPR:PPR135197,1,1,22,10,45950b8e357c0d4321c1306198fe4e777dec52baff32420754ba16635d8fa113,0,1,13,0,Preprint of,linked-preprint,Indexed preprint relationship.
+131,MED:32010734,PMC:PMC6809904,10,8,12,7,b5f7d5bedb15adf6e2598fe1e1884512289e692b9ab6cd28509744bdac880efe,0,0,4,0,,conference,Numbered meeting abstract and journal review share authors and pooled estimates.
+132,MED:32151431,MED:33998499,1,1,26,6,c095f6a878b26e68fa991262237a9503da7ea8a8d3e0f02a86013a4b9f855af6,0,1,3,0,,parallel,"Spanish journal and English edition DOI stems, same authors and page range."
+133,MED:32272294,PPR:PPR1319602,9,5,6,4,38812a180959101d32e7e84651324b1f3136077a2d75fa2221e28d7a994048c2,0,0,0,0,,short,Dampness study odds ratio and incident asthma hazard ratio in a preprint.
+134,MED:32293369,PPR:PPR132206,2,3,12,9,35b3172de52c1e35291ef041c65b7c61a34d18651d08d07e9f763be9b974ba1f,0,0,4,0,Preprint of,linked-preprint,Indexed preprint relationship.
+135,MED:32293381,PPR:PPR130972,1,1,16,7,41e0496177b4320aa5aa45553fce840b4367ea1bbbdd7176ba88668d18e5c91b,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+136,MED:32512940,PPR:PPR119502,6,1,9,6,a9f45ed1befb341447fdacf448f47c22d642ec034d3021cac0d3177a7f39ca58,0,0,10,0,,preprint,Similar title and first surname. Version link unverified.
+137,MED:32522176,PPR:PPR148182,1,1,13,5,1de86d5d6e0d95a8ea5ce704a5864f7c816bd25de6baf14593239c1e7f5b53d0,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+138,MED:32614101,PPR:PPR121809,10,12,22,6,9f26ec30cc5e7a0864f616db9210abbb932da348b8df7040b97a7013e0ceeb36,0,0,8,0,,preprint,Similar title and first surname. Version link unverified.
+139,MED:32656365,PPR:PPR101052,1,1,38,20,2bc8a3fd4fbccf1abc884ba58e7cf91eaf9072b8bbc85dfdcb5e41e7fd63f9f2,1,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+140,MED:32674849,MED:33998492,9,10,13,9,093ce8732fee5944e41e06c3021d8be6e872b7f515313acc2228cc0f86344c31,0,1,4,0,,parallel,"Spanish journal and English edition DOI stems, same authors and page range."
+141,MED:32770990,PPR:PPR168589,9,8,17,6,8ad7bf4f2cd7915fbbe6b678d04ae34d1ded65d517888e4dad1fd9240a050bba,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+142,MED:32795352,PPR:PPR173202,1,2,23,9,826243b2721c9ef2046de4f29bce707bf26eb072bd584f40fd1ddd952078d7df,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+143,MED:32819337,PPR:PPR193564,1,1,19,6,433b2e8c515185cd52101900effa4a5d39df3fd12b2ac123702d709a2a1765ef,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+144,MED:32819357,PPR:PPR200518,1,1,27,10,255a87040c71ff7920982356b47ddc43476a4df35894ba4efe1a5f8e0edd242d,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+145,MED:32845577,PPR:PPR188397,2,1,19,12,0b933be216d8533b722742860f26ff045108bbbaf91a47c35462f7fe5975dd76,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+146,MED:32883301,PPR:PPR207126,1,2,11,6,cc7137849b86c33c565b7cb98d906d37e8420a03976d30761d889679b6eb8359,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+147,MED:32884965,PMC:PMC7777840,6,10,18,5,6a4940ce2160bbbbcbc942bbf15a9cc1e6cae03fa604da363f23e007140473bf,0,0,16,0,,conference,Numbered meeting abstract and journal report share authors and clinical results.
+148,MED:32953544,PPR:PPR122006,12,11,6,4,7e77a2f0783498613d81e5c48d784d74fc544e7cec8b10f822e84781bcf05afd,0,0,8,0,,preprint,Similar title and first surname. Version link unverified.
+149,MED:32993679,PPR:PPR214953,1,1,25,8,800f5eef7e65bf6f4cf277313c3677c11f1db7e45bf3d448b713aff93c898af1,0,1,21,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+150,MED:33057662,PPR:PPR117181,1,1,13,9,25247de0bd4dd07b486e5b6490597862cb24739cc919f1f8507d0cee36b49e41,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+151,MED:33082085,MED:34776098,1,1,14,7,f4b3476d100309af42c8cfddc7a0e65f189bc6189358b0086e1a9bc1b8f5f44c,0,1,5,0,,parallel,"Spanish and English edition records, same authors and title."
+152,MED:33121457,PPR:PPR176616,1,1,14,5,fbae3ed99a76ef15737f4e746df122de96bba7f3de9294b132bbe82f07b53f55,0,1,7,0,Preprint of,linked-preprint,Indexed preprint relationship.
+153,MED:33121457,PPR:PPR230982,1,1,15,6,8f610da05f279420025002a7a242e995b3b91f678a94bdfb8ddd2b726a26c1e6,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+154,MED:33127965,PPR:PPR235587,1,1,32,6,65c207113c7a7ea7852f185d6ff20646f6d1ffc53f417c9a426eb7ec5bc0c0f9,0,1,5,0,Preprint of,linked-preprint,Indexed preprint relationship.
+155,MED:33154029,PPR:PPR192067,8,8,24,6,66f79a73ce63e6e89c6498e5a6874f1156f4eedbbc8e9365a1355d458b9b42d2,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+156,MED:33198728,PPR:PPR234424,1,1,38,22,f38711b11803245ec35d627c9d54806dc10cb5fe1dbc1d74e800511a02f3339d,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+157,MED:33200389,PPR:PPR141400,1,1,12,4,5ad2d974d455bea95876e0bdd1bb9d37d1a033e1494a2be087eb103a8abc401b,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+158,MED:33208131,PPR:PPR218266,5,6,9,6,faa6105a014e1c2cb35c3dcb748a59ba405f1dc7bfa0a24cac41d19585d51deb,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+159,MED:33213402,PPR:PPR164762,1,1,19,13,08cecc84b9bf6c6a32be80f6cb1c963773a488e0585cc0405a6646065068409f,0,1,6,0,Preprint of,linked-preprint,Indexed preprint relationship.
+160,MED:33213402,PPR:PPR234829,1,1,19,13,08cecc84b9bf6c6a32be80f6cb1c963773a488e0585cc0405a6646065068409f,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+161,MED:33217538,PPR:PPR187575,10,10,38,20,6f1d17dc201eb2fc6706acb25ec2295062e587a8c23958f9e8c8d24497ef61c1,0,0,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+162,MED:33228688,PPR:PPR237176,1,1,41,18,be30bb4e155ec406f2853031781907a1007f02098ba432f49a4cdace3080b344,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+163,MED:33228831,MED:33404399,1,1,13,7,49d1e9439f7b2f7048efdcbfac596f0ff21993850f2e93ad4915f70e94f29b43,0,1,7,0,,parallel,"Same title, overlapping authors and same journal DOI suffix across publication years."
+164,MED:33239107,PPR:PPR231952,3,2,21,9,742ede42c26b652ed61f86ee87f3f22431b561f1c0b793bf9ec35efcfdc5b3bc,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+165,MED:33243809,PPR:PPR165273,12,5,7,4,63dfefd530c23ebdfbc9ee6d4a675ceef8914c9023f7919ed3b508e1c8311f93,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+166,MED:33292823,MED:34034726,10,23,12,8,3806caae5bc63fb069e1544b066b93cd5e25224e30cd76ab0efeee9cc514abe6,0,0,0,0,,different-samples,Different recruitment periods and doubled sample totals. The same crude and adjusted estimates and intervals appear throughout Table 5.
+167,MED:33298072,PPR:PPR182069,1,1,13,11,2f5d2f1c356d938d8a01f3ed70ec9d5cc7dae39bd159d5d5b586c6b7b193afec,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+168,MED:33316372,MED:42618217,11,25,7,4,1da5841dba9d19febdb5c614ebd93941695f341b0937b42321afeb7adfd30f67,0,0,0,0,,short,Growth factor quartiles and a diabetes treatment comparison.
+169,MED:33324088,MED:33536015,22,8,7,4,205edbcbe5ad335791d89e38df819357bf592981979683f41642ccc0c0cab3bd,0,0,2,0,,related,Both report 614 included from 825. Four matched measures have identical AUCs in Tables 4 and 3. The fifth measure changes.
+170,MED:33437952,PPR:PPR224479,1,1,22,8,6f0863fb2c5b9b93d50b9266fa44559440ae7c09fea0632207ce31f22813480c,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+171,MED:33478443,PPR:PPR193201,1,1,25,7,32b4848cda15993162a6dbcfbf60e2a69e665ffc7d20acb65428ee114fa72226,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+172,MED:33522920,PPR:PPR255632,1,1,25,4,d68cf294b62ddf90208ba73db0a33b007c32cbcbc4ac1baf73854c608fd77db0,0,0,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+173,MED:33536028,PPR:PPR273958,1,1,22,5,8f0ddcd9b3ce5cdd67707de9681479318e797a91a7e9fc1613621038e2fd13c4,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+174,MED:33550849,PMC:PMC8135665,10,13,32,18,fe3f6e533b932a8857953e807f336f5c9d2ccc6470d9504bbdfbc18658cff00f,0,0,5,0,,conference,Numbered meeting abstract and journal report share authors and estimates.
+175,MED:33593334,PPR:PPR222446,1,1,29,9,3b8ceaa97f5a2c36cb2b359afdbae744d650c0c063eb3dbcc4e227c55beb0f58,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+176,MED:33639965,PPR:PPR246881,5,6,61,16,b4ebbd1994251ff2ea10187cdf95399d9620aaf811785473d405dade68857e1d,0,1,9,0,Preprint of,linked-preprint,Indexed preprint relationship.
+177,MED:33650461,PPR:PPR222225,4,5,29,6,488ff0c6f23f54a4a362b4ff7f0b01234d0605a6c28b2de953a0660f3fc9f4ff,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+178,MED:33750842,PPR:PPR230866,3,5,14,5,3355622cbed14e0cfbeb1d9e0703da39b4fb26eef1df3ac6de01ec364b4c1af6,0,0,9,0,,preprint,Similar title and first surname. Version link unverified.
+179,MED:33757617,MED:37162236,15,15,6,4,1ac284f1cf3e1cd6a37abb5060ee21bfb770666e498556aaa6ba93767c132827,0,0,0,0,,short,Blood pressure and early air pollution.
+180,MED:33774512,PPR:PPR227205,1,2,29,10,9a6ac7441e6e45e776748ac19f040dd061a3cb8ac6e25aef017e5996997d4d25,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+181,MED:33775216,PPR:PPR232545,7,4,28,17,01fe443060aacd7a0cb93b62fc3814c80d96376c8908f6a18ef2a3b8c4c1e531,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+182,MED:33818925,PPR:PPR1191082,1,1,61,23,559b1562e34ac1f1dd8d0ec50ef392816f3555ea2aa9394ecc90ab9d0f15114f,0,0,6,0,,preprint,Similar title and first surname. Version link unverified.
+183,MED:33821453,PPR:PPR277135,8,6,35,23,678cd2016e5e75162ab5836d7c2e7621df2e79ca6176762857b71b7d7b4fcfa4,0,0,20,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+184,MED:33830103,PPR:PPR190561,15,11,16,12,e7c4c4f73bbbc90b9fe2431bb38da10a26f5faff9f4d1388c0bf5da86226b9e6,0,0,8,0,,preprint,Shared first surname and seven others. Both report glucose outcomes in inhaled steroid users. Link unverified.
+185,MED:33841062,MED:34720794,4,4,15,9,d70f746623567e32e17ebcde6c1bfd6a5232c094094f91919f5fcddb17d8a6f1,0,1,5,0,,corrected,Correction DOI 10.18332/tid/141989 and republication. Table 1 also matches in the earlier table screen.
+186,MED:33861791,MED:39974238,13,4,7,4,8c42af762880c7f9011b6250822d785c38bfaf62fadf50401c0b8dabb2c3abb8,0,0,0,0,,short,"Parental education and meal timing, odds versus risk ratio."
+187,MED:33875671,PPR:PPR247557,1,1,12,4,df074bbf63a03c6d063b3752dea65828d146c24e665d7d3c9561c19f7c4c8568,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+188,MED:33879403,PPR:PPR190721,1,2,6,4,7765ec67b0fd542492531ba4415881b24defc8a17ede0e74bb0886a442b275b7,0,1,9,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+189,MED:33882082,MED:40052718,7,11,6,4,0c169ce898e21274a4e3923e93a18d610ef92c8f060fc951af40e42073b5c63e,0,0,0,0,,short,Birth setting hazard ratio and accuracy study odds ratio.
+190,MED:33898614,PPR:PPR224915,11,14,8,6,92d116a8c7642572476d48399a979cb950736e91b560ab7134dd985aae55c24d,0,0,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+191,MED:33938190,PMC:PMC9562741,1,1,16,8,ad2b85872c6c28aebf5066d5a53618127a8071f75c40f00939624ea4f712a2a0,0,0,5,0,,conference,"Meeting abstract and journal report on the same age range, with overlapping authors."
+192,MED:33941113,PPR:PPR176362,11,3,19,11,18b25117f572528799725d6738bfb1e2e1327f7865dbdd442d2cb8b28aebad12,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+193,MED:33962539,PPR:PPR78837,1,1,10,4,326c7fc7ca7cd48911cc2d71430657a17f7f1c3ed0c54a797eab758d1bf5eb04,0,0,10,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+194,MED:34086689,PPR:PPR246887,8,5,21,9,6a08d0905b4b3de8c85264f100bb420c371b31c589a38a357c6a584c03bc2196,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+195,MED:34158009,PPR:PPR271794,1,1,39,14,13954052ef5fe2ec36d9871118bd42f75579b46338cc82274487d9b564b146ee,0,0,1,0,,preprint,Similar title and first surname. Version link unverified.
+196,MED:34202026,PPR:PPR363147,1,1,28,15,c06afdc5767a335a1f947794178aa1e1394cf32d4fb97e799c7f2e6fe2475f22,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+197,MED:34225800,PPR:PPR275858,1,1,20,6,7dcd313046675e4d6c1cbb78634572d0ce63f2aa7bbec25408082bc18116dc33,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+198,MED:34238263,PPR:PPR229662,15,14,16,14,167095a7db1076d17b830161dd537225d0a04d1180af0e8278760520270512f0,0,0,7,0,Preprint of,linked-preprint,Indexed preprint relationship.
+199,MED:34238263,PPR:PPR275198,15,14,16,14,167095a7db1076d17b830161dd537225d0a04d1180af0e8278760520270512f0,0,0,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+200,MED:34244305,MED:42246314,6,34,6,4,7b65411faaf05115ac266c4663096b362ffd1d3480cdc14add7dfe1ad2c86902,0,0,0,0,,short,Primary care rate ratio and genetic association odds ratio.
+201,MED:34301263,PPR:PPR309442,1,1,11,6,94294d97fc44f47418630c43c6554a3c347266bd945f864ff85a3573da86abd5,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+202,MED:34310772,PPR:PPR294143,1,1,29,7,a447d64fc242dd9d5b58f96c0c134dd3cf5c7adad2eafbe3f47c002106a57878,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+203,MED:34351016,PPR:PPR286400,38,59,9,9,3adddc8e8a8786633c62c08363e10f4f4aee246d6ed451ac23d10722398c6050,0,0,31,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+204,MED:34398048,MED:34414952,1,1,28,11,47a578151577dcadf4ac5260c8215911f1ba9a9d9ab5037a5666707ec829c387,0,1,3,0,,parallel,"Same authors, title and nearly identical abstract with separate DOIs and submission histories. Both Table 1 totals are 3532 and 14128."
+205,MED:34476916,PPR:PPR475773,25,23,10,4,8208e2354ef7d85b1aa924539c9fe19910a14e24ab6030d15defdd7c225692ff,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+206,MED:34485027,PPR:PPR321013,1,1,13,7,a912a99e7a8de6c3fea04460424c888380a7d5b425ad35462e0e55a7a058c7ca,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+207,MED:34490170,PPR:PPR345823,1,1,29,8,21f67782bee5b81f7d0a70c2e09256b662f930a82509f8b7396eadd89277d3ed,0,0,12,0,,preprint,Similar title and first surname. Version link unverified.
+208,MED:34492508,PPR:PPR359835,1,1,30,7,0f44813ba5c77dfe78d2fe0ec70f39b8169efc2146ccaf1e22b39aa1f19faf69,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+209,MED:34549896,PPR:PPR368758,9,8,31,13,8b13bd75d7b1bc8976c24b4ff4de4f1b062ebf23d4104beb302bd38d1c0febc7,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+210,MED:34553282,PPR:PPR335803,5,5,29,18,e3296071fd70aebf6347b976af6e6159641de5681069fe73c0355bc15fefced5,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+211,MED:34558075,PPR:PPR367343,1,1,33,21,6b565177ad79dd81ab3e55282a72f7f3f6605a242e3820cbeb13f1f8a2bc65ef,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+212,MED:34575644,PPR:PPR354556,6,1,10,5,04d774873ce7a8fc391d4ca1f04ac93327325f99289ce712d95c35ef77ea4009,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+213,MED:34607590,PPR:PPR261465,8,8,6,4,aa08648f68ae68008b29f719a575ec9588704ff9f52daf34b322098f8120dee1,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+214,MED:34620116,PPR:PPR299674,1,1,31,8,13b35a496d37426cdb1b6ed49a01f8e52c6033b3f240e62cab85e8e900a81b63,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+215,MED:34627360,PPR:PPR339272,1,1,38,9,f4b0b9896ff0fde2277440c9029671b8eab6abfeab189ef23882c9257b31a88a,0,0,7,0,,preprint,Similar title and first surname. Version link unverified.
+216,MED:34632271,PPR:PPR411105,1,1,13,10,7b7902d6888c02cd4100ed5399745129e5d61f75e91085a440f8a2ce8e18dfb2,1,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+217,MED:34670555,PPR:PPR358378,17,17,13,8,39ebdcfd9a9136e12b7f0de1f54154f862f0cf2ac1efe0085ae8a973c342d642,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+218,MED:34691391,PPR:PPR820994,1,1,30,5,358eaecda49085afc43ff075f7ed928d5a81544af27a3e7dd77d7c67d8493652,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+219,MED:34714520,PPR:PPR384672,1,1,25,14,b6bc7679af9096d4ed8d800c53c49e0db4881e12068334e37b0313cb78a20c96,0,0,7,0,,preprint,Similar title and first surname. Version link unverified.
+220,MED:34762268,PPR:PPR375670,1,1,29,25,57f3445e2b591bfdab2f7746448b6d8c8b43f91bb572aeda18408e5f0026fcb7,0,1,0,0,,preprint,Matching title and similar abstract. One author string is abbreviated to initials. Formal linkage unverified.
+221,MED:34801027,PPR:PPR273363,8,2,28,19,855dbbeffd81e25d8b804e13a4272a1a2ac50b5eaccd0c8ee733ae2fc55cd80b,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+222,MED:34804498,PPR:PPR418124,1,1,51,36,57cf17f3a9f7d3440e870cb8f047c0eedb4a6d60c92d1a75d6dc48e24f11b5ab,1,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+223,MED:34809505,PPR:PPR278666,27,27,31,17,51d2abcb0825f5f4a3853900dd2cfab57013e5a6966225a0c4cd0e9e05697d92,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+224,MED:34818126,PPR:PPR247186,3,6,23,12,c4546cce458fac7312b9628529234cf5e43b82fedb58dc9ad4d8ed3c6a909c97,0,0,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+225,MED:34835002,PPR:PPR387953,1,1,75,40,008517aae3c7d04caf0ee8dca2a7f0b5a34cad5b961bcb1e6fc2d9c332cb9c89,0,0,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+226,MED:34856028,PPR:PPR400037,1,1,22,12,9d6a67b01157e82397df8277a4d36d20548f0b0c78366cec23881a5e526ce415,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+227,MED:34904467,PPR:PPR281058,5,5,6,4,2fd2ded7f102ce629f765adc44618394f27e96288195854b8688c8538541c24c,0,0,3,0,,preprint,Similar title and first surname. Version link unverified.
+228,MED:34926398,PPR:PPR335963,9,8,36,25,276ec3b2b399958cda777f63ad8788d6d06865059ba449cf47997c2e7ffd0f4b,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+229,MED:34926398,PPR:PPR360018,9,8,36,25,276ec3b2b399958cda777f63ad8788d6d06865059ba449cf47997c2e7ffd0f4b,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+230,MED:34927510,PPR:PPR280516,6,8,15,6,09048b21d845076134b04b85ce600823bc6ee62368a9691b9c42675427d6d853,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+231,MED:34980119,PPR:PPR357950,13,4,8,5,80b24e2108de4fa5e1a0a260af7b20d57f27509d63c96c6c9352477628a6ebf9,0,1,15,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+232,MED:34983467,PPR:PPR279797,1,1,14,9,680df92a473271db0c7990556627f15a09e549d2d463e0f0fa4d4a332b347d79,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+233,MED:35048563,PPR:PPR419674,27,23,13,12,e224bab24aa117bdf099eca60da33c90e3c26c65e85eb824d09a974a6983f425,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+234,MED:35061826,PPR:PPR356477,1,1,23,9,c02ca9b53b1a9509836ac8ebfadef642d24e5a478336fa00a4114acdf49fd98f,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+235,MED:35068085,PPR:PPR349847,14,16,9,7,f11d4a3c8004fd0080b9e5278557ca2694b46621fad21fa55f6c3ff106850cb9,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+236,MED:35100438,MED:38971468,5,39,6,4,9e8182123856d637358c724bf01091c9721a2cef6e183c60bde6ff76ec18daff,0,0,0,0,,short,Childhood hospitalization study and beverage association with COPD.
+237,MED:35139927,PPR:PPR431078,1,1,31,18,a51b654fd41fd971658f2bb04af010ed5279a59d232acc3a7a311a81176c9cd0,0,1,17,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+238,MED:35169689,PPR:PPR365985,18,14,18,9,1923aa4ea62f03904bf118cd18a6c87334ef1af46e6768586940ade6c3aa69f9,0,0,14,0,,preprint,Similar title and first surname. Version link unverified.
+239,MED:35169689,PPR:PPR367610,18,14,18,9,1923aa4ea62f03904bf118cd18a6c87334ef1af46e6768586940ade6c3aa69f9,0,0,15,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+240,MED:35194093,PPR:PPR390249,2,4,17,12,4fab54b4216ac5968bcd1463f1a37ea632c6b789597f194e0bf3659fe66925bc,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+241,MED:35213105,MED:41926605,2,4,53,20,91c85d1f99cf5af8ca6a8ee5f3df5e56dbdc0b1f12098ddeb6c92387fd0f3d86,0,0,47,0,,related,Both reports identify trial NCT02995733.
+242,MED:35260597,PPR:PPR336320,12,14,9,5,9393c9f89c18815b055ecf44a8c2d74cc312768feb1f9953e80b443f600f8b8d,0,0,7,0,,preprint,Similar title and first surname. Version link unverified.
+243,MED:35284656,PPR:PPR318659,10,9,15,5,4bef0b16c402bd610d15abb6c8790b4e53a4d0e146e360b8f439e457fb4208e6,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+244,MED:35287638,PPR:PPR380525,1,1,22,12,b127d29231e8680aa26514cd97fb1c1d60760ac46ce701f40d3dca7de4fec1b1,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+245,MED:35306795,PPR:PPR406574,5,7,19,10,478bc6968f499e62770db0a3cc4c77471f2dd126463757d9c7d00fc9f7b08fbf,0,0,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+246,MED:35312840,PPR:PPR419473,3,2,26,4,b8ed6798689bf7df47c4f38d7a2e9e2e41f31f88954b20351a208d7d06cad5e1,0,0,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+247,MED:35312925,PPR:PPR386190,1,1,17,7,8c24c07941a4b2207670dee31e74534567b381d05586be32d1045e816d204496,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+248,MED:35338501,PPR:PPR375864,9,29,15,7,c834888950fc305656b8806b0000176e00975f406ae53771201ce794f85db8f3,0,0,5,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+249,MED:35484151,PPR:PPR314327,2,4,17,9,5fcf7b2ecf30a8979f00a4262bc39ad312c65b2d014edae0f2e9dfac633f7fe0,0,0,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+250,MED:35508008,PPR:PPR222952,2,4,19,4,30fa834c2bb518e6091aa0ed685d34e34cabb6a39d36a987461df2f95cd70a97,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+251,MED:35525995,PPR:PPR413195,2,3,20,14,eb85df509b8cd8f15075140b046825af463ccda61fb5961bb80418d5fc5f01d4,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+252,MED:35534599,PPR:PPR414005,1,1,23,6,036df810969a3aa9bcdbf1e6a30a06afa77696436d6e25b5b359cebb0d23f3a2,0,0,8,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+253,MED:35537820,PPR:PPR186497,4,11,10,5,a21f14ef37903aec5debbfbe2d59a24164f2afcd6f33301d78656f61a77debd9,0,0,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+254,MED:35559602,PPR:PPR461834,1,1,12,6,4e6b9e2e25caefa0afa2f4b8571f64f2f9eb0f33e7bed3f28701cd42ce809504,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+255,MED:35577978,PPR:PPR433300,1,1,18,6,d8570e173212b7c8de5553e65905a28cd80a1cefd22a12b459a6802973ccd9f6,0,0,8,0,,preprint,Similar title and first surname. Version link unverified.
+256,MED:35651699,PPR:PPR439143,1,1,37,7,62ea2a18564fd9fd6c2530fd056f38e35c723b8450cf3ae87c439a46de72a7d2,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+257,MED:35668512,PPR:PPR451900,1,1,13,6,a5139393a24346dc745c8576ffcf41a256279b33fb1485a88fc07c90627c7b1e,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+258,MED:35739095,PPR:PPR368148,4,13,6,4,1fc495f71d9b071367abb237f5d350f1ceaf3543ae77375be973bef9ff25721f,0,0,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+259,MED:35754118,PPR:PPR438753,8,6,16,8,1280c31257d95540eca0e04e95059078bcdf87aa39eab960801f228fba14ba19,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+260,MED:35778740,PPR:PPR455351,1,1,31,18,7fd50796727b2c3d020732cf6ee9eee0c4eda0cd4bee489966a008732983df21,0,0,19,0,,preprint,Similar title and multiple surnames. Version link unverified.
+261,MED:35811798,PPR:PPR550431,1,1,18,4,f90f41faf738256cf8d82f5539aaa2cfaf625146855d0ad6aef17c25a0712009,1,1,3,0,Preprint of,linked-preprint,Indexed preprint relationship.
+262,MED:35837823,PPR:PPR399583,3,4,17,4,de3d5f8374ee51d62c7407271366367d0609bf102fe5cf6a29909e7b3302a4de,0,0,12,0,,preprint,Similar title and first surname. Version link unverified.
+263,MED:35842624,PPR:PPR379731,11,8,12,8,86fd50fdbcc8924197c76d9c92a643d5c1307037b35cd9230d22058bd58f7eac,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+264,MED:35847037,PPR:PPR391730,1,1,13,6,e42a7a89657a5b20ab288d332991499818e1447c0ceb8c85122782192886f147,0,0,9,0,,preprint,Similar title and first surname. Version link unverified.
+265,MED:35858663,PPR:PPR279537,1,1,26,4,8bb36a7f40d4e346e50a1947f66145595129e81365448d8e85804544c0eaca8b,0,0,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+266,MED:35900634,PPR:PPR391812,1,1,19,8,2490695e6acfc55839bc12c9f7522bcfec07d7b58ed11dfab78d4a32913e3be2,0,1,17,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+267,MED:35921383,PPR:PPR453569,1,1,37,5,020ae8dd4622ddffdab75050717287127ee4a7b0a71249aa28694451457c6e55,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+268,MED:35929421,PPR:PPR474137,19,18,7,6,c17dd97d8d979e7ae7624752c9367e45ba66e7dfa6d9e65f62553f9b302e7ab2,0,0,9,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+269,MED:35939140,PPR:PPR428400,1,1,12,4,b5fc9dc1a319508003ebb152d1a0f943ebca9a068ef8d69755c0104ad1f26747,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+270,MED:35980258,PPR:PPR427607,1,1,23,9,31071fa26b3a1c8353f0a6693d909722fac044733820b282d8018148115a57f1,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+271,MED:35983570,PPR:PPR446231,1,1,27,13,5d7e9f26557a5a5c096f2b7d0e011a138e1fab4fc61fdd55cf0227d7917976b6,0,0,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+272,MED:35994240,PPR:PPR364135,2,1,9,8,dcb1c3daaded043ad9ce478f259078665e4aef80c2c6e97ef20a90f8ebed7db4,0,0,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+273,MED:35997592,PPR:PPR479540,11,12,17,4,abcf45d7e21221f922068b67856dc6311706506045812c634268e5c1481648da,0,1,8,0,,preprint,Same title and multiple surnames. Version link unverified.
+274,MED:36002808,PPR:PPR442609,1,2,23,13,f427593b16f4c253d0d57c1688bb9b9e0b4fe1d38278d1c5d311288c9f5b8e0b,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+275,MED:36002873,PPR:PPR495879,1,1,20,12,09ac88d802d3c3e590bf03cac22d3c6793f67f10d15e0cdef14b54e8d3b80ac5,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+276,MED:36018547,PPR:PPR296195,1,1,18,5,8496656ef1f0f4d61c73cbcee580a209cea2217a67a67ee11cc3161c44b54292,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+277,MED:36065105,PPR:PPR798097,9,15,6,4,d7dc44399d35604a799dd9cf2656e4c9fa9c3fc29676efc88d6560e57730df58,0,1,5,0,,preprint,Same title and first surname. Version link unverified.
+278,MED:36076196,PPR:PPR250634,2,6,10,6,82f4cb5546045139d20201b53621d2636c1dfe47e8c56077ea87342d22248996,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+279,MED:36076196,PPR:PPR280197,2,6,10,6,82f4cb5546045139d20201b53621d2636c1dfe47e8c56077ea87342d22248996,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+280,MED:36123707,PPR:PPR526472,1,1,20,5,ad7b81c3804fca8b08adf891907814672d16db369668b89b3be8851b07e5059a,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+281,MED:36141658,PPR:PPR439785,1,2,38,11,9b5c149f8c938f72d1e44677b8b87ce00b67b919cf55d732fa5b455957f1b3dc,0,1,7,0,,preprint,Same title and first surname. Version link unverified.
+282,MED:36151263,PPR:PPR436363,1,4,20,12,5417301d13703829f2748560b171cb4ca14dd8364652d18e2be0f1137c0edff1,0,0,13,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+283,MED:36156818,PPR:PPR471156,1,1,28,19,9dc8020bf66b87ab8579ac9dbce7c4e3d5facdfc8cc225b7fc3f314dd57594ff,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+284,MED:36156818,PPR:PPR798574,1,1,23,15,7e354628cf1888682ad168c5e127a2e0f0ab86714d2d23857f802658ff13152c,0,1,10,0,,preprint,Same title and multiple surnames. Version link unverified.
+285,MED:36259043,PPR:PPR481159,46,24,14,8,bf58c1c59dc909931ba70f5cb17c12b82f1441b3c51e95c36aa75ec48ff0b646,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+286,MED:36282127,PPR:PPR820819,1,1,31,18,bf6ad66d3a4e749be6b24b61c9d7fbfff06ee73ad4479b77dcda7def8317dd2c,0,0,3,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+287,MED:36289097,PPR:PPR533512,1,1,24,10,25c8a2bd8b32a27df81613acca945d283b3c7474f42c1a2060d7932d3c675058,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+288,MED:36289457,PPR:PPR534686,1,1,21,10,fdec525c00360e9f11b7190076429cfc25c3807278aa3def7946d33abaadd4aa,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+289,MED:36302805,PPR:PPR434568,11,11,8,8,be81a7bd64a40a0bc9ac73621aff9a9454de546db7904dbfb900ff228c250950,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+290,MED:36338277,PPR:PPR499300,1,1,31,23,6b43408137a54656ba905d97f18796a8de053d7be905ec97feb7ca8d126d067a,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+291,MED:36411414,PPR:PPR478856,9,8,7,5,e6e10facf18fb9cc2e359777fb7154f273f247403c1b112ff399808c1f3482ed,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+292,MED:36418965,PPR:PPR416822,1,1,48,16,272b4d8d2d94eef511c169183113eaf74c7d643774b4628e3a4b7440442ab3ce,0,0,15,0,,preprint,Similar title and multiple surnames. Version link unverified.
+293,MED:36423925,PPR:PPR539139,1,1,28,10,7a2dff47615926d2a4d4c97f557bf1bbf2b13533e41485fdaa0facfc92aeb20e,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+294,MED:36454742,PPR:PPR501256,1,1,21,9,27f5169b320d348978fa9839f5fee7d4be83b52022570fde0e93fa3db6c0a87d,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+295,MED:36461906,PPR:PPR299454,1,1,19,7,c7d7ce4ce79b323e47776e176289e77a40176d8696ac406b52ca1ead5bb440c1,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+296,MED:36543808,PPR:PPR497396,1,1,13,4,7c22d0e20a8e09d3403b1cf4fda51977464825f2cfa7f2851147bbfc273b9314,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+297,MED:36560478,PPR:PPR555429,1,2,11,5,07c2be6fd11e0a0351b0d03f1169202ddc10964cc3b4c905510c7d721fbaca0e,0,0,5,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+298,MED:36563746,PPR:PPR529702,1,1,41,13,1b7d7b427afd1f92af42dcdd32eb0a991795212cf2e57246fe44e8d1d9d535c5,0,1,14,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+299,MED:36587850,PPR:PPR472420,1,1,8,4,14678684b40dec11dad3053e0f6eaafb5346cd07f937f4cd68555855002b93de,0,1,16,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+300,MED:36609287,MED:39836663,18,19,6,4,58bfd738fa0302da502f4f8c5eeb0795c404f0c1285a764538b544878bbedc52,0,0,0,0,,short,Arthritis odds and musculoskeletal risk in separate populations.
+301,MED:36630818,PPR:PPR1196162,10,8,10,5,e97c3abd9909bb83a1d94ed710a8c24fbe16f8d0e9b21739d18f2c02d52523e3,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+302,MED:36641483,PPR:PPR548106,1,1,26,7,c1a617aeaec4c866984a00ca1621399f8a8123f3d831400a26fce270d6d2964e,0,1,16,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+303,MED:36686026,PPR:PPR367182,13,11,15,12,437f575081c8c722525acb9567b426faecb80075e88cdb973bd5a12ba34adbbc,0,1,1,0,,review,"Preprint and journal review share a title, the four trials in Table 1 and pooled estimates. Only Li matches by surname (Y versus J). Version relationship unconfirmed."
+304,MED:36691057,PPR:PPR486857,1,1,39,15,5cd9038976391823affd889d2e54700f85ae381d598c94b65aeef406f7b45b9d,0,1,20,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+305,MED:36694181,PPR:PPR546033,10,7,15,6,67f98fc578b3de044cb5d222bbd5fa193ccf5c5fad3f49d5ffad6c52a2ed7e48,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+306,MED:36716791,PPR:PPR416897,1,1,23,13,9f44546df398fa5856800475f263bc35311b3c5b5860caa1b1d296c31e7ee1ea,0,1,8,0,,preprint,Same title and multiple surnames. Version link unverified.
+307,MED:36721859,PPR:PPR467899,1,1,17,8,7a55c17b550bc9296f253eb43f242e569f0d65cca5f37430001186fac068f2fb,0,0,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+308,MED:36728571,PPR:PPR311371,1,1,25,5,b1631d04d8f3fef63af7d3e54afb07441647140b9bebe3318eddd0f8f52df5c6,0,1,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+309,MED:36755141,PPR:PPR413238,7,13,61,30,2971f386e79874c9b9f1836b8a1c4ed823236335138919fbf925351a995f924a,0,0,12,0,,preprint,Similar title and first surname. Version link unverified.
+310,MED:36823621,PPR:PPR556696,9,9,33,10,3bae78e8d0f42416b073e5032b58dbba2804c4aae4f5240fc0d34fb7a8ccf96b,0,0,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+311,MED:36828882,PPR:PPR409319,14,16,7,5,95d1a85ac5d8372c17cfe1f4307d84ab44db9fb7e0c663f52d49ae394d61eebf,0,0,10,0,,preprint,Similar title and first surname. Version link unverified.
+312,MED:36849093,PPR:PPR606074,1,1,24,6,d51fa4ef1c8202b18267825c40d8f07c22a504d1398a8e4db56b07fe6951e868,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+313,MED:36890083,PPR:PPR463484,7,5,8,5,c1ed7d87c6d288d7d24bbd9d774a72761cbc6f126e3ace0017a8cd182b6cae45,0,0,9,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+314,MED:36893177,PPR:PPR539290,1,1,33,11,fd6f8e2c0f97e025c204793f27a51aebeb36b3ded06dfad599968c4d7883eea9,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+315,MED:36929509,PPR:PPR557908,1,1,30,11,645a102b17b1be655d5eaa45686bbab19f66c29efd832a06c79ae8d292ef3b2b,0,0,63,0,,preprint,Similar title and multiple surnames. Version link unverified.
+316,MED:36973066,PPR:PPR397128,9,12,8,4,52b0415f030f82488131f32b8b7a5a336e566ddcb4fcfb21446a6006d89e7afd,0,0,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+317,MED:37083192,PPR:PPR562925,5,1,16,8,d409dc38aa2e32a718d16aa81da958144c062758832d137558bd387f86f70848,0,1,11,0,,preprint,Same title and multiple surnames. Version link unverified.
+318,MED:37098524,PPR:PPR382160,1,1,27,12,17df8d6fa927d319fbf52fc05e650bf88837e90b668025020a1bde941d4c5bf4,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+319,MED:37098545,PPR:PPR591046,2,5,41,30,fc4f2fc99954fa4770b97fa2e4b85448fda32678931a327b6e32a490542fc1e4,0,0,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+320,MED:37130132,PPR:PPR497740,1,1,21,12,5d9160d22a280a985d3b6fa739cdf632b8ebfcbb5bc0e05b89eb10c3b771156c,0,0,9,0,,preprint,Similar title and first surname. Version link unverified.
+321,MED:37131185,PPR:PPR508369,1,1,33,17,ca044dd5d123a956ef55293930e5f3a6e3a9c8adcfd2e61b5ecf4038dfdf5040,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+322,MED:37260743,PPR:PPR625201,1,1,31,9,656f7faf52759e7255744aa19ebe46920236be2769487d1d803608b185911e3a,0,0,4,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+323,MED:37308816,PPR:PPR670304,1,1,10,4,9082bd8a934cef37d5492b8a39528da08f0704cb4e211814f516500ed92ce96b,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+324,MED:37382359,PPR:PPR515303,1,1,13,8,0b0f0a01c86a292203622154cbaa3c208bd0955c425201f9ba6b6813d565db64,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+325,MED:37403021,PPR:PPR615221,1,1,28,18,bf6ae754ca9b5d58329bc66967152e033b4dd56686473ba151be8310eab5c133,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+326,MED:37470958,PPR:PPR550655,1,1,20,4,c6315ba155f594a1e05a80c397492ca2f83fcc37facb30ae2967be923dfaffc9,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+327,MED:37506151,PPR:PPR601214,1,1,24,6,27ce9fe6bf797fca4466a2f44978ebbeb05ebbed7aeb03e206a029cd4402398f,0,0,8,0,,preprint,Similar title and first surname. Version link unverified.
+328,MED:37665446,PPR:PPR688311,1,1,12,6,40fdf87f42322e265a383f1e5205c520c58d475214716523964a7c26fa75c012,0,0,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+329,MED:37667247,PPR:PPR663133,1,1,13,7,6fabe8694d342d1dec1ec41f6835f9ba3079436e0a09b6135c7cf17a1f57865d,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+330,MED:37667254,PPR:PPR581588,1,1,25,12,272944367838d2ac76c8f1c1b2f2ae43631b2b750b32a5feb9bbf6330528a5fa,0,1,11,0,,preprint,Same title and first surname. Version link unverified.
+331,MED:37678719,PPR:PPR447840,8,8,15,9,f0bff1d4a50033b9a4797cdac3d8ef845f7eebf4153bdd19c05f280a1b35be88,0,1,3,0,,preprint,Same title and multiple surnames. Version link unverified.
+332,MED:37689703,PPR:PPR660811,7,7,11,6,7d0ac78266c88567837d1d3d20d211ec65ca4154ad9c2942734eb66b94dd406c,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+333,MED:37697235,PPR:PPR584146,17,18,21,14,ef7b8416472428c18d0782e665653e443a2c0c4f5c7b8dc3293ece0c7b6b09b9,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+334,MED:37697235,PPR:PPR599577,17,17,22,14,b76ef8d5af32bd1f2415027b03299fa53999565e7290fe501ca7ee94eac5f582,0,1,11,0,Preprint of,linked-preprint,Indexed preprint relationship.
+335,MED:37726698,PPR:PPR681368,1,1,16,7,1fdc3faf249b667e87d67e3e663ed62ac60103e3c5a70cd7eafa8603fec05939,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+336,MED:37755752,MED:37781654,1,6,6,4,6e98d2306cbec2b39499c23ccd1f451eb792de22f33249eff883662f3313bf4c,0,0,0,0,,short,Pesticide and maternal antibiotic exposure analyses.
+337,MED:37814234,PPR:PPR642381,14,16,15,10,951b397df6eb1238818549a6c26d0ae46b62b48e78825b6ece9283f9ccfc0cf2,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+338,MED:37834864,PPR:PPR719474,1,1,28,11,57e29432ef0ccc0e627c9cb0af8d256d15ac48dd002c6b03b1d2fd2e9033ab91,0,0,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+339,MED:37844535,PPR:PPR633134,1,1,13,8,cb5505c92cfb649d844f69bf1afd74dfa7b687956d2a9c903325f0d4ffead925,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+340,MED:37898765,PPR:PPR674850,1,1,24,15,6039d1d23de8729139a54a317f1f9d48b4334f1d392eb7859887ae71ff092af1,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+341,MED:37908800,PPR:PPR608599,1,2,25,16,79d098811a522ba0fb1ae2af742093b875e90a55fecec651a07f9e5e0e5be7a5,0,1,9,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+342,MED:37928213,PPR:PPR720274,1,1,27,10,52af1f29bb433abb4e18923b1132e7f66ab4514850c64d494637ba42d802c2eb,1,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+343,MED:37959356,PPR:PPR690648,17,19,13,8,a10336854cdccadd6a6c51abb78bf26caadb0b7a21d8bfaf5193891c9f0f928a,0,0,11,0,,preprint,Similar title and first surname. Version link unverified.
+344,MED:37968327,PPR:PPR614883,1,1,8,5,38977810f5d9136fb3eb76f1d908c8c6af203619103566d8fd7ab561f053be81,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+345,MED:38047089,PPR:PPR706536,1,1,20,9,b9c870441024e25b83b09972ded5edfe065f48ba5d73cd7e17db8ca84118a1af,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+346,MED:38198221,PPR:PPR705929,16,15,15,9,37c188aa0e9a879c465fc7b6a715cab609de00a469f55cd2d7887a6fcc0925d0,0,1,19,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+347,MED:38218839,PPR:PPR732071,1,1,10,4,7e4a96a8c037c427e11f75ee69d2059a696835b0761fcb9a86efe3cdf530fc5c,0,0,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+348,MED:38233475,PPR:PPR699306,1,1,30,11,ecdd3b1c11275ddef5de18a0fdc3c62779ee955605ac27d9d9ed89e15f1088b0,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+349,MED:38249509,PPR:PPR376218,2,6,17,12,c566cb1b1079a4e63ae7436bda817c46963d419e66bfa43494da00005ef1d8a4,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+350,MED:38259799,PPR:PPR381270,1,1,30,15,41422d20065c13d3278c711037ce2a3911108369f2646a9cb1becdf8a34b2b39,0,0,2,0,,preprint,Similar title and first surname. Version link unverified.
+351,MED:38302891,PPR:PPR594861,8,8,23,14,02eb0524606b5d28945f17a352e34b716f70c3f4f8ffa7867b775b10de194551,0,1,2,0,,preprint,Same title and multiple surnames. Version link unverified.
+352,MED:38306564,PPR:PPR643273,14,13,16,9,ee5dc83f2d7999b3fdbd79d52c31feadd47a0f69518423bf97a1529eb40abf75,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+353,MED:38353391,PPR:PPR619524,24,20,6,4,7b42680372a85932bd1f7243c5db2ea709747dc9170ef0e65232f02408e775ec,0,1,8,0,,preprint,Same title and multiple surnames. Version link unverified.
+354,MED:38355550,PPR:PPR598680,1,1,14,11,b573648c6a349bf3565b0a4d5cc4e74173d24b01655837ddf6939b0628884696,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+355,MED:38360617,PPR:PPR664735,3,2,19,11,ef97d49562ac75073b0678926b0b9166af6827a3ad41c728a9fa2b5e1b643dd6,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+356,MED:38425169,PPR:PPR640272,5,5,9,8,04bb40a066f493e072819a1d2db9387e325bc8eb26866d17b5b30b2ad1e36eaf,0,0,5,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+357,MED:38468283,PPR:PPR651205,4,8,33,7,d0cfa3a0a74ee1652f7b8010aa68a42e70a5b483da6749341fd3fdc133961100,0,0,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+358,MED:38490259,PPR:PPR720753,4,3,14,10,ddefdf9b6ef86a34b12eecd63bf0c253a0470937846746d11803f084d6442245,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+359,MED:38565574,PPR:PPR779929,1,1,37,17,552c02d84a1a47577af0c30149c3722564d914ee49d426951e4b116a3cfe6db2,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+360,MED:38574079,PPR:PPR706526,29,27,6,4,b44e702ecf38b6cbe57e55d70ae6440f39134ef238966598fb4d4ffba8dc3080,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+361,MED:38574469,PPR:PPR752488,1,2,11,6,a4f3f7bfeef561d050a37284ac0d7671518d15c8f018655f36164783948964e4,0,0,8,0,,preprint,Similar title and multiple surnames. Version link unverified.
+362,MED:38580691,PPR:PPR766702,1,1,20,4,b597982dca9b80ad98285fd0c13a96710b0c0b35fcd481a2d4c66eb0bee52a8c,0,0,15,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+363,MED:38642325,PPR:PPR461349,1,1,15,4,e2e5974e08dabfc7bbf8b45649c590936e9371fc5ab916b1fd7122102d5c691b,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+364,MED:38673380,PPR:PPR817880,1,1,21,14,aec3bf905bcf8f9ae183f09fe370efd52660ec92d1b69cc0a3da0461b6e9b97e,0,0,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+365,MED:38704447,PPR:PPR660626,1,1,14,11,317a7114edb71577f365e59d4cae9df9eb31dc620e67b58b24b9ebeaae3959f0,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+366,MED:38725990,PPR:PPR645183,1,2,22,12,a7b1efbe437b50fb74d4a4c36bab6a993b5700e3050d4845f879d307dab4e14e,0,1,1,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+367,MED:38780125,PPR:PPR789091,17,16,12,6,a2ba677a30a66a87bcd088e00fa006b012a60a86431690fbe4ae0eeb3b22a3b9,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+368,MED:38791768,PPR:PPR821553,4,1,34,15,1735730d9b499f9030f73c3798d4b492a3840d8bb0e3a963df045196aec3bdba,0,1,9,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+369,MED:38843138,PPR:PPR668781,23,22,65,37,8f2f573f956ce2023f1cbf08c1dc12bfa0f4153d18b8fa4a62a0358396c3d716,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+370,MED:38874181,PPR:PPR835079,1,1,10,5,7420a26d834b7bc05caad42b5cbe7bdb03361d1f4ee333aa0175ea94fd65b9f8,0,1,8,0,,preprint,Same title and multiple surnames. Version link unverified.
+371,MED:38943060,PPR:PPR824260,1,1,43,24,72efaa2e8a7c1284ac8555bede254fdf04ab373057c3ecd49e3cb22f42ea7003,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+372,MED:39063486,PPR:PPR855846,1,1,9,4,9fe4459f8a2241adcd564d482682cb60ab5c4944ebe66361b45bc4de29f1048a,0,0,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+373,MED:39071553,PPR:PPR747212,1,1,13,6,f81747f7d3f69ece26a4b3e8fe3b057f8782e62e7069de286f82b066f21b8fad,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+374,MED:39107060,MED:39964865,1,1,13,6,7401c1e571dbb1502f4102b74c692135e189fc2a348946826eb9cec674ee946f,0,1,4,0,,parallel,"Same title, authors and journal identifier suffix. Different DOI prefixes."
+375,MED:39112964,PPR:PPR814727,1,1,16,8,b833b30c5664da8a02d5bba4695f1558e664bbf5f9f415d1abfe8eeea7167b28,0,1,12,0,,preprint,Same title and first surname. Version link unverified.
+376,MED:39151504,PPR:PPR845646,13,12,27,19,3141b7c007007fc0982b22deb103c8199bb57f1ec9a8b6065350bbf71c78e1ba,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+377,MED:39175819,PPR:PPR751516,1,1,19,7,9dc8d656c2fee48b0a5adc67eb89cb4d5648b6a59c39d48ee179435465b64cd3,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+378,MED:39193988,PPR:PPR1235245,5,6,22,8,8dcd1b7662115c03e79c7b9a089c29006445de32a8d5925450fdd56df23959c5,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+379,MED:39282750,PPR:PPR855400,4,3,33,6,65ca8fc8ca9eec078065496320e2a88e4b212ad06043b124b17b39e5fb419ffc,0,0,14,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+380,MED:39282918,PPR:PPR1255979,1,1,10,6,f5ecd37dfad8bcec1d5896b834bcebdb737254ad9dd8954cbbd95fc33dd5391b,0,1,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+381,MED:39327463,PPR:PPR660854,1,2,19,7,a1e65a5884a740df3d5b9d3fc06206eeaece75e2b9811bb342850902f980452c,0,0,6,0,,preprint,Similar title and first surname. Version link unverified.
+382,MED:39365759,PPR:PPR783392,14,64,14,11,4784e788a1a7a126c83b57e72ec89b5f5d5dd9b75574b72bf0b43618a969b162,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+383,MED:39394583,PPR:PPR900975,1,1,13,6,8f4caa1133a1df5db860f347337e813725db091cbfc0ba28bf704667cdb125df,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+384,MED:39478611,PPR:PPR924345,1,1,16,12,d53530017edd683b49839b923c3c26964dc55ccd0b8bf14d21b39f7e129d5ec6,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+385,MED:39489762,PPR:PPR879966,21,22,34,21,47564141c6c7edeb66cfb2b249815957d7f3a6dabc525aab4b60271d8478c216,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+386,MED:39501241,PPR:PPR904724,21,18,8,4,91fe9c6d7cc8169d410800694f75236ff96be703cb679808f72dfa65f49bc0c4,0,0,0,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+387,MED:39515794,PPR:PPR837520,8,9,23,14,3a6a57b50417aad55c9fb72a961a5e6315d314e087ccd45538f0897917af65cc,0,0,9,0,,preprint,Overlapping abstract vocabulary and multiple surnames. Version link unverified.
+388,MED:39530396,PPR:PPR860820,1,1,28,12,ecccdf977e59418e882cebe9442f869a5f510f29d7d53f159ae47ecdb91a9241,0,0,15,0,,preprint,Similar title and first surname. Version link unverified.
+389,MED:39540082,PPR:PPR871926,1,1,17,6,7a95f1e7d4c146cfb8ed64d29ad665dc5edb62f8d08b16350064440a424f1a90,0,0,4,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+390,MED:39572602,PPR:PPR881150,10,5,8,5,032055b7b3c1ecb3bcf551eeb8b9718e8f58ed204fdb0d1c5f9f28230fd87928,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+391,MED:39766067,MED:39866935,1,1,35,16,d3ad231b01a950efe42dcc3218d6ed275cd65c9dd5aa41b7fff6b0f89ce3eef0,0,0,12,0,,retracted,The retraction notice for the first explicitly names the second paper. Do not count as independent studies.
+392,MED:39779831,PPR:PPR807995,1,1,12,6,40d58dc132184a2c42706ea34ce78a20715fc3cc8fd6d01e334bc614f14b3c19,0,0,19,0,,preprint,Shared first surname and 18 others. Allergic disease prevalence estimates align. Link unverified.
+393,MED:39806440,PPR:PPR923983,1,1,41,22,ba51c99524d9a5f5d679dab72f897568a7a0806f587eb6857147463bde292683,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+394,MED:39819388,PPR:PPR956683,1,1,19,8,1160a57d425091dd1c77a9fd4cf06c34596be96d0c3aba4307db4fbad187cb13,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+395,MED:39838356,PPR:PPR904796,9,8,25,15,435be651c88b648fce9bddf4bc18359bbc91f4a592f7a25ee55478bea30b652b,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+396,MED:39854150,PPR:PPR714708,1,1,33,14,8c315857883db602d029fe112c7964f765ea1894cb17e0090df19504ab1ac3d1,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+397,MED:39857673,PPR:PPR1191880,1,1,11,5,524823c9f7696977b05904f8c4804950e3bcc00db4c304c27c5d9699f3b475eb,0,1,17,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+398,MED:40007889,PPR:PPR812018,1,1,13,5,29725a6d2cf76b2f3b22c2c36f555fe936eb2338ff56f7897e894b9f7429401b,0,0,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+399,MED:40042135,PPR:PPR753096,10,10,12,8,85c974ec742aa1accf6f9e0cae53cb06351eecefa6784ec7fc0fc8eb63a0def9,0,0,7,0,,preprint,Similar title and multiple surnames. Version link unverified.
+400,MED:40071020,PPR:PPR687009,9,17,10,5,1cb34818cab0f228bae013a62c00e876b6e5a00c32b52120850d0dc4270bb5ab,0,1,2,0,,preprint,Same title and multiple surnames. Version link unverified.
+401,MED:40215198,PPR:PPR1196097,1,1,20,10,f0a4247bdb0f62ed12dce5521c95339c720e487991a8dbfa33b269210cd05fa8,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+402,MED:40238330,PPR:PPR917526,1,1,17,5,7c3db357224ea339c92bceb753391adff4721e7f8db993ab9f19ed74a50d9cf9,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+403,MED:40346342,PPR:PPR969514,1,1,10,5,ac767a7e059b68e5f0135c2dbfb29a65f12228649a1b91c843e0e216b5e2acf4,0,0,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+404,MED:40404186,PPR:PPR811516,14,12,18,10,7f35d1a1cfb6a2fe2457235300dac646b0925957ad1f59bad833b717f3b486f5,0,0,2,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+405,MED:40404186,PPR:PPR829356,7,3,6,4,241273d705e621db6aeda713629c341e7d82386cae46e736ddf16da31683c96e,0,0,2,0,,preprint,Similar title and first surname. Version link unverified.
+406,MED:40442659,PPR:PPR1000174,1,1,10,5,051e81caeb1881b7b856549f1e83f49f893aaf9f01e9507a8a99c218faf0ab59,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+407,MED:40549800,PPR:PPR929985,1,1,20,10,a2f683e52a2f23d7b810625f4a134450e5af07014258148d129b2d661c820af5,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+408,MED:40597162,PPR:PPR1004010,1,1,41,20,51962b482adeaad83504f6de05742064f0dc3c534578aa59a4dd3f34f05e2bf9,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+409,MED:40768943,PPR:PPR976904,4,4,20,9,4ed22791433f40a2f1e8670b189b24a69f2cbee7166ebc9f57ba0e004b85facb,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+410,MED:40770259,PPR:PPR892857,9,7,10,5,d9fe4af4915f08f7fa45f917fb9eab83d1573584f436c117fc1542830152d134,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+411,MED:40779943,PPR:PPR965134,14,6,24,12,21575b73446f23bb09755d9c1cc2f6e0754c4cbe94c4f2e50b2f8f52328c3e91,0,0,11,0,,preprint,Similar title and first surname. Version link unverified.
+412,MED:40844025,PPR:PPR1235090,9,10,21,14,7a16faaab19c304a53e7ff331597ab18dc7990f5c302486a69acbe72240f92ac,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+413,MED:40864116,PPR:PPR1031251,8,9,6,4,27d57daa190b3703e3a1d31d1ef3c8212a1870c7cff67901ca915b62012c60ba,0,1,10,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+414,MED:40931966,PPR:PPR1204774,1,1,23,7,5e80e3abfc27a348f9b647c43176aedc3304eb490f4a1bfbe3ab3b7009df0a91,0,1,5,0,,preprint,Same title and multiple surnames. Version link unverified.
+415,MED:41005785,PPR:PPR962520,7,8,19,8,df11216b286a6f973e33bdbc9c96ee866698f2b6ae36384cf22ad1242754d634,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+416,MED:41062143,PPR:PPR1030868,10,8,41,18,b871c46f32ebf7feffca813d7fa0d0993aeb8d2645f97b219fd3267e39313c81,0,0,2,0,,preprint,Similar title and first surname. Version link unverified.
+417,MED:41087192,PPR:PPR1030839,1,1,20,11,b321a091c5930953e10e73d21abac6bdff057ac2ee92ede258b8aabd939228be,0,0,2,0,,preprint,Same first surname and one other. Both relate electoral outcomes and population health. Link unverified.
+418,MED:41200115,PPR:PPR1202729,1,1,24,11,d53bc72920b2ab63101952ab94c6992fa5b81fa9ef1a15a839c90fb45c88b045,0,0,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+419,MED:41241414,PPR:PPR981337,1,1,8,6,a2631d7a99fe270a0707383701acae855247bfae7931972bcec223380f84d339,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+420,MED:41252343,PPR:PPR1194442,1,1,29,6,ff65a21e854d1cd9829e03e21e1e54db294afe4afa693b6b9578ab49905ca813,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+421,MED:41257180,PPR:PPR951060,3,2,10,6,21920852d14b1aa3be4ed8e0bbdee883033041fe031a0ff90ad2c7cd2e3b18c2,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+422,MED:41271151,PPR:PPR1006583,20,11,10,7,abf93c81be0ff07b4322fdbdde0e7851fb4ccec560a4a7e01121cc06f34924fd,0,1,13,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+423,MED:41370077,PPR:PPR1053276,58,50,12,6,688a44013f756e13d0acae18d5eda61b661ceedf3f6d9b3e150ce0654c791d2f,0,0,2,0,,preprint,Similar title and first surname. Version link unverified.
+424,MED:41379756,MED:43131031,1,1,25,5,20c8966809287d17f21ddef25a55d973e711a9a2b6983c499ca5b99bd2ea0528,1,1,2,1,,same-doi,Identical DOI across records.
+425,MED:41450192,PPR:PPR573470,3,1,32,11,95110aa8b7cb5058863f7d29eae32035ee82820b191bb096ca5b49e9df50c002,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+426,MED:41454325,PPR:PPR1104086,1,1,27,8,2575ab3b676c65c638f24e03c4f08abceadec75db3b4778dc170c751937cb1ec,0,1,19,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+427,MED:41490064,PPR:PPR989467,7,7,26,7,c12087d0d3deb79f51081e21c3e72477018531395fa42643249dbc6ebc07f620,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+428,MED:41554638,PPR:PPR1079410,1,1,15,6,ac2aaae932e43de8b7707b98ad21fdb4904bd1d22525dce6a3a41f8bf115fee8,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+429,MED:41599915,PPR:PPR1137365,7,11,6,4,cdad7054e0aee575557bca50e80b45aa42a9d2ce7302bae03a0eca83695a6d91,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+430,MED:41752264,PPR:PPR884396,1,1,7,4,31783c4d657139135246b063ef8c1bb1bc61fa1ca53a65cf649b34c16139a4b6,0,0,1,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+431,MED:41775781,PPR:PPR844834,14,12,6,4,d2963dc5fac8376de3d38388fea131738f3855914000f1642b3145b47ff76a09,0,1,2,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+432,MED:41775851,PPR:PPR800515,1,1,16,6,654811e0600dfb9fc5e5b1165845e1d5d44c87f85213078bfa9ee0a0b6f68f66,0,1,8,0,,preprint,Same title and first surname. Version link unverified.
+433,MED:41776429,PPR:PPR864473,1,1,16,8,c02a2554183a4c760b3d57c683b31c5104d55a70ee28d3745597069fe33f0eb2,0,1,11,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+434,MED:41784660,PPR:PPR738950,1,1,13,4,63d383af31aa4f5c2f3ea01df7104f1411b728843e096c0aeab31e10e53f02f8,0,0,2,0,,preprint,Similar title and multiple surnames. Version link unverified.
+435,MED:41832585,PPR:PPR1076124,1,1,19,9,8dfd9c101932bcf9402ec4f21ce3e9128ae5e6149478ad555f6bc0f375a9aa29,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+436,MED:41865305,PPR:PPR1189379,1,1,21,8,19bc90a5fbbc0cd26b00115ba9893ed1e29b7f0cf27b4332f4b7d573a370e80c,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+437,MED:41870713,PPR:PPR1110119,1,1,8,5,dc0f0d8f0e831db778981ffc9385cb6bd371827db79a3855ea936cfcf90dd6dd,0,1,9,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+438,MED:41957155,PPR:PPR1270829,1,1,18,4,6607a844ca0d4775f051f7cdafb49464170b1084b76ee6af27dcf13feeddb676,0,1,29,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+439,MED:41986939,PPR:PPR1122398,1,1,15,5,51c28b914703b4776d0df0d72483a734deb55e290e5e269742f127271bb3573c,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+440,MED:41998809,PPR:PPR1191745,10,10,17,9,9b0001688c6b21a2b0cde5d50ef3a1f1031c0b696a849dbf308c81253779fbe0,0,1,14,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+441,MED:42048365,PPR:PPR1268589,5,5,13,9,5b12da66895aa5f291e46df4b4ab12fd2e1bd3d2689af4e62c53408169207abb,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+442,MED:42074651,PPR:PPR1163946,1,1,56,7,05f2e7289214454b7dddd03cdbc4db77f49771b23d85cfb40b9a1c6e2cc7edfe,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+443,MED:42086485,PPR:PPR1193119,7,11,10,5,6b20842639b94ca44ecc5d60aadbeacb3806b6c98ad3d1ffc46589ed5f9e99c0,0,1,6,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+444,MED:42091590,PPR:PPR1189458,6,7,19,8,132fde3e76ae028e9cde3a50abe5c6124562114a1fd5399e1496725b8eb473d1,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+445,MED:42093106,PPR:PPR1199788,1,1,40,17,67baea29b31da253ac17c3a415b07679adf4971b9ff1a1b987345441f2e90fcb,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+446,MED:42109508,PPR:PPR1196708,1,1,22,11,27d73ccc57a27dbbc7567eaea0bd7836fc64c682f71101f8304833533eaec57d,0,1,24,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+447,MED:42136376,PPR:PPR1195537,1,1,19,9,3b81d132d1ad60bd3c1ec643881bc7f5ed76df8a2964dc8fbfbc4f73fea09177,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+448,MED:42154372,PPR:PPR1203794,17,24,19,12,a780edd6936d4389b8f1e566df933ef946b3a8b9626878ed12df0682820fff3a,0,0,15,0,,preprint,Similar title and first surname. Version link unverified.
+449,MED:42260503,PPR:PPR1131511,1,1,20,9,615028650a52c0a31677efbcceae223b24724a6360fa24f048f4be85a1a1e4b2,0,1,20,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+450,MED:42276338,PPR:PPR1265009,11,10,7,5,9a1f9583882b7621564f01bb68b65eb1efa2991bcb5ae17e38d6e4913672361d,0,1,5,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+451,MED:42278241,PPR:PPR1187600,1,1,13,6,d73a0cf963531e1be4a532ccd589aec851fa971da13bec4f9c243ad1d46d91cd,0,0,10,0,,preprint,Similar title and first surname. Version link unverified.
+452,MED:42304222,PPR:PPR1183446,1,1,63,30,74ddae67137420a46dd267850e864acee04ca9fd80bc47fb0fbe8fa244d81d1b,0,1,12,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+453,MED:42332637,PPR:PPR1121249,1,1,25,9,cd871686ea311afaa45f06a5cf2b65c29510921f689d8c9e08cf361a663d09a2,0,1,23,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+454,MED:42345639,PPR:PPR1159101,2,8,12,6,42ee916744836b27549945cdf19cac9a52db503c2f020983800d1bfd539dc7e0,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+455,MED:42346831,PPR:PPR1237850,9,7,16,7,5e8d7dfe70a92f738f08988289ba1a5a5961675b0f3f81e612914063c7072aa5,0,0,9,0,,preprint,Similar title and first surname. Version link unverified.
+456,MED:42464416,PPR:PPR1129220,1,1,22,9,7588dec4a23a73e4b69494c51c644e1b163f21a49e137ea00e07a1120fb02042,0,1,8,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+457,MED:42531174,MED:43179550,1,1,38,19,18c64bdce37b493b342a96e2ac96e891ac191e191b1c55b3e367b2ace496f7db,1,1,6,0,,same-doi,Identical DOI across records.
+458,MED:42564189,PPR:PPR1054431,2,5,6,6,bc9a0ead3e5b402ceb791141c256e4e5feebac2398689ac5c9507736c4baf43c,0,0,0,0,,preprint,Very similar author spellings and matching performance measures. No formal linkage confirmed.
+459,MED:42601213,PPR:PPR1266667,6,8,10,7,d661e5c7c48bda4e971ea8ff70bc02cd33b662680544aad58a2560c66f1d005d,0,0,4,0,,preprint,Similar title and first surname. Version link unverified.
+460,MED:42619478,PPR:PPR955901,1,1,10,6,075abe0fc2a1c88e544cbeaabd6dbd0bf797c725e2f67f4ea0ea328c799a60d5,0,1,4,0,,preprint,Same title and multiple surnames. Version link unverified.
+461,MED:42621664,PPR:PPR953834,2,1,16,7,50c034a97a01963b4e6c26f38f02bfc286913ee8972eda443bf4fe5ae2d961c8,0,1,3,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+462,MED:42665605,PPR:PPR1185053,1,1,21,8,20c278fcde95475f7e8f79211226189087ca7ee8e2f866adc3238975790d572f,0,0,4,0,,preprint,Shared first surname and three others. Both report on the lactate to albumin ratio and mortality. Link unverified.
+463,MED:42794208,PPR:PPR1196918,16,13,16,9,57b0242e2838fe80734453465488bc8caf5836f83cea4f5be52ab23a1f0b9522,0,0,6,0,,preprint,Similar title and first surname. Version link unverified.
+464,MED:42832447,MED:43056436,2,3,35,24,48cb4646c50f7fb9b7447341d19c6557948de8143f7cfb2aaf36edb6b9c345d6,1,1,4,0,,same-doi,Identical DOI across records.
+465,MED:42842516,MED:43122764,12,10,16,7,47c1edf9e68f88d6dcd4c224b1defcc01fb249a4255015f094c03b4f987011a7,1,1,5,0,,same-doi,Identical DOI across records.
+466,MED:42868107,MED:43077324,1,2,36,23,8959eea5110aed326726677d45643094758e0ed09a3d016bed537e9eeffffdbe,1,1,3,0,,same-doi,Identical DOI across records.
+467,MED:42934399,PPR:PPR1086679,7,3,13,9,f19097f4ecd68e811fb1a69d4ffdf7a5ac7fb19ffd04995ec057a783e7091674,0,1,7,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+468,MED:43172896,PPR:PPR987342,1,1,17,4,8351d4e91b6c8f9ee2799e3f2bddb814ced901191f142c799b81e2b60ea9af6b,0,1,4,0,Preprint in|Preprint of,linked-preprint,Indexed preprint relationship.
+469,MED:8994518,MED:9400738,1,1,21,8,b3c969085537e9c25217f091bcd8bd9d14592ef9b402f4c7d9ebcbf56475385b,0,0,4,0,,related,"Shared authors, particle size descriptions and study results. Some numerals name particle classes."
+470,PPR:PPR1000684,PPR:PPR978277,17,21,6,5,fa549ccbf11b35b6352cd7003a3a0189f2580eba4a0d6737fcd4c7d40c518e04,0,0,1,0,,preprint,Two deposits on treatment trends in Nigeria with overlapping text and Austin MV but different author lists. Link unverified.
+471,PPR:PPR1017289,PPR:PPR1025739,1,1,27,5,f8b073c4076ab19137978ca26c0ed127c8f173e74bb71498402ae29f0d66c016,0,1,4,0,,preprint,Same title and first surname. Version link unverified.
+472,PPR:PPR1197586,PPR:PPR1269374,1,1,23,8,0ad99ba1a416e23fbc9c998bcf2e412906711e95fd646c47d1115c1e21c7fa71,0,1,2,0,,preprint,Same title and multiple surnames. Version link unverified.
+473,PPR:PPR1352624,PPR:PPR1352673,18,4,27,6,8c90e90e68292c9dd718b2f9b19a2f6f06a28c9f075558301a5aaa244a5a4407,0,0,2,0,,preprint,Overlapping abstract vocabulary and first surname. Version link unverified.
+474,PPR:PPR164762,PPR:PPR234829,1,1,19,13,08cecc84b9bf6c6a32be80f6cb1c963773a488e0585cc0405a6646065068409f,0,1,6,0,,preprint,Same title and first surname. Version link unverified.
+475,PPR:PPR176616,PPR:PPR230982,1,1,14,5,fbae3ed99a76ef15737f4e746df122de96bba7f3de9294b132bbe82f07b53f55,0,1,7,0,,preprint,Same title and first surname. Version link unverified.
+476,PPR:PPR211692,PPR:PPR221232,1,1,24,9,93f51c62bd45a5ad8e9c15a0ae5c05174a2d4b8739bd2260872eccc92415492d,0,1,24,0,,preprint,Same title and first surname. Version link unverified.
+477,PPR:PPR229662,PPR:PPR275198,1,1,32,16,52e6b5b34dcdff3521f0667a71a1bbf5b72758f35640337532e74c367cc270df,0,1,7,0,,preprint,Same title and first surname. Version link unverified.
+478,PPR:PPR232332,PPR:PPR241564,1,1,15,7,fb3d7801a15f0b7390794f64449cf567e176b454544609331b1704f4246e5414,0,1,20,0,,preprint,Same title and first surname. Version link unverified.
+479,PPR:PPR250634,PPR:PPR280197,1,1,43,23,926a740eb0d09e581455fdae5a7c660f588881f1d23df6e34566582299e911b5,0,1,4,0,,preprint,Same title and first surname. Version link unverified.
+480,PPR:PPR319306,PPR:PPR338091,1,1,26,8,83a58bc0e094446e839b5b0b53abf2b5e8dd71a57f1df4416db69e5a442f7400,0,1,3,0,,preprint,Same title and multiple surnames. Version link unverified.
+481,PPR:PPR335963,PPR:PPR360018,1,1,56,33,4518f971d86f2ec634c751948aa2aa903a05a0989137e4fab1934d5b841b8e57,0,0,5,0,,preprint,Similar title and first surname. Version link unverified.
+482,PPR:PPR355105,PPR:PPR821164,12,8,34,17,a7817635752582e3ee13dcb3937edacd6c8e33f51327e30f70e7b870e5a5c5b9,0,1,36,0,,preprint,Same title and first surname. Version link unverified.
+483,PPR:PPR365985,PPR:PPR367610,1,1,63,32,56a949b117b21440ca2fb54ff567b863bff95ac6e45e6761a2b1ee97e270534f,0,1,14,0,,preprint,Same title and first surname. Version link unverified.
+484,PPR:PPR471156,PPR:PPR798574,1,1,23,15,7e354628cf1888682ad168c5e127a2e0f0ab86714d2d23857f802658ff13152c,0,1,10,0,,preprint,Same title and multiple surnames. Version link unverified.
+485,PPR:PPR471177,PPR:PPR503403,6,4,26,15,95f1a30d0167ec15e10edb7b7fd80284e39c4b24016b91bf7ba71087b2fd972f,0,1,12,0,,preprint,Same title and first surname. Version link unverified.
+486,PPR:PPR584146,PPR:PPR599577,18,17,21,14,ef7b8416472428c18d0782e665653e443a2c0c4f5c7b8dc3293ece0c7b6b09b9,0,1,11,0,,preprint,Same title and first surname. Version link unverified.
+487,PPR:PPR626656,PPR:PPR642516,21,12,8,8,68351a521cc0abc7a99e504be0dc8fdc52a00638d05a0bc962ae466a5e34e4fc,0,0,1,0,,preprint,Two deposits on marjoram oil with similar author names and identical constituent percentages. Altitudes differ in precision.
+488,PPR:PPR811516,PPR:PPR829356,6,3,6,4,241273d705e621db6aeda713629c341e7d82386cae46e736ddf16da31683c96e,0,0,2,0,,preprint,Similar title and first surname. Version link unverified.
+489,PPR:PPR865336,PPR:PPR878219,1,1,32,6,72b915aa9871518c48285e18bee7c0ab3a3944288e82dece947a3ee593a5d739,0,1,17,0,,preprint,Same title and first surname. Version link unverified.
