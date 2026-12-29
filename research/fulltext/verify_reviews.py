@@ -7,6 +7,8 @@ from itertools import islice
 from pathlib import Path
 import re
 
+from export import withhold
+
 ROOT = Path(__file__).resolve().parent
 
 
@@ -28,6 +30,8 @@ def verify(scope, start, stop, folder):
     for r in rows(source/'candidates.csv'):
         key=r['pmcid'],r['version']
         if key in files:
+            if withhold(key[0], r['rule']) and (r['numbers'] != '[withheld]' or r['qualifier']):
+                raise ValueError('Unmasked candidate')
             expected[key+(r['table'],r['row'],r['col'],r['method'],r['rule'],r['numbers'])]+=1
     ids=set()
     status=Counter()

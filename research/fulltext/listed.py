@@ -124,7 +124,8 @@ def read_table(path, fields):
 
 def valid_candidate(r):
     if export.withhold(r.get('pmcid'), r['rule']):
-        return r['method'] == 'scales' and r['numbers'] == '[withheld]' and not r['qualifier']
+        return (r['rule'] in export.RULES.get(r['method'], set())
+                and r['numbers'] == '[withheld]' and not r['qualifier'])
     nums = r['numbers'].split('|')
     if any(not re.fullmatch(r'[-+]?(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?', x)
            or not math.isfinite(float(x)) for x in nums):

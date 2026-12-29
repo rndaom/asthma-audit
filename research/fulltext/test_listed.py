@@ -39,6 +39,21 @@ class VersionCoverage(unittest.TestCase):
         self.assertFalse(listed.valid_candidate(dict(row, numbers='999')))
         self.assertFalse(listed.valid_candidate(dict(row, pmcid='PMC101')))
 
+    def test_nonaggregate_fraction(self):
+        pmc = 'PMC3137746'
+        flag = dict(method='aggregate_counts', rule='fraction_percent', table=1, row=1,
+                    col=1, numbers=[999, 999, 999], detail='equal')
+        item = dict(self.file, pmcid=pmc, checks=dict(self.file['checks'], aggregate_counts=1),
+                    flags=[flag])
+        with redirect_stdout(StringIO()):
+            export.export_rows('listed-broad', 1, self.folder, iter([item]), iter([(pmc, 0, 319)]))
+        row, = listed.read_table(self.folder/'candidates.csv', export.DETAIL)
+        self.assertEqual((row['numbers'], row['qualifier']), ('[withheld]', ''))
+        self.assertTrue(listed.valid_candidate(row))
+        self.assertFalse(listed.valid_candidate(dict(row, method='scales')))
+        self.assertFalse(listed.valid_candidate(dict(row, numbers='999|999|999')))
+        self.assertFalse(listed.valid_candidate(dict(row, qualifier='equal')))
+
     def exercise(self, value):
         with redirect_stdout(StringIO()):
             export.export_rows(self.folder.name, 1, self.folder, iter([value]), iter(self.expected))

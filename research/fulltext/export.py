@@ -22,8 +22,11 @@ DETAIL = 'pmcid version table row col method rule numbers qualifier'.split()
 
 
 def withhold(pmcid, rule):
-    # The table label was mistaken for a probability. Omit nonaggregate values.
-    return pmcid == 'PMC6600355' and rule == 'p_range'
+    # Preserve the flag location without exporting nonaggregate values.
+    return (pmcid, rule) in {
+        ('PMC6600355', 'p_range'),
+        ('PMC3137746', 'fraction_percent'),
+    }
 
 
 def check(r):
@@ -99,9 +102,12 @@ def export_rows(scope, upto, out, actual, expected):
                                  len(evidence),matches,'|'.join(k+'='+v for k,v in sorted(errors.items())),
                                  r.get('article_type','')])
             for f in evidence:
-                numbers = '[withheld]' if withhold(r['pmcid'], f['rule']) else '|'.join(map(str,f['numbers']))
+                if withhold(r['pmcid'], f['rule']):
+                    numbers, qualifier = '[withheld]', ''
+                else:
+                    numbers, qualifier = '|'.join(map(str,f['numbers'])), f.get('detail','')
                 detail.writerow(key+[f['table'],f['row'],f['col'],f['method'],f['rule'],
-                                     numbers,f.get('detail','')])
+                                     numbers,qualifier])
             for i,a,b,d,t,p,limit,bad in pairs:
                 if bad:
                     detail.writerow(key+[i,a,b,'t_pairs','two_sided_bound','|'.join([t,p,limit]),d])
