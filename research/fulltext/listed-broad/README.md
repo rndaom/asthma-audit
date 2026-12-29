@@ -134,11 +134,27 @@ Two percentages in [PMC10157588](https://pmc.ncbi.nlm.nih.gov/articles/PMC101575
 
 All 14 PMID and DOI pairs matched the retained PubMed records. Four had linked comments. No linked corrections were found. The [review rows](adjudications.csv) identify deposited manuscripts and exceptions to current-version coverage.
 
+## Files 16,801 to 18,000
+
+These 1,200 files cover 1,182 PMCIDs. We parsed 1,190 and skipped ten case reports. Of 962 files with tables, 246 contributed 6,267 comparisons. We checked all 20 flagged entries in 11 papers. Eighteen entries in ten papers have discrepancies and two percentages allow rounding in two steps. None gives a separate estimate for asthma.
+
+Three entries in the [pulmonary tuberculosis study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6476682/) can be checked against the counts. The intervals below use the usual log odds ratio plus or minus 1.96 times the square root of the sum of the four reciprocal counts, then exponentiate.
+
+| Comparison | Printed OR (95% CI) | OR from counts (95% CI) |
+|---|---|---|
+| Table 1, Black vs White | 11.49 (0.65–3.38) | 1.487 (0.654–3.380) |
+| Table 1, hypertension present vs absent | 0.2 (0.7–0.8) | 0.247 (0.071–0.860) |
+| Table 4, current major depressive episode by smoking status | 086 (0.38–1.97) | 0.864 (0.379–1.970) |
+
+The hypertension entry sits on the absence row. The comparison shown here follows the direction suggested by the printed estimate. The other two intervals agree with the counts to the displayed precision. These are checks of unadjusted tables.
+
+All 11 PMID and DOI pairs matched the indexed records. Two articles had linked comments. The [dengue manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC10760980/) links to two corrections, [PMID 37459620](https://pubmed.ncbi.nlm.nih.gov/37459620/) and [PMID 37579313](https://pubmed.ncbi.nlm.nih.gov/37579313/). Both records link back. Their scope remains unverified. The flagged 5/11 in Appendix Table 2 gives 45.45% and can round first to 45.5% and then to 46%.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 16800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 18000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
