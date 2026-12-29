@@ -243,11 +243,29 @@ At two decimals the full groups give the P value in Results and the survivor den
 
 All ten PMIDs matched PubMed. Four had linked comments. None had a linked correction or retraction in that check. Results for manuscripts apply to the deposited versions. For the conference collection, review was restricted to the flagged aggregate table.
 
+## Files 27,601 to 28,800
+
+These 1,200 requests covered 1,192 PMCIDs. One file returned HTTP 404 and one case report was skipped. Of the 1,198 parsed files, 928 had tables and 222 contributed 5,448 comparisons. We reviewed 22 flags in 11 papers. Sixteen in ten papers show discrepancies. Three repeat the same family income interval. The other six flags are compatible with truncation.
+
+**An asthma percentage and its test point to different denominators.** In [Table I of the oesophagitis study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6425755/#T1), the learning set has 7/27 (19%) in the first group, 3/48 in the second and 1/26 in the third. The table specifies a chi-squared test. Holding the other two groups fixed gives the following uncorrected Pearson results with two degrees of freedom.
+
+| First group | Percentage | Chi-squared | P |
+|---|---:|---:|---:|
+| 7/27 as printed | 25.93% | 8.684 | 0.0130 |
+| 7/37 using the denominator from the rows immediately above and below | 18.92% | 5.155 | 0.0760 |
+
+The printed counts reproduce P = 0.013. The alternative reproduces 19% and changes which side of 0.05 the test falls on. Several expected counts are small. A two-sided Fisher–Freeman–Halton check gives P = 0.0224 for 7/27 and P = 0.1039 for 7/37. It sums probabilities of all tables with the same margins that are no more probable than the observed table under independence. The summary cannot establish the intended denominator. This is a baseline comparison of asthma history in a study of another condition.
+
+**Different mortality intervals.** The flagged adjusted 30-day hazard ratio in [Table 2 of the COPD and pneumonia study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066656/#T2) is 1.18, above the interval of 0.73 to 1.10. The [abstract](https://pubmed.ncbi.nlm.nih.gov/23598950/) and Results give a separate 90-day estimate of 1.29 with limits 1.02 to 1.17. The 90-day row in the table gives 1.25 (1.03 to 1.53). For the group with prior cardiovascular disease the table gives 2,164/10,240 (21.1%) at 90 days versus 21.3% in the abstract. Both 90-day intervals exclude one. The 30-day interval includes one.
+
+**Truncation could account for six flags.** In [Table 2 of the smoking study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531598/#T2), all 13 numerical P values above 0.05 fall below the nearest two-decimal result from the displayed t statistic using 437 to 441 residual degrees of freedom. Dropping digits from P alone fits ten. Allowing truncation of both t and P fits all 13. For example, t = 0.178 with 441 degrees of freedom gives a two-sided P near 0.859, which can display as 0.17 and 0.85. This pattern does not establish a reporting rule for the entire table. None of the six flags changes sides of 0.05.
+
+All 11 PMIDs matched PubMed. Two had linked comments and none had linked corrections or retractions in this check. Findings for manuscripts apply to the deposited versions.
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 27600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 28800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
