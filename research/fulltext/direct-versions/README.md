@@ -5,7 +5,7 @@ Screening and cell-level adjudication of later PMC OA XML versions (`v2`, `v3`, 
 ## Screening Summary
 
 - **Jobs screened:** **`830`** later-version XMLs (`809` `parsed`, `21` `case_report_skipped`, `0` HTTP 404). Raw file records are listed in [files.csv](files.csv), flagged candidates in [candidates.csv](candidates.csv), version diffs in [v1_vs_v2_diffs.csv](v1_vs_v2_diffs.csv), and totals in [summary.json](summary.json).
-- **Non-standard `versions.csv` tokens skipped (`5`):** `PMC10481638:3046`, `PMC10582143:319`, `PMC10786403:319`, `PMC10857872:319`, and `PMC11144468:358`.
+- Five larger suffixes were outside this pass. The [additional file inventory](../listed-direct/files.csv) records successful XML reads for `PMC10481638.3046`, `PMC10582143.319`, `PMC10786403.319`, `PMC10857872.319` and `PMC11144468.358`.
 - **Diff counts (`11` rows across `5` PMCIDs):**
   - `new_in_later_version`: **`4`** (`PMC8244664.2`).
   - `persisted_unchanged`: **`6`** (`PMC10115382.2` ×1, `PMC8761047.2` ×1, `PMC9454084.2` ×4).

@@ -29,8 +29,24 @@ Two papers about emergency visits deserve closer attention.
 
 Across the first 1,200 files (1,184 distinct PMCIDs), 227 files contributed 5,493 comparisons. All 20 flagged items in 11 files have review rows. The scope field describes the article. Some flagged cells concern other outcomes or combined asthma and COPD populations. Version suffixes such as 319 are the keys assigned in the PMC archive. They do not count revisions.
 
+## Versions 1,201–1,800
+
+The next 600 files contributed 12 flags in eight articles. Seven flags identified numerical or display discrepancies, one is consistent with two rounding steps, and four came from a subheading that switched the columns from tests to bootstrap confidence limits. Across 1,800 files covering 1,779 distinct PMCIDs, 354 files contributed 8,178 comparisons. All 32 flags in 19 files have [review rows](adjudications.csv).
+
+The clearest denominator example concerns the **COVID-SimpleLab score**. [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8343954/) labels mortality as the number of deaths divided by the stratum total. In the group used to develop the score, two displayed percentages match the number of deaths divided by the number of survivors instead.
+
+| Stratum | Deaths / total | Printed | Deaths per 100 people | Deaths per 100 survivors |
+|---|---:|---:|---:|---:|
+| Moderate | 10 / 131 | 8.3% | 7.63 | 8.26 |
+| High | 58 / 185 | 45.7% | 31.35 | 45.67 |
+
+The [journal manuscript, p. 19](https://www.jabfm.org/sites/default/files/COVID_20-0464.pdf#page=19) shows both pairs. The counts reproduce the corresponding likelihood ratios of 0.46 and 2.53. All three validation percentages and the six percentages for the separate NoLab score follow the stated denominator. This check concerns COVID-19 deaths. Asthma is one predictor in the SimpleLab score. The arithmetic cannot establish which calculation was performed.
+
+The [atopy study, Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10012391/) reports 5.35% for one death in 23. The counts give 4.35% and reproduce the printed two-sided Fisher test against 31 deaths in 177 controls. [Recheck both examples](denominators.py) from the counts.
+
 ```sh
+python3 -B research/fulltext/listed-direct/denominators.py
 python3 -B research/fulltext/listed-direct/emergency_checks.py
 python -B research/fulltext/listed.py direct verify
-python -B research/fulltext/verify_reviews.py listed-direct 0 1200 listed-direct
+python -B research/fulltext/verify_reviews.py listed-direct 0 1800 listed-direct
 ```

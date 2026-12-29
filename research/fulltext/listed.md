@@ -15,6 +15,8 @@ The [December 28 inventory](../discovery/pmc/README.md) contains 398,421 distinc
 
 Some earlier checks looked up individual versions outside the main queues. The table counts gaps in those queues, not newly discovered studies. A PMCID can appear in multiple rows of the file export. Separate PMCIDs can describe the same study. The inventory records candidate paths, not successful reads. A missing file in one snapshot does not establish a paywall.
 
+The numeric suffix is a file identifier. For example, the [archive entry for PMC10481638.3046](https://pmc-oa-opendata.s3.amazonaws.com/PMC10481638.3046/PMC10481638.3046.xml) returned a readable manuscript. It would be misleading to infer thousands of revisions from this number. See the [PMC version guidance](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/) and the [inventory of suffixes](../discovery/pmc/versions.csv).
+
 ## Reproduction
 
 Run from the root. Use `direct` for records in the direct search or `broad` for the remaining records. The plan and verification steps work offline. The collection step downloads public XML at one request per second by default. Use a clean checkout for a new snapshot. Re-running the collector resumes after checking the saved file keys against the plan.
