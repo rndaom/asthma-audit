@@ -193,11 +193,21 @@ The 1,200 requests covered 1,184 PMCIDs. The screen parsed 1,189 files and skipp
 
 All 25 PMIDs and DOIs matched PubMed. The records link three comments and three corrections. The [atrial fibrillation guideline](https://pubmed.ncbi.nlm.nih.gov/38033089/) repeats the diabetes interval in LB-0536 from [another publication of the guideline](https://pubmed.ncbi.nlm.nih.gov/38043043/). These are two records of the same issue. We verified three correction links in both directions ([38153996](https://pubmed.ncbi.nlm.nih.gov/38153996/), [38408149](https://pubmed.ncbi.nlm.nih.gov/38408149/), [38857333](https://pubmed.ncbi.nlm.nih.gov/38857333/)). Their applicability to that cell remains unverified.
 
+## Files 22,801 to 24,000
+
+These 1,200 requests covered 1,189 PMCIDs. The screen parsed 1,195 files and skipped five case reports. Of 926 files with tables, 223 contributed 5,766 comparisons. We checked 31 entries from 11 papers. Twenty-five show numerical or table discrepancies, including eight cells in a single block with an apparent column shift. Six are compatible with two-stage rounding in the [stroke registry](https://pmc.ncbi.nlm.nih.gov/articles/PMC7846488/). None measures asthma separately.
+
+* The [validation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5717757/) gives 12/14 (93%) in Table 6 for positive staining in eosinophilic oesophagitis. The fraction gives 85.7%. With 13 cases instead of 12 it would give 92.9%. Neither yields the 88% sensitivity in the [abstract](https://pubmed.ncbi.nlm.nih.gov/26466342/).
+* [Table 2 of the COPD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800655/) labels the last four columns as an odds ratio, two interval limits and a P value. The second regression appears to put P first. Its education interaction row ends in 0.00, 1.12, 1.06 and 1.19. Reading 1.19 as the upper confidence limit gives an odds ratio of 1.12 (1.06–1.19), consistent with the direction of the interaction in the text. The eight flags concern the layout. They do not establish eight invalid statistical tests.
+* In [Table 2 of the hospital comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC7948661/), the row for low lymphocyte counts gives 16/53 (30.8%) against 52/111. The first fraction gives 30.2%. Using 52 instead of 53 would reproduce both 30.8% and the overall 41.7% (68/163). The two uncorrected Pearson tests give P = 0.0429 with 53 and P = 0.0523 with 52. The printed 0.05 is compatible with the latter. The actual denominator remains uncertain.
+
+All 11 PMIDs and DOIs matched PubMed. No correction links appeared in those records. For manuscripts these checks apply to the deposited version.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 22800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 24000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
