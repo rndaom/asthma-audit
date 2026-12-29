@@ -8,7 +8,7 @@ A pooled effect test asks whether the average effect differs from the null. A he
 
 | Source | What the source shows |
 |---|---|
-| [Pollen and childhood asthma](https://pmc.ncbi.nlm.nih.gov/articles/PMC12229992/), Figures 3, 5B and 6B | The tree pollen plot places P = 0.000 beside I² = 96.4%. The abstract gives P < 0.001 after 1.56 (0.99–2.12). The other plots place P = 0.156 and 0.298 alongside I² = 42.6% and 17.5%. These labels do not establish an effect test. |
+| [Pollen and childhood asthma](https://pmc.ncbi.nlm.nih.gov/articles/PMC12229992/), Figures 3, 5B and 6B | The tree pollen plot places P = 0.000 beside I² = 96.4%. The abstract gives P < 0.001 after 1.56 (0.99–2.12). The other plots place P = 0.156 and 0.298 alongside I² = 42.6% and 17.5%. These labels do not establish an effect test. See the [pooling scale check](pollen.md). |
 | [Allergic asthma](https://pmc.ncbi.nlm.nih.gov/articles/PMC10715742/), Table 2 | The recessive comparison in the total row gives 1.48 (1.14–1.93). The next column explicitly labels 0.37 as the heterogeneity P value. |
 | [Atopy and wheezing](https://pmc.ncbi.nlm.nih.gov/articles/PMC9715979/), Figures 3 and 4 | P = 0.171 and 0.018 appear on the heterogeneity lines for the two outcomes. The latter concerns wheezing. |
 | [Exacerbations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9300755/), Figure 6 | The child and shorter follow-up groups have within-group heterogeneity P = 0.83 and 0.95. The between-group tests give 0.25 and 0.04. Separately, the abstract lists overall RR 0.69 with limits 0.41–0.88. Results and both overall diamonds give 0.60 with these limits. The adult subgroup has RR 0.69 with limits 0.40–1.17. |
