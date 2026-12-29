@@ -73,7 +73,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 | Which papers triggered a table check? | [Paper index](research/replications/direct-index/papers.md) and [downloadable table](research/replications/direct-index/papers.csv) |
 | What does a flag mean? | [Methods and limits](research/fulltext/README.md) and [direct review totals](research/fulltext/direct/reviewed.csv) |
 | How far has the broader search progressed? | [Retrieval totals](research/fulltext/broad/summary.json) and [reviewed batches](research/fulltext/broad/reviewed.csv) |
-| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) and [records 100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) |
+| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) · [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) · [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) |
 | Which abstract results were checked? | [Original interval checklist](research/intervals/queue.csv), [estimates recovered after text cleanup](research/abstracts/markup-recovery/README.md) and [broad-only text coverage](research/abstracts/pubmed-recheck-overlap/README.md) |
 | What does the P value next to an interval test? | [Abstract context](research/abstracts/context-recheck/README.md) and [meta-analysis figures and endpoints](research/abstracts/context-recheck/meta.md) |
 | What if a notice lacks a PubMed identifier? | [Reference checks](research/abstracts/pubmed-unkeyed/README.md), [Thorax](research/relations/thorax-16055613/README.md) and [European Respiratory Journal](research/relations/erj-corrections/README.md) |
@@ -83,11 +83,19 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 The first direct pass raised 1,093 flags in 399 papers. Source checks classified 554 as numerical or table discrepancies, 231 as having plausible explanations and 268 as misread tables. The initial review left 40 unresolved. The 554 discrepancies appeared in 303 papers, including the 187 directly related to asthma. One table can trigger several checks.
 
-The broader search brings in papers about other conditions. Of 3,852 flags in the first 100,000 broad retrieval attempts, 24 concerned an asthma variable. Sixteen of those were classified as discrepancies in 14 papers. Only one flagged regression used asthma as the outcome. In the next 70,000 retrievals, nine of 3,137 flags concerned asthma status or a comparison involving asthma. Eight were discrepancies and one was a screening mismatch.
+Through 200,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 7,975 flags in 2,429 articles. Of these flags, 4,738 were numerical or table discrepancies in 1,970 articles, 1,033 had plausible explanations, 2,159 were parsing errors and 45 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
 
-Through 190,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 7,677 flags in 2,320 articles. Of these flags, 4,546 were numerical or table discrepancies in 1,884 articles, 991 had plausible explanations, 2,095 were parsing errors and 45 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
+**Asthma variables account for 39 flagged cells in 35 papers.** Of those, 26 cells in 24 papers had discrepancies, five had plausible explanations and eight were parsing errors. Only one flagged regression used asthma as the outcome.
 
-The 688 flags in 232 articles from attempts 170,001 to 190,000 include two standalone asthma rows. In the [surgical risk table](research/fulltext/broad-review-170000/README.md), a positive coefficient appears alongside an odds ratio below one. A reversed sign or contrast could reconcile the figures. In the [anaphylaxis study](research/fulltext/broad-review-185000/README.md), the table and Results give 10.2% for asthma while 137/1,411 gives 9.71%. Neither row estimates a treatment effect on asthma.
+| Retrieval attempts | All flags | Cells reporting asthma separately | Discrepancies | Plausible explanations | Parsing errors |
+|---|---:|---:|---:|---:|---:|
+| [1–100,000](research/replications/broad-asthma-cells/README.md) | 3,852 | 24 | 16 | 3 | 5 |
+| [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) | 3,137 | 9 | 8 | 0 | 1 |
+| [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) | 986 | 6 | 2 | 2 | 2 |
+
+The 986 flags in 341 articles from attempts 170,001 to 200,000 include six cells in five rows reporting asthma separately. Two cells have discrepancies. In the [surgical risk table](research/fulltext/broad-review-170000/README.md), a positive coefficient appears alongside an odds ratio below one. A reversed sign or contrast could reconcile the figures. In the [anaphylaxis study](research/fulltext/broad-review-185000/README.md), the table and Results give 10.2% for asthma while 137/1,411 gives 9.71%. Neither row estimates a treatment effect on asthma.
+
+Rounding in two steps gives [3.9% for 3/78](research/fulltext/broad-review-190000/README.md) and [12.4% for 10/81](research/fulltext/broad-review-195000/README.md). The screen misread two cells in [another table](https://pmc.ncbi.nlm.nih.gov/articles/PMC10414638/). The slash in “0 / 2” separates counts by sex. The percentages agree with 2/60 and 2/30.
 
 ## Further source comparisons
 
@@ -114,7 +122,9 @@ The 688 flags in 232 articles from attempts 170,001 to 190,000 include two stand
 
 The [broad notice screen](research/notices/broad-0700/BROAD_0700_REPORT.md) covered 733,039 unique records and identified 2,768 possible notices. The [historical search](research/notices/historical-broad/HISTORICAL_BROAD_REPORT.md) recovered 10 of 36 older notices selected for inspection. A [recheck of the archived HTML](research/notices/historical-broad/recheck.md) brought that count to 14 of 36, leaving 22 unresolved. The [PMC crosswalk](research/relations/pmc-crosswalk/README.md) matches 114 correction references to 111 notices. These sets overlap. The [withdrawal follow-up](research/discovery/withdrawn/followup/README.md) checked 50 remaining Retraction Watch links (7 metadata-only due to publisher limits). The [PaperFlags join](research/discovery/paper-flags/README.md) covers all 24,152 records and 60 asthma-query items.
 
-Two updates to the extension ledger address [a quiz correction and trial evidence](research/notices/linked-clarifications/README.md) and [a childhood asthma correction recorded in XML back matter](research/notices/extension/notice-8593551.md).
+Updates to the extension ledger address [a quiz correction and trial evidence](research/notices/linked-clarifications/README.md) and [a childhood asthma correction recorded in XML back matter](research/notices/extension/notice-8593551.md). The [back matter check](research/notices/extension/back-matter.md) identifies two further notices. A [trial amendment](research/clinical/correction-trials/ct-106/README.md) distinguishes four corrected citations from changes to results.
+
+The [trial follow-up](research/relations/trial-gaps/README.md) examines 58 correction references outside the earlier trial review, including a [comparison of rate ordering](research/relations/trial-gaps/rates/README.md) and [eleven citation checks](research/relations/trial-gaps/locators/README.md). Two [archived trial abstracts](research/notices/historical/abstracts/README.md) retain figures that differ from the journal corrections.
 
 Dataset checks cover [student ratings](research/replications/student-ratings/README.md), the [full random-number crosswalk](research/datasets/rng-crosswalk/README.md) (22 rows, 18 unique papers) and [Kaggle synthetic asthma dataset reuse](research/datasets/synthetic-kaggle/README.md).
 
