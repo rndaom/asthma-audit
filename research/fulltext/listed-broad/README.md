@@ -72,11 +72,19 @@ Of 1,200 files, 1,176 were parsed and 24 case reports skipped. Of 954 files with
 
 In a [study of patients with and without tuberculosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11600724/), Table 2 gives worst severity counts of 17, 77 and 6 versus 10, 44 and 1. A two-sided exact test summing all tables with the same margins and probability no greater than the observed table gives P = 0.6385, matching the reported 0.64. The percentages suggest 10, 43 and 2 in the second group, which would give P = 0.9013. The Results describe seven severe cases across the two groups. The abstract gives six, all in the first group. These differences persist in version 2.
 
+## Files 9,601 to 10,800
+
+We parsed 1,183 files and skipped 17 case reports. Of 954 files with tables, 265 contributed 7,931 comparisons. Ten papers accounted for 19 flags. We found 12 reporting discrepancies, six misread yes/no entries and one plausible rounding explanation. None concerned an asthma outcome. Thirteen flags repeat earlier checks in the [130,000](../broad-review-130000/adjudications.csv), [135,000](../broad-review-135000/adjudications.csv) and [140,000](../broad-review-140000/adjudications.csv) groups.
+
+In a [dental trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC8791080/), the slash in Table 2 separates yes and no counts. Two percentages still disagree with the counts. Using 7 of 16 and 9 of 11 in their respective rows reproduces the printed risk ratios. In a [study of patients with and without cirrhosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9103364/) the numerator 5,512 exceeds the denominator 2,779 in Table 1. Substituting 5,779 would reproduce both 95.4% and the two-sided Fisher P = 0.522, but other denominators also fit at that precision.
+
+A [trial in preterm infants](https://pmc.ncbi.nlm.nih.gov/articles/PMC8413397/) illustrates how the same data can trigger different flags. Table 3 prints 0/47 (2%) in the placebo arm and 0/28 (4%) in a subgroup. The Results describe no disabling hearing impairment in survivors. Both cells were already present in version 1. Its row label links to a footnote, which excludes that row from the screen. Version 2 keeps a superscript without the link. The two new flags therefore reflect a change in tagging.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 9600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 10800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
