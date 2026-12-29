@@ -280,11 +280,32 @@ Both intervals reproduce using the log risk ratio and the usual independent bino
 
 All 19 PMIDs matched PubMed. Four linked corrections concern three papers. The cold symptom notices describe [acknowledgments](https://pubmed.ncbi.nlm.nih.gov/29902052/) and [Table 2 changes and recoding](https://pubmed.ncbi.nlm.nih.gov/40720318/). Neither abstract specifies changes to Table 4. The [spirometry notice](https://pubmed.ncbi.nlm.nih.gov/26348527/) identifies an affiliation error. The [gestational weight notice](https://pubmed.ncbi.nlm.nih.gov/29397909/) supplies a page reference without an abstract. Whether it addresses [Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5581247/#T5) remains unclear. In that table the last row counts sum to 52 against a printed denominator of 53. The Results section explicitly describes a group of 52. That denominator reproduces all four percentages, including 11/52 = 21.2% and 39/52 = 75%. Findings apply to the file versions checked.
 
+## Files 30,001 to 31,200
+
+The 1,200 requests covered 1,193 PMCIDs. The screen skipped three case reports and parsed 1,197 files. Of 925 files with tables, 229 contributed 5,543 comparisons. The review found **27 discrepancies in 14 papers**, four plausible rounding explanations and three column mismatches among 34 flags in 17 papers. None of these flags concerned a standalone asthma outcome.
+
+**Which group is the reference?** In the [childhood respiratory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5712444/#T2), the flagged secondary outcome in Table 2 fits rounding twice. For children aged at least six months, 115/499 gives 23.046%, then 23.05%, then 23.1%. A separate check of the primary outcome found 19 events in each group across both age bands. [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5712444/#T3) reports 19/1,306 with no coinfection and 19/971 with any coinfection. Dividing the event odds in opposite orders gives these crude estimates with log-Wald limits.
+
+| Comparison | Odds ratio | 95% interval | Two-sided P |
+|---|---:|---:|---:|
+| No versus yes | 0.740 | 0.389 to 1.405 | 0.357 |
+| Yes versus no | 1.352 | 0.712 to 2.567 | 0.357 |
+
+The first comparison reproduces the printed 0.74. The next three estimable rows use the opposite order. For example, 7/562 versus 31/1,715 gives 0.685, reported as 0.69. Both intervals for any coinfection include one. The intended reference group remains uncertain.
+
+The [publisher's correction](https://doi.org/10.1093/cid/cix236) specifies deleting 0.74 and its interval from the abstract Results. The indexed notice text specifies no table change. The [saved version 2 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC5712444.2/PMC5712444.2.xml) still gives both 1.4 and 0.74 in the structured abstract. The [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/27927871/) retrieved for this check omits that passage and links to the [notice](https://pubmed.ncbi.nlm.nih.gov/28931268/).
+
+**Two checks on the same row.** [Table 4 of the weaning study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4582449/#T4) gives 23/52 (63.5%) overall and 15/2 (60%) in one group for an initial index at most 105. The group totals in the paper give 18/27 and 15/25. Together they give 33/52 (63.5%) and a continuity-corrected Pearson P of 0.833, consistent with 0.83. The initial index also has a maximum of 650 in the group of 27, versus 333 in Results. If the maximum and mean of 101.3 refer to the same 27 observations, even the smallest possible sample standard deviation is (650 − 101.3) × √27 / 26 = 109.66, above the printed 60.0.
+
+**An uncertain numerator.** In [version 2, Table 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6961369.2/PMC6961369.2.xml), the acute kidney injury row shows 37/70 (52%) versus 26/50 (54%), P = 0.902. The fractions give 52.86% versus 52.00%, reversing the ordering, and Pearson P = 0.926. Using 27/50 would reproduce both 54% and P = 0.902. This check cannot establish the numerator. The inventory lists version 1 as current.
+
+All 17 papers matched PubMed records. Two had linked comments and one had the correction above. Twelve files were deposited manuscripts. Findings apply to the versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 30000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 31200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
