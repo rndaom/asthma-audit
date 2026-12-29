@@ -1,0 +1,7 @@
+file,date_utc,sha256,url
+cvm-citing.json,2026-12-29,321c9dbcec25f7884352c575abcf17059ed7f55ab8483fafd48c17306cae7e89,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi?dbfrom=pubmed&db=pubmed&linkname=pubmed_pubmed_citedin&retmode=json&id=40272211
+cvm-pub.xml,2026-12-29,83e4c395c99fb5519629b0e4b7fda6edcf764b4331a19abed79da540217d896c,"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=30846341,31512117,29998294,38873616,25468246,18276724,26496346,33371008,15131088,23139248,38485249,33819390,18435952,33316236,32961311,16061703,16236861,27559071,32013555,25908767,22980164,37865213,28680543,17890479,33446724,29461632,29858410,8671564,34607861,40272211"
+PMC12035221.1.xml,2026-12-29,45c8415f72388c2f932f111caf64f1d75fd3e32dbadeb786b12f2bda56549e9c,https://pmc-oa-opendata.s3.amazonaws.com/PMC12035221.1/PMC12035221.1.xml
+pmc.xml,2026-12-29,56e0eab0ed517d34a23e87ddd6cc8c7703b02c04d0517fe117b9196b33f6016d,"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pmc&id=13801609,12838093,12581444,12369098,12341131"
+pub.xml,2026-12-29,7e676c24b1bd747c339b04c50ae4aa86daad7bbdf5fd838ef4ec9745e471f280,"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pubmed&id=43088827,41595609,41184973,40841918,40796827"
+secondary.pdf,2026-12-29,cf7306ce08da78d740da240d5e216fb867a0d7cf1957915aa473561cb85563e3,https://eurekaoa.com/index.php/5/article/download/256/407
