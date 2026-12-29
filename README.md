@@ -8,10 +8,10 @@ The goal is to examine every discoverable asthma research record, record which c
 
 **29 December 2026**
 
-- [Asthma at five years](research/replications/asthma-follow-up/README.md) — The per-protocol counts support the reported 13.9 percentage point difference, which falls outside the printed 95% interval of 1.3 to 7.9. A normal approximation gives 1.3 to 26.5 points.
+- [Asthma at five years](research/replications/asthma-follow-up/README.md) — The per-protocol counts support the reported 13.9 percentage point difference, which falls outside the printed 95% interval of 1.3 to 7.9. A normal approximation gives 1.3 to 26.5 points. The [two-year counts](research/replications/asthma-follow-up/fieldwork.md) give an unweighted difference of 1.35 points versus the reported 0.2. Both two-year intervals include zero.
 - [Network meta-analysis](research/supplements/content-next/network/README.md) — The recalculation matched all seven summary rows and 42 comparisons. Counting a repeated control group once reproduced the published total of 10,892 participants.
-- [Broader literature screen](research/fulltext/broad-review-205000/README.md) — Reached 210,000 retrieval attempts. The latest 5,000 yielded 213 flags in 69 articles. Three flags remain unresolved. None of the 69 articles focused directly on asthma. A [pediatric intensive care follow-up](research/replications/admission-tables-7212209/README.md) checked how group size affects the comparisons after a table reported a p value of 2.25.
-- [Additional article versions](research/fulltext/listed-broad/README.md#files-25201-to-26400) — This separate screen reached 26,400 file requests. The latest 1,200 yielded 24 flags in 18 papers. None of the flagged entries measured asthma separately.
+- [Broader literature screen](research/fulltext/broad-review-210000/README.md) — Reached 215,000 retrieval attempts. The latest 5,000 yielded 288 flags in 59 articles, including 127 numerical or table discrepancies. None of the 59 articles focused directly on asthma.
+- [Additional article versions](research/fulltext/listed-broad/README.md#files-26401-to-27600) — This separate screen reached 27,600 file requests. The latest 1,200 yielded 15 flags in 10 papers.
 - [Supplement inventory](research/supplements/README.md) — Of 4,397 listed spreadsheets, 306 were opened and 303 had at least one check. [Rounding twice](research/supplements/content/regression/README.md) can explain a borderline result in one table. In another, the [reported p-value cutoff](research/supplements/content/event-counts/README.md) remains incompatible with two rank-sum calculations under the stated assumptions.
 
 ## Check the findings
@@ -109,6 +109,7 @@ Rounding in two steps gives [3.9% for 3/78](research/fulltext/broad-review-19000
 
 ## Further source comparisons
 
+- A [pediatric intensive care follow-up](research/replications/admission-tables-7212209/README.md) checked how group size affects the comparisons after a table reported a p value of 2.25.
 - [3Mg trial follow-up](research/abstracts/context-recheck/nebulized.md) — Reproduced two different pooled estimates by distinguishing any hospital admission within seven days from a subsequent admission. Both confidence intervals include one.
 - [Regression column checks](research/replications/regression-columns/README.md) distinguish a transformed univariate SE column in `PMC8339740` (leaving 12/12 multivariate rows consistent) from irreconcilable multi-column contradictions in `PMC7027329` Table V. See also [immunotherapy and later versions](research/replications/scit-rct-review/README.md) and [screening and smoking-group labels](research/replications/lung-screening/README.md).
 - [Emergency visit review](research/replications/pollution-visit-review/README.md), [autoimmune and immunotherapy supplements](research/replications/autoimmune-asthma-review/README.md), [mental health review](research/replications/mental-health-review/README.md) and [vaccine cohort tables](research/replications/x122/README.md).
