@@ -70,12 +70,27 @@ The next 1,200 files produced 23 flags in 13 manuscripts. Nineteen entries show 
 - In the [glioma study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4454363/), the text assigns two pairs of atopy counts and percentages to the opposite sites from the table. Exchanging site denominators reduces all four discrepancies but leaves differences of 0.06 to 0.56 percentage points. Missing responses could account for those residuals. The exposure combines asthma with other conditions.
 - In the [study of seasonal exacerbations, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4461505/), 27 of 188 is 14.36%. The text and table both give 14.5%. A denominator of 186 would fit that percentage. Summer remains the season with the lowest proportion.
 
-Across 4,800 files (4,771 distinct PMCIDs), 942 files contributed 21,892 comparisons. All 84 flags in 49 manuscripts have review rows. Some filenames represent different versions of the same article.
+## Versions 4,801–7,050
+
+The last 2,250 files added 44 flags in 19 articles. Source review found 18 numerical or display discrepancies in 14 articles, 18 mismatches between the screen and the table and 8 plausible explanations. These counts include articles on related topics. Thirteen of the discrepancies were in ten articles directly about asthma.
+
+- [Table 1 of the family study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3268897/) explicitly uses the sign attached to a p-value to show the direction of transmission. All 16 negative entries use that convention. The screen missed the caption.
+- [Table Four of the health literacy study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3712512/) switches from odds ratios to standardized coefficients partway down. The unadjusted interval of 0.9 to 2.3 is centered on 1.6, close to the raw questionnaire difference of 18.15 minus 16.56 in Table Three. It need not contain the standardized coefficient of 0.19. Neither of the two automated comparisons establishes a wrong coefficient.
+- [Table 3 of the preventive care study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3602410/) lists a standard error of 42 for provision of an asthma action plan. Using 0.42 with the printed coefficient of −0.98 reproduces the Wald statistic of 5.44 and the p-value of 0.02. A missing decimal is plausible.
+- In the [manuscript on asthma episodes](https://pmc-oa-opendata.s3.amazonaws.com/PMC3354731.1/PMC3354731.1.xml), Table IV puts the body mass index estimate of 1.07 below the lower limit of 1.12. The [NCBI version record](https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=PMC3354731&versions=yes&format=json) identifies a later version outside this XML inventory. The finding applies only to the manuscript.
+
+## Coverage of the additional direct files
+
+All 7,050 listed files have a disposition. Their 7,019 distinct PMCIDs include articles with multiple versions. Of the files, 7,044 were parsed, six case reports were skipped, 5,337 contained tables and 1,349 contributed at least one of 29,538 comparisons. These measures overlap. The screen found no eligible numerical comparison in most files.
+
+[All 128 flags](adjudications.csv) in 68 articles have a source review. The review identifies 76 discrepancies in 52 articles, including 48 discrepancies in 35 articles directly about asthma. The other 52 flags consist of 34 screening mismatches, 17 plausible explanations and one unresolved comparison. A flagged row can have more than one check. These numbers cannot estimate how often studies contain errors. No flagged item here was classified as reversing a main conclusion. Three have uncertain impact.
+
+The [NCBI ID Converter](https://pmc.ncbi.nlm.nih.gov/tools/idconv/) returned a version record for each of the 68 flagged articles on 28 December 2026, US Eastern time. In 67 cases the checked version was current there, including version 2 of PMC7799114. The exception was PMC3354731 above. This check does not cover unindexed updates on publisher websites.
 
 ```sh
 python3 -B research/fulltext/listed-direct/additional_counts.py
 python3 -B research/fulltext/listed-direct/denominators.py
 python3 -B research/fulltext/listed-direct/emergency_checks.py
 python -B research/fulltext/listed.py direct verify
-python -B research/fulltext/verify_reviews.py listed-direct 0 4800 listed-direct
+python -B research/fulltext/verify_reviews.py listed-direct 0 7050 listed-direct
 ```
