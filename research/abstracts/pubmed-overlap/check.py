@@ -70,8 +70,9 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         n = int(r["length"])
         assert 4 <= int(r["uncommon"]) <= n and 1 <= int(r["offset"]) <= n-5
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
-        if cat == "companion_case" or (folder.name != "120" and cat in {
-                "same_doi", "probable_index_copy", "parallel_records"}):
+        omit = {"same_doi", "probable_index_copy", "parallel_records", "indexed_update",
+                "retracted_record", "pending_review", "unresolved"}
+        if cat == "companion_case" or (folder.name != "120" and cat in omit):
             assert not r["six_numbers"]
         else:
             values = r["six_numbers"].split()
@@ -96,6 +97,14 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert cross == dict(short_match=25, linked_preprint=2, likely_related=3)
         assert sources == dict(pubmed=98, extra=35, first=3, direct=30)
         assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 6
+    if folder.name == "720":
+        assert counts == dict(short_match=71, linked_preprint=13, probable_index_copy=7,
+                              likely_related=4, shared_project=3, pending_review=2, unresolved=1,
+                              same_doi=1, parallel_records=1, indexed_update=1, retracted_record=1)
+        assert cross == dict(short_match=33, shared_project=2, likely_related=2, linked_preprint=1)
+        assert sources == dict(pubmed=124, direct=38, extra=44, first=4)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 5
+        assert "RetractionIn 38701325" in links["MED:38457536"]
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)

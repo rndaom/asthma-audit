@@ -1,0 +1,27 @@
+# PubMed files 360 to 719
+
+**105 added pairs** include 38 with a direct record. Among those 38, 33 are short matches between different measures. Two connect reports from named research projects, two appear related and one links a paper to its preprint.
+
+[Pair decisions](pairs.csv) · [Record links](records.csv) · [Coverage by request](coverage.csv) · [Method](../README.md#reproduction)
+
+## What the direct records contribute
+
+- **29.** The [PCORnet antibiotics article](https://pubmed.ncbi.nlm.nih.gov/30381474/) and [final research report](https://pubmed.ncbi.nlm.nih.gov/39008651/) both identify 362,550 eligible children and give the same age-five weight results. The article describes 35 institutions. The broader report describes 36 in the project and includes asthma among adjustment variables. The estimates concern childhood growth.
+- **42.** The [article](https://pubmed.ncbi.nlm.nih.gov/32808207/) and [AHRQ report 19(20)-EHC025-EF](https://pubmed.ncbi.nlm.nih.gov/32965807/) share three author names, an extraction exercise and changes in agreement scores. The report identifies asthma as the subject of the studies used for testing. Neither pair 29 nor 42 implies two independent estimates. The reports entered through the earlier direct search.
+- **44.** The [Mount Sinai article](https://pubmed.ncbi.nlm.nih.gov/33109676/) and [linked preprint](https://doi.org/10.1101/2020.04.28.20075788) share 24 numbers involving COVID-19 mortality predictors, including parts of scientific notation. The preprint also reports an asthma association with hospital stay (HR 0.78, 95% CI 0.62–0.98) outside that run. The indexed article abstract omits it. This comparison does not determine whether the full report retains it.
+- **56.** A [voice biomarker study](https://pubmed.ncbi.nlm.nih.gov/34007956/) reports an odds ratio of 0.11 (0.06–0.17). The [asthma study](https://pubmed.ncbi.nlm.nih.gov/40388086/) reports a change of 0.11 liters (0.06–0.17) in lung function. [Correction 40699278](https://pmc.ncbi.nlm.nih.gov/articles/PMC12394326/) changes a blood eosinophil result, as recorded in [IDX-259](../../../notices/errata-recheck/ledger.csv).
+- **65 and 73.** The [dyspnea paper](https://pubmed.ncbi.nlm.nih.gov/35054224/) and [related abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC9619515/) each describe 310 patients and an assessment of 66. The latter lists asthma among exclusions. Their descriptions of the proportion of men differ. The [Moscow follow-up](https://pubmed.ncbi.nlm.nih.gov/35794549/) and [preprint](https://doi.org/10.2139/ssrn.4020142) share results by sex. The asthma term in the preprint appears in a journal name.
+
+## Other comparisons
+
+**43 and 61.** The [first](https://pubmed.ncbi.nlm.nih.gov/32821425/) and [second](https://pubmed.ncbi.nlm.nih.gov/33045118/) preeclampsia articles name the same five authors and Omo district setting, with 167 cases, 352 controls and four matching adjusted odds ratios and limits. The reports appear related. The [Debre Markos survey](https://pubmed.ncbi.nlm.nih.gov/34483620/) describes 640 people in 2019 and the [Dilla survey](https://pubmed.ncbi.nlm.nih.gov/35544553/) describes 650 selected in 2020. They share an author name, prevalence estimates and intervals for two outcomes, and adjusted odds ratios and limits for common mental disorder and poor social support. These matches remain unexplained from the abstracts. The numbers selected need not equal the numbers analyzed.
+
+**58 and 70.** A separate analysis of the fracture surgery and kidney disease comparisons is forthcoming. Pair 70 concerns the mortality estimates in the abstracts. The full texts differ. See the [pair table](pairs.csv) for both sets of identifiers.
+
+**92.** The [Medicine record](https://pubmed.ncbi.nlm.nih.gov/38457536/) is indexed as retracted and links to [PMID 38701325](https://pubmed.ncbi.nlm.nih.gov/38701325/). The [other record](https://pubmed.ncbi.nlm.nih.gov/38166762/) gives registration INPLASY2022100091. The papers share estimates for pneumonia after hip fracture. The retraction was already recorded in [B300-P4-056](../../../notices/broad-0300/broad_0300_dispositions.csv). It applies to the identified record. For pairs 18, 19, 29, 54 and 57, we recorded indexed correction links only. Their implications remain unverified.
+
+## Coverage on 29 December 2026
+
+Of 64,800 requests, 64,799 returned records. PMID 28213456 was absent from file 662. We counted 60,710 article abstracts, excluding 34 book abstracts. There were 51,956 records with numbers, 36,467 with six or more and 10,683 with at least one qualifying run, totaling 86,924 qualifying starts.
+
+Five pairs were internal to the new files, 14 involved earlier PubMed files, 44 the 94 Europe PMC pages, four the first broad selection and 38 the direct search. Of the 105 pairs, 71 were short matches for different measures, 13 had indexed preprint links, seven were probable index copies, four likely related reports and three shared projects. One pair each had a shared DOI, parallel journal records, an indexed update or a retracted record. Three remain unresolved or under review. We omit example numbers for index copies, parallel records, the shared DOI, the indexed update, the retracted record and outstanding reviews. Pairs count records. For example, pairs 63 and 85 involve two versions of [direct pair 224](../../number-overlap/pairs.csv), and 104 and 105 link one study to two preprints.

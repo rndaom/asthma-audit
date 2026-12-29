@@ -1,8 +1,14 @@
 # Repeated numerical results in additional PubMed abstracts
 
-Through 360 files, 64,800 requests yielded 64,797 records and **60,642 article abstracts**. We found 120 pairs, including 44 with direct records. The [source inventory](../pubmed-coverage/README.md) also counts 18 book abstracts. Combining the article abstracts with earlier searches gives text for 155,365 of the 509,346 original broad-only IDs.
+Through 720 files, 129,600 requests yielded 129,596 records and **121,352 article abstracts**. We found 225 pairs, including 82 with direct records. The [source inventory](../pubmed-coverage/README.md) also counts 52 book abstracts. Combining the article abstracts with earlier searches gives text for 216,075 of the 509,346 original broad-only IDs.
 
-[First 120 files](#files-0-to-119) · [Next 240 files](#files-120-to-359-on-29-december-2026) · [Batch totals and hashes](batches.csv)
+| PubMed files | New article abstracts | Added pairs | With a direct record |
+|---|---:|---:|---:|
+| [0 to 119](#files-0-to-119) | 20,264 | 37 | 14 |
+| [120 to 359](#files-120-to-359-on-29-december-2026) | 40,378 | 83 | 30 |
+| [360 to 719](720/README.md) | 60,710 | 105 | 38 |
+
+[Batch counts and hashes](batches.csv) · [Reproduction](#reproduction)
 
 ## Files 0 to 119
 
@@ -57,7 +63,7 @@ A full offline replay requires the retained PubMed request list and XML files, t
 ```sh
 p=research/abstracts/pubmed-overlap
 out=$(mktemp -d)
-python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 360
+python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 720
 python3 -B "$p/check.py" --run "$out"
 ```
 
