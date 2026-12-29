@@ -44,3 +44,5 @@ The [seven forest plot checks](plot-checks.md) compare effect measures, confiden
 The [cohort comparisons](cohorts.md) distinguish individual estimates from pooled results in three forest plots and compare the intensive care estimate in a quality subgroup with the all-study estimate.
 
 The [abstract label checks](labels.md) examine negative estimates labeled as ratios, four lung function measures and two descending intervals.
+
+The [adult review of nebulized magnesium](nebulized.md) reproduces four forest plots and compares the admission outcome with the primary trial reports.
