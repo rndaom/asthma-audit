@@ -1,0 +1,131 @@
+"""Verify the frozen PubMed comparison tables, optionally against retained runs."""
+import argparse
+from collections import Counter
+from pathlib import Path
+import re
+
+from screen_pm import EARLY, FIRST, HERE, LAST, OLD, read, sha, numbers, windows
+from screen94 import PRIOR, digest
+
+
+def counts(rows):
+    return (len(rows), sum(int(r["received"]) for r in rows), sum(int(r["abstract"]) for r in rows),
+            sum(int(r["numbers"]) > 0 for r in rows), sum(int(r["numbers"]) >= 6 for r in rows),
+            sum(int(r["windows"]) > 0 for r in rows), sum(int(r["windows"]) for r in rows))
+
+
+def check_coverage(folder, start, end, summary, archive):
+    path = folder / "coverage.csv"
+    assert sha(path.read_bytes()) == summary["coverage_sha256"]
+    rows = list(read(path))
+    fields = "requests returned abstracts numeric six eligible starts".split()
+    assert counts(rows) == tuple(int(summary[k]) for k in fields)
+    ids = {}
+    for i, r in enumerate(rows):
+        assert re.fullmatch(r"MED:[0-9]+", r["record"])
+        assert int(r["page"]) == start + i//180 < end
+        n, w = int(r["numbers"]), int(r["windows"])
+        assert 0 <= w <= max(n-5, 0)
+        assert bool(n) <= int(r["abstract"]) <= int(r["received"]) <= 1
+        ids[r["record"]] = n, w
+    assert len(ids) == len(rows)
+    if end == 120:
+        assert counts(rows) == (21600, 21599, 20264, 17433, 12153, 4081, 33186)
+        assert [r["record"] for r in rows if r["received"] == "0"] == ["MED:34665448"]
+        assert ids["MED:35901227"] == (0, 0)
+    if archive:
+        assert path.read_bytes() == (archive / "coverage.csv").read_bytes()
+        assert sha((archive / "pages.csv").read_bytes()) == summary["pages_sha256"]
+    return ids
+
+
+def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
+    records = list(read(folder / "records.csv"))
+    links = {r["record"]: r["indexed_links"] for r in records}
+    assert len(links) == len(records)
+    for r in records:
+        k = r["record"]
+        expected = ("https://pubmed.ncbi.nlm.nih.gov/" + k[4:] + "/" if k.startswith("MED:")
+                    else "https://europepmc.org/article/" + k.replace(":", "/"))
+        assert r["link"] == expected
+    pairs = list(read(folder / "pairs.csv"))
+    assert set(links) == {r[k] for r in pairs for k in "ab"}
+    counts, cross, sources = Counter(), Counter(), Counter()
+    assert len(pairs) == int(summary["pairs"])
+    for i, r in enumerate(pairs, 1):
+        a, b = r["a"], r["b"]
+        assert a < b and (a, b) not in seen and r["previous_pair"] == "0"
+        seen.add((a, b))
+        assert int(r["pair"]) == i and r["basis"] and (a in ids or b in ids)
+        cat = r["disposition"]
+        counts[cat] += 1
+        if cat == "linked_preprint":
+            assert "Preprint of " + a[4:] in links[b] or "Preprint of " + b[4:] in links[a]
+        sources.update([r["source_a"], r["source_b"]])
+        if "direct" in (r["source_a"], r["source_b"]):
+            cross[cat] += 1
+        n = int(r["length"])
+        assert 4 <= int(r["uncommon"]) <= n and 1 <= int(r["offset"]) <= n-5
+        assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
+        if cat == "companion_case":
+            assert not r["six_numbers"]
+        else:
+            values = r["six_numbers"].split()
+            assert numbers(r["six_numbers"]) == values
+            assert list(windows(values)) == [(0, r["six_numbers"])]
+            if n == 6:
+                assert digest(values) == r["sha256"]
+        for k in "ab":
+            source, h = r["source_"+k], r["stream_"+k]
+            assert re.fullmatch("[0-9a-f]{64}", h)
+            length, w = earlier[r[k], h] if source == "first" else pools[source][r[k]]
+            assert w and 1 <= int(r["start_"+k]) <= length - n + 1
+    assert sum(cross.values()) == int(summary["direct"])
+    if folder.name == "120":
+        assert counts == dict(short_match=25, linked_preprint=7, likely_related=2,
+                              shared_cohort=1, companion_case=1, probable_index_copy=1)
+        assert cross == dict(short_match=13, shared_cohort=1)
+        assert sources == dict(pubmed=39, extra=20, first=1, direct=14)
+    if archive:
+        results = list(read(archive / "newpairs.csv"))
+        assert len(pairs) == len(results)
+        for actual, expected in zip(pairs, results):
+            if actual["disposition"] == "companion_case":
+                expected["six_numbers"] = ""
+            assert all(actual[k] == v for k, v in expected.items())
+    print(folder.name, len(ids), "requests,", len(pairs), "pairs,", sum(cross.values()), "direct")
+
+
+def verify(run):
+    pools = {"direct": {}, "date": {}, "extra": {}, "pubmed": {}}
+    for r in read(PRIOR / "coverage.csv"):
+        if int(r["windows"]):
+            group = "date" if r["page"] == "date" else "direct"
+            pools[group][r["record"]] = int(r["numbers"]), int(r["windows"])
+    for path in (EARLY / "coverage.csv", OLD / "added.csv", LAST / "coverage.csv"):
+        for r in read(path):
+            pools["extra"][r["record"]] = int(r["numbers"]), int(r["windows"])
+    earlier = {(r["record"], r["stream_sha256"]): (int(r["numbers"]), int(r["windows"]))
+               for r in read(FIRST / "streams.csv")}
+    seen, start = set(), 0
+    for summary in read(HERE / "batches.csv"):
+        end = int(summary["through"])
+        assert end > start
+        folder = HERE / str(end)
+        archive = run / str(end) if run else None
+        ids = check_coverage(folder, start, end, summary, archive)
+        assert all(ids.keys().isdisjoint(pool) for pool in pools.values())
+        assert ids.keys().isdisjoint(k for k, _ in earlier)
+        pools["pubmed"].update(ids)
+        check_pairs(folder, summary, ids, pools, earlier, seen, archive)
+        start = end
+    assert start >= 120
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", type=Path)
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Run with assertions enabled")
+    verify(args.run)
