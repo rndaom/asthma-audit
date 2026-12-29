@@ -96,7 +96,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 The first direct pass raised 1,093 flags in 399 papers. Source checks classified 554 as numerical or table discrepancies, 231 as having plausible explanations and 268 as misread tables. The initial review left 40 unresolved. The 554 discrepancies appeared in 303 papers, including the 187 directly related to asthma. One table can trigger several checks.
 
-Through 245,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 9,494 flags in 2,964 articles. Of these flags, 5,710 were numerical or table discrepancies in 2,418 articles, 1,214 had plausible explanations, 2,506 were parsing errors and 64 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
+Through 260,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 9,897 flags in 3,109 articles. Of these flags, 5,957 were numerical or table discrepancies in 2,533 articles, 1,283 had plausible explanations, 2,593 were parsing errors and 64 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
 
 **Asthma variables account for 48 flagged cells in 41 papers.** Of those, 31 cells in 28 papers had discrepancies, six had plausible explanations and 11 were parsing errors. Only one flagged regression used asthma as the outcome.
 
@@ -108,8 +108,11 @@ Through 245,000 retrieval attempts, the [broader review ledger](research/fulltex
 | [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) | 671 | 5 | 4 | 1 | 0 |
 | [215,001–230,000](research/replications/broad-asthma-cells-215001-230000/README.md) | 509 | 1 | 1 | 0 | 0 |
 | [230,001–245,000](research/replications/broad-asthma-cells-230001-245000/README.md) | 339 | 3 | 0 | 0 | 3 |
+| 245,001–260,000 | 403 | 0 | 0 | 0 | 0 |
 
-The latest three flags come from one [occupational study](research/fulltext/broad-review-240000/README.md#asthma-and-respiratory-outcomes). The table uses a slash to separate “no” and “yes” counts. For example, 106/8 means eight of 114 respondents reported diagnosed asthma, matching the printed 7%.
+The [first](research/fulltext/broad-review-245000/README.md), [second](research/fulltext/broad-review-250000/README.md) and [third](research/fulltext/broad-review-255000/README.md) batches in the last row had no flags reporting asthma separately. One flagged row combined COPD and asthma.
+
+The three flags from attempts 230,001–245,000 come from one [occupational study](research/fulltext/broad-review-240000/README.md#asthma-and-respiratory-outcomes). The table uses a slash to separate “no” and “yes” counts. For example, 106/8 means eight of 114 respondents reported diagnosed asthma, matching the printed 7%.
 
 Attempts 215,001–230,000 yielded one standalone asthma flag. A [baseline comparison](research/fulltext/broad-review-215000/README.md#asthma-and-the-version-overlap) gives 4/28 as 15% (calculated 14.29%). The [same entry in version 2](research/fulltext/version-overlap/README.md) counts once across versions.
 
