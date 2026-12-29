@@ -225,11 +225,29 @@ These 1,200 requests covered 1,193 PMCIDs. The screen parsed 1,196 files, includ
 
 All 18 PMIDs matched PubMed. Two corrections linked to [the Metro Manila study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7306563/) address [Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7338670/) and [study design and ethics text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8532397/). Neither addresses the pregnancy percentage in Table 1. One other record links a comment. The findings for manuscripts apply to their deposited versions.
 
+## Files 26,401 to 27,600
+
+The 1,200 requests covered 1,195 PMCIDs. Excluding two case reports, 952 parsed files had tables and 232 contributed 6,448 comparisons. Of 15 flags in ten articles, 13 in eight articles show numerical or table discrepancies. One percentage is consistent with balancing a column to 100%. One flag paired a subgroup hazard ratio with the P value for an interaction. No flagged cell measured asthma separately.
+
+**A comparison depends on the denominator.** [Table 3 of the amniotic fluid embolism study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8500673/#T3) gives 32/59 (54.3%) and 3/10 (20.0%) for neurological injury, with P = 0.01. The fractions give 54.24% and 30%. Results refers to survivors and gives P = 0.02.
+
+| Reading | Counts | Two-sided Pearson P |
+|---|---|---:|
+| Printed fractions | 32/59 vs 3/10 | 0.1563 |
+| Full groups, retaining both numerators | 32/59 vs 3/15 | 0.0177 |
+| Subtracting deaths in the preceding row from the full groups | 32/53 vs 3/14 | 0.0095 |
+
+At two decimals the full groups give the P value in Results and the survivor denominators give the P value in the table. They assume complete observation and unchanged numerators. The row alone cannot establish how many survivors had injury assessments or how many deaths occurred among people with recorded injuries. These checks use uncorrected Pearson tests. Small expected counts matter here. For the printed fractions, two-sided Fisher P is 0.188.
+
+**Two flags repeat one comparison.** [Tables 4 and 5 of the physical activity study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5748369/#T4) have identical grids. Both give t = 0.63 and P = 0.52 for baseline body fat percentage. A pooled test using the printed group summaries gives t = 0.629, P = 0.532 with 66 degrees of freedom. The baseline conclusion is unchanged.
+
+All ten PMIDs matched PubMed. Four had linked comments. None had a linked correction or retraction in that check. Results for manuscripts apply to the deposited versions. For the conference collection, review was restricted to the flagged aggregate table.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 26400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 27600 listed-broad
 ```
 
-The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
+The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
