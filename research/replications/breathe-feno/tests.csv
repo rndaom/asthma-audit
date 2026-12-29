@@ -1,0 +1,14 @@
+severity,threshold_ppb,scenario,counts,denominators,test,published_p,recalculated_p,below_0.0001
+severe,25,printed,5|16|5|3,28|21|16|8,Fisher,0.0004,0.0003663030575,0
+severe,50,printed,0|10|2|3,28|21|14|8,Fisher,<0.0001,8.04246866e-05,1
+severe,50,header totals,0|10|2|3,28|21|16|8,Fisher,<0.0001,6.182431995e-05,1
+severe,50,one blood-only positive,0|10|2|1,28|21|14|8,Fisher,<0.0001,0.0001243251249,0
+severe,50,both changes,0|10|2|1,28|21|16|8,Fisher,<0.0001,0.0001082001048,0
+mild-moderate,25,printed,34|25|23|13,149|42|64|36,Pearson,<0.0001,0.0001128375716,0
+mild-moderate,25,printed,34|25|23|13,149|42|64|36,likelihood ratio,<0.0001,0.0001548084999,0
+mild-moderate,50,printed,11|17|14|7,149|40|64|36,Pearson,<0.0001,1.763872719e-06,1
+mild-moderate,50,printed,11|17|14|7,149|40|64|36,likelihood ratio,<0.0001,5.01464645e-06,1
+mild-moderate,50,header totals,11|17|14|7,149|42|64|36,Pearson,<0.0001,4.392512573e-06,1
+mild-moderate,50,header totals,11|17|14|7,149|42|64|36,likelihood ratio,<0.0001,9.865639901e-06,1
+mild-moderate,50,16 of 41,11|16|14|7,149|41|64|36,Pearson,<0.0001,1.161133136e-05,1
+mild-moderate,50,16 of 41,11|16|14|7,149|41|64|36,likelihood ratio,<0.0001,2.27485787e-05,1
