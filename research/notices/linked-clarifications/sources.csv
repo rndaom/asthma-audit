@@ -1,0 +1,8 @@
+record,path,sha256
+EXTB1-020,research/notices/extension/scratch/broad-1/pubmed/primary_1.xml,a4796fa0ad9d89d2af13564aa3e6be4d6370ac3b5b1de08716d669e6fdb616f4
+EXTB1-020,research/notices/extension/scratch/broad-1/pmc/PMC7816113.xml,0623e2519979eef3d42e2afbed7645cf77ebace097f4f273796d7f773985da1f
+RECON-B2-111,research/notices/reconciliation/scratch/broad-2/pubmed_slice2_batch_2.xml,2836d0135fb07aaadcdae39372c343b1fcd0a79f2822b6a4a0abebd569e8b2bb
+RECON-B2-111,research/notices/reconciliation/scratch/broad-2/pmc_batch_5.xml,06d0212bcefc5779a1f9361b4c0a345e3f6817c738087d496a9f6b8ef0b4bc3f
+CT-002,research/notices/historical/scratch/slice2/PMC1881921_p1.png,16fcfb297c29c6bebd140b73a21a713504cb2e3a327c8c7871c2fa88476a5889
+CT-037,research/clinical/scratch/correction-trials/shard1/probe_CT-037_bmj.txt,e0cdbb31d277fddbd412a1fe0f26cba24cb5339c39eb3fab759ac763986f0012
+CT-054,research/clinical/scratch/correction-trials/shard2/CT-054_err2.html,55c6b6a898af0bf957e7e2ce995582edfb74e813f6baf0ef165c047edded3276
