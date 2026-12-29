@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NOTICES = HERE.parent
 INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
-PAGES = 1080
+PAGES = 1440
 SOURCES = [
     'master_notices_audit.csv',
     'reconciliation/broad_only_part1_audit.csv',
@@ -15,6 +15,7 @@ SOURCES = [
     'broad-0250/broad_0250_dispositions.csv',
     'broad-0300/broad_0300_dispositions.csv',
     'broad-0400/broad_0400_dispositions.csv',
+    'broad-0500/broad_0500_dispositions.csv',
 ]
 
 
@@ -47,7 +48,12 @@ def main():
     for r in links:
         key = r['pmid']
         target, notice = key, r['other_pmid']
-        if not r['relation'].endswith('In'):
+        if r['relation'].startswith('RetractedandRepublished'):
+            earlier_pair = withdrawn[r['prior']]
+            target = earlier_pair['original_pmid'].removeprefix('MED:')
+            notice = earlier_pair['notice_pmid'].removeprefix('MED:')
+            check({target, notice} == {key, r['other_pmid']}, key)
+        elif not r['relation'].endswith('In'):
             target, notice = notice, target
         check((target, notice) == (r['target'], r['notice']), key)
         kind = r['relation'].removesuffix('In').removesuffix('Of').removesuffix('For').removesuffix('From')

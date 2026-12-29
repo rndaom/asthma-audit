@@ -57,3 +57,13 @@ page,pmid,relation,other_pmid,target,notice,source_doi,ref_doi,history,prior,ast
 1033,33231496,ExpressionOfConcernIn,39791244,33231496,39791244,10.1177/0003134820973356,10.1177/00031348241305412,candidate_addition,,broad,Disparities in the impact of COVID-19.
 1034,25398118,ExpressionOfConcernFor,18556627,18556627,25398118,10.1164/rccm.190101200,10.1164/rccm.200803-380oc,known_pair,RW1900|B400-P1-018,adjacent,COPD lung study. One expression of concern names two targets.
 1034,25398118,ExpressionOfConcernFor,19797762,19797762,25398118,10.1164/rccm.190101200,10.1164/rccm.200903-0324oc,known_pair,RW266|B400-P1-018,adjacent,Second target in the same COPD notice. RW266 supplies the earlier pair.
+1093,31075146,ExpressionOfConcernIn,33508033,31075146,33508033,10.1371/journal.pone.0207558,10.1371/journal.pone.0246415,known_pair,RW25290,broad,Colorectal and breast cancer cell lines.
+1097,31381615,ExpressionOfConcernIn,36630384,31381615,36630384,10.1371/journal.pone.0220413,10.1371/journal.pone.0280122,known_pair,RW44161,broad,Ulcerative colitis study.
+1106,29115463,ExpressionOfConcernIn,42725400,29115463,42725400,10.3892/mmr.2017.7904,10.3892/mmr.2026.14010,candidate_addition,,broad,Prostate cancer cell study.
+1202,18357658,RetractionOf,17301435,17301435,18357658,,,known_pair,RW4784|B400-P1-001|B500-P1-009,adjacent,Atopic dermatitis and breastfeeding.
+1229,25330334,ExpressionOfConcernIn,40668782,25330334,40668782,10.1371/journal.pone.0108974,10.1371/journal.pone.0328264,known_notice_new_link,BRD1-133,adjacent,Guinea pig study of COPD. BRD1-133 recorded the notice by title. The relation identifies the target PMID.
+1256,29075781,RetractedandRepublishedFrom,30352119,29075781,30352119,10.1001/jamaophthalmol.2017.4512,10.1001/jamaophthalmol.2018.3347,known_pair,RW19101,broad,Cataract surgery and mortality. RW19101 and its follow-up identify 29075781 as the article replaced in place and 30352119 as the retraction and replacement notice.
+1263,22405533,ExpressionOfConcernIn,24499430,22405533,24499430,10.1186/1758-3284-4-4,10.1186/1741-7015-12-24,candidate_addition,,broad,Tonsillar tumor case report. The same notice also links to an oral dysplasia study.
+1289,26746850,ExpressionOfConcernIn,40782148,26746850,40782148,10.1007/s00404-015-4000-y,10.1007/s00404-025-08109-0,candidate_addition,,broad,Induction of labor.
+1343,24707344,ExpressionOfConcernIn,33414899,24707344,33414899,10.1155/2014/798957,10.1155/2020/3803527,known_pair,RW24952,broad,Ubiquinol and autism.
+1433,22731119,ExpressionOfConcernIn,24499430,22731119,24499430,,10.1186/1741-7015-12-24,candidate_addition,,broad,Oral dysplasia trial recruitment. Same notice as for PMID 22405533.
