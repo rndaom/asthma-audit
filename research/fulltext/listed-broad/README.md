@@ -34,11 +34,19 @@ Nine entries in this batch have already appeared in the broader first-version sc
 
 [Table 2 in the pediatric voice therapy study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11816249/) raises a different question. The reflux row shows a positive interval excluding zero but a test statistic and probability indicating no clear association. The abstract takes the latter position. We cannot determine which values are correct. This is a secondary question about therapy duration.
 
+## Files 3,601 to 4,800
+
+This batch covers 1,175 PMCIDs. Of 1,196 parsed files, 935 had tables and 214 contributed 6,287 comparisons. Four case reports were skipped. We checked 44 entries in nine papers. Ten discrepancies remained in eight papers, 32 entries had plausible explanations and two assumed the wrong test. None of these entries measures asthma directly. The nine PMID and DOI pairs matched PubMed, with no linked correction found on 29 December 2026. Five are version 2 files with identical table text in version 1. Those 11 flags repeat earlier checks.
+
+One paper accounts for 28 flags. [Tables 3 and 4 of the memory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10885780/) report coefficients and odds ratios for categorical variables. The screen expected the exponential of each coefficient. With sum-to-zero coding, the comparison instead uses the difference from a reference coefficient. For two categories the reference is the negative of the printed coefficient. For three it is the negative sum of the two free coefficients. All 28 comparisons can be reconciled within rounding. The [ledger](adjudications.csv) gives example coefficients. This establishes a possible explanation without identifying the settings used.
+
+[Table 1 of the anaesthesia trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9933028/) illustrates why we separate row types. Three continuous comparisons fit one-sided tests. The test for smoking fits a categorical calculation. The sex statistic and probability also fit a categorical test, though the counts do not reproduce the statistic. The duration of anaesthesia still has an unexplained probability. Separately, in Table 2 the two rows marked for Fisher’s exact test have probabilities consistent with each other’s counts. For agitation, 0/51 versus 8/50 gives a two-sided 0.00266 and the table shows 0.027. For active extubation, 0/51 versus 5/50 gives 0.02675 and the table shows 0.003. Both remain below 0.05. These two additional checks are outside the 44 flags.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 3600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 4800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
