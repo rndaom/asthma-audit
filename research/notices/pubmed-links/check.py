@@ -6,13 +6,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NOTICES = HERE.parent
 INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
-PAGES = 360
+PAGES = 720
 SOURCES = [
     'master_notices_audit.csv',
     'reconciliation/broad_only_part1_audit.csv',
     'extension/extension_dispositions.csv',
     'extension-next/extension_next_dispositions.csv',
     'broad-0250/broad_0250_dispositions.csv',
+    'broad-0300/broad_0300_dispositions.csv',
 ]
 
 
@@ -41,12 +42,17 @@ def main():
     withdrawn = {'RW' + r['rw_id']: r for r in
                  read(NOTICES.parent / 'discovery/withdrawn/complete/matches.csv')}
     pairs = {(r['original_pmid'], r['notice_pmid']) for r in withdrawn.values()}
+    actions = {}
     for r in links:
         key = r['pmid']
         target, notice = key, r['other_pmid']
         if not r['relation'].endswith('In'):
             target, notice = notice, target
         check((target, notice) == (r['target'], r['notice']), key)
+        kind = r['relation'].removesuffix('In').removesuffix('Of').removesuffix('For').removesuffix('From')
+        action = (kind, target, notice)
+        verdict = (r['history'], r['asthma_scope'])
+        check(actions.setdefault(action, verdict) == verdict, key)
         check(r['asthma_scope'] in {'direct', 'incidental', 'adjacent', 'broad'} and r['basis'], key)
         check(r['history'] in {'candidate_addition', 'known_pair', 'known_notice_new_link',
                                 'known_action_unkeyed'}, key)
@@ -66,6 +72,8 @@ def main():
                     'ExpressionOfConcern') else 'Retraction'), code)
             else:
                 check(earlier[code] in {target, notice} - {''}, code)
+    print('Identified notice PMIDs', len({n for _, _, n in actions if n}))
+    print('Distinct actions with both keys', sum(bool(t and n) for _, t, n in actions))
     print(PAGES, 'pages,', len(links), 'directed links,',
           len({r['target'] for r in links if r['target']}), 'identified targets')
     for field in ('relation', 'history', 'asthma_scope'):

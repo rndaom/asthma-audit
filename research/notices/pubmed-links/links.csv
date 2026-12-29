@@ -14,3 +14,24 @@ page,pmid,relation,other_pmid,target,notice,source_doi,ref_doi,history,prior,ast
 318,32716037,ExpressionOfConcernFor,28963374,28963374,32716037,10.1042/bsr-20170803_eoc,10.1042/bsr20170803,known_pair,RW27262|B250P2-012,adjacent,Rat COPD study also has a retraction on page 231. Count both actions once each.
 341,34433461,RetractionOf,29743070,29743070,34433461,10.1186/s12931-021-01816-7,10.1186/s12931-018-0788-x,known_pair,RW31864|B250P2-044,adjacent,COPD airway smooth muscle. No asthma signal in notice metadata.
 356,37114026,ExpressionOfConcernIn,40061082,37114026,40061082,10.1039/d3ra01826a,10.1039/d5ra90022k,candidate_addition,,broad,Recyclable magnetic catalyst. No asthma term in the available metadata.
+360,32395767,ExpressionOfConcernIn,32568382,32395767,32568382,10.1042/bsr20191370,10.1042/bsr-20191370_eoc,known_pair,RW23614,adjacent,Experimental allergic rhinitis in rats.
+370,36773191,ExpressionOfConcernIn,41331380,36773191,41331380,10.1007/s10787-023-01144-w,10.1007/s10787-025-02058-5,candidate_addition,,adjacent,Acute lung injury in mice and macrophage inflammation.
+392,36820943,ExpressionOfConcernIn,41345322,36820943,41345322,10.1007/s10787-023-01159-3,10.1007/s10787-025-02057-6,candidate_addition,,adjacent,Experimental pneumonitis and acute lung injury in mice.
+411,35360806,RetractionIn,36618143,35360806,36618143,10.4103/jfmpc.jfmpc_2071_21,10.4103/2249-4863.359352,known_pair,RW41886|B250-P3-024,broad,COVID-19 management. No current abstract or asthma focus evident in the title.
+440,26752722,ExpressionOfConcernIn,36630363,26752722,36630363,10.1371/journal.pone.0146686,10.1371/journal.pone.0279797,known_pair,RW44258,adjacent,Nasal hyperresponsiveness in experimental allergic rhinitis.
+480,33994890,ExpressionOfConcernIn,37275391,33994890,37275391,10.1177/15593258211013655,10.1177/15593258231175716,known_pair,RW47242,broad,"Ulcer study. The same notice is recorded in broad full-text review 145000, flag 161."
+514,40093725,ExpressionOfConcernIn,43230117,40093725,43230117,10.3389/fpubh.2025.1554006,10.3389/fpubh.2026.2077359,candidate_addition,,adjacent,"Occupational silica exposure, silicosis and lung cancer."
+540,33675046,ExpressionOfConcernIn,41738956,33675046,41738956,10.1111/eci.13537,10.1111/eci.70186,candidate_addition,,adjacent,COVID-19 reinfection. The subject headings include respiratory distress syndrome. No current abstract.
+540,35480274,ExpressionOfConcernIn,41868353,35480274,41868353,10.1039/d1ra05655g,10.1039/d6ra90028c,candidate_addition,,broad,Ractopamine detection.
+543,27135881,RetractionOf,18802477,18802477,27135881,10.1172/jci87742,10.1172/jci34378,known_pair,RW5494|IDX-145,direct,Allergic airway disease in mice. IDX-145 classifies the target as primary preclinical asthma research.
+545,31279225,ExpressionOfConcernIn,34702572,31279225,34702572,10.1016/j.intimp.2019.05.029,10.1016/j.intimp.2021.107946,known_pair,RW43444,adjacent,Airway inflammation in a cell study. The abstract does not specify asthma.
+555,34869929,ExpressionOfConcernIn,41395105,34869929,41395105,10.1016/j.heliyon.2021.e08414,10.1016/j.heliyon.2025.e44037,candidate_addition,,broad,Hospital administration in Iran.
+622,33832089,ExpressionOfConcernIn,41204616,33832089,41204616,10.1097/md.0000000000025269,10.1097/md.0000000000046330,candidate_addition,,adjacent,COPD taping trial protocol. The same notice PMID is linked to a different protocol on page 151.
+624,30610125,RetractionOf,24368768,24368768,30610125,10.1074/jbc.rx118.007042,10.1074/jbc.m113.536805,known_pair,RW19772|B300-P2-012,adjacent,COPD lung epithelial cell study.
+627,32915807,ExpressionOfConcernIn,41071756,32915807,41071756,10.1371/journal.pone.0235818,10.1371/journal.pone.0334271,candidate_addition,,adjacent,Pneumonia in children under five in Ethiopia.
+638,25780891,RetractionOf,24338261,24338261,25780891,,,known_pair,RW4787|B300-P1-005|B300-P1-008,broad,Membranous nephropathy per B300-P1-005. One announcement points to two papers.
+638,25780891,RetractionOf,24659127,24659127,25780891,,,known_pair,RW4786|B300-P1-006|B300-P1-008,broad,IgA nephropathy per B300-P1-006. Same announcement as for PMID 24338261.
+654,35794254,ExpressionOfConcernIn,36723796,35794254,36723796,10.1007/s13659-022-00347-y,10.1007/s13659-023-00370-7,known_pair,RW44061,broad,Astaxanthin review.
+694,32129458,ExpressionOfConcernIn,39373334,32129458,39373334,10.1042/bsr20192567,10.1042/bsr-2019-2567_eoc,candidate_addition,,adjacent,Smoke-related COPD.
+710,35411142,ExpressionOfConcernIn,39877589,35411142,39877589,10.2147/ijn.s357462,10.2147/ijn.s518089,candidate_addition,,broad,Antiviral vaccine study. No asthma focus evident in the metadata.
+719,34851973,ExpressionOfConcernIn,40627602,34851973,40627602,10.1371/journal.pone.0259659,10.1371/journal.pone.0327826,candidate_addition,,broad,Mask use among bank workers in Ethiopia.
