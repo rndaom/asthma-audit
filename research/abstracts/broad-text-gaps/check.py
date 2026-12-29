@@ -46,9 +46,10 @@ def main():
         '80490cef8852ce3ee406721c1e4df3732e0e261c07bc7661b30f0c48b899e424')
     print('No retained text by source', Counter(k.split(':')[0] for k in missing))
     pmcids = set(missing.values()) - {''}
+    assert len(pmcids) == sum(bool(k) for k in missing.values()) == 60093
     stages = defaultdict(set)
     matches = []
-    for scope, limit in [('broad', 200000), ('listed-broad', 24000)]:
+    for scope, limit in [('broad', 225000), ('listed-broad', 30000)]:
         flags = Counter()
         count = 0
         for row in islice(rows(FULL / scope / 'files.csv'), limit):
@@ -75,6 +76,14 @@ def main():
         matches.extend(found)
     for name, files in stages.items():
         print(name, sum(k in files for k in missing.values()), 'IDs,', len(files), 'PMCIDs')
+    pending = pmcids - stages['requested']
+    inventory = {r['pmcid']: bool(r['versions'])
+                 for r in rows(Path('research/discovery/pmc/versions.csv'))
+                 if r['pmcid'] in pending}
+    assert pending == inventory.keys()
+    listed = sum(inventory.values())
+    print('No request:', len(missing) - len(pmcids), 'without a PMCID,',
+          len(pending) - listed, 'without a listed version,', listed, 'listed')
     print('Entries', len(matches), Counter(r['verdict'] for r in matches))
     print('Relevance', Counter(r['asthma_relevance'] for r in matches))
     for r in matches:

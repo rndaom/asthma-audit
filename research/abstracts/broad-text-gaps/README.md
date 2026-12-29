@@ -1,26 +1,30 @@
 # Full-text checks for records without retained abstract text
 
-The [abstract search](../pubmed-recheck-overlap/README.md) retained text for 429,125 of the 509,346 identifiers found only in the broader search. Among the remaining **80,221 identifiers**, 11,291 already have an XML file parsed in the separate full-text screen. This overlap matters when deciding which sources still need checking.
+The [abstract search](../pubmed-recheck-overlap/README.md) retained text for 429,125 of the 509,346 identifiers found only in the broader search. Among the remaining **80,221 identifiers**, 12,595 already have an XML file parsed in the separate full-text screen. This overlap matters when deciding which sources still need checking.
 
 The 80,221 comprise 54,462 MED, 25,722 PMC, 32 PAT, three ETH, one CBA and one PPR records. The match below uses the archive identifier (PMCID). It does not infer an article match from a shared DOI.
 
 | Stage reached | Distinct identifiers |
 |---|---:|
-| At least one XML request | 11,607 |
-| At least one file parsed | 11,291 |
-| At least one table detected | 3,459 |
-| At least one numerical comparison | 583 |
-| At least one flagged entry | 14 |
+| At least one XML request | 12,938 |
+| At least one file parsed | 12,595 |
+| At least one table detected | 3,825 |
+| At least one numerical comparison | 627 |
+| At least one flagged entry | 17 |
 
-These are nested counts. The cutoffs are the first 200,000 [broader requests](../../fulltext/broad/files.csv) and 24,000 [additional file versions](../../fulltext/listed-broad/files.csv). Later retrievals can change the overlap. Missing text in the selected index fields says little about availability elsewhere. An XML file may contain a short notice or meeting abstract, and parsing a file does not establish that the entire paper has been reviewed.
+These are nested counts. Table counts exclude files skipped as case reports. The cutoffs are the first 225,000 [broader requests](../../fulltext/broad/files.csv) and 30,000 [additional file versions](../../fulltext/listed-broad/files.csv). Later retrievals can change the overlap. Missing text in the selected index fields says little about availability elsewhere. An XML file may contain a short notice or meeting abstract, and parsing a file does not establish that the entire paper has been reviewed.
 
-## What the 14 flagged records represent
+## Which records have no request yet?
 
-The [first-version reviews](../../fulltext/broad/reviewed.csv) and [additional reviews](../../fulltext/listed-broad/adjudications.csv) contain 59 flagged entries for these 14 PMCIDs. The archived decisions include 39 table discrepancies, 16 screening mismatches and four plausible explanations. None was classified as directly about asthma.
+Of the 67,283 identifiers outside these two request lists at the cutoffs, 20,128 have no PMCID in the index. A further 35,755 have a PMCID but no listed file version in the [28 December inventory](../../discovery/pmc/README.md). The remaining **11,400** have at least one listed version. The inventory is a snapshot. A listed file can fail to download, and a file absent from the list may still be available. These categories describe the two full-text screens only. The original 80,221 count stays unchanged.
 
-Compared with the earlier cutoffs of 175,000 and 15,600 files, another 1,370 identifiers have a parsed file. The four additional flags come from [three regression entries](../../fulltext/broad-review-185000/adjudications.csv) in PMC10426833 and [one percentage](../../fulltext/broad-review-195000/adjudications.csv) in PMC7502613. The 80,221 count concerns the abstract inventories and stays unchanged.
+## What the 17 flagged records represent
 
-The 16 screening mismatches in [PMC10273095, version 1](../../fulltext/broad-review-95000/README.md) refer to the same cells as 16 of the discrepancies in [version 2](../../fulltext/listed-broad/README.md#files-4801-to-6000). Both reviews identify a conflict between column headings and values. The first classified the automatic reading as a mismatch. The second counted the printed heading problem. The two sets of entries describe one table.
+The [first-version reviews](../../fulltext/broad/reviewed.csv) and [additional reviews](../../fulltext/listed-broad/adjudications.csv) contain 71 flagged entries for these 17 PMCIDs. The archived decisions include 43 table discrepancies, 16 screening mismatches, four plausible explanations and eight unresolved entries. None was classified as directly about asthma.
+
+Since the 200,000 and 24,000 cutoffs, another 1,304 identifiers have a parsed file and 44 more have a numerical comparison. The 12 additional review entries comprise [eight unresolved regression checks involving coefficient and standard error scales](../../fulltext/broad-review-200000/README.md) in PMC9444892, [one discrepancy](../../fulltext/broad-review-215000/adjudications.csv#L175) in PMC11664321 and [three discrepancies in one aggregate table](../../fulltext/listed-broad/adjudications.csv#L710) in PMC7705438 (LB-0709 through LB-0711).
+
+The 16 screening mismatches in [PMC10273095, version 1](../../fulltext/broad-review-95000/README.md) refer to the same cells as 16 of the discrepancies in [version 2](../../fulltext/listed-broad/README.md#files-4801-to-6000). Both reviews identify a conflict between column headings and values. The first classified the automatic reading as a mismatch. The second counted the printed heading problem. The [version comparison](../../fulltext/version-overlap/README.md) explains why the two sets of entries describe one table.
 
 Run `python3 -B research/abstracts/broad-text-gaps/check.py` from the repository root. The check reconstructs the missing set, verifies its digest, counts each PMCID once per stage and prints the review IDs and stored classifications for every flagged version.
 
