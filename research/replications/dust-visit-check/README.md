@@ -2,6 +2,8 @@
 
 In [Nakamura et al., Journal of Epidemiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/), the humidity comparison does not reproduce from the published summaries under either common two-sample t test. The abstract and main text also give slightly different numbers for the same association with asthma visits. Both versions place the entire confidence interval above one. These discrepancies do not reverse the reported direction.
 
+[Follow the estimates into later reviews](citations/README.md). Two reviews use numbers consistent with the original abstract. A separate review used adjusted estimates, and its four-day result reproduces from those values.
+
 ## The humidity comparison
 
 [Table 2, final row](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/#tbl02) compares 321 days without Asian dust (mean 67.49%, SD 13.3) and 47 days with dust (mean 67.2%, SD 8.4). A superscript b identifies a t test. The displayed probability is 0.56.
