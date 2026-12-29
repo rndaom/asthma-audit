@@ -8,7 +8,9 @@ The paper describes age-specific questionnaires. Both the [childhood and adolesc
 
 Let D be a child's change and m the mean. For every integer D, (D − 4)(D − 5) ≥ 0. Averaging and subtracting m² gives a variance of at least (m − 4)(5 − m) with the population divisor. The sample divisor increases the bound. Allowing the full rounding interval 4.485–4.495 gives an SD of at least √(0.485 × 0.515) = **0.49977**. Even the top of the printed SD interval, 0.275, falls short.
 
-This holds for any number of complete pairs. There is also a denominator check. With 56 children, 18.77 can come from a total of 1,051, but neither 23.26 nor 4.49 can come from an integer total rounded to two decimals. Among sample sizes from 2 to 56, only 35, 39, 43, 47 and 53 can give all three means together. None removes the SD bound. The Results give 23.3 ± 1.318 for visit two, compared with 23.26 ± 1.313 in Table 1, and repeat the same change.
+This holds for any number of complete pairs. There is also a denominator check. With 56 children, 18.77 can come from a total of 1,051, but neither 23.26 nor 4.49 can come from an integer total rounded to two decimals. Among sample sizes from 2 to 56, only 35, 39, 43, 47 and 53 can give all three means together. None removes the SD bound.
+
+Those five smaller samples also fail a separate check on the second visit. For n integer scores totaling S with sample SD s, the sum of squares S²/n + (n − 1)s² must be an integer. For example, at n = 53 the only total giving 23.26 is 1,233. With s between 1.3125 and 1.3135, the sum of squares lies between 28,774.27 and 28,774.42. None of the five sample sizes permits an integer sum of squares. This test uses the table's precision. The Results give 23.3 ± 1.318 for visit two, compared with 23.26 ± 1.313 in Table 1, and repeat the same change.
 
 Fractional scoring, imputation or a difference between separate group averages could change the interpretation. A standard error would also require a different label. The table specifies mean ± SD and the article does not supply a transformation or measure-specific pair counts.
 

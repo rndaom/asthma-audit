@@ -1,6 +1,7 @@
 """Check changes in Table 1 of Thangavel et al. using published aggregate values."""
+from fractions import Fraction
 from hashlib import sha256
-from math import sqrt
+from math import ceil, floor, sqrt
 from pathlib import Path
 import sys
 import xml.etree.ElementTree as ET
@@ -61,6 +62,12 @@ def main():
                 print(cents/100, "possible totals for 56", totals)
         common &= possible
     print("Common sample sizes compatible with all three ACT means", sorted(common))
+    for n in sorted(common):
+        total = round(Fraction(2326*n, 100))
+        lower, upper = [Fraction(total**2, n) + (n-1)*Fraction(x, 10000)**2
+                        for x in (13125, 13135)]
+        print("Visit 2, n", n, "integer sums of squares",
+              list(range(ceil(lower), floor(upper)+1)))
 
 
 if __name__ == "__main__":
