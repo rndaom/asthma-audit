@@ -12,6 +12,10 @@ Five focused screens of the direct search raised 484 questions. Combining repeat
 | [Signed estimates and intervals](signed/README.md) | 44 |
 | [Ratios, intervals and significance](significance/README.md) | 19 |
 
+The [context review](context-recheck/README.md) revisited 19 pairs excluded from the original significance screen, including [15 mentions in eight meta-analyses](context-recheck/meta.md). An adjacent P value can test variation among studies or a difference between groups. These follow-ups are separate from the 383 checks above.
+
+The [direct](direct-sign/README.md) and [broader](broad-sign/README.md) comparisons test how detached minus signs affect matches between abstracts. The [missing-text review](broad-text-gaps/README.md) checks full-text coverage and explains why a shared DOI alone cannot supply a missing abstract.
+
 The [first source review](../clinical/independent-checks/report.md) and [follow-up](../clinical/independent-extension/report.md) assigned one assessment to every record within each method.
 
 | Finding | Checks |

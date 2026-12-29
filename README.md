@@ -75,7 +75,9 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 | How far has the broader search progressed? | [Retrieval totals](research/fulltext/broad/summary.json) and [reviewed batches](research/fulltext/broad/reviewed.csv) |
 | Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) and [records 100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) |
 | Which abstract results were checked? | [Original interval checklist](research/intervals/queue.csv), [estimates recovered after text cleanup](research/abstracts/markup-recovery/README.md) and [broad-only text coverage](research/abstracts/pubmed-recheck-overlap/README.md) |
-| What if a notice lacks a PubMed identifier? | [Reference and correction checks](research/abstracts/pubmed-unkeyed/README.md) |
+| What does the P value next to an interval test? | [Abstract context](research/abstracts/context-recheck/README.md) and [meta-analysis figures and endpoints](research/abstracts/context-recheck/meta.md) |
+| What if a notice lacks a PubMed identifier? | [Reference checks](research/abstracts/pubmed-unkeyed/README.md), [Thorax](research/relations/thorax-16055613/README.md) and [European Respiratory Journal](research/relations/erj-corrections/README.md) |
+| Which records fell outside the abstract checks? | [Missing text and shared DOIs](research/abstracts/broad-text-gaps/README.md), [notice links outside the PubMed queues](research/abstracts/med-links/README.md) and [notice types](research/abstracts/med-links-review/README.md) |
 | What about manuscripts and later versions? | [First 830 additional paths](research/fulltext/direct-versions/README.md), [expanded inventory](research/fulltext/listed.md), [direct checks](research/fulltext/listed-direct/README.md) and [broader checks](research/fulltext/listed-broad/README.md) |
 | Which supplementary tables were checked? | [File listing status](research/supplements/article-status.csv), [spreadsheet inventory](research/supplements/objects.csv) and [review methods](research/supplements/README.md) |
 
