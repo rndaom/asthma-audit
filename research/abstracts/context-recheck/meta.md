@@ -48,3 +48,5 @@ The [abstract label checks](labels.md) examine negative estimates labeled as rat
 The [adult review of nebulized magnesium](nebulized.md) reproduces four forest plots and compares the admission outcome with the primary trial reports.
 
 The [pediatric review comparison](magnesium.md) traces two sets of risk ratios to arm totals and event counts in the trial reports.
+
+The [recurrence comparison](recurrence.md) checks a risk ratio that repeats the lower confidence limit against a later review's supplementary tables.
