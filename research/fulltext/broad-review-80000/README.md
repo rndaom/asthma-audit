@@ -1,0 +1,42 @@
+# Broad Full-Text Numerical Audit Review (Rows `80001..85000`: `64` Articles, `157` Items)
+
+Check date: `2026-12-28`
+Input: 1-based data rows `80001..85000` of [`../broad/files.csv`](../broad/files.csv) matched against [`../broad/candidates.csv`](../broad/candidates.csv), yielding **64** unique flagged documents and **157** exact candidates (**122** `flags` + **35** `pairs`).
+Deliverables: [`adjudications.csv`](adjudications.csv) (**157** rows, `BREV80000-001`..`BREV80000-157`, exact **25** columns matching `review-2500`–`broad-review-75000`; `64/64` S3 OA `.1` XMLs `sha256_verified = true`, plus `.2.xml` for `PMC9436165` and `PMC9933028`; exact `157/157` closure; zero patient-identifying data).
+
+## 1. Verdict Summary (`157` Items across `64` Articles)
+
+| Verdict | Items | Asthma Relevance Breakdown |
+| --- | ---: | --- |
+| `confirmed_numerical_or_table_error` | **105** | `50` `non_asthma_broad`, `47` `adjacent_respiratory_or_allergy`, `8` `incidental_mention` |
+| `parser_false_positive_column_or_unit_mismatch` | **42** | `18` `incidental_mention`, `13` `non_asthma_broad`, `11` `adjacent_respiratory_or_allergy` |
+| `benign_explanation_weighted_or_denominator_or_rounding` | **10** | `6` `adjacent_respiratory_or_allergy`, `4` `non_asthma_broad` |
+| `indeterminate_requires_raw_data_or_source` | **0** | `0` |
+| **Total** | **157** | Exact `157 / 157` closure (`122` `flags` + `35` `pairs`) |
+
+**Triage tier breakdown ([`../triage_broad.py`](../triage_broad.py), `157 / 157` exact closure):**
+- `tier1_title_abstract_keyword_table`: **`31`** (`19.7%`)
+- `tier2_body_high_signal`: **`57`** (`36.3%`)
+- `tier3_incidental_or_reference_only`: **`69`** (`43.9%`)
+
+**Cumulative `broad` context (`1..85,000`):** Across all `85,000` screened broad records (`947` flagged articles, `3,339` items; `T1 = 1,332`, `T2 = 944`, `T3 = 1,063`; `discrepancy = 1,898`, `explanation = 476`, `parser = 958`, `unresolved = 7`; `744` articles with confirmed discrepancies), **`3 / 947` (`0.32%`)** flagged documents are `direct_asthma` (`0` in this batch; `2` with confirmed discrepancies cumulatively: `PMC13297123.1` and `PMC11937007.1`).
+
+**Document relevance, version, and notice status (`64 / 64` articles):**
+- Unique documents by relevance: **`0`** `direct_asthma` (`0/64` mention asthma in title or abstract), `28` `adjacent_respiratory_or_allergy`, `26` `non_asthma_broad`, `10` `incidental_mention`. **49 / 64** documents carry at least one `confirmed_numerical_or_table_error` (`23` `adjacent_respiratory_or_allergy`, `20` `non_asthma_broad`, `6` `incidental_mention`).
+- `affects_conclusion`: **`yes_secondary_claim = 1`** (`BREV80000-053`, `PMC10480709.1`), `no = 133`, plus `23` qualified `no_*` labels (`no_descriptive_baseline_cell = 8`, `no_sign_flip_on_B_column = 7`, `no_direction_unchanged_p_lt_0_001 = 2`, and `6` single-item labels).
+- **PMC version inventory & notices (`64 / 64`):** **62 / 64** appear in [`../../discovery/pmc/versions.csv`](../../discovery/pmc/versions.csv) as **`versions = 1`** and are absent from [`../../discovery/pmc/current.csv`](../../discovery/pmc/current.csv). *(Sole `v1` in PMC discovery is not separate proof against unindexed publisher updates.)* **2 / 64** have `versions = 1|2` (`current = 2`), and their flagged cells persist unchanged in `.2.xml`: **`PMC9436165.1/.2`** (*BMC Pulm Med* 2022: `124/225 [59.56%]` vs `55.11%`) and **`PMC9933028.1/.2`** (`Anaesthesia time t = 0.1953, p = 0.6642`). **1 / 64** is **RETRACTED** in PubMed/Crossref: **`PMC9273349.1`** (`RetractionIn PMID:38125136`, `doi:10.1155/2023/9839703`, Crossref RW `59210`, `2023-12-13`).
+
+## 2. Standout Findings (Reporting Conflicts vs Reevaluation-Supported Conclusions)
+
+All interpretations report factual numerical conflicts without attributing intent and remain conditional where raw data or software output are absent:
+
+- **`PMC10480709.1`** (`7` confirmed, **`yes_secondary_claim = 1`**, `adjacent_respiratory_or_allergy`): Table III (`Multivariate regression model`) shows `OR != exp(beta)`, `(b/SE)^2 != Wald`, and all `5` 95% CIs strictly below `1.0` (`0.435..0.925`) beside positive `OR = 1.695..3.023`. In particular, `Tumor location (upper lobe)` (`BREV80000-053`: `β = 0.220, SE = 0.150, Wald = 2.239 [p = 0.135], (b/SE)^2 = 2.151 [p = 0.1425], 95% CI 0.513–0.825`) prints `P = 0.001` in Table III and is cited in both the Abstract (at `p < 0.05`) and Conclusion as a risk factor. For `Central lung cancer` (`BREV80000-055`), `(b/SE)^2 = 4.600` gives `p = 0.0320` (`< 0.05`), whereas printed `Wald = 3.169` gives `p = 0.0750` (`> 0.05`).
+- **`PMC11365148.1`** (`21 / 21` confirmed, `non_asthma_broad`, *BMC Musculoskelet Disord* 2024): All `12` Table 4 rows have `exp(beta) != OR` (e.g., `Smoking`: `exp(1.2818) = 3.603` vs `OR = 1.159`; `R10 vs waiter`: printed `p = 0.0494` vs `Wald p = 0.2312`), plus `3` Table 3 `t_pairs`: `t = 1.7, p = 0.0267` and `t = 1.5, p = 0.024` fall below even rounded 1-sided normal bounds, whereas `t = 1.4, p = 0.078` falls below two-sided bounds (`0.147–0.177`) and unrounded 1-sided (`0.081`) but is compatible with 1-sided rounding (`0.0735` at `t = 1.45`).
+- **`PMC12318335.1`** (`8 / 8` confirmed, `adjacent_respiratory_or_allergy`): Table 4 inverts the sign on `B` across all `8` rows (`exp(-B)` matches `OR` and CI on `7/8`, allowing rounding on `IL-6`: `exp(0.054) = 1.0555` vs `OR = 1.056`), and `ESR` adds a `10×` decimal shift (`B = -0.220` vs `+0.022`, `OR = 1.022`).
+- **`PMC12038698.1`** (`6 / 6` confirmed `t_pairs`, `non_asthma_broad`): All `6` printed `P`-values sit `0.0012..0.0016` below exact two-sided Student `t` (`df = 78`).
+- **`PMC8491264.1`** (`5 / 5` confirmed, `adjacent_respiratory_or_allergy`, *AJRCCM* 2021): Preschool wheeze endotype baseline table mismatches (`32/43 [75% vs 74.4%]`, `28/98 [30% vs 28.6%]`, `17/42 [41% vs 40.5%; two-step rounding possible]`, `13/27 [45% vs 48.1%]`, `1/42 [2.8% vs 2.4%]`).
+- **`PMC9273349.1`** (`3 / 3` confirmed `t_pairs`, **RETRACTED `PMID:38125136`**, `adjacent_respiratory_or_allergy`): `t = 0.354 → 0.723` vs `0.618`, `0.594 → 0.553` vs `0.529`, `0.259 → 0.796` vs `0.487`.
+- **Multi-version docs (`1|2`, both unchanged in `.2.xml`):** `PMC9436165.1/.2` (`124/225 [59.56%]` vs `55.11%`) and `PMC9933028.1/.2` (`1` confirmed `t = 0.1953, p = 0.6642`, plus `2` `chi2(1)` parser FPs [`Sex` `0.080/0.777` is internally consistent with `chi2(1)`, though counts `15/51 vs 14/50` give uncorrected `chi2(1) = 0.0246`] and `3` exact 1-sided `t` benign).
+- **Additional standout confirmed findings:** `PMC12341344.1` (`LOS >15y OR = 112.8 [116.28–1095.58]`, echoed in Abstract), `PMC12129832.1` (`2`: `OR = 211.32 [1.22–1.42]`, `1.6 [1.71–2.05] p = 0.3`), `PMC10636928.1` (`3`: `OR` vs `exp(beta)` beyond rounding), `PMC12226300.1` (`3` confirmed + `2` `chi2` parser FPs), `PMC12536535.1` (`2`: `P = 1.27` with `#####` overflow, `p = 1.26`), `PMC11871834.1` (`2`: `P = 1.136, 1.33`), `PMC13006243.1` (`P = -7.267` copied from `Z`), `PMC12560512.1` (`P = 1.076`), `PMC10183191.1` (`2`: `B = -4.07` vs `-0.407`), `PMC12988998.1` (`2`: `Asthma 4/93 [4.6%]`, `PPI 68/93 [71.1%]`), `PMC8745727.1` (`2`), `PMC9369358.1` (`2`), `PMC12300278.1` (`2`), `PMC12414456.1` (`50/80 [47.1%]`; header `50/106 = 47.17%` truncated), `PMC12961218.1` (`122/135 [53.7%]`; `53.7%` matches `122/227 = 53.74%`, intended denominator unverified), `PMC12728288.1` (`4/131 [13%]`), `PMC11595008.1` (`1/222 [5%]`), `PMC12990237.1` (`1.000 [0.000–0.000]`), `PMC12004721.1` (`1.194 [1.283–3.007]`), and `PMC10531654.1` (`3.651 [1.882–0.994]`).
+- **Parser false positives (`42`):** `PMC12155533.1` (`15`: swapped `"p-Value"` and `"F-Value"` headers in Table 5; `0.0001` printed as a floor on most rows, not exact on `R08` `F = 24.14 → p = 0.000231`), `PMC11603746.1` (`8`: Table 2 omits `coef` col shifting `HR.95 H` into `pvalue`), `PMC7830007.1` (`3`: DMR region `p` paired with summary `T`), `PMC8926499.1` (`3`: `F/M` splits), `PMC12152232.1` (`2`: Pearson `r` in `"t"` col), `PMC9933028.1/.2` (`2`: `chi2(1)`), `PMC12073906.1` (`2`: `chi2(1)`, `0.105/.746` internally consistent though counts `98/200 vs 95/200` give `0.090`), `PMC12226300.1` (`2`: `chi2(1)`), and `5` single-item cases (`PMC10587510`, `PMC11446020`, `PMC10730976`, `PMC9678159`, `PMC10231412`).
+- **Benign (`10`):** `PMC9933028.1/.2` (`3`: 1-sided `t`), `PMC12139613.1` (`2`), and `5` single-item cases (`PMC11355146`, `PMC10636462`, `PMC11317784`, `PMC12799444`, `PMC12540138`).
