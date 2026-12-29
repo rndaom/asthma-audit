@@ -67,3 +67,10 @@ page,pmid,relation,other_pmid,target,notice,source_doi,ref_doi,history,prior,ast
 1289,26746850,ExpressionOfConcernIn,40782148,26746850,40782148,10.1007/s00404-015-4000-y,10.1007/s00404-025-08109-0,candidate_addition,,broad,Induction of labor.
 1343,24707344,ExpressionOfConcernIn,33414899,24707344,33414899,10.1155/2014/798957,10.1155/2020/3803527,known_pair,RW24952,broad,Ubiquinol and autism.
 1433,22731119,ExpressionOfConcernIn,24499430,22731119,24499430,,10.1186/1741-7015-12-24,candidate_addition,,broad,Oral dysplasia trial recruitment. Same notice as for PMID 22405533.
+1443,21063536,RetractionIn,22470224,21063536,22470224,10.4103/0019-5154.70695,,known_pair,RW3587|B500-P1-023,broad,Nail disorders in older adults.
+1444,31170158,ExpressionOfConcernIn,31603893,31170158,31603893,10.1371/journal.pgen.1008180,10.1371/journal.pgen.1008436,known_pair,RW21405,broad,Multiple sclerosis study. The source has a separate ErratumIn link to 32271753.
+1532,24277352,ExpressionOfConcernIn,42374611,24277352,42374611,10.1002/tox.21926,10.1002/tox.70145,known_pair,RW71233,broad,Metal nanoparticle exposure study.
+1621,22389704,ExpressionOfConcernIn,36512524,22389704,36512524,10.1371/journal.pone.0032486,10.1371/journal.pone.0277633,known_pair,RW45702,adjacent,ICU pneumonia microbiota. The later CommentIn link to 42048310 is a separate relation.
+1635,24821138,ExpressionOfConcernIn,40392763,24821138,40392763,10.1371/journal.pone.0096825,10.1371/journal.pone.0324681,candidate_addition,,broad,Inflammation in mammalian cell lines. No respiratory or asthma focus evident in the available metadata.
+1724,23166699,ExpressionOfConcernIn,42555610,23166699,42555610,10.1371/journal.pone.0049530,10.1371/journal.pone.0355333,candidate_addition,,broad,Adipocyte differentiation.
+1748,22666668,ExpressionOfConcernIn,31433401,22666668,31433401,,10.4103/1947-2714.263674,known_pair,RW21098,broad,Regressive autism.

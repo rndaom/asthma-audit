@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NOTICES = HERE.parent
 INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
-PAGES = 1440
+PAGES = 1800
 SOURCES = [
     'master_notices_audit.csv',
     'reconciliation/broad_only_part1_audit.csv',
