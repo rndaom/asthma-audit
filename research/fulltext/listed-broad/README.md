@@ -98,11 +98,21 @@ Among 1,200 requests for 1,182 distinct PMCIDs, 1,187 parsed and 13 were skipped
 * In [Table 1 on winter depression](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609469/), row 7 changes the test heading from t to chi-square. All nine flagged pairs reproduce using the latter test with group sizes 76 and 77.
 * The [PDF of the cirrhosis study, printed page 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC9045869.2/PMC9045869.2.pdf#page=5) shows 1.002 in ordinary type twice in Table 2, as do both XML versions. Two-sided Fisher tests on the printed counts both give 1.00. Table 3 mentions Fisher and likelihood ratio tests. Table 2 has no key confirming whether the final 2 is a lost footnote marker. We retain both as unresolved.
 
+## Files 13,201 to 14,400
+
+Of 1,200 requests for 1,182 distinct PMCIDs, 1,180 parsed and 20 were skipped as case reports. Of 956 files with tables, 232 contributed 6,868 comparisons. The 54 flags across 11 papers include **18 discrepancies in nine papers**, 24 plausible explanations, 11 screening mismatches and one unresolved percentage. None of the flags measures asthma separately.
+
+* In [Table 2 on vaccination](https://pmc.ncbi.nlm.nih.gov/articles/PMC10560547/), all ten flagged comparisons fit a two-unit contrast. Coding levels as −1 and +1 would give exp(2B) for the odds ratio and double the standard error on the log scale, preserving B/SE. Each row in the [review](adjudications.csv) gives an example that reproduces the displayed coefficient, standard error, odds ratio, both limits and P after rounding. The paper identifies SAS 9.4. The actual settings remain unknown. See the [SAS example of effect coding](https://support.sas.com/documentation/cdl/en/statug/63033/HTML/default/statug_logistic_sect053.htm).
+* Of 21 flags in [the pediatric scoring study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11261574/), 13 fit rounding first to tenths and then to whole percentages. One more could reflect balancing percentages to sum to 100, although other columns sum to 101. Eight discrepancies remain. For example, the pulmonary row gives 117/217 (55%) while the Discussion gives 53.9%, consistent with the fraction.
+* The 12 flags in [PMC9111167](https://pmc.ncbi.nlm.nih.gov/articles/PMC9111167/) and [PMC9121533](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121533/) repeat rows in version 1, reviewed as [BREV160000-133 and BREV160000-189 through 199](../broad-review-160000/adjudications.csv). Ten compare standardized coefficients with intervals that include the corresponding unstandardized estimates. One interval runs backwards and one percentage disagrees with the counts.
+
+All 11 articles matched PubMed records. Three had linked comments. No linked corrections were identified in those records.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 13200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 14400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
