@@ -86,7 +86,7 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 | Which papers triggered a table check? | [Paper index](research/replications/direct-index/papers.md) and [downloadable table](research/replications/direct-index/papers.csv) |
 | What does a flag mean? | [Methods and limits](research/fulltext/README.md) and [direct review totals](research/fulltext/direct/reviewed.csv) |
 | How far has the broader search progressed? | [Retrieval totals](research/fulltext/broad/summary.json) and [reviewed batches](research/fulltext/broad/reviewed.csv) |
-| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) · [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) · [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) · [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) · [215,001–230,000](research/replications/broad-asthma-cells-215001-230000/README.md) |
+| Which flagged cells actually involve asthma? | [First 100,000 broad records](research/replications/broad-asthma-cells/README.md) · [100,001–170,000](research/replications/broad-asthma-cells-100001-170000/README.md) · [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) · [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) · [215,001–230,000](research/replications/broad-asthma-cells-215001-230000/README.md) · [230,001–245,000](research/replications/broad-asthma-cells-230001-245000/README.md) |
 | Which abstract results were checked? | [Original interval checklist](research/intervals/queue.csv), [estimates recovered after text cleanup](research/abstracts/markup-recovery/README.md) and [broad-only text coverage](research/abstracts/pubmed-recheck-overlap/README.md) |
 | What does the P value next to an interval test? | [Abstract context](research/abstracts/context-recheck/README.md) and [meta-analysis figures and endpoints](research/abstracts/context-recheck/meta.md) |
 | What if a notice lacks a PubMed identifier? | [Reference checks](research/abstracts/pubmed-unkeyed/README.md), [Thorax](research/relations/thorax-16055613/README.md) and [European Respiratory Journal](research/relations/erj-corrections/README.md) |
@@ -96,9 +96,9 @@ The [pediatric inhaler comparison](research/clinical/inhalers-check.md) gives an
 
 The first direct pass raised 1,093 flags in 399 papers. Source checks classified 554 as numerical or table discrepancies, 231 as having plausible explanations and 268 as misread tables. The initial review left 40 unresolved. The 554 discrepancies appeared in 303 papers, including the 187 directly related to asthma. One table can trigger several checks.
 
-Through 230,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 9,155 flags in 2,814 articles. Of these flags, 5,472 were numerical or table discrepancies in 2,290 articles, 1,165 had plausible explanations, 2,455 were parsing errors and 63 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
+Through 245,000 retrieval attempts, the [broader review ledger](research/fulltext/broad/reviewed.csv) records 9,494 flags in 2,964 articles. Of these flags, 5,710 were numerical or table discrepancies in 2,418 articles, 1,214 had plausible explanations, 2,506 were parsing errors and 64 remained unresolved. These are counts from selected tables across many topics. They cannot be used to estimate an error rate in asthma studies.
 
-**Asthma variables account for 45 flagged cells in 40 papers.** Of those, 31 cells in 28 papers had discrepancies, six had plausible explanations and eight were parsing errors. Only one flagged regression used asthma as the outcome.
+**Asthma variables account for 48 flagged cells in 41 papers.** Of those, 31 cells in 28 papers had discrepancies, six had plausible explanations and 11 were parsing errors. Only one flagged regression used asthma as the outcome.
 
 | Retrieval attempts | All flags | Cells reporting asthma separately | Discrepancies | Plausible explanations | Parsing errors |
 |---|---:|---:|---:|---:|---:|
@@ -107,8 +107,11 @@ Through 230,000 retrieval attempts, the [broader review ledger](research/fulltex
 | [170,001–200,000](research/replications/broad-asthma-cells-170001-200000/README.md) | 986 | 6 | 2 | 2 | 2 |
 | [200,001–215,000](research/replications/broad-asthma-cells-200001-215000/README.md) | 671 | 5 | 4 | 1 | 0 |
 | [215,001–230,000](research/replications/broad-asthma-cells-215001-230000/README.md) | 509 | 1 | 1 | 0 | 0 |
+| [230,001–245,000](research/replications/broad-asthma-cells-230001-245000/README.md) | 339 | 3 | 0 | 0 | 3 |
 
-The latest 15,000 attempts yielded one standalone asthma flag. A [baseline comparison](research/fulltext/broad-review-215000/README.md#asthma-and-the-version-overlap) gives 4/28 as 15% (calculated 14.29%). The [same entry in version 2](research/fulltext/version-overlap/README.md) counts once across versions.
+The latest three flags come from one [occupational study](research/fulltext/broad-review-240000/README.md#asthma-and-respiratory-outcomes). The table uses a slash to separate “no” and “yes” counts. For example, 106/8 means eight of 114 respondents reported diagnosed asthma, matching the printed 7%.
+
+Attempts 215,001–230,000 yielded one standalone asthma flag. A [baseline comparison](research/fulltext/broad-review-215000/README.md#asthma-and-the-version-overlap) gives 4/28 as 15% (calculated 14.29%). The [same entry in version 2](research/fulltext/version-overlap/README.md) counts once across versions.
 
 In the [maternal age comparison](research/fulltext/broad-review-200000/README.md#clinical-asthma-variables), 10/29 gives 34.48% versus 15.9% printed. The other group had 29/154 (18.83%). Using the count instead of the printed percentage reverses which group has the higher observed proportion. The counts give a two-sided Fisher P of 0.0814, consistent with the reported 0.08.
 
