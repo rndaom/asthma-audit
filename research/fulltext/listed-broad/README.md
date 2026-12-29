@@ -445,11 +445,23 @@ Rows 30–32 in that table present a different problem. The first column gives 9
 
 Eleven files carried manuscript identifiers and matched PubMed by PMID. One had a linked comment and none had a linked correction or retraction in the records checked. For [PMID 19952152](https://pubmed.ncbi.nlm.nih.gov/19952152/), the manuscript gives DOI 10.1176/appi.ps.60.12.1618 and PubMed gives 10.1176/ps.2009.60.12.1618 for the same PMCID. The conference collection had no PMID in the file. The checks there cover only Tables 25, 63 and 79.
 
+## Files 43,201 to 44,400
+
+All 1,200 requests across 1,197 PMCIDs returned files that parsed. Of 915 files with tables, 183 contributed 4,877 comparisons. We checked 39 flags in 12 files. There were **21 discrepancies in eight files**, 14 plausible explanations and four screening mismatches.
+
+**When the percentage came first.** In [Table 7 of the pleurisy review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5461868/#CD001876-tbl-0008), the last row gives 11/34 (33.3%) and 14/36 (39.4%). Division gives 32.35% and 38.89%. Footnote 3 says the results were extrapolated from percentages. Multiplying 33.3% by 34 and 39.4% by 36 gives 11.322 and 14.184, which round to the printed counts. Treating these as counts reported directly could change a recalculation.
+
+In [Table 6 of the same review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5461868/#CD001876-tbl-0007), XML row 9 gives 25/99 (30.3%) and 42/98 (56.1%). The fractions give 25.25% and 42.86%. Applying the printed percentages to those denominators gives counts near 30 and 55. Rounding in either direction cannot explain the discrepancies. The adjacent rows reproduce their percentages.
+
+**Five flags can share one explanation.** The screen assumes two-sided tests. In [Table 2 of the moderation analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4169880/#T2), all six t and P pairs fit one-sided Student tests with 16 degrees of freedom after rounding. For example, |t| = 1.54 gives P = 0.07155 for one tail and 0.14310 for two. In the adjacent comparison, |t| = 1.473 would display as 1.5 and give one-tailed P = 0.080. This checks only the t and P columns. The same row shows a difference of −0.09 and a standard error of 0.09, giving a ratio of −1.00. Even allowing half a last digit in each, the magnitude cannot exceed 0.095/0.085 = 1.118. The table does not establish the actual degrees of freedom or the choice of tails.
+
+All 12 files matched PubMed. One record links to a comment and the pleurisy review updates [an earlier review](https://pubmed.ncbi.nlm.nih.gov/17943759/). None had a linked correction or retraction in the records checked. Eleven carried manuscript identifiers.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 43200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 44400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
