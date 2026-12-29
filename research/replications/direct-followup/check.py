@@ -4,7 +4,7 @@ import csv
 from decimal import Decimal
 from hashlib import sha256
 from io import StringIO
-from math import comb, erfc, exp, prod, sqrt
+from math import comb, erfc, exp, log, prod, sqrt
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
@@ -43,6 +43,12 @@ def source_row(path, row):
     tr = table.findall(".//tr")[int(row["row_num"])-1]
     cell = tr[int(row["col_num"])-1]
     text = " ".join("".join(cell.itertext()).split())
+    if row["rule"].startswith("ci_"):
+        if len(re.findall(r"\d*\.?\d+", text)) < 3:
+            text += " " + " ".join("".join(tr[int(row["col_num"])].itertext()).split())
+        raw_numbers = re.findall(r"\d*\.?\d+", text)
+        require(list(map(Decimal, raw_numbers[:3])) ==
+                [abs(Decimal(s)) for s in row["flagged_numbers"].split("|")], key+" interval")
     require(text, row["review_id"])
     return text
 
@@ -57,8 +63,21 @@ def compute(row):
         x, lo, hi = map(Decimal, (a, b, c))
         require(lo > hi or not lo <= x <= hi, row["review_id"])
         gap = max(min(lo, hi)-x, x-max(lo, hi), 0)
-        return f"{a} [{b}, {c}] sorted gap {gap}"
+        return f"estimate {a} [{b}, {c}] sorted gap {gap}"
     return f"{a}/{b} printed {c}% gives {pct(a, b)}"
+
+
+def diagnose(i, row, cells):
+    tokens = re.findall(r"\d*\.?\d+", cells)[:3]
+    x, lo, hi = map(Decimal, row["flagged_numbers"].split("|"))
+    require([abs(x), abs(lo), abs(hi)] == list(map(Decimal, tokens)), row["pmcid"])
+    dx, dl, dh = (Decimal("0.5").scaleb(Decimal(t).as_tuple().exponent) for t in tokens)
+    require(max(lo-dl, x-dx) > min(hi+dh, x+dx), row["pmcid"]+" rounding overlap")
+    x, lo, hi = map(float, (x, lo, hi))
+    if i in {18, 22, 30, 45, 52, 53, 55, 67, 68, 76, 77}:
+        return f"midpoint {(lo+hi)/2:.6g}, reflected limits {2*x-hi:.6g}, {2*x-lo:.6g}"
+    require(min(x, lo, hi) > 0, row["pmcid"])
+    return f"log-scale center {sqrt(lo*hi):.6g}, reflected limits {x*x/hi:.6g}, {x*x/lo:.6g}"
 
 
 def compare(label, totals, counts):
@@ -78,11 +97,11 @@ def compare(label, totals, counts):
 
     obs = ways(counts)
     exact = sum(w for w in map(ways, possibilities) if w <= obs)/comb(sum(totals), k)
-    print(label, totals, counts, f"Pearson {pearson:.6f} exact {exact:.6f}", end="")
+    print(label, totals, counts, f"Pearson {pearson:.6g} exact {exact:.6g}", end="")
     if len(totals) == 2:
         delta = max(0, abs(counts[0]-p*totals[0])-0.5)
         yates = erfc(delta*sqrt(sum(1/n for n in totals)/(2*p*(1-p))))
-        print(f" continuity correction {yates:.6f}", end="")
+        print(f" continuity correction {yates:.6g}", end="")
     print()
 
 
@@ -93,6 +112,25 @@ def sensitivity():
     for n in (139, 150):
         for counts in ([52, 28], [84, 34]):
             compare("PMC7559596 baseline then follow-up", [n, 78], counts)
+
+
+def contrast(label, a, n, b, m):
+    ratio = (a/(n-a))/(b/(m-b))
+    se = sqrt(sum(1/x for x in (a, n-a, b, m-b)))
+    print(label, "crude OR and 95% Wald limits", *(round(v, 5) for v in
+          (ratio, ratio*exp(-1.96*se), ratio*exp(1.96*se))))
+    compare(label, [n, m], [a, b])
+
+
+def later(n):
+    if n >= 35:
+        contrast("PMC13067144 yes and no", 7, 42, 121, 361)
+        compare("PMC13067144 percentage scenario", [42, 361], [7, 247])
+        compare("PMC13842024", [102, 64], [23, 6])
+        compare("PMC10294341", [46, 631], [18, 299])
+        print("PMC13404525 log ORs", log(.92), log(3.74))
+        print("PMC12124554 OR from B", exp(.729))
+        print("PMC10297620 IRR and Wald P from B, SE", exp(.273), erfc(.273/.09/sqrt(2)))
 
 
 def main():
@@ -130,6 +168,8 @@ def main():
             require(cells == paper["source_cells"], key+" "+cells)
         paper["alternative_percentages"] = " ".join(pct(*s.split("/")) for s in paper["test_fractions"].split())
         paper["source"] = rows[0]["source_xml_url"]
+        if rows[0]["rule"].startswith("ci_"):
+            print(key, "conditional symmetry", diagnose(i, rows[0], paper["source_cells"]))
         require(all(paper[k] for k in ("context", "assessment", "implication_and_limit", "notice")), key)
     out = StringIO()
     writer = csv.DictWriter(out, fieldnames=list(results[0]), lineterminator="\n")
@@ -140,6 +180,7 @@ def main():
     require(out.getvalue().encode() == path.read_bytes(), "Calculated fields differ")
     print(len(results), "papers,", len(results)+15, "discrepancies")
     sensitivity()
+    later(len(results))
 
 
 if __name__ == "__main__":

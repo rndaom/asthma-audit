@@ -2,7 +2,7 @@
 
 [Paper-by-paper findings](papers.csv) · [Fixed queue](queue.csv) · [Original index](https://github.com/rndaom/asthma-audit/tree/05606c68a085120e06a4fbd26d923c6f8fb6fb0a/research/replications/direct-index)
 
-The first 15 papers account for 30 discrepancies. All had a frozen conclusion-impact label of “no”. Two comparisons warrant a closer look. Neither check establishes a change in a clinical outcome.
+This review covers **35 papers and 50 discrepancies**. All had a frozen conclusion-impact label of “no”. Some individual comparisons deserve qualification. The checks below do not establish a change in a clinical outcome.
 
 ## Adherence in adolescents
 
@@ -32,16 +32,31 @@ The table compares follow-up with 34/78 controls and gives P=.03. Holding both e
 
 The baseline continuity-corrected comparison with 28/78 gives .9402 at 139, matching .94. At follow-up, .02457 rounds directly to .02, or to .03 after first rounding to .025. That is a possible reporting path. It does not identify the test. The larger denominator assumes no extra qualifying participants among the additional 11. Only the binary between-group comparison is tested here. Paired score changes and adjusted estimates require other data.
 
+## Hospitalization counts and group totals
+
+[Table 1 in the Shenzhen asthma study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13067144/) labels the hospitalization row Y/N. The two groups have 42 and 361 participants. Reading both cells as yes and no counts accounts for every participant.
+
+| Group | Yes / no | Yes as a share of the group | Printed |
+|---|---:|---:|---:|
+| Thunderstorm-associated asthma | 7 / 35 | 16.7% | 16.7% |
+| General asthma | 121 / 240 | 33.5% | 68.4% |
+
+The chest CT row uses the same convention. A continuity-corrected comparison of 7/42 and 121/361 gives P=.04084, matching .041. A 68.4% share would require 247/361 and give P below .001. The abstract, Results and Discussion repeat 68.4%. The same percentage fits the separate antibiotics row exactly at the displayed precision (247 yes, 114 no). A transfer between rows is possible. The counts and P value support a smaller difference in the same direction. The source records would be needed to settle the numerator.
+
+[One citing review](https://doi.org/10.1007/s12016-026-09194-y) appeared in Europe PMC. Its abstract gives no matching admission comparison. Full-text reuse remains unknown.
+
 ## Later uses and limits
 
 On 29 December 2026 UTC, Europe PMC listed six citations for [the adherence paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36043978/citations?format=json) and four for [the rehabilitation paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33059650/citations?format=json). Citation passages in five accessible articles for the first paper (PMC13714473, PMC12391683, PMC12293435, PMC12176870, PMC10525469) and two for the second (PMC11084422, PMC9843883) showed no clear reuse of these disputed comparisons. Three records lacked linked full text in this check. Citation coverage and indexing can change.
+
+The [queue](queue.csv) gives the row numbers used here. In a targeted search for later uses, we checked available citing abstracts for rows 8–10, 13, 16, 19, 22, 33 and 35. Searches for distinctive numbers and descriptions did not establish reuse of the disputed comparisons. Some citing articles lack an abstract or accessible text. The search cannot rule out reuse of rounded or reformatted values.
 
 ## Scope and reproduction
 
 The queue takes nonempty `followup_gap` rows from the pinned index. Four papers under separate review were excluded (PMC13646851, PMC8169780, PMC7764376, PMC5673723). The 15 double entries come first, followed by 80 single entries in index order. The queue fixes the original selection even if the index is later updated.
 
-The CSV keeps one row per paper. T, R and C count XML tables, rows and cells from one, including headings. Values in `calculation` use the frozen numerical inputs. Check `source_cells` for actual precision and the assessment for denominator conventions. Test fractions are conditional alternatives or cross-checks. Neither the index nor the source decisions change.
+The CSV keeps one row per paper. T, R and C count XML tables, rows and cells from one, including headings. Values in `calculation` use the frozen numerical inputs. Check `source_cells` for actual precision and the assessment for denominator conventions. Test fractions are conditional alternatives or cross-checks. For intervals, the sorted gap is the distance of the point from the interval after ordering its endpoints. A zero gap can still accompany reversed limits. The script tests whether half a unit of rounding on each number can restore lower ≤ estimate ≤ upper in the printed order, using the signs in the original review. A missing decimal or sign would be a separate explanation. It prints the arithmetic center for coefficients and the geometric center for ratios. It also reflects each endpoint about the point estimate on the corresponding scale. These are symmetry checks. The original values remain unresolved unless another source supplies them. Profile intervals and other asymmetric methods need not satisfy them. The original index and decisions remain unchanged.
 
-Run `python3 research/replications/direct-followup/check.py` from the repository root with Python 3.9 or later. It checks the queue, IDs and calculations offline. The exact tests sum tables with the same margins and probability no greater than observed. Use `--write` to refresh calculated fields or `--check-xml` to compare the cached version 1 XML digests and source cells. Interpretations require reading the linked papers.
+Run `python3 research/replications/direct-followup/check.py` from the repository root with Python 3.9 or later. It checks the queue, IDs and calculations offline. Odds ratio checks use unadjusted two-by-two counts with log Wald limits unless otherwise specified. The exact tests sum tables with the same margins and probability no greater than observed. Use `--write` to refresh calculated fields or `--check-xml` to compare the cached version 1 XML digests and source cells. Interpretations require reading the linked papers.
 
-The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. No linked correction surfaced in this batch. This check cannot exclude unlinked changes.
+We also matched selected entries to the published PDFs for queue rows 5, 11, 16, 19, 22, 33, 35. The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. No linked correction surfaced in this batch. This check cannot exclude unlinked changes.
