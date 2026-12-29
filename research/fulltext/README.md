@@ -21,6 +21,8 @@ The files table preserves each response date, article hash for readable response
 
 Positions count from one in the XML. The individual methods describe merged cells and exclusions. Printed numbers are retained for interpreting the tests, without article text, patient records or identifying variables. Some rules use the displayed precision during comparison even though the numeric export drops trailing zeros. Retrieve the same XML version and verify its hash to inspect exact formatting. Overlapping results with the [first t screen](../../data/tables/checks.csv) must not be counted twice.
 
+The [Nagasaki study follow-up](../replications/dust-visit-check/README.md) resolves the direct screen’s failed t-column check and examines 176 estimates under multirow headings. These additional checks are separate from the frozen screen totals.
+
 ## Reproduction
 
 From the project root, run `python -B -m unittest discover -s research/fulltext`. Use `python -B research/fulltext/collect.py direct --limit 2500` for the first 2,500 documents on a fresh checkout. The limit counts new requests, so omit it to finish or resume. Then run `python -B research/fulltext/export.py direct --upto 2500` for the corresponding snapshot. Omit the export cutoff to include all completed entries. To extend to the broad index, substitute `broad --last 0725` for `direct` in both commands, using the final fully indexed segment available.
