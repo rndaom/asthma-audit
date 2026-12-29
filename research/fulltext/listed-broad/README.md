@@ -42,11 +42,19 @@ One paper accounts for 28 flags. [Tables 3 and 4 of the memory study](https://pm
 
 [Table 1 of the anaesthesia trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9933028/) illustrates why we separate row types. Three continuous comparisons fit one-sided tests. The test for smoking fits a categorical calculation. The sex statistic and probability also fit a categorical test, though the counts do not reproduce the statistic. The duration of anaesthesia still has an unexplained probability. Separately, in Table 2 the two rows marked for Fisher’s exact test have probabilities consistent with each other’s counts. For agitation, 0/51 versus 8/50 gives a two-sided 0.00266 and the table shows 0.027. For active extubation, 0/51 versus 5/50 gives 0.02675 and the table shows 0.003. Both remain below 0.05. These two additional checks are outside the 44 flags.
 
+## Files 4,801 to 6,000
+
+The next 1,200 requests covered 1,179 PMCIDs. Nine case reports were skipped. Of the 1,191 files parsed, 952 had tables and 242 contributed 6,438 comparisons. We checked 39 entries in 15 papers. Thirty entries in ten papers contain discrepancies, six are splits between two groups read as fractions, one fits a different scale and precision, and two are unresolved because truncation could explain them. None of these flagged cells measures asthma directly. All 15 PMID and DOI pairs matched PubMed with no linked correction found on 29 December 2026. Four version 2 files account for 19 flags also present in version 1. The database lists version 1 as current for PMC9339003.
+
+Sixteen entries come from [Table 1 of the autonomic function study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10273095/). The columns labelled as probabilities contain negative numbers. With the two headings exchanged, all pairs fit a two-sided approximation to the Spearman test at 20 observations after allowing for rounding. For example, the right palmar pair in controls gives 0.338 at 20 observations and 0.161 at 40. The paper describes 40 controls. The control values also appear in two blocks labelled NONPCS. Swapping the headings alone leaves the group assignments unresolved. The [earlier review](../broad-review-95000/adjudications.csv) classified the same issue as a reading error in version 1 at BREV95000-027 through 042. Here we count the printed header conflict once per flagged cell. These are repeated observations of one table.
+
+[Table 4 of the aortic dissection paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12222541/) and the Results both give an odds ratio of 1.70 with limits of 1.00 and 1.01 for iliofemoral malperfusion. The upper limit is below the estimate. This concerns a secondary predictor. The study's main comparison concerns age.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 4800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 6000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
