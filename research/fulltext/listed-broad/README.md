@@ -407,11 +407,25 @@ The 1,200 requests covered 1,195 PMCIDs. The screen skipped one case report and 
 
 PubMed matched 14 papers and indexed the version 3 DOI for the admission study. Two papers had linked comments and none of the 14 had a linked correction or retraction. [One conference file](https://pmc.ncbi.nlm.nih.gov/articles/PMC7419733/#t0065) had no PMID in the XML. Its notice status remains unverified. Twelve of the 16 files carried manuscript identifiers.
 
+## Files 39,601 to 40,800
+
+The 1,200 requests covered 1,198 PMCIDs and all 1,200 files parsed. Of the 908 files with tables, 200 contributed 4,803 comparisons. The review found **20 discrepancies in 12 papers** and three plausible explanations among 23 flags in 14 papers.
+
+**The asthma row helps check the direction of a risk ratio.** In [Table 1 of a commentary](https://pmc.ncbi.nlm.nih.gov/articles/PMC4706357/#T1), one of 17 cases with asthma and 14 of the remaining 188 cases were fatal. The ratio (1/17)/(14/188) gives 0.790 with a 95% log-Wald interval of 0.110 to 5.648. This reproduces the printed 0.79 (0.11 to 5.65). It describes the cases in this table.
+
+The flag in that paper concerns a different row. Rounding 115/123 first to 93.5% and then to 94% reproduces the printed percentage. A separate unflagged entry in row 10 gives 2/5 as 29%. The other denominators in the row give 43 − 36 = 7. Using 2/7 would reproduce 29% and give a risk ratio of (2/17)/(5/26) = 0.612 with limits 0.134 to 2.802, consistent with the printed 0.61 (0.13 to 2.80). This agreement cannot establish the intended denominator.
+
+**Two intervals exclude one despite large P values.** In [Table 4a](https://pmc.ncbi.nlm.nih.gov/articles/PMC4105984/#T4), the adjusted odds ratios 7.61 (3.74 to 15.49) and 5.79 (3.07 to 10.89) appear with P = 0.45 and 0.77. Both would give two-sided P below 0.0001 if the limits and tests came from the same log-Wald comparisons.
+
+**A repeated count conflicts with the total.** In [Table 1, row 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC4143378/#T1), the five counts sum to 732 against a total of 712. The last two entries both give 74. Replacing the last one with 54 would balance the total and reproduce 7.58%. The original counts remain uncertain.
+
+All 14 files carried manuscript identifiers and matched PubMed. Four records had linked comments and one was a comment on another article. None had a linked correction or retraction in the records checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 39600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 40800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
