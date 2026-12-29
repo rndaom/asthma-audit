@@ -52,11 +52,22 @@ The next 600 files contributed seven discrepancies in six manuscripts. Two came 
 
 The [influenza cohort, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7612747/) reports 30.1% next to 8 of 26. The counts yield 30.77% and reproduce the reported odds ratio and Fisher test. This discrepancy concerns a descriptive percentage.
 
-Across 2,400 files (2,374 distinct PMCIDs), 476 files contributed 10,834 comparisons. All 39 flags in 25 manuscripts have review rows. Some filenames represent different versions of the same article.
+## Versions 2,401–3,600
+
+These 1,200 additional files produced 22 flags in 11 manuscripts. Fourteen entries were internally inconsistent, three can be explained by rounding in two stages, and five came from a change of heading within [Table 3 of the adolescent study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586550/). The five numbers are adjusted odds ratios.
+
+Several denominator choices can be tested using the published tables.
+
+- In [the Colorado study, Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6943943/), reliever use of 1,240/2,687 is 46.148%. Rounding twice can give the printed 46.2%. Separately, the three asthma control categories total 540 observations and the percentages fit 540, although the table lists 543. Three scores may have lacked classifications.
+- [The preterm infant study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5860938/), gives 9%, 7% and 4% for multiple gestation. Dividing each count by all 70 infants reproduces those percentages. The denominators beside the counts yield about 21%, 23% and 15% within the three groups.
+- [The emergency care study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5117360/), prints `P=084` for nebulizer use by emergency department preference. Assuming two exhaustive subgroups, 115 valid responses and ordinary rounding, the printed percentages imply 38/38 and 71/77. A one-sided Fisher test gives 0.08426, consistent with a missing decimal. A two-sided test gives 0.17574. The test choice is unconfirmed. Neither calculation crosses 0.05.
+
+Across 3,600 files (3,573 distinct PMCIDs), 716 files contributed 16,475 comparisons. All 61 flags in 36 manuscripts have review rows. Some filenames represent different versions of the same article.
 
 ```sh
+python3 -B research/fulltext/listed-direct/additional_counts.py
 python3 -B research/fulltext/listed-direct/denominators.py
 python3 -B research/fulltext/listed-direct/emergency_checks.py
 python -B research/fulltext/listed.py direct verify
-python -B research/fulltext/verify_reviews.py listed-direct 0 2400 listed-direct
+python -B research/fulltext/verify_reviews.py listed-direct 0 3600 listed-direct
 ```
