@@ -1,0 +1,5 @@
+candidate_id,source_row,trial_pmid,pubmed_reference,candidate_notice_doi,publisher_response,notice_content
+CT-064,268,16264042,Eur Respir J. 2005 Dec;26(6):1191,10.1183/09031936.05.50028305,403 retained,unverified
+CT-064,269,16264042,Eur Respir J. 2011 Aug;38(2):491,10.1183/09031936.60028305,403 reported only,unverified
+CT-072,333,17107988,Eur Respir J. 2007 Jun;29(6):1286,10.1183/09031936.50095906,403 reported only,unverified
+CT-072,334,17107988,Eur Respir J. 2008 Sep;32(3):822,10.1183/09031936.60095906,403 reported only,unverified
