@@ -49,7 +49,7 @@ def verify(scope, start, stop, folder):
             raise ValueError(f'{label} needs a verified source or explicit limitation')
         status[r['verdict']]+=1
     if actual!=expected:
-        raise ValueError((list((actual-expected).items())[:3],list((expected-actual).items())[:3]))
+        raise ValueError('Candidate mismatch at ' + str([k[:-1] for k in (actual-expected) | (expected-actual)][:3]))
     print(scope,start+1,stop,len(ids),'flags',len({k[:2] for k in expected}),'documents',dict(status))
 
 

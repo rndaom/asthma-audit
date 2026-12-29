@@ -1,4 +1,4 @@
-"""Validate each archived file result and export reproducible, numeric-only tables."""
+"""Validate each archived file result and export reproducible tables."""
 from collections import Counter
 import argparse
 import csv
@@ -19,6 +19,11 @@ RULES = {
 HEADER = ('pmcid version shard utc sha256 status attempts tables mentions '
           'aggregate_counts intervals regression scales t_pairs flags t_flags errors article_type').split()
 DETAIL = 'pmcid version table row col method rule numbers qualifier'.split()
+
+
+def withhold(pmcid, rule):
+    # The table label was mistaken for a probability. Omit nonaggregate values.
+    return pmcid == 'PMC6600355' and rule == 'p_range'
 
 
 def check(r):
@@ -94,8 +99,9 @@ def export_rows(scope, upto, out, actual, expected):
                                  len(evidence),matches,'|'.join(k+'='+v for k,v in sorted(errors.items())),
                                  r.get('article_type','')])
             for f in evidence:
+                numbers = '[withheld]' if withhold(r['pmcid'], f['rule']) else '|'.join(map(str,f['numbers']))
                 detail.writerow(key+[f['table'],f['row'],f['col'],f['method'],f['rule'],
-                                     '|'.join(map(str,f['numbers'])),f.get('detail','')])
+                                     numbers,f.get('detail','')])
             for i,a,b,d,t,p,limit,bad in pairs:
                 if bad:
                     detail.writerow(key+[i,a,b,'t_pairs','two_sided_bound','|'.join([t,p,limit]),d])

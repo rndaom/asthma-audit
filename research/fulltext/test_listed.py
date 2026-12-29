@@ -27,6 +27,18 @@ class VersionCoverage(unittest.TestCase):
         self.file = dict(RECORD, version=319, part=0, date='2026-12-29T02:30:00+00:00')
         self.expected = [('PMC101',0,319),('PMC101',0,3046)]
 
+    def test_nonaggregate_mask(self):
+        pmc = 'PMC6600355'
+        flag = dict(method='scales', rule='p_range', table=1, row=1, col=1, numbers=[999])
+        item = dict(self.file, pmcid=pmc, checks=dict(self.file['checks'], scales=1), flags=[flag])
+        with redirect_stdout(StringIO()):
+            export.export_rows('broad', 1, self.folder, iter([item]), iter([(pmc, 0, 319)]))
+        row, = listed.read_table(self.folder/'candidates.csv', export.DETAIL)
+        self.assertEqual(row['numbers'], '[withheld]')
+        self.assertTrue(listed.valid_candidate(row))
+        self.assertFalse(listed.valid_candidate(dict(row, numbers='999')))
+        self.assertFalse(listed.valid_candidate(dict(row, pmcid='PMC101')))
+
     def exercise(self, value):
         with redirect_stdout(StringIO()):
             export.export_rows(self.folder.name, 1, self.folder, iter([value]), iter(self.expected))
