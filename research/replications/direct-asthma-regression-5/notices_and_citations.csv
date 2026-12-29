@@ -1,0 +1,41 @@
+target_pmcid,record_role,record_pmcid,record_pmid,record_doi,journal,year,notice_or_citation_type,flagged_numbers_present,mentions_or_uses_target,evidence_limit
+PMC4257759.1,target_status,PMC4257759.1,25505548,10.1002/iid3.27,Immun Inflamm Dis,2014,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=4; CrossRef=11; OpenAlex=14; is_retracted=False,3/4 PMC OA XMLs fetched (PMC6451732 HTTP 404); 7 CrossRef/10 OpenAlex absent from PubMed citedin
+PMC6074323.1,target_status,PMC6074323.1,17143023,10.5144/0256-4947.2006.461,Ann Saudi Med,2006,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=5; CrossRef=4; OpenAlex=6; is_retracted=False,5/5 PMC OA XMLs fetched; 1 OpenAlex citation absent from PubMed citedin
+PMC9020248.1,target_status,PMC9020248.1,35465277,10.4103/tcmj.tcmj_74_21,Tzu-Chi Med J,2022,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=4; CrossRef=12; OpenAlex=19; is_retracted=False,4/4 PMC OA XMLs fetched; 8 CrossRef/15 OpenAlex absent from PubMed citedin
+PMC9577550.1,target_status,PMC9577550.1,36268011,10.3389/fimmu.2022.1024319,Front Immunol,2022,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=7; CrossRef=10; OpenAlex=12; is_retracted=False,7/7 PMC OA XMLs fetched; 3 CrossRef/5 OpenAlex absent from PubMed citedin
+PMC9936195.1,target_status,PMC9936195.1,36818725,10.3389/fneur.2022.1065942,Front Neurol,2023,sole_v1; no_pubmed_crossref_openalex_notices,n/a,PubMed citedin=15; CrossRef=24; OpenAlex=34; is_retracted=False,15/15 PMC OA XMLs fetched (13/15 ref matched by DOI/PMID); 9 CrossRef/19 OpenAlex absent from PubMed citedin
+PMC4257759.1,citing_article,PMC7017391,32055099,10.1016/j.buildenv.2019.106589,Build Environ,2019,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC4257759.1,citing_article,PMC6678431,31336954,10.3390/ijerph16142495,Int J Environ Res Public Health,2019,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC4257759.1,citing_article,PMC6451732,30929738,10.1016/j.ajhg.2019.02.022,Am J Hum Genet,2019,abstract_only_s3_404,none_in_abstract,No flagged target numerical values in abstract,S3 HTTP 404; abstract scanned
+PMC4257759.1,citing_article,PMC5858259,29360764,10.3390/ijerph15020184,Int J Environ Res Public Health,2018,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=2
+PMC6074323.1,citing_article,PMC8449635,34548811,10.2147/IJGM.S329881,Int J Gen Med,2021,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC6074323.1,citing_article,PMC6718855,31423514,10.15537/smj.2019.8.24447,Saudi Med J,2019,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=3
+PMC6074323.1,citing_article,PMC3912685,24551016,10.4103/1817-1737.124441,Ann Thorac Med,2014,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC6074323.1,citing_article,PMC3780316,24056484,10.1136/bmjopen-2013-003420,BMJ Open,2013,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC6074323.1,citing_article,PMC2801049,19881170,10.4103/1817-1737.56001,Ann Thorac Med,2009,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9020248.1,citing_article,PMC13237811,42246314,10.7189/jogh.16.04223,J Glob Health,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=3
+PMC9020248.1,citing_article,PMC13217853,42151960,10.1186/s12903-026-08537-7,BMC Oral Health,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=0
+PMC9020248.1,citing_article,PMC10650117,37959214,10.3390/jcm12216747,J Clin Med,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9020248.1,citing_article,PMC9958628,36833618,10.3390/ijerph20042921,Int J Environ Res Public Health,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9577550.1,citing_article,PMC13039665,41929649,10.2147/IJN.S581228,Int J Nanomedicine,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9577550.1,citing_article,PMC12907656,41704787,10.1016/j.waojou.2026.101334,World Allergy Organ J,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9577550.1,citing_article,PMC12745253,41473841,10.3389/falgy.2025.1717446,Front Allergy,2025,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=3
+PMC9577550.1,citing_article,PMC12695863,41394156,10.3389/fphar.2025.1693357,Front Pharmacol,2025,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9577550.1,citing_article,PMC12289100,40718126,10.5415/apallergy.0000000000000181,Asia Pac Allergy,2025,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=2
+PMC9577550.1,citing_article,PMC10801290,38260178,10.3389/falgy.2023.1324844,Front Allergy,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9577550.1,citing_article,PMC10493265,37701629,10.1016/j.waojou.2023.100811,World Allergy Organ J,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC13666528,42882219,10.3390/jcm15197761,J Clin Med,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC13647628,42449394,10.1186/s12974-026-03955-4,J Neuroinflammation,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=5
+PMC9936195.1,citing_article,PMC13180586,42158011,10.3389/fneur.2026.1759585,Front Neurol,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC13181030,41922478,10.1038/s41598-026-44794-w,Sci Rep,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC13063630,41776637,10.1186/s12974-026-03721-6,J Neuroinflammation,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=2
+PMC9936195.1,citing_article,PMC12871055,41638876,10.1183/16000617.0159-2025,Eur Respir Rev,2026,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC12245930,40640398,10.1007/s00415-025-13220-y,J Neurol,2025,full_xml_scanned,none,No flagged target numerical values reused,XML scanned; ref string lacked DOI/PMID
+PMC9936195.1,citing_article,PMC12139513,40349572,10.1016/j.dcn.2025.101564,Dev Cogn Neurosci,2025,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=3
+PMC9936195.1,citing_article,PMC11868436,40017059,10.1002/brb3.70048,Brain Behav,2025,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC11685908,39738366,10.1038/s41598-024-83559-1,Sci Rep,2024,full_xml_scanned,none,No flagged target numerical values reused,XML scanned; ref string lacked DOI/PMID
+PMC9936195.1,citing_article,PMC11224666,38974208,10.4110/in.2024.24.e20,Immune Netw,2024,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=3
+PMC9936195.1,citing_article,PMC11144428,38828396,10.2147/JAA.S462262,J Asthma Allergy,2024,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC10719853,38098762,10.3389/fnhum.2023.1228541,Front Hum Neurosci,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC10604786,37887495,10.3390/bs13100842,Behav Sci (Basel),2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=1
+PMC9936195.1,citing_article,PMC10484342,37691955,10.3389/fimmu.2023.1240248,Front Immunol,2023,full_xml_scanned,none,No flagged target numerical values reused,ref_matched; contexts=2
