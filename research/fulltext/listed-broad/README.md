@@ -261,11 +261,30 @@ The printed counts reproduce P = 0.013. The alternative reproduces 19% and chang
 **Truncation could account for six flags.** In [Table 2 of the smoking study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531598/#T2), all 13 numerical P values above 0.05 fall below the nearest two-decimal result from the displayed t statistic using 437 to 441 residual degrees of freedom. Dropping digits from P alone fits ten. Allowing truncation of both t and P fits all 13. For example, t = 0.178 with 441 degrees of freedom gives a two-sided P near 0.859, which can display as 0.17 and 0.85. This pattern does not establish a reporting rule for the entire table. None of the six flags changes sides of 0.05.
 
 All 11 PMIDs matched PubMed. Two had linked comments and none had linked corrections or retractions in this check. Findings for manuscripts apply to the deposited versions.
+## Files 28,801 to 30,000
+
+These 1,200 requests covered 1,190 PMCIDs. Five case reports were skipped. Of the 1,195 parsed files, 942 had tables and 238 contributed 6,394 comparisons. The 60 flags in 19 papers include **25 discrepancies in 12 papers**, 15 percentages compatible with rounding twice and 20 parsing mismatches.
+
+**Which group supplies the denominator?** In the [fever study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4699465/#T1), Table 1 reports a history of asthma in 17/205 cases and 2/174 people with other illnesses. Dividing these proportions gives 7.21. The published ratio of 1.71 instead compares the share classified as cases among those with and without an asthma history. The same orientation fits [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4699465/#T2) for wheezing.
+
+| Row | Case share with characteristic | Case share without characteristic | Ratio and 95% interval |
+|---|---:|---:|---:|
+| Asthma history | 17/19 | 188/360 | 1.71 (1.43 to 2.06) |
+| Wheezing | 9/23 | 155/288 | 0.73 (0.43 to 1.22) |
+
+Both intervals reproduce using the log risk ratio and the usual independent binomial standard error. Only the wheezing percentage was flagged. The printed 6% fits 9/164 rounded first to 5.5% and then to a whole percent. These are comparisons within the study sample. Wheezing is a separate symptom here.
+
+**Different regression scales.** In [Table 4 of the cold symptom study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5486976/#T4), dividing β by the adjacent standard error assumes both refer to the same scale. Table 3 distinguishes β from the unstandardized coefficient. In eight flagged rows, multiplying t by the standard error gives approximately the interval midpoint. In the final row, t = 2.14 and SE = 0.50 give 1.07, while 0.08 to 1.97 centers on 1.025. Even allowing half a last digit, the product is at least 1.0568 and the midpoint at most 1.030. This separate check assumes a symmetric interval for the same coefficient. The printed interval excludes zero and the printed P is 0.03.
+
+**Conflicting group sizes.** In the [spirometry study, Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC4564354/#T5), the headings give 611 and 3,760. The emphysema row uses 60/657 and 368/3,710. The first fraction gives 9.13% versus 9.3% printed. Those counts yield two-sided P = 0.532 by uncorrected Pearson and 0.569 by Fisher's exact test, versus 0.23 printed. All three exceed 0.05. The table alone cannot resolve the group sizes used for the test.
+
+All 19 PMIDs matched PubMed. Four linked corrections concern three papers. The cold symptom notices describe [acknowledgments](https://pubmed.ncbi.nlm.nih.gov/29902052/) and [Table 2 changes and recoding](https://pubmed.ncbi.nlm.nih.gov/40720318/). Neither abstract specifies changes to Table 4. The [spirometry notice](https://pubmed.ncbi.nlm.nih.gov/26348527/) identifies an affiliation error. The [gestational weight notice](https://pubmed.ncbi.nlm.nih.gov/29397909/) supplies a page reference without an abstract. Whether it addresses [Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5581247/#T5) remains unclear. In that table the last row counts sum to 52 against a printed denominator of 53. The Results section explicitly describes a group of 52. That denominator reproduces all four percentages, including 11/52 = 21.2% and 39/52 = 75%. Findings apply to the file versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 28800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 30000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
