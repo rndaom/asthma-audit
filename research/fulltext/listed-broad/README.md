@@ -50,11 +50,19 @@ Sixteen entries come from [Table 1 of the autonomic function study](https://pmc.
 
 [Table 4 of the aortic dissection paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12222541/) and the Results both give an odds ratio of 1.70 with limits of 1.00 and 1.01 for iliofemoral malperfusion. The upper limit is below the estimate. This concerns a secondary predictor. The study's main comparison concerns age.
 
+## Files 6,001 to 7,200
+
+These 1,200 requests covered 1,185 distinct article identifiers. The screen skipped 19 case reports and parsed 1,181 files. Of 953 files with tables, 247 contributed 6,994 comparisons. We checked 30 flagged entries in 16 papers. Seventeen entries in ten papers contain discrepancies, ten fit rounding or a different choice of test, two separate male and female counts and one has an unresolved coefficient scale. None of these flags measures asthma directly.
+
+[Table 3 of the coronavirus comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC9284965/) reports 46 of 67 and 26 of 61 successful intensive care discharges. These give 68.7% and 42.6%. The displayed 73% and 43.3% would fit smaller denominators of 63 and 60. Those smaller denominators also reproduce the reported p value of 0.001 with a two-sided Fisher test, but we found no basis to substitute them for the stated admission counts. The direction is unchanged. The [published correction](https://doi.org/10.1186/s12879-023-08782-z) concerns a virus name.
+
+In [Table 4 of the blood cell study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10202064/), the CD8 estimate and its interval lie on opposite sides of 1. The Results give the estimate to three decimals and still place it below 1. Without the fitted output we cannot establish which entry to use. Both this table and the discharge row above are unchanged between the two deposited versions.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 6000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 7200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
