@@ -27,6 +27,7 @@ def withhold(pmcid, rule):
         ('PMC6600355', 'p_range'),
         ('PMC3137746', 'fraction_percent'),
         ('PMC7959453', 'fraction_percent'),
+        ('PMC6258774', 'two_sided_bound'),
     }
 
 
@@ -111,7 +112,11 @@ def export_rows(scope, upto, out, actual, expected):
                                      numbers,qualifier])
             for i,a,b,d,t,p,limit,bad in pairs:
                 if bad:
-                    detail.writerow(key+[i,a,b,'t_pairs','two_sided_bound','|'.join([t,p,limit]),d])
+                    if withhold(r['pmcid'], 'two_sided_bound'):
+                        numbers, qualifier = '[withheld]', ''
+                    else:
+                        numbers, qualifier = '|'.join([t,p,limit]), d
+                    detail.writerow(key+[i,a,b,'t_pairs','two_sided_bound',numbers,qualifier])
     if not summary['files'] or (upto and summary['files']!=upto):
         raise ValueError('Incomplete checkpoint')
     data={'scope':scope,'summary':summary,'statuses':reasons,'comparisons':methods,

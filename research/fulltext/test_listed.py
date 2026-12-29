@@ -58,6 +58,20 @@ class VersionCoverage(unittest.TestCase):
         self.assertFalse(listed.valid_candidate(dict(row, numbers='999|999|999')))
         self.assertFalse(listed.valid_candidate(dict(row, qualifier='equal')))
 
+    def test_nonaggregate_pair(self):
+        pmc = 'PMC6258774'
+        for direction in ('across', 'down'):
+            pair = [1, 3, 2, direction, '0.843', '0.11', '0.3989488658', 1]
+            self.expected = [(pmc, 0, 319)]
+            self.exercise(dict(self.file, pmcid=pmc, pairs=[pair]))
+            other, row = listed.read_table(self.folder/'candidates.csv', export.DETAIL)
+            self.assertEqual(other['numbers'], '0.33|0.52|0.98')
+            self.assertEqual((row['numbers'], row['qualifier']), ('[withheld]', ''))
+            self.assertFalse(listed.valid_candidate(dict(row, numbers='|'.join(pair[4:7]))))
+            self.assertFalse(listed.valid_candidate(dict(row, qualifier=direction)))
+            self.assertFalse(listed.valid_candidate(dict(row, method='scales')))
+            self.assertFalse(listed.valid_candidate(dict(row, pmcid='PMC101')))
+
     def exercise(self, value):
         with redirect_stdout(StringIO()):
             export.export_rows(self.folder.name, 1, self.folder, iter([value]), iter(self.expected))
