@@ -114,6 +114,7 @@ Rounding in two steps gives [3.9% for 3/78](research/fulltext/broad-review-19000
 
 ## Further source comparisons
 
+- [Repeated flags across versions](research/fulltext/version-overlap/README.md) — Across 85 papers, 228 flags in later versions matched 223 distinct first-version entries. Adding the two ledgers would double-count some entries.
 - [Cohort denominators](research/replications/cohort-odds/README.md) — All eight crude odds ratios for asthma or wheeze and their 95% intervals matched when calculated with the number of children who had data for each outcome.
 - A [pediatric intensive care follow-up](research/replications/admission-tables-7212209/README.md) checked how group size affects the comparisons after a table reported a p value of 2.25.
 - [3Mg trial follow-up](research/abstracts/context-recheck/nebulized.md) — Reproduced two different pooled estimates by distinguishing any hospital admission within seven days from a subsequent admission. Both confidence intervals include one.
