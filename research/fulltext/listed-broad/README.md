@@ -301,11 +301,29 @@ The [publisher's correction](https://doi.org/10.1093/cid/cix236) specifies delet
 
 All 17 papers matched PubMed records. Two had linked comments and one had the correction above. Twelve files were deposited manuscripts. Findings apply to the versions checked.
 
+## Files 31,201 to 32,400
+
+These 1,200 requests covered 1,191 PMCIDs. The screen skipped two case reports and parsed 1,198 files. Of 923 parsed files with tables, 210 contributed 4,884 comparisons. The review found **29 discrepancies in 17 papers**, ten plausible rounding or truncation explanations and three misread pairs of counts among 42 flags in 22 papers. Two flags can refer to a single estimate. None concerned a standalone asthma outcome.
+
+**A percentage changes the ordering.** [Table 3 of the athlete survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC4978752/#Tab3) compares reasons for dissatisfaction. The row about concerns being dismissed gives 7/49 (14.3%) for men and 10/31 (3.2%) for women. The latter fraction gives **32.3%**, putting the second group above the first. Three checks favor the displayed counts.
+
+- The row adds to 17/80, matching the reported 21.3% overall.
+- The ten categories sum to 49 and 31 in the two columns.
+- A two-sided Fisher exact test gives P = 0.09055, matching 0.091 to three decimals. Substituting 1/31 to fit 3.2% would give P = 0.142 and break the totals.
+
+The same survey's [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4978752/#Tab2) reports former smoking in 87/391 (23.8%) and 47/200 (25.5%). The fractions give 22.25% and 23.50%. Together they reproduce 134/591 (22.7%), and uncorrected Pearson P = 0.731 matches the row.
+
+**Two estimates outside their intervals.** The [dyspnea study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4515574/#T4) reports an age odds ratio of 10.2 with a 95% interval of 0.99 to 1.05. The geometric center is 1.020. A separate [interaction estimate](https://pmc.ncbi.nlm.nih.gov/articles/PMC4315701/#T5) of 0.61 has limits 10.39 and 0.95. A lower limit of 0.39 would give a geometric center of 0.609. These checks suggest possible readings without establishing the intended numbers.
+
+**A consistent truncation explanation.** In [Table 2 of the smoking study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11846045/#T2), three pairs of t statistics and P values failed a nearest-rounding check. Using 210 illustrative residual degrees of freedom, all 13 numerical pairs fit truncation to the displayed decimal places. Keep the displayed t statistics except that 0.709 and 1.349 can display as 0.70 and 1.34. Their two-sided P values of 0.47911 and 0.17879 truncate to 0.47 and 0.17. The third flag, t = 0.0007, gives P = 0.99944, which truncates to 0.99. The actual reporting convention remains unknown.
+
+All 22 records matched PubMed. Four had linked comments. The check found no linked correction or retraction. Seventeen files were deposited manuscripts. Findings apply to the versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 31200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 32400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
