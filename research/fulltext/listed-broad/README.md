@@ -172,11 +172,21 @@ The next 1,200 files cover 1,179 PMCIDs. The screen parsed 1,193 files and skipp
 
 All 14 PMIDs matched PubMed. The 13 available article DOIs matched as well. The linked records included six comments and one update relationship. No linked correction was found in those fields.
 
+## Files 20,401 to 21,600
+
+Of 1,200 requests covering 1,191 PMCIDs, 1,192 files were parsed, seven case reports skipped and one file unavailable (PMC7612280 version 2, HTTP 404). Of 976 files with tables, 263 contributed 6,796 comparisons. We checked 36 flagged entries in 15 files from 14 papers. Eighteen entries have numerical discrepancies, 14 have plausible rounding or display explanations and four refer to elemental concentrations. None of the flagged entries measures asthma.
+
+* [Table 1 of the hospital trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9618401/) accounts for eight flags. Versions 2 and 3 repeat four percentages consistent with rounding first to hundredths and then to tenths with ties upward. For example, 7/67 gives 10.4478%, then 10.45% and 10.5%. The asthma counts in the same table are separate.
+* In the [family health history study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12346325/), the abstract and Results give a maternal versus paternal odds ratio of 1.12 with P = 0.0006. Table 4 gives a 95% interval of 0.48 to 2.56. The printed estimate and interval width imply a two-sided log-Wald P near 0.79. The source does not resolve the difference.
+* [Table 4 of the two-wave hospital study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8817945/) gives 64/132 for first-wave discharge from intensive care. That is 48.48%. Using 65 instead would reproduce both the reported 49.2% and the Pearson P = 0.733 against 27/58. This arithmetic cannot establish the numerator.
+
+All 14 PMIDs and DOIs matched PubMed. The records link one comment and three corrections. The [2025 statistics report](https://pubmed.ncbi.nlm.nih.gov/39866113/) has a [linked correction](https://pubmed.ncbi.nlm.nih.gov/40549850/). The [atrial fibrillation guideline](https://pubmed.ncbi.nlm.nih.gov/38043043/) has [two](https://pubmed.ncbi.nlm.nih.gov/38418011/) [corrections](https://pubmed.ncbi.nlm.nih.gov/38897682/). We could not establish whether they address the flagged cells in Tables 19–1 and 6 respectively.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 20400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 21600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
