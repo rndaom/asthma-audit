@@ -1,0 +1,34 @@
+# Asthma variables in broad records 100,001–170,000
+
+Of [3,137 flags across 974 articles](../../fulltext/broad/reviewed.csv), **nine flagged cells in nine papers concern asthma status or an asthma comparison**. The original reviews found eight numerical or table discrepancies and one screening mismatch. These are counts in the flagged sample. They cannot measure the frequency of reporting errors across asthma studies.
+
+The [evidence table](evidence.csv) gives each cell's review ID, source, XML version, location, reported numbers, calculation and interpretation. We applied the [first 100,000 records' criteria](../broad-asthma-cells/README.md) to the next 14 batches separately. We checked the flagged variable against headers, parent rows, reference groups and accompanying text. We excluded combined asthma and COPD counts, a diagnosis that explicitly excluded asthma, a trial sample size and teaching scores. In [Table 4 of the education study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7488879/), asthma names the session topic. The flagged test compares students’ scores between teaching formats.
+
+The [composite respiratory disease category](https://pmc.ncbi.nlm.nih.gov/articles/PMC8403916/) includes asthma but cannot isolate it. In the [feline asthma study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9743080/), the flags concern an age band and an owner response about medication. Both are outside this count.
+
+## Six discrepancies in asthma status
+
+| Paper and location | Printed value | What can be checked |
+|---|---|---|
+| [Age groups, Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7868661/) | 135/30,370 (4.4%) | The fraction gives 0.445%. The column heading of 3,070 gives 4.40% and reproduces P = 0.002 against 167/2,676. Using the column total of 3,070 as the upper bound, every denominator from 3,036 through 3,070 fits both rounded values. |
+| [Syndrome review, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9470928/) | 1/17 (7%) | The [earlier study, Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7708101/) also prints 7%. The fraction gives 5.88%. Pooled counts of 1/24 and 1/15 give the reported two-sided Fisher P of 1. |
+| [Matched groups, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10035458/) | P = 1.021 | A probability cannot exceed one. If the 39 observations per group form 39 complete pairs, the three and five cases could overlap in zero to three pairs. Exact two-sided McNemar P values would range from 0.50 to 0.727. The actual test and overlap are unclear. |
+| [Tuberculosis cohort, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8647447/) | 44/8,957 (0.51%) | The four weight strata sum to 44 cases (0.491%). Their comparisons against normal weight reproduce P = 0.007, 0.652 and 1.000 using Pearson for the first and Fisher for the other two. |
+| [Three subgroups, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391925/) | 8/51 (11.9%) | The fraction gives 15.69%. With 4/47 and 0/14 the counts reproduce Table 1's 12/112. Pearson P = 0.198 and exact conditional P = 0.240 agree with the reported lack of a significant subgroup difference. |
+| [Survivors, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9361025/) | 0/49 (2.0%) | One case would give 2.0%. Table 3 reports zero among 11 survivors in the critically ill subset. The other 38 survivors could account for the difference. |
+
+The [fibromyalgia study, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712312/) accounts for the screening mismatch. Its 12/37 represents 12 yes and 37 no responses. The printed 24.5% agrees with 12/49.
+
+## Two analyses with asthma as a predictor
+
+[Table 5 of the pneumonia study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7406928/) labels 0.88 (0.81–0.94) as a mortality odds ratio and gives P = 0.41. Tables 1 and 3 give five patients with asthma and 11 deaths among 97 patients with inflammatory bowel disease. If those are the analysis margins, all six possible allocations of deaths among the five patients with asthma give a crude mortality odds ratio of zero, at least 2.05 or infinity. Reversing the groups cannot produce 0.88 either. A different measure could explain this pattern. If all five patients with asthma survived and all 11 deaths occurred among the other 92, the survival risk ratio comparing those without asthma to those with asthma would be 0.8804. Its log-scale interval would be 0.8166–0.9493. Rounding to three decimals and then truncating to two gives the printed limits. Pearson’s test gives P = 0.412. The [separate pneumonia analysis](../pneumonia-survival/README.md) examines the other rows and the uncertainty of an interval calculated with zero deaths in one group. The allocation and statistic remain hypothetical.
+
+[Table 3 of the survival study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5440400/) reports B = −0.029 and SE = 0.019 for asthma. These give −1.526. Even allowing for rounding, the largest absolute ratio is 0.0295/0.0185 = 1.595, below the printed magnitude of 1.669. Either statistic would be nonsignificant at 0.05 under a two-sided t test.
+
+The Table 3 heading mentions medication history, while Table 1 lists asthma under medical history. The coding may differ. A separate, unflagged comparison in Table 1 and the Results reports χ² = 2.964 and P = 0.048 for asthma. With one degree of freedom that statistic gives P = 0.085. The eight and 21 cases with the group sizes implied by the sex and medical history rows (327 and 294) give Pearson χ² = 7.670 and P = 0.0056. Arrival categories instead total 316 and 305, giving P = 0.010 if those sizes apply. The significance decision depends on which entries are used. These checks cannot identify the intended denominators. The reported P value (0.048) and all three recalculated values (0.085, 0.0056 and 0.010) meet the study’s 0.10 threshold for considering a variable for further analysis.
+
+## Verification
+
+Checked 29 December 2026. The [version inventory](../../discovery/pmc/versions.csv) lists version 1 alone for all nine papers. The prior reviews recorded no linked correction, retraction or expression of concern for the eight with PubMed identifiers. PMC9361025 lacked a PMID in the examined XML. Other databases were unavailable for some checks. These limits leave open the possibility of further notices or revisions.
+
+Run `python3 -B check.py` in this directory. The script verifies the 14 batches, selected keys and calculations and compares the result with the evidence table. Add `--xml DIRECTORY` to check the selected source files by digest and location. The directory should contain the versioned XML files named in the source URLs. Use `--out PATH` to write a new table. Values in `reported` follow the screening field order, separated by vertical bars. The exact subgroup comparison sums fixed-margin table probabilities no larger than that of the observed table.
