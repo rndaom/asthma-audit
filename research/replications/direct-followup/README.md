@@ -2,7 +2,7 @@
 
 [Paper-by-paper findings](papers.csv) · [Fixed queue](queue.csv) · [Original index](https://github.com/rndaom/asthma-audit/tree/05606c68a085120e06a4fbd26d923c6f8fb6fb0a/research/replications/direct-index)
 
-This review covers **75 papers and 90 discrepancies**. All had a frozen conclusion-impact label of “no”. Some individual comparisons deserve qualification. The checks below do not establish a change in a clinical outcome.
+This review covers **95 papers and 110 discrepancies**. All had a frozen conclusion-impact label of “no”. Some individual comparisons deserve qualification. The checks below do not establish a change in a clinical outcome.
 
 ## Adherence in adolescents
 
@@ -72,11 +72,17 @@ The last exact comparison matches Table 3’s .28. Table 4 gives .17. The figure
 
 Two additional checks affect individual comparisons. In [Table 1 of the onset study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7062758/), 27/48 versus 56/83 female participants give Pearson P=.199 under the stated categorical test, compared with .002 printed. In the [five-study subgroup](https://pmc.ncbi.nlm.nih.gov/articles/PMC5270317/), Table 3 and the text give an odds ratio of 1.31 for CT versus CC, outside 1.08–1.19. Using Tables 1 and 2 and inverse sampling variances of the five log odds ratios gives **1.134 (1.079–1.192)**. Mantel–Haenszel pooling gives 1.134 (1.079–1.192) as well. Both reproduce the printed limits at two decimals. The magnitude changes while the direction remains the same. The calculation assumes independent strata and uses published counts only.
 
+## A count that can be checked three ways
+
+In [Table 3 on prenatal smoke exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC4189933/), the male GSTM1-null subgroup gives 32/129 alongside 26.4%. Against 20/57 in the exposed group, 32 cases give 24.8%, a crude odds ratio of 1.639 and Pearson P=.150. Using 34 instead gives 26.4%, 1.510 and .227, matching all three printed summaries. Both unadjusted intervals span one.
+
+The eight denominators in Table 3 sum to **605**. The numerators sum to 138 with the printed count of 32, or 140 with 34. Table 1 gives 49/156 and 89/435, totaling **138 among 591**. The count of 32 preserves the overall number of cases. Neither choice reconciles both tables. The analysis populations would need clarification before changing the count.
+
 ## Later uses and limits
 
 On 29 December 2026 UTC, Europe PMC listed six citations for [the adherence paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/36043978/citations?format=json) and four for [the rehabilitation paper](https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33059650/citations?format=json). Citation passages in five accessible articles for the first paper (PMC13714473, PMC12391683, PMC12293435, PMC12176870, PMC10525469) and two for the second (PMC11084422, PMC9843883) showed no clear reuse of these disputed comparisons. Three records lacked linked full text in this check. Citation coverage and indexing can change.
 
-The [queue](queue.csv) gives the row numbers used here. In a targeted search for later uses, we checked available citing abstracts for rows 8–10, 13, 16, 19, 22, 33, 35, 49, 58, 61, 73 and 74. Searches for distinctive numbers and descriptions did not establish reuse of the disputed comparisons. Some citing articles lack an abstract or accessible text. The search cannot rule out reuse of rounded or reformatted values. For the action plan survey, the three retrieved citing texts ([one](https://pmc.ncbi.nlm.nih.gov/articles/PMC11380063/), [two](https://pmc.ncbi.nlm.nih.gov/articles/PMC9452955/), [three](https://pmc.ncbi.nlm.nih.gov/articles/PMC8429661/)) gave no clear match for the contested counts. For the five-study comparison, only nine of fourteen citing records yielded searchable full texts here.
+The [queue](queue.csv) gives the row numbers used here. In a targeted search for later uses, we checked available citing abstracts for rows 8–10, 13, 16, 19, 22, 33, 35, 49, 58, 61, 73, 74, 83, 86, 87, 90 and 94. Searches for distinctive numbers and descriptions did not establish reuse of the disputed comparisons. Some citing articles lack an abstract or accessible text. The search cannot rule out reuse of rounded or reformatted values. For the action plan survey, the three retrieved citing texts ([one](https://pmc.ncbi.nlm.nih.gov/articles/PMC11380063/), [two](https://pmc.ncbi.nlm.nih.gov/articles/PMC9452955/), [three](https://pmc.ncbi.nlm.nih.gov/articles/PMC8429661/)) gave no clear match for the contested counts. For the five-study comparison, only nine of fourteen citing records yielded searchable full texts here. A [later dust-exposure review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11563806/) used the larger groups of 656 and 113 for lung function. That does not establish reuse of the disputed asthma percentage in row 83.
 
 ## Scope and reproduction
 
@@ -86,4 +92,4 @@ The CSV keeps one row per paper. T, R and C count XML tables, rows and cells fro
 
 Run `python3 research/replications/direct-followup/check.py` from the repository root with Python 3.9 or later. It checks the queue, IDs and calculations offline. Odds ratio checks use unadjusted two-by-two counts with log Wald limits unless otherwise specified. The exact tests sum tables with the same margins and probability no greater than observed. Use `--write` to refresh calculated fields or `--check-xml` to compare the cached version 1 XML digests and source cells. Interpretations require reading the linked papers.
 
-We also matched selected entries to the published PDFs for queue rows 5, 11, 16, 19, 22, 33, 35, 39, 49, 58, 61, 73, 74. The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. The [correction for row 75](https://pmc.ncbi.nlm.nih.gov/articles/PMC5564667/) concerns affiliations. No other linked correction surfaced. This check cannot exclude unlinked changes.
+We also matched selected entries to the published PDFs for queue rows 5, 11, 16, 19, 22, 33, 35, 39, 49, 58, 61, 73, 74, 83, 86, 87, 90, 94, 95. The [version inventory](../../discovery/pmc/versions.csv), Europe PMC notice links and Crossref updates by DOI were checked on 29 December 2026 UTC. Only v1 was listed for these papers. The [correction for row 75](https://pmc.ncbi.nlm.nih.gov/articles/PMC5564667/) concerns affiliations. No other linked correction surfaced. This check cannot exclude unlinked changes.

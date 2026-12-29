@@ -27,7 +27,10 @@ def read(path):
 
 
 def queue():
-    roster = read(HERE / "queue.csv")
+    path = HERE / "queue.csv"
+    require(sha256(path.read_bytes()).hexdigest() ==
+            "9f37f2cca80fa898884088419c087be36b303f6206a26c534af6126cf4ab7d80", "Queue digest")
+    roster = read(path)
     if sha256(INDEX.read_bytes()).hexdigest() == INDEX_HASH:
         rows = [r for r in read(INDEX) if r["followup_gap"] and r["pmcid"] not in SKIP]
         rows.sort(key=lambda r: -int(r["discrepancies"]))
@@ -170,6 +173,20 @@ def later(n):
         for users, others, events in [(80, 42, 24), (80, 42, 27), (80, 42, 28), (81, 41, 28)]:
             compare("PMC6966973", [users, others], [63, events])
         pooled()
+    if n >= 95:
+        half = 2.201*1.85/sqrt(10.63)  # Two-sided 95% t critical value at 11 df.
+        print("PMC5650135 implied df and t limits", 10.63*(1-.492)/.492, 1.85-half, 1.85+half)
+        compare("PMC5870296", [377, 261], [150, 81])
+        compare("PMC5036728", [375, 102], [10, 0])
+        compare("PMC5036728", [656, 113], [10, 0])
+        for count in (32, 34):
+            contrast("PMC4189933", 20, 57, count, 129)
+            print("PMC4189933 Table 3 cases and total", sum([28, 10, count, 20, 17, 7, 12, 12]),
+                  sum([101, 33, 129, 57, 88, 30, 127, 40]))
+        print("PMC4189933 Table 1 cases and total", 49+89, 156+435)
+        for males, total in [(346, 588), (346, 585), (348, 588)]:
+            compare("PMC4281071", [total, 286], [males, 170])
+        contrast("PMC3432556", 1, 8, 18, 193)
 
 
 def main():
@@ -187,7 +204,7 @@ def main():
                 reviews.setdefault(row["pmcid"], []).append((path, row))
     path = HERE / "papers.csv"
     results = read(path)
-    require(len(results) in (15, 35, 55, 75, 95), "Incomplete batch")
+    require(len(results) == len(roster), "Incomplete batch")
     for i, (paper, entry) in enumerate(zip(results, roster), 1):
         key = paper["pmcid"]
         require(key == entry["pmcid"] and key not in SKIP, key)
