@@ -1,0 +1,2 @@
+item,pmcid,key,expected_bytes,bytes_read,http_status,sha256
+1,PMC4942909,PMC4942909.1/12913_2016_1482_MOESM1_ESM.xlsx,21347,21347,200,e50881dd9e06785acfb87dac43118cfd0186a78064039b4ca751655dd8ed5f53

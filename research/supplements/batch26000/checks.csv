@@ -1,0 +1,9 @@
+item,pmcid,rule,comparisons,flags
+1,PMC4942909,proportion_in_unit_interval,66,0
+1,PMC4942909,relative_increase_non_negative,15,0
+1,PMC4942909,non_negative_counts_and_costs,122,0
+1,PMC4942909,device_share_sum_le_one,3,0
+1,PMC4942909,dose_strength_sum_eq_one,6,0
+1,PMC4942909,sweden_cpi_inflation_consistency,4,0
+1,PMC4942909,sensitivity_bounds_order,54,0
+1,PMC4942909,sensitivity_bounds_match_base,72,0
