@@ -29,6 +29,8 @@ The probability labels alone provide unreliable support for the individual assoc
 
 The 2022 article reports an area under the receiver operating characteristic curve of 0.89 for the combined model. This measures how well the model distinguishes people with recurrence from those without it. The [later study, PMID 41238006](https://pubmed.ncbi.nlm.nih.gov/41238006/), reports 0.89 in training and 0.76 in validation, with a DeLong comparison of p = 0.19. The abstract says the score used the earlier coefficients as weights. The difference in these performance measures was not statistically significant in that comparison. This does not establish equal performance. We did not independently reconstruct either score or infer which printed coefficients were used. A score can retain predictive value even if individual terms are uncertain.
 
+The [citation follow-up](citations.md) distinguishes later uses of the combined score from claims about individual predictors. Of 132 linked DOI records, 73 had a citation passage available for review.
+
 ## Reproduction
 
 Run `python3 -B research/replications/polyp-recurrence/check.py` for an offline check. Add `--xml PATH` to verify the source digest and all ten input rows against the archived version. The [calculation](check.py) preserves trailing zeros because they determine the rounding allowance. XML row positions include the headings.
