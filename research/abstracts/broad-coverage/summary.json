@@ -2,24 +2,24 @@
   "changed_repeats": 0,
   "cursor_exhausted": false,
   "first_occurrences": {
-    "broad_only": 89983,
-    "broad_only_with_text": 82037,
+    "broad_only": 93981,
+    "broad_only_with_text": 85758,
     "date_addition": 8,
     "date_addition_with_text": 7,
     "outside": 4,
     "outside_with_text": 4
   },
   "initial_broad_only": 509346,
-  "initial_broad_only_not_in_snapshot": 419363,
-  "pages": 90,
+  "initial_broad_only_not_in_snapshot": 415365,
+  "pages": 94,
   "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28] AND NOT TITLE_ABS:asthma*",
-  "repeat_rows": 5,
-  "returned_rows": 90000,
+  "repeat_rows": 7,
+  "returned_rows": 94000,
   "sources": {
     "AGR": 60,
-    "MED": 86071,
-    "PMC": 2083,
-    "PPR": 1781
+    "MED": 89902,
+    "PMC": 2153,
+    "PPR": 1878
   },
-  "unique_keys": 89995
+  "unique_keys": 93993
 }
