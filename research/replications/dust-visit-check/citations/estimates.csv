@@ -1,0 +1,16 @@
+s7_row,outcome,lag,study,hospital_admission,visit,change_pct,low_pct,high_pct
+3,Asthma,0,"Nakamura et al, 2016",NA,1,29.1,-15,96.1
+11,Asthma,1,"Nakamura et al, 2016",NA,1,59.9,3.2,147.8
+17,Asthma,2,"Nakamura et al, 2016",NA,1,39.4,-10.9,118.2
+23,Asthma,3,"Nakamura et al, 2016",NA,1,78.7,17.4,172.1
+29,Asthma,4,"Nakamura et al, 2016",NA,1,80.7,16.3,180.9
+30,Asthma,4,"Park et al, 2016",NA,1,13,12,15
+31,Asthma,4,"Park et al, 2016",1,NA,2,-17,25
+32,Asthma,4,"Wang et al, 2014",1,NA,3.06777236762021,-6.98155203895313,13.1170967741935
+33,Asthma,5,"Nakamura et al, 2016",NA,1,-10.6,-45,45.3
+99,Respiratory disease,0,"Nakamura et al, 2016",NA,1,24.5,12.9,37.4
+108,Respiratory disease,1,"Nakamura et al, 2016",NA,1,31.2,18.6,45.1
+117,Respiratory disease,2,"Nakamura et al, 2016",NA,1,27.2,14.8,41
+125,Respiratory disease,3,"Nakamura et al, 2016",NA,1,9,-2,21.3
+132,Respiratory disease,4,"Nakamura et al, 2016",NA,1,-0.9,-10.9,10.2
+137,Respiratory disease,5,"Nakamura et al, 2016",NA,1,-21.1,-29.2,-12
