@@ -1,10 +1,16 @@
 # Repeated numerical results in additional PubMed abstracts
 
+Through 360 files, 64,800 requests yielded 64,797 records and **60,642 article abstracts**. We found 120 pairs, including 44 with direct records. The [source inventory](../pubmed-coverage/README.md) also counts 18 book abstracts. Combining the article abstracts with earlier searches gives text for 155,365 of the 509,346 original broad-only IDs.
+
+[First 120 files](#files-0-to-119) · [Next 240 files](#files-120-to-359-on-29-december-2026) · [Batch totals and hashes](batches.csv)
+
+## Files 0 to 119
+
 The first 120 files yielded **37 pairs**, including 14 with a [direct search](../number-overlap/README.md) record. Thirteen direct pairs matched short runs for different measures. One matched follow-up details in two studies using the same cohort. We found no matching asthma effect in that run.
 
-[Pair decisions](120/pairs.csv) · [Record links](120/records.csv) · [Coverage by request](120/coverage.csv) · [Batch totals and hashes](batches.csv)
+[Pair decisions](120/pairs.csv) · [Record links](120/records.csv) · [Coverage by request](120/coverage.csv)
 
-## Direct comparisons
+### Direct comparisons
 
 **20 · Add Health.** The [positive affect paper](https://pubmed.ncbi.nlm.nih.gov/38564500/) and [loneliness paper](https://pubmed.ncbi.nlm.nih.gov/39831875/) describe the same longitudinal project and 41 outcomes. The nine shared numbers include follow-up times of 11.37 and 20.64 years, Wave IV and V sample sizes of 11,040 and 9,003 and the ages at assessment. The loneliness abstract gives the asthma relative risk separately, beyond the shared sequence. The counts alone do not establish which individuals contributed to each outcome.
 
@@ -12,19 +18,35 @@ The first 120 files yielded **37 pairs**, including 14 with a [direct search](..
 
 **15.** A [cardiac rehabilitation study](https://pubmed.ncbi.nlm.nih.gov/38037867/) and an [asthma screening study](https://pubmed.ncbi.nlm.nih.gov/42794301/) both give a 12% decrease, ratio 0.88, interval 0.78–0.99 and P of 0.036. One measures mortality hazards, the other the odds of uninterpretable spirometry. **31 and 32** link one healthcare use study to both records in [direct pair 449](../number-overlap/pairs.csv), a paper and its preprint.
 
-## Other matches and limits
+### Other matches and limits
 
 Of all 37 pairs, 25 were short matches between different measures, seven had indexed preprint links and two were likely related reports without such links in the sources checked. These two describe Brazilian COVID-19 registers (9) and a UK Biobank accelerometry sample of 59,078 (37). The remainder were the Add Health comparison, two publications of Radiology Case 309 (8, individual example omitted), and a probable index duplicate (24). The [first](https://pubmed.ncbi.nlm.nih.gov/39134364/) and [second](https://pubmed.ncbi.nlm.nih.gov/39964871/) records of the COPD mask study share a title, author sequence and 27 numbers, with the same DOI suffix under different prefixes.
 
 The comparison uses indexed abstracts, author metadata and available publication links. It cannot establish intent, resolve every version history or exclude later corrections. No erratum, retraction or concern link appeared in the fields examined for these 72 matched records. Similar estimates can arise independently, and the rule can miss reordered or differently rounded results.
 
-## First 120 files on 29 December 2026
+### First 120 files on 29 December 2026
 
 The first 21,600 requests returned 21,599 records. **PMID 34665448** was absent from file 74. Among returned records, 20,264 had article abstracts. The remaining 1,335 include [PMID 35901227](https://pubmed.ncbi.nlm.nih.gov/35901227/), a book record. The broader inventory also counts its book abstract, which has no numerical tokens under this rule.
 
 We joined the text of each `MedlineCitation/Article/Abstract/AbstractText` section with a space and collapsed whitespace, omitting labels and secondary abstracts. Of 17,433 records with numbers, 12,153 had at least six. The [earlier rule](../broad-extra-overlap/README.md#reproduction) found 33,186 qualifying starts in 4,081 IDs. Each qualifying window contains six consecutive normalized numbers with at least four distinct qualifying decimals.
 
 Two pairs were internal to the new set, 14 involved direct records, 20 involved the [94-page screen](../broad-extra-94000/README.md) and one involved the [first broad selection](../broad-number-overlap/README.md). The 53 date additions were also compared. We excluded pairs of two earlier records. The new abstracts bring combined text coverage under this article rule to **114,987 of 509,346** original broad-only IDs.
+
+## Files 120 to 359 on 29 December 2026
+
+[Pair decisions](360/pairs.csv) · [Record links](360/records.csv) · [Coverage by request](360/coverage.csv)
+
+The next 240 files added **83 pairs**, including 30 with direct records. Of these 30, 25 were short matches for different measures, two had indexed preprint links and three appear to be related reports. We found no repeated asthma effect attributable to two independent studies in this group.
+
+**Asthma outcomes.** In pair 2 the [Melbourne study](https://pubmed.ncbi.nlm.nih.gov/16506437/) gives relative risks of 1.06 (1.01–1.11) and 1.05 (1.01–1.09) for nitrogen dioxide and admissions for COPD and asthma. The [other study](https://pubmed.ncbi.nlm.nih.gov/40369113/) reports the same numbers as odds ratios for early particulate exposure and general health at age 17. Pair 4 matches the estimate for [childhood asthma in girls after caesarean delivery](https://pubmed.ncbi.nlm.nih.gov/30266042/) to a [study of rurality and suicidal behavior](https://pubmed.ncbi.nlm.nih.gov/34792420/). In pair 74, the same ratio, limits and P value concern psychiatric diagnoses comparing [asthma with diabetes in children](https://pubmed.ncbi.nlm.nih.gov/39552816/) and [mortality with dexamethasone](https://pubmed.ncbi.nlm.nih.gov/39587481/). Two more tokens come from the name COVID-19.
+
+**Likely related reports.** Pair 20 links a [survey](https://pubmed.ncbi.nlm.nih.gov/34002884/) and [preprint](https://doi.org/10.22541/au.160373189.96568590/v1) with the same five authors, 633 caregivers and odds ratios for wheeze and nose symptoms. The preprint names the International Study of Asthma and Allergies in Childhood questionnaire. Pair 30 links [reports](https://pubmed.ncbi.nlm.nih.gov/34667467/) of [high-flow treatment](https://doi.org/10.21203/rs.3.rs-111258/v1) with matching failure counts and prognosis estimates. In pair 43 both [article](https://pubmed.ncbi.nlm.nih.gov/35937158/) and [preprint](https://doi.org/10.21203/rs.3.rs-141245/v1) describe 728,282 COVID-19 patients in Latin America. The 22 shared tokens end at the obesity correlation. The preprint then reports an asthma correlation (r = 0.37, P = 0.54) absent from the indexed article abstract. The abstracts cannot establish what appears in the full article or why wording changed.
+
+**Versions and short matches.** Across the 83 pairs, 63 were short matches, seven had explicit preprint links and seven were likely related without a confirmed link here. The other six comprise one shared DOI (13), three parallel journal records (19, 21, 31) and two probable index copies (1, 72). In pairs 13, 19, 21 and 31, one PubMed journal abbreviation identifies the English edition. In pair 31 the [first record](https://pubmed.ncbi.nlm.nih.gov/34720310/) and [second record](https://pubmed.ncbi.nlm.nih.gov/36272908/) both give Medicina intensiva, pages 23–33 and English as the language. They differ in journal abbreviation (Med Intensiva versus Med Intensiva (Engl Ed)), ISSN and DOI. We cannot tell from these fields whether the texts differ. We omit the example numbers for these six pairs. Even the 11-token match in pair 60 has different meanings. The [INSPIRE results](https://pubmed.ncbi.nlm.nih.gov/37999258/) give newborn metabolite fold changes, while the [other study](https://pubmed.ncbi.nlm.nih.gov/41649793/) gives odds ratios for healthcare visits after air pollution exposure. Their third upper limits diverge.
+
+**Corrections.** In pair 11 the [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33334858/) still gives 111,693 participants. [Correction 33782083](https://pmc.ncbi.nlm.nih.gov/articles/PMC8009240/) specifies 11,693 and removes volume units from two FEV1/FVC estimates. Neither amendment touches the shared run, which starts at the confidence limits for a later prevalence odds ratio. See [EXTNB225P1-029](../../notices/extension-next/extension_next_dispositions.csv). We have only indexed correction links for [52](https://pubmed.ncbi.nlm.nih.gov/36721167/), [57](https://pubmed.ncbi.nlm.nih.gov/37195669/) and [63 and 64](https://pubmed.ncbi.nlm.nih.gov/40201284/). Their impact was not established.
+
+**Coverage.** Of 43,200 requests, 43,198 returned records. PMIDs 34701423 and 31648663 were absent from files 196 and 358 respectively. We found 40,378 article abstracts, excluding 17 book records. Of 34,693 records with numbers, 24,333 had at least six and 7,568 qualified with 62,147 starts. Six pairs were internal, nine involved earlier PubMed files, 35 involved the 94 pages, three the first broad selection and 30 the direct search. We used the original broad index for the publication year of PMID 35551494.
 
 ## Reproduction
 
@@ -35,7 +57,7 @@ A full offline replay requires the retained PubMed request list and XML files, t
 ```sh
 p=research/abstracts/pubmed-overlap
 out=$(mktemp -d)
-python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 120
+python3 -B "$p/screen_pm.py" --root "$PUBMED" --folder "$CORE" --baseline "$BASELINE" --out "$out" --through 360
 python3 -B "$p/check.py" --run "$out"
 ```
 

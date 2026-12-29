@@ -33,6 +33,9 @@ def check_coverage(folder, start, end, summary, archive):
         assert counts(rows) == (21600, 21599, 20264, 17433, 12153, 4081, 33186)
         assert [r["record"] for r in rows if r["received"] == "0"] == ["MED:34665448"]
         assert ids["MED:35901227"] == (0, 0)
+    if end == 360:
+        assert counts(rows) == (43200, 43198, 40378, 34693, 24333, 7568, 62147)
+        assert [r["record"] for r in rows if r["received"] == "0"] == ["MED:34701423", "MED:31648663"]
     if archive:
         assert path.read_bytes() == (archive / "coverage.csv").read_bytes()
         assert sha((archive / "pages.csv").read_bytes()) == summary["pages_sha256"]
@@ -67,7 +70,8 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         n = int(r["length"])
         assert 4 <= int(r["uncommon"]) <= n and 1 <= int(r["offset"]) <= n-5
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
-        if cat == "companion_case":
+        if cat == "companion_case" or (folder.name != "120" and cat in {
+                "same_doi", "probable_index_copy", "parallel_records"}):
             assert not r["six_numbers"]
         else:
             values = r["six_numbers"].split()
@@ -86,11 +90,17 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
                               shared_cohort=1, companion_case=1, probable_index_copy=1)
         assert cross == dict(short_match=13, shared_cohort=1)
         assert sources == dict(pubmed=39, extra=20, first=1, direct=14)
+    if folder.name == "360":
+        assert counts == dict(short_match=63, linked_preprint=7, likely_related=7, parallel_records=3,
+                              probable_index_copy=2, same_doi=1)
+        assert cross == dict(short_match=25, linked_preprint=2, likely_related=3)
+        assert sources == dict(pubmed=98, extra=35, first=3, direct=30)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 6
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)
         for actual, expected in zip(pairs, results):
-            if actual["disposition"] == "companion_case":
+            if not actual["six_numbers"]:
                 expected["six_numbers"] = ""
             assert all(actual[k] == v for k, v in expected.items())
     print(folder.name, len(ids), "requests,", len(pairs), "pairs,", sum(cross.values()), "direct")
