@@ -1,0 +1,76 @@
+"""Compare directed links with the published inventory and check prior identifiers."""
+import csv
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+NOTICES = HERE.parent
+INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
+PAGES = 360
+SOURCES = [
+    'master_notices_audit.csv',
+    'reconciliation/broad_only_part1_audit.csv',
+    'extension/extension_dispositions.csv',
+    'extension-next/extension_next_dispositions.csv',
+    'broad-0250/broad_0250_dispositions.csv',
+]
+
+
+def read(path):
+    with path.open(encoding='utf-8-sig', newline='') as f:
+        yield from csv.DictReader(f, strict=True)
+
+
+def check(ok, detail):
+    if not ok:
+        raise ValueError(detail)
+
+
+def main():
+    pages = [int(r['page']) for r in read(INVENTORY / 'pages.csv')]
+    check(pages[:PAGES] == list(range(PAGES)), 'incomplete inventory')
+    wanted = [r for r in read(INVENTORY / 'links.csv')
+              if int(r['page']) < PAGES and not r['relation'].startswith('Erratum')]
+    links = list(read(HERE / 'links.csv'))
+    check([{k: r[k] for k in ('page', 'pmid', 'relation', 'other_pmid')} for r in links]
+          == wanted, 'directed inventory differs')
+    earlier = {}
+    for path in SOURCES:
+        for r in read(NOTICES / path):
+            earlier[next(iter(r.values()))] = r.get('record_id', r.get('pmid'))
+    withdrawn = {'RW' + r['rw_id']: r for r in
+                 read(NOTICES.parent / 'discovery/withdrawn/complete/matches.csv')}
+    pairs = {(r['original_pmid'], r['notice_pmid']) for r in withdrawn.values()}
+    for r in links:
+        key = r['pmid']
+        target, notice = key, r['other_pmid']
+        if not r['relation'].endswith('In'):
+            target, notice = notice, target
+        check((target, notice) == (r['target'], r['notice']), key)
+        check(r['asthma_scope'] in {'direct', 'incidental', 'adjacent', 'broad'} and r['basis'], key)
+        check(r['history'] in {'candidate_addition', 'known_pair', 'known_notice_new_link',
+                                'known_action_unkeyed'}, key)
+        check(bool(r['prior']) == (r['history'] != 'candidate_addition'), key)
+        check(bool(r['other_pmid']) == (r['history'] != 'known_action_unkeyed'), key)
+        if not r['other_pmid']:
+            check(r['ref_doi'] and r['source_doi'] == r['ref_doi'], key)
+        if r['history'] == 'candidate_addition':
+            check(not {target, notice}.intersection(earlier.values()), key)
+            check(('MED:' + target, 'MED:' + notice) not in pairs, key)
+        for code in filter(None, r['prior'].split('|')):
+            if code.startswith('RW'):
+                old = withdrawn[code]
+                check(old['original_pmid'] == 'MED:' + target, code)
+                check(old['notice_pmid'] == 'MED:' + (notice or target), code)
+                check(old['event'] == ('Expression of concern' if r['relation'].startswith(
+                    'ExpressionOfConcern') else 'Retraction'), code)
+            else:
+                check(earlier[code] in {target, notice} - {''}, code)
+    print(PAGES, 'pages,', len(links), 'directed links,',
+          len({r['target'] for r in links if r['target']}), 'identified targets')
+    for field in ('relation', 'history', 'asthma_scope'):
+        print(field, dict(Counter(r[field] for r in links)))
+
+
+if __name__ == '__main__':
+    main()
