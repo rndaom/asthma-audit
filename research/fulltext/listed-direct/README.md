@@ -33,6 +33,8 @@ Across the first 1,200 files (1,184 distinct PMCIDs), 227 files contributed 5,49
 
 The next 600 files contributed 12 flags in eight articles. Seven flags identified numerical or display discrepancies, one is consistent with two rounding steps, and four came from a subheading that switched the columns from tests to bootstrap confidence limits. Across 1,800 files covering 1,779 distinct PMCIDs, 354 files contributed 8,178 comparisons. All 32 flags in 19 files have [review rows](adjudications.csv).
 
+The [polyp recurrence follow-up](../../replications/polyp-recurrence/README.md) checks the one flagged asthma row and nine other entries in the same regression table. Four additional probability labels conflict with standard two-sided tests. Both asthma coefficients still meet their reported probability thresholds.
+
 The clearest denominator example concerns the **COVID-SimpleLab score**. [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC8343954/) labels mortality as the number of deaths divided by the stratum total. In the group used to develop the score, two displayed percentages match the number of deaths divided by the number of survivors instead.
 
 | Stratum | Deaths / total | Printed | Deaths per 100 people | Deaths per 100 survivors |

@@ -1,0 +1,11 @@
+xml_row,analysis,term,coefficient,se,z,p_printed,ratio,ratio_min,ratio_max,z_possible,two_sided_p,p_min,p_max,two_sided_threshold,one_sided_threshold
+5,clinical,Pre-ESS MLM,0.07,0.03,2.46,<.05,2.3333333,1.8571429,3.0000000,yes,0.0138937,0.0137013,0.0140885,compatible,compatible
+6,clinical,Asthma,1.80,0.60,3.15,<.01,3.0000000,2.9669421,3.0336134,no,0.0016327,0.0016050,0.0016609,compatible,compatible
+8,biomarker,Log (ECP),0.72,0.23,3.10,<.01,3.1304348,3.0425532,3.2222222,yes,0.0019352,0.0019028,0.0019681,compatible,compatible
+9,biomarker,Log (anti-dsDNA IgG),0.44,0.27,1.63,<.05,1.6296296,1.5818182,1.6792453,yes,0.1031015,0.1020490,0.1041626,incompatible,incompatible
+10,biomarker,Log (IL-5),0.17,0.19,0.93,<.05,0.8947368,0.8461538,0.9459459,yes,0.3523711,0.3497883,0.3549659,incompatible,incompatible
+12,combined,Pre-ESS MLM,0.08,0.03,2.29,<.05,2.6666667,2.1428571,3.4000000,yes,0.0220213,0.0217331,0.0223128,compatible,compatible
+13,combined,Asthma,2.36,0.74,3.20,<.05,3.1891892,3.1610738,3.2176871,yes,0.0013743,0.0013506,0.0013983,compatible,compatible
+14,combined,Log (ECP),0.44,0.27,1.60,<.05,1.6296296,1.5818182,1.6792453,yes,0.1095986,0.1084938,0.1107122,incompatible,incompatible
+15,combined,Log (anti-dsDNA IgG),0.59,0.33,1.80,<.05,1.7878788,1.7462687,1.8307692,yes,0.0718606,0.0710747,0.0726537,incompatible,compatible
+16,combined,Log (IL-5),0.54,0.25,2.16,<.05,2.1600000,2.0980392,2.2244898,yes,0.0307727,0.0303877,0.0311618,compatible,compatible
