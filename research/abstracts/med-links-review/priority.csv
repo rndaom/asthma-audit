@@ -1,0 +1,39 @@
+pmid,relation,partner_pmid,reference_doi,evidence,withdrawal_match,prior_rows,retraction_in,source_url,partner_url
+18556627,ExpressionOfConcernIn,25398118,10.1164/rccm.190101200,reciprocal,1900,B400-P1-018,26829430,https://pubmed.ncbi.nlm.nih.gov/18556627/,https://pubmed.ncbi.nlm.nih.gov/25398118/
+19324975,ExpressionOfConcernIn,27248597,10.1164/rccm.19311eoc,source only,12838,,,https://pubmed.ncbi.nlm.nih.gov/19324975/,https://pubmed.ncbi.nlm.nih.gov/27248597/
+19797762,ExpressionOfConcernIn,25398118,10.1164/rccm.190101200,reciprocal,266,,26829430,https://pubmed.ncbi.nlm.nih.gov/19797762/,https://pubmed.ncbi.nlm.nih.gov/25398118/
+21471107,ExpressionOfConcernIn,26371821,10.1164/rccm.1926eoc,source only,9100,,,https://pubmed.ncbi.nlm.nih.gov/21471107/,https://pubmed.ncbi.nlm.nih.gov/26371821/
+24288678,ExpressionOfConcernIn,31886189,10.1155/2019/2726761,reciprocal,21916,,33299867,https://pubmed.ncbi.nlm.nih.gov/24288678/,https://pubmed.ncbi.nlm.nih.gov/31886189/
+24614103,ExpressionOfConcernIn,29091076,10.1172/JCI98066,reciprocal,,,,https://pubmed.ncbi.nlm.nih.gov/24614103/,https://pubmed.ncbi.nlm.nih.gov/29091076/
+27433467,ExpressionOfConcernIn,27453891,10.3389/fpubh.2016.00155,reciprocal,17562,B400-P1-047,27453892,https://pubmed.ncbi.nlm.nih.gov/27433467/,https://pubmed.ncbi.nlm.nih.gov/27453891/
+28963374,ExpressionOfConcernIn,32716037,10.1042/BSR-20170803_EOC,reciprocal,27262,B400-P2-007|B250P2-012,34124752,https://pubmed.ncbi.nlm.nih.gov/28963374/,https://pubmed.ncbi.nlm.nih.gov/32716037/
+31593271,RetractedandRepublishedFrom,31593257,10.1001/jama.2019.14503,roles unresolved,,,,https://pubmed.ncbi.nlm.nih.gov/31593271/,https://pubmed.ncbi.nlm.nih.gov/31593257/
+32027356,ExpressionOfConcernIn,32579203,10.1042/BSR-20200221_EOC,reciprocal,23656,B300-P2-048,32618344,https://pubmed.ncbi.nlm.nih.gov/32027356/,https://pubmed.ncbi.nlm.nih.gov/32579203/
+32211804,ExpressionOfConcernIn,37272744,10.1042/BSR-2019-2257_EOC,reciprocal,58426,,39501751,https://pubmed.ncbi.nlm.nih.gov/32211804/,https://pubmed.ncbi.nlm.nih.gov/37272744/
+32356626,ExpressionOfConcernIn,32484612,10.1056/NEJMe2020822,reciprocal,23525,,32501665,https://pubmed.ncbi.nlm.nih.gov/32356626/,https://pubmed.ncbi.nlm.nih.gov/32484612/
+32450107,ExpressionOfConcernIn,32504543,10.1016/S0140-6736(20)31290-3,reciprocal,23527,,32511943|32653079,https://pubmed.ncbi.nlm.nih.gov/32450107/,https://pubmed.ncbi.nlm.nih.gov/32504543/
+32976513,ExpressionOfConcernIn,33052972,10.1371/journal.pone.0240965,reciprocal,31362,B300-P2-067,38843134,https://pubmed.ncbi.nlm.nih.gov/32976513/,https://pubmed.ncbi.nlm.nih.gov/33052972/
+33010094,ExpressionOfConcernIn,36314553,10.1093/oncolo/oyac221,reciprocal,40241,,41277743,https://pubmed.ncbi.nlm.nih.gov/33010094/,https://pubmed.ncbi.nlm.nih.gov/36314553/
+33141845,ExpressionOfConcernIn,36512596,10.1371/journal.pone.0279045,source only,45636,,41955183,https://pubmed.ncbi.nlm.nih.gov/33141845/,https://pubmed.ncbi.nlm.nih.gov/36512596/
+34790475,ExpressionOfConcernIn,35463595,10.7759/cureus.x8,source only,51415,,38274589,https://pubmed.ncbi.nlm.nih.gov/34790475/,https://pubmed.ncbi.nlm.nih.gov/35463595/
+34804690,ExpressionOfConcernIn,35463602,10.7759/cureus.x10,reciprocal,51423,EXTN-B200P1-027,38274610,https://pubmed.ncbi.nlm.nih.gov/34804690/,https://pubmed.ncbi.nlm.nih.gov/35463602/
+34909333,ExpressionOfConcernIn,35463566,10.7759/cureus.x16,source only,51474,,38274616,https://pubmed.ncbi.nlm.nih.gov/34909333/,https://pubmed.ncbi.nlm.nih.gov/35463566/
+34926080,ExpressionOfConcernIn,35463569,10.7759/cureus.x19,source only,51480,,38274581,https://pubmed.ncbi.nlm.nih.gov/34926080/,https://pubmed.ncbi.nlm.nih.gov/35463569/
+34927127,ExpressionOfConcernIn,39839824,10.1016/j.lana.2024.100703,reciprocal,60864,B250-P3-008,41220597,https://pubmed.ncbi.nlm.nih.gov/34927127/,https://pubmed.ncbi.nlm.nih.gov/39839824/
+35003961,ExpressionOfConcernIn,35463574,10.7759/cureus.x29,source only,51522,,38274634,https://pubmed.ncbi.nlm.nih.gov/35003961/,https://pubmed.ncbi.nlm.nih.gov/35463574/
+35028237,ExpressionOfConcernIn,35463591,10.7759/cureus.x36,reciprocal,51548,EXTN-B200P1-032,38274588,https://pubmed.ncbi.nlm.nih.gov/35028237/,https://pubmed.ncbi.nlm.nih.gov/35463591/
+35047281,ExpressionOfConcernIn,35463572,10.7759/cureus.x37,source only,51552,,38274606,https://pubmed.ncbi.nlm.nih.gov/35047281/,https://pubmed.ncbi.nlm.nih.gov/35463572/
+35165571,ExpressionOfConcernIn,35463587,10.7759/cureus.x47,source only,51612,,38274597,https://pubmed.ncbi.nlm.nih.gov/35165571/,https://pubmed.ncbi.nlm.nih.gov/35463587/
+35657073,ExpressionOfConcernIn,37571965,10.1177/17534666231190750,source only,,B400-P4-009,40739462,https://pubmed.ncbi.nlm.nih.gov/35657073/,https://pubmed.ncbi.nlm.nih.gov/37571965/
+37125590,ExpressionOfConcernIn,41223024,10.1177/09287329251392360,source only,,,,https://pubmed.ncbi.nlm.nih.gov/37125590/,https://pubmed.ncbi.nlm.nih.gov/41223024/
+37694325,ExpressionOfConcernIn,41223024,10.1177/09287329251392360,source only,,,,https://pubmed.ncbi.nlm.nih.gov/37694325/,https://pubmed.ncbi.nlm.nih.gov/41223024/
+38024333,ExpressionOfConcernIn,38799855,10.1016/j.nmni.2024.101240,source only,54545,,,https://pubmed.ncbi.nlm.nih.gov/38024333/,https://pubmed.ncbi.nlm.nih.gov/38799855/
+38312710,ExpressionOfConcernIn,41497879,10.1016/j.heliyon.2025.e44229,source only,,,,https://pubmed.ncbi.nlm.nih.gov/38312710/,https://pubmed.ncbi.nlm.nih.gov/41497879/
+38463889,ExpressionOfConcernIn,42581902,10.1016/j.heliyon.2025.e44315,source only,,,,https://pubmed.ncbi.nlm.nih.gov/38463889/,https://pubmed.ncbi.nlm.nih.gov/42581902/
+38930475,ExpressionOfConcernIn,40572125,10.3390/microorganisms13061237,source only,,EXB3-011,40932498,https://pubmed.ncbi.nlm.nih.gov/38930475/,https://pubmed.ncbi.nlm.nih.gov/40572125/
+39021974,ExpressionOfConcernIn,43225298,10.1016/j.heliyon.2025.e43758,source only,,,,https://pubmed.ncbi.nlm.nih.gov/39021974/,https://pubmed.ncbi.nlm.nih.gov/43225298/
+39744527,ExpressionOfConcernIn,39881847,10.3389/fmed.2025.1561115,source only,64487,EXB3-029,40475960,https://pubmed.ncbi.nlm.nih.gov/39744527/,https://pubmed.ncbi.nlm.nih.gov/39881847/
+40576364,ExpressionOfConcernIn,42189111,10.1093/jas/skag111,source only,,,,https://pubmed.ncbi.nlm.nih.gov/40576364/,https://pubmed.ncbi.nlm.nih.gov/42189111/
+41042975,ExpressionOfConcernIn,42033379,10.1177/15910199261444853,source only,,,,https://pubmed.ncbi.nlm.nih.gov/41042975/,https://pubmed.ncbi.nlm.nih.gov/42033379/
+41540926,ExpressionOfConcernIn,41546487,10.2807/1560-7917.ES.2020.31.3.260122ec,reciprocal,,RECON-B2-052,41716089,https://pubmed.ncbi.nlm.nih.gov/41540926/,https://pubmed.ncbi.nlm.nih.gov/41546487/
+42084873,RetractedandRepublishedFrom,42848399,10.1001/jamanetworkopen.2026.41452,roles unresolved,,,,https://pubmed.ncbi.nlm.nih.gov/42084873/,https://pubmed.ncbi.nlm.nih.gov/42848399/
