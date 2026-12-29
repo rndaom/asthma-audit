@@ -71,8 +71,10 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert 4 <= int(r["uncommon"]) <= n and 1 <= int(r["offset"]) <= n-5
         assert re.fullmatch("[0-9a-f]{64}", r["sha256"])
         omit = {"same_doi", "probable_index_copy", "parallel_records", "indexed_update",
-                "retracted_record", "pending_review", "unresolved"}
-        if cat == "companion_case" or (folder.name != "120" and cat in omit):
+                "retracted_record", "pending_review", "unresolved", "indexed_comment"}
+        if folder.name == "1080" and i == 10:
+            assert cat == "likely_related" and not r["six_numbers"]
+        elif cat == "companion_case" or (folder.name != "120" and cat in omit):
             assert not r["six_numbers"]
         else:
             values = r["six_numbers"].split()
@@ -105,6 +107,14 @@ def check_pairs(folder, summary, ids, pools, earlier, seen, archive):
         assert sources == dict(pubmed=124, direct=38, extra=44, first=4)
         assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 5
         assert "RetractionIn 38701325" in links["MED:38457536"]
+    if folder.name == "1080":
+        assert counts == dict(short_match=80, parallel_records=4, linked_preprint=3,
+                              indexed_update=2, unresolved=2, indexed_comment=1, likely_related=1,
+                              probable_index_copy=1, shared_project=1)
+        assert cross == dict(short_match=24, indexed_comment=1)
+        assert sources == dict(pubmed=141, direct=25, extra=18, first=6)
+        assert sum(r["a"] in ids and r["b"] in ids for r in pairs) == 10
+        assert "CommentOn 24718923" in links["MED:25055075"]
     if archive:
         results = list(read(archive / "newpairs.csv"))
         assert len(pairs) == len(results)
