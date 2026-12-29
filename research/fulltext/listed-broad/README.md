@@ -108,11 +108,23 @@ Of 1,200 requests for 1,182 distinct PMCIDs, 1,180 parsed and 20 were skipped as
 
 All 11 articles matched PubMed records. Three had linked comments. No linked corrections were identified in those records.
 
+## Files 14,401 to 15,600
+
+These 1,200 files cover 1,178 PMCIDs. Eight were skipped as case reports. Of 963 files with tables, 224 contributed 6,637 comparisons. Checks of 16 entries in ten papers found **13 discrepancies in nine papers** and three percentages consistent with rounding in two steps. None of the entries measures asthma separately.
+
+* In [Table 1 on acute respiratory illness](https://pmc.ncbi.nlm.nih.gov/articles/PMC8860370/), 86/282 gives 30.496%, which can become 31% after rounding first to 30.5%. The separate asthma/COPD entry gives 68/282 (24%). The smoking row shows 37/282 (17%). The two groups supply a possible denominator for that percentage, since (15 + 22)/(64 + 155) gives 16.89%.
+* In [Table 6 on volunteering](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449284/), the coefficient 0.972 gives an odds ratio near 2.643. The text gives 2.644 and the table gives 2.673. This check concerns [version 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8449284.2/PMC8449284.2.xml). The [inventory](../../discovery/pmc/current.csv) identifies version 1 as current.
+* In [Table 2 on depressive symptoms](https://pmc.ncbi.nlm.nih.gov/articles/PMC11883722/), the two income rows give smaller P values than their t statistics permit under a two-sided Student test. In the first row, 0.27/0.13 is about 2.08. Allowing for rounding, 0.2652/0.1300 gives 2.04 and a two-sided P near the printed 0.044 with 98 degrees of freedom (110 observations, 11 predictors and an intercept). The printed t of 1.42 also appears in the next row. This check concerns a covariate.
+
+Five flags repeat version 1 entries in [PMC10031712](https://pmc.ncbi.nlm.nih.gov/articles/PMC10031712/), [PMC8401365](https://pmc.ncbi.nlm.nih.gov/articles/PMC8401365/) and [PMC10163857](https://pmc.ncbi.nlm.nih.gov/articles/PMC10163857/). See [BREV170000-004, 055, 056, 077 and 078](../broad-review-170000/adjudications.csv). Three are discrepancies and two percentages fit rounding. We classify the asthma mention in PMC10031712 as incidental because Table 1 lists asthma in 78 of 2,108 patients while the flagged estimate concerns hemoptysis. The abstract of PMC10163857 repeats the fever odds ratio of 0.170 with limits of 0.34 to 0.81. The magnitude of that secondary association is uncertain, though the estimate and both limits are below one.
+
+All ten PMID and DOI pairs matched the saved PubMed records. One record linked to a comment. No linked correction was found in those records.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 14400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 15600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
