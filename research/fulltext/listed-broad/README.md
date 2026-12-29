@@ -433,11 +433,23 @@ For example, the first block has one displayed coefficient, −0.23. With a refe
 
 All seven papers matched PubMed. Two had linked comments and none had a linked correction or retraction in the records checked. Six files carried manuscript identifiers.
 
+## Files 42,001 to 43,200
+
+The 1,200 requests covered 1,197 PMCIDs. The screen parsed 1,198 files and skipped two case reports. Of the 907 parsed files with tables, 157 contributed 4,017 comparisons. The 35 flags in 12 files yielded **13 discrepancies in six files**, 11 plausible explanations and 11 screening mismatches.
+
+**Asthma at baseline.** In [Table 1, row 25 of the pulmonary fibrosis study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4059609/#T1), 8/124 gives 6.45% and 6/118 gives 5.08%. Rounding the first value to 6.5% and then to 7% explains the flag. An uncorrected Pearson test gives P = 0.649, matching the printed 0.65.
+
+Rows 30–32 in that table present a different problem. The first column gives 9, 17 and 32 out of 112 as 11%, 20% and 36%. The fractions give 8.04%, 15.18% and 28.57%. For the printed percentages to follow from those counts by nearest whole-percent rounding, taking halves up, the denominators would have to be 79–85, 83–87 and 88–90 respectively. No single denominator works for all three. In the second column, 4/80 gives 5% against 6% printed. The table does not establish which denominators were used.
+
+**Eight flags at the same P value.** [Table 3 of the educational attainment study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4290871/#T3) prints 0.001 thirteen times and no smaller numerical P. Using the displayed coefficients and standard errors, those 13 entries give the 13 smallest two-sided normal P values among 45 comparisons. The largest of the 13 is about 0.000865 and the next smallest is 0.00373. All eight flagged coefficient and standard error pairs give two-sided normal P values below 0.0005. For example, 1.535 divided by 0.408 gives 3.76 and P near 0.00017. Using 0.001 as a reporting threshold could explain these entries. The table does not specify that convention.
+
+Eleven files carried manuscript identifiers and matched PubMed by PMID. One had a linked comment and none had a linked correction or retraction in the records checked. For [PMID 19952152](https://pubmed.ncbi.nlm.nih.gov/19952152/), the manuscript gives DOI 10.1176/appi.ps.60.12.1618 and PubMed gives 10.1176/ps.2009.60.12.1618 for the same PMCID. The conference collection had no PMID in the file. The checks there cover only Tables 25, 63 and 79.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 42000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 43200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
