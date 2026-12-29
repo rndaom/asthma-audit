@@ -117,7 +117,13 @@ def analyses(papers, refs):
     for path, rows in by_report.items():
         report = RESEARCH / path
         require(report.is_file() and RESEARCH in report.resolve().parents, path)
-        if path.startswith("replications/direct-asthma-"):
+        if path == "replications/direct-followup/README.md":
+            targets = {r["pmcid"] for r in read(report.with_name("papers.csv"))}
+        elif path == "replications/direct-citations/README.md":
+            targets = {r["pmcid"] for r in read(report.with_name("sources.csv"))}
+        elif path == "replications/direct-citation-access/README.md":
+            targets = {r["target"] for r in read(report.with_name("access.csv"))}
+        elif path.startswith("replications/direct-asthma-") and report.name == "README.md":
             targets = {r.get("pmcid", r.get("source_id", "")).split(".")[0]
                        for r in read(report.with_name("table_checks.csv"))}
         elif path == "replications/rounding-followup/README.md":
