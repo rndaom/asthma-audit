@@ -40,6 +40,6 @@ The reported P value and interval both leave the possibility of no difference. T
 
 ## Reproduction
 
-[Methods and assumptions](methods.md) · [Group counts and odds calculations](contrasts.csv) · [Device assignments](device_scores.csv) · [Further checks](checks.csv)
+[Methods and assumptions](methods.md) · [Group counts and odds calculations](contrasts.csv) · [Device assignments](device_scores.csv) · [Further checks](checks.csv) · [Citation follow-up](citations/README.md)
 
 Run `python3 -B research/replications/self-management/check.py` from the repository root. It compares the calculations with the saved files using Python's standard library. Append `--out PATH` to write them to a new directory. The source inputs are published aggregates transcribed in the script. No participant records or fitted output were available.
