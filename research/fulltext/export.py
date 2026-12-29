@@ -26,6 +26,7 @@ def withhold(pmcid, rule):
     return (pmcid, rule) in {
         ('PMC6600355', 'p_range'),
         ('PMC3137746', 'fraction_percent'),
+        ('PMC7959453', 'fraction_percent'),
     }
 
 

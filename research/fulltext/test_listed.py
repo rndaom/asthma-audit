@@ -40,13 +40,17 @@ class VersionCoverage(unittest.TestCase):
         self.assertFalse(listed.valid_candidate(dict(row, pmcid='PMC101')))
 
     def test_nonaggregate_fraction(self):
-        pmc = 'PMC3137746'
+        for scope, pmc in [('listed-broad', 'PMC3137746'), ('broad', 'PMC7959453')]:
+            with self.subTest(pmc=pmc):
+                self.check_fraction_mask(scope, pmc)
+
+    def check_fraction_mask(self, scope, pmc):
         flag = dict(method='aggregate_counts', rule='fraction_percent', table=1, row=1,
                     col=1, numbers=[999, 999, 999], detail='equal')
         item = dict(self.file, pmcid=pmc, checks=dict(self.file['checks'], aggregate_counts=1),
                     flags=[flag])
         with redirect_stdout(StringIO()):
-            export.export_rows('listed-broad', 1, self.folder, iter([item]), iter([(pmc, 0, 319)]))
+            export.export_rows(scope, 1, self.folder, iter([item]), iter([(pmc, 0, 319)]))
         row, = listed.read_table(self.folder/'candidates.csv', export.DETAIL)
         self.assertEqual((row['numbers'], row['qualifier']), ('[withheld]', ''))
         self.assertTrue(listed.valid_candidate(row))
