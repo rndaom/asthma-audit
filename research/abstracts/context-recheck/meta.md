@@ -42,3 +42,5 @@ The [asthma control replay](control.md) checks two sets of counts and the time l
 The [seven forest plot checks](plot-checks.md) compare effect measures, confidence limits, shared controls and model choices with the corresponding abstracts.
 
 The [cohort comparisons](cohorts.md) distinguish individual estimates from pooled results in three forest plots and compare the intensive care estimate in a quality subgroup with the all-study estimate.
+
+The [abstract label checks](labels.md) examine negative estimates labeled as ratios, four lung function measures and two descending intervals.
