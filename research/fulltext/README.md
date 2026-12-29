@@ -27,13 +27,14 @@ The [Nagasaki study follow-up](../replications/dust-visit-check/README.md) resol
 
 Three version 1 XML files used `colspan="NaN"` in empty formatting cells. The original reader stopped the t and p check for the entire article when it encountered an invalid width. For example, the affected cells in [PMC4884898, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884898/) are the third and fourth cells in the second header row.
 
-The [table reader](../../scripts/tables.py) now skips a possible heading with an invalid width and preserves other readable rows. It never assigns a width to the malformed cell. On 29 December 2026 we verified all three files against their original SHA-256 digests, inspected their tables and found no eligible t and p pairs. The original failure entries remain in the inventories.
+The [table reader](../../scripts/tables.py) now skips a possible heading with an invalid width and preserves other readable rows. It never assigns a width to the malformed cell. A fourth file, [PMC6679631](https://pmc.ncbi.nlm.nih.gov/articles/PMC6679631/), has an empty `colspan` in the first cell of the title row of Table 1. None of its three tables has a t or p heading. On 29 December 2026 we verified all four files against their original SHA-256 digests, inspected their tables and found no eligible t and p pairs. The original failure entries remain in the inventories.
 
 | Version 1 article | Inventory and one-based position | Tables | Eligible pairs | Flags |
 |---|---|---:|---:|---:|
 | [PMC5083323](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/) | [Direct](direct/files.csv) 32,019 | 4 | 0 | 0 |
 | [PMC6614076](https://pmc.ncbi.nlm.nih.gov/articles/PMC6614076/) | [Broad](broad/files.csv) 137,914 | 4 | 0 | 0 |
 | [PMC4884898](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884898/) | [Broad](broad/files.csv) 164,131 | 2 | 0 | 0 |
+| [PMC6679631](https://pmc.ncbi.nlm.nih.gov/articles/PMC6679631/) | [Broad](broad/files.csv) 207,420 | 3 | 0 | 0 |
 
 To repeat the follow-up, run `python3 -B scripts/tables.py PATH_TO_XML` on each saved version. The command prints the last three columns of this table.
 
