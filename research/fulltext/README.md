@@ -23,11 +23,19 @@ Positions count from one in the XML. The individual methods describe merged cell
 
 The [Nagasaki study follow-up](../replications/dust-visit-check/README.md) resolves the direct screen’s failed t-column check and examines 176 estimates under multirow headings. These additional checks are separate from the frozen screen totals.
 
-### Rechecking two interrupted table scans
+### Rechecking interrupted table scans
 
-The frozen file lists record a failed t and p check for [PMC5083323](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/) and [PMC6614076](https://pmc.ncbi.nlm.nih.gov/articles/PMC6614076/). Both version 1 XML files use `colspan="NaN"` in empty formatting cells. In the LEAD cohort article, the affected cell is in the second header row of Table 4. This used to interrupt the whole article even when the row had no test statistic.
+Three version 1 XML files used `colspan="NaN"` in empty formatting cells. The original reader stopped the t and p check for the entire article when it encountered an invalid width. For example, the affected cells in [PMC4884898, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884898/) are the third and fourth cells in the second header row.
 
-The [table reader](../../scripts/tables.py) now skips a possible heading with an invalid width and preserves other readable rows. It never assigns a width to the malformed cell. On 29 December 2026 we rechecked both files against the original SHA-256 digests. Each had four tables and no eligible t and p pairs. The result agrees with inspection of both articles. The first-pass errors remain visible in the file lists. To repeat the follow-up, run `python3 -B scripts/tables.py PATH_TO_XML` on each saved version. Both should give `4 0 0` for tables, pairs and flags.
+The [table reader](../../scripts/tables.py) now skips a possible heading with an invalid width and preserves other readable rows. It never assigns a width to the malformed cell. On 29 December 2026 we verified all three files against their original SHA-256 digests, inspected their tables and found no eligible t and p pairs. The original failure entries remain in the inventories.
+
+| Version 1 article | Inventory and one-based position | Tables | Eligible pairs | Flags |
+|---|---|---:|---:|---:|
+| [PMC5083323](https://pmc.ncbi.nlm.nih.gov/articles/PMC5083323/) | [Direct](direct/files.csv) 32,019 | 4 | 0 | 0 |
+| [PMC6614076](https://pmc.ncbi.nlm.nih.gov/articles/PMC6614076/) | [Broad](broad/files.csv) 137,914 | 4 | 0 | 0 |
+| [PMC4884898](https://pmc.ncbi.nlm.nih.gov/articles/PMC4884898/) | [Broad](broad/files.csv) 164,131 | 2 | 0 | 0 |
+
+To repeat the follow-up, run `python3 -B scripts/tables.py PATH_TO_XML` on each saved version. The command prints the last three columns of this table.
 
 ## Reproduction
 
