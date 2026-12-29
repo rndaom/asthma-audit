@@ -1,0 +1,11 @@
+{
+  "broad_absent_from_final": 1,
+  "final_windows": 733096,
+  "fixed_broad": 733039,
+  "fixed_direct": 223698,
+  "keys_multiple_windows": 0,
+  "new_against_both": 53,
+  "only_in_superseded_windows": 1,
+  "unfiltered_windows": 733097,
+  "union_all": 733097
+}
