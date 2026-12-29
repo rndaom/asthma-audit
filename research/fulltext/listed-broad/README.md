@@ -182,11 +182,22 @@ Of 1,200 requests covering 1,191 PMCIDs, 1,192 files were parsed, seven case rep
 
 All 14 PMIDs and DOIs matched PubMed. The records link one comment and three corrections. The [2025 statistics report](https://pubmed.ncbi.nlm.nih.gov/39866113/) has a [linked correction](https://pubmed.ncbi.nlm.nih.gov/40549850/). The [atrial fibrillation guideline](https://pubmed.ncbi.nlm.nih.gov/38043043/) has [two](https://pubmed.ncbi.nlm.nih.gov/38418011/) [corrections](https://pubmed.ncbi.nlm.nih.gov/38897682/). We could not establish whether they address the flagged cells in Tables 19–1 and 6 respectively.
 
+## Files 21,601 to 22,800
+
+The 1,200 requests covered 1,184 PMCIDs. The screen parsed 1,189 files and skipped 11 case reports. Of 976 files with tables, 244 contributed 6,918 comparisons. We checked 60 entries in 25 papers. There were 39 discrepancies in 20 papers, 17 plausible display explanations and four misread column headings.
+
+**Asthma as a baseline condition.** [Table 1 of a diagnostic study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9083481/) gives 61/459 overall. Its three groups give 31/187, 4/28 and 46/243. Their numerators sum to 81 and their denominators to 458. The first two fractions give 16.58% and 14.29%, printed as 16% and 15%. The table footnote compares these two groups, both diagnosed with COVID-19, one by RT-PCR and the other clinically or radiologically after a negative test. From the printed counts, a Pearson test without continuity correction gives P = 0.759 and a two-sided Fisher exact test gives P = 1.000. The table gives P = 0.385. The methods describe testing diagnostic sensitivity but do not specify the test for this row. Neither the intended counts nor the reason for the difference can be established from the table.
+
+* In the [two-year follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC9514976/), Table 4 gives 17/223 (77.4%) below the lower limit of normal for walking distance. The three groups give 2/45, 11/110 and 4/68. Together they reproduce 17/223, or 7.62%.
+* [Table 2 of the cardiac surgery study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8217275/) labels three columns as odds ratio, lower limit and upper limit. In seven rows the entries fit the order upper limit, odds ratio and lower limit. For hypertension, exp(0.349) gives 1.418, the middle entry between 1.730 and 1.163.
+
+All 25 PMIDs and DOIs matched PubMed. The records link three comments and three corrections. The [atrial fibrillation guideline](https://pubmed.ncbi.nlm.nih.gov/38033089/) repeats the diabetes interval in LB-0536 from [another publication of the guideline](https://pubmed.ncbi.nlm.nih.gov/38043043/). These are two records of the same issue. We verified three correction links in both directions ([38153996](https://pubmed.ncbi.nlm.nih.gov/38153996/), [38408149](https://pubmed.ncbi.nlm.nih.gov/38408149/), [38857333](https://pubmed.ncbi.nlm.nih.gov/38857333/)). Their applicability to that cell remains unverified.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 21600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 22800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
