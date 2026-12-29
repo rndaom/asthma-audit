@@ -1,5 +1,7 @@
 # Phase 3 Snapshot Reconciliation Report (`data/direct` & `data/broad` vs. `master_notices_audit.csv`)
 
+**Update, 29 December 2026.** For what changed in the 440 baseline errata, use the [notice-by-notice recheck](../errata-recheck/README.md). It identifies 41 changes to reported results or counts, including 18 outside the original data and statistics tier. The available evidence leaves 204 notices unresolved. The original matching and classification counts below are preserved.
+
 Check date: `2026-12-28`
 Master baseline reconciled against: `research/notices/master_notices_audit.csv` (`747` rows = `645` `data/asthma-index.csv` + `102` external records)
 Master unmatched table: [`reconciliation_master.csv`](reconciliation_master.csv) (`397` rows, 29 columns; `0` cross-slice duplicates)

@@ -1,5 +1,7 @@
 # Asthma Literature Notices, Retractions, Expressions of Concern, and Errata Audit
 
+**Update, 29 December 2026.** For what changed in the 440 baseline errata, use the [notice-by-notice recheck](errata-recheck/README.md). It identifies 41 changes to reported results or counts, including 18 outside the original data and statistics tier. The available evidence leaves 204 notices unresolved. The original matching and classification counts below are preserved.
+
 Check date: `2026-12-28`<br>
 Baseline source: `data/asthma-index.csv` (645 rows; 632 unique normalized DOIs; 644 `MED:` records and 1 `PMC:` record; 0 duplicate DOIs or Record IDs)<br>
 Master merged table: [`master_notices_audit.csv`](master_notices_audit.csv) (747 rows = 645 baseline index rows + 102 deduplicated external candidate rows; 28 columns = 26 standard columns + `record_origin`, `index_pair_flag`)<br>
