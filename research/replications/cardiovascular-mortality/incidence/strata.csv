@@ -1,0 +1,17 @@
+ref,endpoint,source_location,contrast,reference_group,HR,lower,upper
+25,CHD,Figure 3 multivariable,early onset,no respiratory disease,1.24,0.94,1.64
+25,CHD,Figure 3 multivariable,late onset,no respiratory disease,1.35,1.07,1.69
+25,HF,Figure 3 multivariable,early onset,no respiratory disease,2.19,1.43,3.36
+25,HF,Figure 3 multivariable,late onset,no respiratory disease,1.50,1.05,2.15
+26,CHD,Abstract adjusted,women,women without asthma,1.22,1.14,1.31
+26,CHD,Abstract adjusted,men,men without asthma,0.99,0.93,1.05
+30,CHD,Table 2 multivariate,men childhood onset,men without asthma,1.25,0.82,1.92
+30,CHD,Table 2 multivariate,men adult onset,men without asthma,0.71,0.38,1.32
+30,CHD,Table 2 multivariate,women childhood onset,women without asthma,0.95,0.49,1.83
+30,CHD,Table 2 multivariate,women adult onset,women without asthma,1.78,1.18,2.67
+35,CVD,Table 2 model 4,early onset,no asthma,0.94,0.46,1.92
+35,CVD,Table 2 model 4,late onset,no asthma,1.57,1.01,2.45
+36,AF,Table 2 model 4,intermittent,no asthma,1.10,0.82,1.41
+36,AF,Table 2 model 4,persistent,no asthma,1.49,1.03,2.14
+37,CVD,Table 2 model 4,intermittent,no asthma,1.10,0.78,1.48
+37,CVD,Table 2 model 4,persistent,no asthma,1.59,1.01,2.50

@@ -6,6 +6,8 @@ Five of the 14 plotted entries appear to answer a different question. Among peop
 
 The strength of the source evidence varies. Three matches accounting for 21.59% are visible in two primary tables and one primary abstract. Two more, accounting for 20.05%, rely on indexed text of the same paper as the abstract. Removing all five in a reconstruction leaves a positive association, 1.21 (1.04–1.42). Which studies to combine and how much uncertainty to allow remain open questions. The figures below are sensitivity analyses. They do not establish a corrected risk for individual patients.
 
+The same review also combined [30 estimates of cardiovascular disease from 22 papers](incidence/README.md). We checked how the choice of outcome and repeated study populations affect that separate analysis. A [comparison of two coronary conditions](angina-comparison/README.md) and an [earlier mortality review](earlier/README.md) have their own source checks.
+
 ## Trace the five entries
 
 [The input table](figure4.csv) follows Figure 4 from top to bottom, numbering the 14 entries from one. The review identifies ten references for this analysis in its Results section. Its eligibility criteria specify a comparison with people without asthma.
