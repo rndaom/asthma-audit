@@ -214,11 +214,22 @@ These 1,200 requests covered 1,190 PMCIDs. The screen parsed 1,197 files, includ
 
 All 23 PMIDs matched PubMed. The count includes one discrepancy in a [retracted paper](https://pubmed.ncbi.nlm.nih.gov/42138239/) (LB-0629). Three other records link comments. No linked errata appeared. For manuscripts the findings apply to the deposited versions.
 
+## Files 25,201 to 26,400
+
+These 1,200 requests covered 1,193 PMCIDs. The screen parsed 1,196 files, including 927 with tables, and skipped four case reports. The 243 files with eligible data contributed 6,396 comparisons. Of 24 flags in 18 papers, 15 in 12 papers show numerical or table discrepancies, three percentages fit two-stage rounding and six flags arose from parsing or scope. One of the six came from a nonaggregate table. Its value is withheld and the review used only the table layout. No flagged entry measured asthma separately.
+
+* [Table 2 of the COVID-19 prediction study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8050645/) gives an odds ratio of 1.339 for age in years. Exponentiating the coefficient 0.041 gives 1.042. The white blood cell row gives the same odds ratio and upper limit as the age row. Its coefficient 0.292 does yield 1.339. This suggests a possible copy between rows. The intended age increment and estimate are uncertain.
+* [Table 1 of the lung disease study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5328843/) gives 4/8 (100%) for a positive rheumatoid factor test in the organizing pneumonia group. The fraction gives 50%. The other groups contribute 56/68 and 74/87. Using 4/8 reproduces both parts of the printed total, 134/163.
+* [Table 4 of the frailty study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6755073/) and the Results give P = 0.001 for tangible support. A two-sided normal test using the coefficient −0.198 and standard error 0.051 gives P about 0.00010. The difference affects the precision of a result named in the abstract. Both values are below 0.05. A separate row for lifetime jail stays gives an odds ratio of 1.067 above the upper limit of 1.051. Exponentiating 0.027 gives 1.027, inside the interval. This additional check falls outside the 24 flags.
+* [Table 3 in the mediation analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6246794/) switches headings partway through. Three apparent t and P pairs are actually limits of bootstrap intervals.
+
+All 18 PMIDs matched PubMed. Two corrections linked to [the Metro Manila study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7306563/) address [Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7338670/) and [study design and ethics text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8532397/). Neither addresses the pregnancy percentage in Table 1. One other record links a comment. The findings for manuscripts apply to their deposited versions.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 25200 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 26400 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
