@@ -34,3 +34,7 @@ The odds ratios are reciprocal before rounding. Both plots give absolute Z = 8.7
 No linked corrections appeared in the eight retained direct records. This is a limit of those fields. The checks describe reported summaries and do not support treatment decisions.
 
 Run `python3 -B research/abstracts/context-recheck/forests.py` for the two count reconstructions. The [abstract replay](verify.py) checks the 15 intervals against the published inventories. With `--cache .local/direct` it also verifies their positions, operators and P values in the frozen extraction. Figure and table labels require separate source review.
+
+## Additional comparisons
+
+The [asthma control replay](control.md) checks two sets of counts and the time labels in five studies. The [other test comparisons](other-tests.md) cover exacerbations, genetic associations and respiratory infections. These follow-ups fall outside the 15 mentions above.
