@@ -120,11 +120,25 @@ Five flags repeat version 1 entries in [PMC10031712](https://pmc.ncbi.nlm.nih.go
 
 All ten PMID and DOI pairs matched the saved PubMed records. One record linked to a comment. No linked correction was found in those records.
 
+## Files 15,601 to 16,800
+
+The next 1,200 files cover 1,182 PMCIDs. We parsed 1,189 files and skipped 11 case reports. Of 943 files with tables, 235 contributed 7,268 comparisons. We checked all 30 flags from 14 papers. Twenty entries in 12 papers have discrepancies. Nine allow rounding in two steps and one could reflect truncation of a single odds ratio. No flagged comparison measures asthma separately.
+
+* [Table 2 of the pediatric COVID-19 report](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441896/) lists 2 of 199 children with a decreased white blood cell count (0.1%). The fraction gives 1.0%. The Results also report two children. The 14.1% in the Discussion fits all 28 children with abnormal counts, including 26 with increased counts.
+* In [Table 2 on anxiety symptoms](https://pmc.ncbi.nlm.nih.gov/articles/PMC9008675/), two flags concern one adjusted coefficient. The printed 0.20 with standard error 0.23 would give an odds ratio of 1.22 and a two-sided normal P near 0.385. A coefficient of 0.0201 and standard error of 0.232 would reproduce the printed odds ratio of 1.02, limits of 0.65 to 1.61 and P of 0.931. The fitted values are unavailable.
+* In Table 4 of the same paper, ordinary rounding cannot reconcile a coefficient of 0.08 with an odds ratio of 1.07. Truncation of that one ratio would work. The [review row](adjudications.csv) gives a numerical example. This explanation cannot apply uniformly. For instance, the row with an odds ratio of 1.04 and limits of 1.00 to 1.07 has a maximum geometric midpoint below 1.04 if both limits were rounded to the nearest hundredth.
+* In [Table 4 on reoperation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10282108/), the hazard ratio 0.66 falls below its limits of 0.72 and 3.21. The reciprocal of the geometric midpoint is 0.658. Reversing the comparison could account for the direction. The interval includes one and the paper reports no clear difference in reoperation.
+* In [Table 4 of the critical care study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9992240/), 7/11 on day 14 gives 63.6% rather than the displayed 55%. Six positive screens would fit 55%, but seven reconciles the daily numerators with the total. Against 1/8 in the intervention group, 7/11 gives a Pearson P of 0.026 and a two-sided Fisher P of 0.059. The manuscript lists both tests. Neither calculation reproduces the displayed 0.14.
+
+Two percentages in [PMC10157588](https://pmc.ncbi.nlm.nih.gov/articles/PMC10157588/) also appear in version 1 in the [broader screen](../broad/candidates.csv). The obesity row gives 29/605 (4.5%) where the counts give 4.79%. For conjunctivitis, 10/107 gives 9.3458%, which can round first to 9.35% and then to 9.4%.
+
+All 14 PMID and DOI pairs matched the retained PubMed records. Four had linked comments. No linked corrections were found. The [review rows](adjudications.csv) identify deposited manuscripts and exceptions to current-version coverage.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 15600 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 16800 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
