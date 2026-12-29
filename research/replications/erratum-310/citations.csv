@@ -1,0 +1,7 @@
+pmid,pmcid,doi,location,context,limit,url
+37076028,PMC10198955,10.1016/j.envres.2023.115937,Introduction ref 27,Grouped background on health effects of development,No specific hospitalization estimate identified,https://pmc.ncbi.nlm.nih.gov/articles/PMC10198955/
+38457120,PMC11133301,10.17269/s41997-024-00860-2,Table 1 row 39 and Asthma and other respiratory outcomes,Review reports increased asthma admission rates in Pennsylvania,Lists 62 counties and 2001–2014 which spans the source data. The regressions begin in 2005,https://pmc.ncbi.nlm.nih.gov/articles/PMC11133301/
+39412281,PMC11481936,10.1289/EHP12628,Data Sources ref 37,Precedent for county aggregation,No hospitalization effect estimate identified,https://pmc.ncbi.nlm.nih.gov/articles/PMC11481936/
+39767531,PMC11675219,10.3390/ijerph21121692,Introduction ref 34,Qualitative link between well density and health,No specific magnitude identified,https://pmc.ncbi.nlm.nih.gov/articles/PMC11675219/
+40665462,PMC12620608,10.5694/mja2.70005,Health impacts of unconventional gas extraction ref 60,Grouped citation on asthma exacerbations and hospitalisations in children,The Pennsylvania regression uses county rates and supplies no child-specific slope,https://pmc.ncbi.nlm.nih.gov/articles/PMC12620608/
+41867912,PMC13004619,,Introduction Bushong et al. 2022,Geographic factors in health outcomes,No DOI in checked records or estimate in context,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004619/
