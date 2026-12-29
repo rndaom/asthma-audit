@@ -1,0 +1,10 @@
+source,original,earlier_text,pubmed_article,secondary_prose,book_text,new_nonmed,with_text,without_text
+AGR,96,60,0,0,0,36,96,0
+CBA,65,0,0,0,0,64,64,1
+CTX,1,0,0,0,0,1,1,0
+ETH,357,0,0,0,0,354,354,3
+HIR,27,0,0,0,0,27,27,0
+MED,471310,92320,323863,152,87,0,416422,54888
+PAT,857,0,0,0,0,825,825,32
+PMC,27508,167,0,0,0,1619,1786,25722
+PPR,9125,2176,0,0,0,6948,9124,1

@@ -1,0 +1,24 @@
+{
+  "broad_only_matches": 12251,
+  "new_broad_ids_sha256": "6784fe9181f0c34ee869b6f84774ad7e3b7a27029241f608147d95eb38c1d48e",
+  "new_broad_text": 9874,
+  "original_broad_only": 509346,
+  "outside_broad_only": 4,
+  "pages": 14,
+  "previous_broad_text": 2377,
+  "prior_text_outside": 1,
+  "query": "(asthma OR asthmatic OR asthmatics OR TITLE_ABS:asthma*) AND FIRST_IDATE:[1000-01-01 TO 2026-12-28] AND NOT TITLE_ABS:asthma* AND NOT SRC:MED AND HAS_ABSTRACT:y",
+  "returned": 12255,
+  "returned_by_source": {
+    "AGR": 96,
+    "CBA": 64,
+    "CTX": 1,
+    "ETH": 354,
+    "HIR": 27,
+    "PAT": 825,
+    "PMC": 1760,
+    "PPR": 9128
+  },
+  "with_text": 428699,
+  "without_text": 80647
+}
