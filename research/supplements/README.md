@@ -4,13 +4,13 @@ This is a metadata screen of open-access records in the [direct asthma inventory
 
 ## Which spreadsheets were tested?
 
-The [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/77304bd5ab83c8b80b76f99683bf02d768dec841/research/supplements/article-status.csv) covers 41,432 prefix checks, including 73 empty responses. All 41,432 distinct valid PMCIDs have a recorded response. The remaining 672 records lack a valid PMCID. The latest 6,869 checks added no table keys after [batch 34,000](batch34000/README.md). Reviewers assigned **4,397 table keys** from 1,668 articles. They opened 306, recorded at least one numerical or structural comparison for 302 and left 4,091 unopened. Four opened files had only a general screen or no applicable comparison.
+The [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/77304bd5ab83c8b80b76f99683bf02d768dec841/research/supplements/article-status.csv) covers 41,432 prefix checks, including 73 empty responses. All 41,432 distinct valid PMCIDs have a recorded response. The remaining 672 records lack a valid PMCID. The latest 6,869 checks added no table keys after [batch 34,000](batch34000/README.md). Reviewers assigned **4,397 table keys** from 1,668 articles. They opened 306, recorded at least one numerical or structural comparison for 303 and left 4,091 unopened. Three opened files had only a general screen or no applicable comparison.
 
 Each row below includes later checks of the same keys. Tested files are a subset of opened files. A test may cover just one structural property. These purposive checks cannot estimate how often discrepancies occur or establish that a file is reliable.
 
 | Original ledger | Listed | Opened | Tested | Unopened |
 |---|---:|---:|---:|---:|
-| [Pilot](content/triage.csv) | 100 | 4 | 2 | 96 |
+| [Pilot](content/triage.csv) | 100 | 4 | 3 | 96 |
 | [Second review](content-next/status.csv) | 490 | 84 | 84 | 406 |
 | [4,000](batch4000/status.csv) | 642 | 47 | 46 | 595 |
 | [6,000](batch6000/status.csv) | 560 | 60 | 59 | 500 |
@@ -24,14 +24,14 @@ Each row below includes later checks of the same keys. Tested files are a subset
 | [26,000](batch26000/status.csv) | 1 | 1 | 1 | 0 |
 | [32,000](batch32000/status.csv) | 3 | 0 | 0 | 3 |
 | [34,000](batch34000/status.csv) | 3 | 0 | 0 | 3 |
-| Total | 4,397 | 306 | 302 | 4,091 |
+| Total | 4,397 | 306 | 303 | 4,091 |
 
 ### How the counts fit together
 
-- The [first 100 candidates](content/README.md) included four opened workbooks. The two with direct comparisons covered subgroup counts and pollen frequencies. The other two received general screening only.
+- The [first 100 candidates](content/README.md) included four opened workbooks. The pilot tested subgroup counts and pollen frequencies. The [event-count follow-up](content/event-counts/README.md) adds comparisons to the same subgroup workbook (item 23). The [regression follow-up](content/regression/README.md) adds one tested workbook (item 24). The study quality workbook (item 45) received a general screen only.
 - The [second review](content-next/README.md) tested 44 files. The [remaining 446 decisions](remainder/decisions.csv) revisit that same selection and add [40 tested files](remainder/counts.csv). The [size review](size-review/README.md) revisits 426 previously skipped keys from batches 4,000 through 8,000 and adds [seven tested files](size-review/checks.csv).
 - The historical 6,000 checkpoint followed a pilot of 563 identifiers. It had 6,562 listings and one empty response covering 1,792 table keys. In batches 4,000 and 6,000 together, 103 files were opened initially. Of these, 69 had comparisons, 32 had none and two hit reader limits. The [32-file follow-up](null-checks/inventory_32.csv) tested 30 and a [second reader](../replications/korean-supplements/biff8_continued_note.md) recovered both limited files. These 32 additional tests at the file level add no new keys or openings.
-- Run `python -B research/supplements/batch_coverage.py` from the project root to reconcile initial assignments and the numbered batches. The first passes total 259 opened and 223 tested. To reach the table above, add the 47 new openings and the 32 previously opened files that later received comparisons. Join by versioned object key or by original batch and item. Repeat calculations on the same file count once. Several files can cover one study.
+- Run `python -B research/supplements/batch_coverage.py` from the project root to reconcile initial assignments and the numbered batches. The first passes total 259 opened and 223 tested. To reach the table above, add 47 newly opened and tested files and 33 previously opened files that later received comparisons (32 from the numbered batches and pilot item 24). This gives 259 + 47 = 306 opened and 223 + 47 + 33 = 303 tested. Join by versioned object key or by original batch and item. Repeat calculations on the same file count once. Several files can cover one study.
 
 See the [pregnancy cohort comparison](../replications/pregnancy/README.md) and [mortality and allergy comparison](../replications/korean-supplements/README.md) for examples of checks against the main articles.
 

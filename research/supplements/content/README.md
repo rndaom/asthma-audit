@@ -2,6 +2,8 @@
 
 On December 28, 2026, the first 100 table candidates in local PMC listing order covered 36 articles. Four attachments from three papers could be verified as group summaries or published study assessments before opening. The clearest issue was a likely switch between a category and its complement in an asthma subgroup comparison. No inference about intent or a treatment effect is supported.
 
+Follow-up checks for the severe asthma paper cover [annual event counts in item 23](event-counts/README.md) and [regression rounding in item 24](regression/README.md). The [inventory totals](../README.md) include these checks. The original pilot results below are unchanged.
+
 ## Group labels change the result in a severe asthma paper
 
 A [2022 paper on subsequent use of biologics or bronchial thermoplasty](https://pmc.ncbi.nlm.nih.gov/articles/PMC9066086/) compared 92 people receiving neither treatment against a combined group of 15. [Supplementary Table 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC9066086.1/apa-12-e13-s001.xls) splits the latter into nine receiving biologics and six receiving bronchial thermoplasty. The methods specify Fisher's exact test for categorical comparisons. The [October 2022 erratum](https://pmc.ncbi.nlm.nih.gov/articles/PMC9669461/) addresses the name of a professional society. It leaves the following counts unresolved.
