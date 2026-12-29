@@ -68,3 +68,7 @@ if __name__ == '__main__':
     limits = tuple(round(odds*exp(z*se), 3) for z in (-1.96,1.96))
     assert round(odds,2) == .26 and limits == (.079,.870)
     print(round(odds, 2), limits)
+    print('Seven-day admission totals and subsequent admissions')
+    assert (254+6+1, 278+3+0) == (261,281)
+    subsequent = [readmission[0], (15,332,7,358)]
+    assert risk(subsequent) == ((1.80,.84,3.87), [30.8,69.2], 1.51)
