@@ -40,3 +40,5 @@ Run `python3 -B research/abstracts/context-recheck/forests.py` for the two count
 The [asthma control replay](control.md) checks two sets of counts and the time labels in five studies. The [other test comparisons](other-tests.md) cover exacerbations, genetic associations and respiratory infections. These follow-ups fall outside the 15 mentions above.
 
 The [seven forest plot checks](plot-checks.md) compare effect measures, confidence limits, shared controls and model choices with the corresponding abstracts.
+
+The [cohort comparisons](cohorts.md) distinguish individual estimates from pooled results in three forest plots and compare the intensive care estimate in a quality subgroup with the all-study estimate.
