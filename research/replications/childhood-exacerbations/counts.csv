@@ -1,0 +1,6 @@
+site,i_total,i_group_sum,ii_group_sum,iii_total_as_printed,iii_total_if_pacman_9,i_recent,iii_recent,unlisted_n_scenario,recent_upper_bound,minimum_unexplained_gap,i_without,iii_triple_without,triple_excess_over_cohort_without,AA_shortfall_scenario,AG_shortfall_scenario,GG_shortfall_scenario
+BREATHE,1210,1210,1210,1210,1210,536,536,0,536,0,674,31,0,0,0,0
+GALA II,1171,1171,1171,1171,1171,763,763,0,763,0,408,24,0,0,0,0
+PACMAN,760,760,760,751,760,76,76,0,76,0,684,34,0,0,0,0
+PAGES,695,692,692,692,692,323,321,3,324,0,372,50,0,0,3,0
+PASS,390,378,317,378,378,295,196,12,208,87,95,107,12,2,5,5

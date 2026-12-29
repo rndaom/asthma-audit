@@ -1,0 +1,2 @@
+site,n,recent,appendix_or,appendix_low,appendix_high,max_se_interval,min_se_from_counts,min_information_interval,max_information_counts,counts_pass_necessary_test,min_recent_surviving,max_recent_surviving
+PASS,390,295,1.08,0.81,1.43,0.14747155,0.15013889,45.98154019,44.36225322,0,112,278
