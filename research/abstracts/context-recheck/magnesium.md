@@ -29,3 +29,5 @@ Separately, the abstract labels 0.70 (0.54–0.90) for hospitalization a mean di
 ## Recheck
 
 Run `python3 -B research/abstracts/context-recheck/magnesium.py`. The script uses the standard error of the log risk ratio for two independent groups and a normal multiplier of 1.96. Adding `--cache .local/direct` checks the retained abstract page and the absence of indexed correction links there. Later updates remain possible. The calculations address reporting consistency and do not compare treatment options across trials.
+
+See [checks within the two trial reports](trials.md) for the baseline comparisons, score intervals and adjusted estimates.
