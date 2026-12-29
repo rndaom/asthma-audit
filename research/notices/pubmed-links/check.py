@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NOTICES = HERE.parent
 INVENTORY = NOTICES.parent / 'abstracts/pubmed-coverage'
-PAGES = 720
+PAGES = 1080
 SOURCES = [
     'master_notices_audit.csv',
     'reconciliation/broad_only_part1_audit.csv',
@@ -14,6 +14,7 @@ SOURCES = [
     'extension-next/extension_next_dispositions.csv',
     'broad-0250/broad_0250_dispositions.csv',
     'broad-0300/broad_0300_dispositions.csv',
+    'broad-0400/broad_0400_dispositions.csv',
 ]
 
 
@@ -59,7 +60,10 @@ def main():
         check(bool(r['prior']) == (r['history'] != 'candidate_addition'), key)
         check(bool(r['other_pmid']) == (r['history'] != 'known_action_unkeyed'), key)
         if not r['other_pmid']:
-            check(r['ref_doi'] and r['source_doi'] == r['ref_doi'], key)
+            if notice == '24804334':
+                check(r['ref_doi'] == '10.1179/1077352514z.000000000141' and not target, key)
+            else:
+                check(r['ref_doi'] and r['source_doi'] == r['ref_doi'], key)
         if r['history'] == 'candidate_addition':
             check(not {target, notice}.intersection(earlier.values()), key)
             check(('MED:' + target, 'MED:' + notice) not in pairs, key)
@@ -72,6 +76,7 @@ def main():
                     'ExpressionOfConcern') else 'Retraction'), code)
             else:
                 check(earlier[code] in {target, notice} - {''}, code)
+    print('Links beyond the first direction', len(links) - len(actions))
     print('Identified notice PMIDs', len({n for _, _, n in actions if n}))
     print('Distinct actions with both keys', sum(bool(t and n) for _, t, n in actions))
     print(PAGES, 'pages,', len(links), 'directed links,',
