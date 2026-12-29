@@ -395,11 +395,23 @@ In [Table 2, row 65](https://pmc.ncbi.nlm.nih.gov/articles/PMC3099470/#T2), t = 
 
 All eight papers matched PubMed. One had a linked comment and none had a linked correction or retraction in the records checked. Seven files carried manuscript identifiers.
 
+## Files 38,401 to 39,600
+
+The 1,200 requests covered 1,195 PMCIDs. The screen skipped one case report and parsed 1,199 files. Of the 929 parsed files with tables, 214 contributed 5,165 comparisons. The review found **21 discrepancies in 12 papers**, four plausible explanations and one parsing error among 26 flags in 16 files from 15 papers.
+
+**Three discrepancies recur in two versions.** All cells in Table 2 agree between [version 2](https://doi.org/10.12688/wellcomeopenres.15387.2) and [version 3](https://doi.org/10.12688/wellcomeopenres.15387.3) of the admission study. The six flags refer to three odds ratios outside their intervals. Row 19 gives 0.97 (0.99 to 1.12), row 46 gives 0.68 (9.40 to 28.21) and row 49 gives 14.28 (1.47 to 11.97). The limits in row 46 also appear with 16.12 in row 34. The duplication alone cannot establish the intended limits.
+
+**The interval and P value agree with one another.** In [Table 2, row 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC4472485/#T2), 9.584 exceeds the interval 0.128 to 2.662. Its geometric midpoint is 0.584. Treating the limits as a symmetric 95% interval on the log scale gives a two-sided Wald P of 0.487, matching the printed value. This calculation cannot recover the fitted estimate.
+
+**Two percentages differ by a factor of two.** The last row of [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC2897835/#T3) gives 11/44 hospitals (25%) and 5,876/12,784 discharges (92%). The first fraction agrees. The second gives 45.96%, which would round to 92% if doubled.
+
+PubMed matched 14 papers and indexed the version 3 DOI for the admission study. Two papers had linked comments and none of the 14 had a linked correction or retraction. [One conference file](https://pmc.ncbi.nlm.nih.gov/articles/PMC7419733/#t0065) had no PMID in the XML. Its notice status remains unverified. Twelve of the 16 files carried manuscript identifiers.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 38400 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 39600 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.
