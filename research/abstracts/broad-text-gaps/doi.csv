@@ -1,0 +1,30 @@
+missing,retained,search,doi,assessment,basis
+MED:10193362,MED:10193348,direct,10.1136/thx.53.2008.s47,distinct,"Same starting page, different titles and authors."
+MED:10752909,MED:10752918,broad,10.1016/s1081-1206(10)62782-2,distinct,Different titles and pagination.
+MED:11332798,MED:10608374,direct,10.1097/00004703-199912000-00006,possibly_related,"Same title, authors and journal. A 2001 supplement and a 1999 article with discussion. No explicit republication link verified."
+MED:12204882,MED:11069822,direct,10.1164/ajrccm.162.5.9908127,erratum,PubMed ErratumFor points to this article.
+MED:12296347,MED:12243996,direct,10.1136/adc.87.4.287,comment,PubMed CommentOn points to this article.
+MED:12465603,MED:12297065,direct,10.1016/s1526-0550(02)00009-4,distinct,Different titles and pagination.
+MED:12629008,MED:12629009,direct,10.1378/chest.123.3_suppl.417s,distinct,"Same starting page, different titles and authors."
+MED:12817931,MED:12699213,direct,10.1081/jas-120017208,distinct,"Same starting page, different titles and authors."
+MED:12959115,MED:12880753,direct,10.1016/s1526-0542(03)00052-6,distinct,Different titles and pagination.
+MED:14734386,MED:14734384,broad,10.1136/emj.2003.011890,distinct,"Same starting page, different titles and authors."
+MED:14734386,MED:14734385,broad,10.1136/emj.2003.011890,distinct,"Same starting page, different titles and authors."
+MED:15282399,MED:15282385,direct,10.1136/thx.2003.019059,distinct,"Different titles. PubMed CommentOn points elsewhere, to PMID 14760145."
+MED:15326728,MED:12531108,direct,10.1053/prrv.2000.0042,distinct,Different titles and pagination.
+MED:15741449,MED:14985566,broad,10.1136/thx.2003.013482,distinct,"Different titles. PubMed CommentOn points elsewhere, to PMID 15223872."
+MED:17153033,MED:15056401,broad,10.1007/s11882-004-0026-0,distinct,"Same title, different journals, years and pagination."
+MED:1968535,MED:18197481,direct,10.1007/s12016-007-8053-y,distinct,"Same title, different journals, 1990 vs 2008."
+MED:20678307,MED:20929596,direct,10.2500/aap.2010.31.3383,distinct,Different titles and pagination.
+MED:22195683,MED:22195694,direct,10.2500/aap.2011.32.3437,distinct,"Different titles. PubMed CommentOn points elsewhere, to PMID 22195684."
+MED:25317459,MED:28942927,direct,10.2332/allergolint.14-rai-0766,distinct,Different titles and pagination.
+MED:2724264,MED:2629712,broad,10.1177/014107688908200108,distinct,"Same starting page, different titles and authors."
+MED:27447969,MED:29435111,broad,10.18632/oncotarget.10611,likely_same_work,"Title, authors and journal agree. One unpaginated record from 2016 and a paginated 2018 issue with a 2016 article date."
+MED:2790652,MED:26590957,direct,10.1093/occmed/kqv158,distinct,"Same title, different journals, 1989 vs 2016."
+MED:28848826,MED:25914898,broad,10.15326/jcopdf.2.1.2014.0127,distinct,"Different titles. PubMed CommentOn points elsewhere, to PMID 25685850."
+MED:5914452,MED:27897058,direct,10.1080/00365521.1966.11800613,likely_same_work,"Same title, journal, year and pages 49–56. Final surname spelling differs."
+MED:8005270,MED:8287939,direct,10.1183/09031936.94.07040829,comment,PubMed CommentOn points to this article.
+MED:822404,MED:1114148,broad,10.1136/pgmj.51.592.53,distinct,"Same starting page, different titles and authors."
+MED:8514175,MED:3548497,direct,10.2500/108854193778812170,distinct,"Same title, different journals, 1993 vs 1987."
+MED:9230770,MED:8970341,direct,10.1164/ajrccm.154.6.8970341,comment,PubMed CommentOn points to this article.
+MED:959077,MED:27437846,direct,10.1080/00325481.1976.11712092,likely_same_work,"Matching title, author, journal, year and pages 177–185. Issue numbers differ."
