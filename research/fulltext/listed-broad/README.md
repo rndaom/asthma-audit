@@ -80,11 +80,21 @@ In a [dental trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC8791080/), the slas
 
 A [trial in preterm infants](https://pmc.ncbi.nlm.nih.gov/articles/PMC8413397/) illustrates how the same data can trigger different flags. Table 3 prints 0/47 (2%) in the placebo arm and 0/28 (4%) in a subgroup. The Results describe no disabling hearing impairment in survivors. Both cells were already present in version 1. Its row label links to a footnote, which excludes that row from the screen. Version 2 keeps a superscript without the link. The two new flags therefore reflect a change in tagging.
 
+## Files 10,801 to 12,000
+
+We parsed 1,177 files and skipped 23 case reports. Of 948 files with tables, 231 contributed 6,375 comparisons. We checked 47 flags in 18 articles against the deposited files. We found 20 reporting discrepancies, 16 screening mismatches and eight plausible explanations. Three estimates from one medical education study remain unresolved. None of the flagged comparisons measured an asthma outcome.
+
+* In a [two-wave COVID-19 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9063242/), Table 3 reports 45/54 (75.93%) for long hospitalization in critical disease. The count gives 83.33%. Using 41 would reproduce both 75.93% and the total of 83 across groups. The table cannot establish which count is correct.
+* In [Table 4 of the heart failure study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10922995/), comparing beta directly with the standard error assumes they are on the same scale. The separate percentage change column allows a second check. Taking the natural log of one plus the proportional change gives a slope compatible with the displayed standard error and t statistic after rounding in eight of ten rows. Small differences remain for pain and shortness of breath. The text gives P below 0.001 for women while the table gives 0.026. That reporting difference is separate from the ten screening flags.
+* The [treatment limitations study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8182347/) used 1,000 bootstrap samples for tests and intervals. The four comparisons against a normal test are inconclusive under that method. A separate discrepancy remains in Table 4 where the exponential of 1.61 is about 5.00 and the printed odds ratio is 4.88.
+
+All 18 identifiers matched PubMed. One [review of topical corticosteroids](https://pubmed.ncbi.nlm.nih.gov/29508432/) had four linked comments. Its six flags all read the placebo label as a P value. We found no linked correction in these records. In the five articles where versions 1 and 2 were both listed, the flagged rows were unchanged.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 10800 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 12000 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
