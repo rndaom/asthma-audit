@@ -4,7 +4,7 @@ This is a metadata screen of open-access records in the [direct asthma inventory
 
 ## Which spreadsheets were tested?
 
-Through [batch 32,000](batch32000/README.md), the [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/215720b89170881809ede1dd72f7fd22276e0992/research/supplements/article-status.csv) covered 32,563 prefix checks, including 34 empty responses. Reviewers assigned **4,394 table keys** from 1,666 articles. They opened 306, recorded at least one numerical or structural comparison for 302 and left 4,088 unopened. Four opened files had only a general screen or no applicable comparison.
+Through [batch 34,000](batch34000/README.md), the [inventory snapshot](https://github.com/rndaom/asthma-audit/blob/2bd5ec6eedb47242a7754cf1aa4d33cc25cf8b29/research/supplements/article-status.csv) covered 34,563 prefix checks, including 52 empty responses. Reviewers assigned **4,397 table keys** from 1,668 articles. They opened 306, recorded at least one numerical or structural comparison for 302 and left 4,091 unopened. Four opened files had only a general screen or no applicable comparison.
 
 Each row below includes later checks of the same keys. Tested files are a subset of opened files. A test may cover just one structural property. These purposive checks cannot estimate how often discrepancies occur or establish that a file is reliable.
 
@@ -23,7 +23,8 @@ Each row below includes later checks of the same keys. Tested files are a subset
 | [20,000](batch20000/status.csv) | 42 | 0 | 0 | 42 |
 | [26,000](batch26000/status.csv) | 1 | 1 | 1 | 0 |
 | [32,000](batch32000/status.csv) | 3 | 0 | 0 | 3 |
-| Total | 4,394 | 306 | 302 | 4,088 |
+| [34,000](batch34000/status.csv) | 3 | 0 | 0 | 3 |
+| Total | 4,397 | 306 | 302 | 4,091 |
 
 ### How the counts fit together
 

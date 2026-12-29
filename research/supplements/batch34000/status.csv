@@ -1,0 +1,4 @@
+item,pmcid,key,bytes,xml_status,article_topic_class,caption_matched,triage_status,skip_or_select_reason
+1,PMC10176352,PMC10176352.1/thoraxjnl-2021-217993supp003.xlsx,88230,200,experimental_omics_or_mr,yes,skip_experimental_omics_or_mr,mr_eosinophils_uk_biobank_gwas_generic_supp
+2,PMC9724796,PMC9724796.1/ERR-0038-2022.SUPPLEMENT1.xlsx,25245,200,experimental_omics_or_mr,yes,skip_experimental_omics_or_mr,metabolomics_review_study_table_s1_air_pollution
+3,PMC9724796,PMC9724796.1/ERR-0038-2022.SUPPLEMENT2.xlsx,19517,200,experimental_omics_or_mr,yes,skip_experimental_omics_or_mr,metabolomics_review_study_table_s2_lung_function
