@@ -203,11 +203,22 @@ These 1,200 requests covered 1,189 PMCIDs. The screen parsed 1,195 files and ski
 
 All 11 PMIDs and DOIs matched PubMed. No correction links appeared in those records. For manuscripts these checks apply to the deposited version.
 
+## Files 24,001 to 25,200
+
+These 1,200 requests covered 1,190 PMCIDs. The screen parsed 1,197 files, including 950 with tables, and skipped three case reports. In all, 251 files contributed 6,643 comparisons. Of 57 flagged entries in 23 papers, 47 in 20 papers show numerical or table discrepancies. Two percentages fit two-stage rounding and eight flags were parsing errors.
+
+* [Table 1 of the family history study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3065410/) gives an odds ratio of 1.38 for a relative with asthma, above the upper limit of 1.11. The comparator entry reads 2 (28%). If the denominator was 92, a count of 26 would give 28.3% and, with 45/128 in the other group, an odds ratio of 1.38. Those counts also appear in the general ward row. They give approximate log-Wald limits of 0.77–2.46 and Pearson P = 0.28, which do not reproduce the family history interval or P = 0.11. The intended count remains uncertain.
+* [Table 1 of the pneumonia study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6469155/) combines asthma and COPD. The fraction 32/109 gives 29.36% against 30% printed. The two type 2 diabetes percentages in the same table fit the opposite groups. Neither row gives a separate asthma estimate.
+* [Table 3 of the neighbourhood study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5966324/) accounts for 22 flags. Reversing the order of the limits would enclose 19 estimates. Three remain outside, including −1.2 with limits −4.1 and −8.1. These are largely repeated formatting issues within one table.
+* For free EKODE, [Table 2 and Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC5611448/) give t = 0.65 and P = 0.06. With eight degrees of freedom the two-sided P is about 0.534. Both exceed 0.05.
+
+All 23 PMIDs matched PubMed. The count includes one discrepancy in a [retracted paper](https://pubmed.ncbi.nlm.nih.gov/42138239/) (LB-0629). Three other records link comments. No linked errata appeared. For manuscripts the findings apply to the deposited versions.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 24000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 25200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. To check an original table, open the exact XML address in the review row, verify its SHA-256 digest and count rows from one including headers.
