@@ -371,11 +371,23 @@ The 1,200 requests covered 1,196 PMCIDs. The screen skipped four case reports an
 
 All 16 papers matched PubMed. Two had linked comments and none had a linked correction or retraction in the records checked. Fourteen files carried manuscript identifiers. Findings apply to the versions checked.
 
+## Files 36,001 to 37,200
+
+The 1,200 requests covered 1,195 PMCIDs. The screen skipped one case report and parsed 1,199 files. Of the 923 parsed files with tables, 192 contributed 4,650 comparisons. The review found **14 discrepancies in nine papers** and seven plausible explanations among 21 flags in 13 papers.
+
+**Rounding can explain the flagged percentage.** In [Table 1, row 36](https://pmc.ncbi.nlm.nih.gov/articles/PMC7780210/#Tab1), 86/206 gives 41.7476%. Rounding first to 41.75% and then to one decimal gives the printed 41.8%. In the unflagged asthma row, the subgroup counts add up to 24/882 (5/191, 16/485 and 3/206). The last fraction gives 1.456%, consistent with truncation to the printed 1.4%. The table does not establish a uniform rounding rule.
+
+**Two intervals both miss their estimates.** In [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC4620928/#T4), rows 4 and 8 give 2.50 (1.36 to 1.61) and 3.46 (2.56 to 1.66). Holding each estimate and lower limit fixed, a symmetric interval on the log scale would end near 4.60 and 4.68 respectively. The first comparison would give a two-sided Wald P near 0.0032, consistent with the printed 0.003.
+
+In [Appendix Table A4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5712450/#T9), rows 2 and 5 give 1.07 (0.72 to 0.80) and 0.76 (1.04 to 1.10). Exchanging the intervals would put both estimates within their limits and close to the geometric midpoints. These checks cannot identify which entries were intended.
+
+All 13 papers matched PubMed. The [publisher correction](https://pubmed.ncbi.nlm.nih.gov/38082295/) for the first paper concerns omitted collaborators and specifies no table change. Eleven files carried manuscript identifiers. Findings apply to the versions checked.
+
 ## Recheck from the repository root
 
 ```sh
 python3 research/fulltext/listed.py broad verify
-python3 research/fulltext/verify_reviews.py listed-broad 0 36000 listed-broad
+python3 research/fulltext/verify_reviews.py listed-broad 0 37200 listed-broad
 ```
 
 The first command checks the export against the selection order. The second compares each reviewed entry with the flagged rows and file fingerprints. Neither command retrieves patient data or re-reads the articles. For aggregate entries, verify the XML digest and count rows from one including headers. Skip withheld entries and individual-level tables.

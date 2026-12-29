@@ -1,24 +1,24 @@
 {
   "comparisons": {
-    "aggregate_counts": 16081,
-    "intervals": 53890,
-    "regression": 2768,
-    "scales": 106679,
-    "t_pairs": 2952
+    "aggregate_counts": 16343,
+    "intervals": 55640,
+    "regression": 2894,
+    "scales": 109155,
+    "t_pairs": 2988
   },
-  "remaining_eligible_in_supplied_index": 9004,
+  "remaining_eligible_in_supplied_index": 7804,
   "scope": "listed-broad",
   "statuses": {
     "HTTP_404": 2,
-    "case_report_skipped": 273,
-    "parsed": 35725
+    "case_report_skipped": 274,
+    "parsed": 36924
   },
   "summary": {
-    "compared_documents": 6838,
+    "compared_documents": 7030,
     "documents_with_failed_methods": 0,
-    "files": 36000,
-    "flag_records": 968,
-    "flagged_documents": 418,
-    "table_documents": 28267
+    "files": 37200,
+    "flag_records": 989,
+    "flagged_documents": 431,
+    "table_documents": 29191
   }
 }
