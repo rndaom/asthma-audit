@@ -1,0 +1,59 @@
+pair,side,record,source,year,doi,pmcid,link,indexed_links
+1,a,AGR:IND609300652,extra,2025,,,https://europepmc.org/article/AGR/IND609300652,
+1,b,MED:40582549,first,2025,10.1016/j.envres.2025.122237,,https://europepmc.org/article/MED/40582549,
+2,a,MED:10585020,direct,1999,10.1006/enrs.1999.3985,,https://europepmc.org/article/MED/10585020,
+2,b,MED:41727884,extra,2026,10.1177/20503121261420918,PMC12921179,https://europepmc.org/article/MED/41727884,
+3,a,MED:22627867,direct,2012,10.1097/inf.0b013e31825d2f76,PMC3421039,https://europepmc.org/article/MED/22627867,
+3,b,MED:42381428,extra,2026,10.4274/mmj.galenos.2026.93288,PMC13320393,https://europepmc.org/article/MED/42381428,
+4,a,MED:25724829,direct,2015,10.1016/j.annepidem.2015.01.011,PMC4433572,https://europepmc.org/article/MED/25724829,
+4,b,MED:42984582,extra,2026,10.3389/fpubh.2026.1926277,PMC13731276,https://europepmc.org/article/MED/42984582,
+5,a,MED:40462597,extra,2025,10.1111/all.16605,PMC12368900,https://europepmc.org/article/MED/40462597,Update of 40950422 | Erratum in 40958161 | Preprint in PPR971952
+5,b,PPR:PPR971952,extra,2025,10.1101/2025.01.24.25321071,,https://europepmc.org/article/PPR/PPR971952,Preprint of 40462597
+6,a,MED:40518292,extra,2025,10.1136/bmjresp-2024-002506,PMC12314824,https://europepmc.org/article/MED/40518292,Preprint in PPR802874
+6,b,PPR:PPR802874,first,2024,10.1101/2024.02.08.24302486,,https://europepmc.org/article/PPR/PPR802874,Preprint of 40518292
+7,a,MED:40640771,extra,2025,10.1186/s12890-025-03809-4,PMC12243432,https://europepmc.org/article/MED/40640771,Preprint in PPR1017679
+7,b,PPR:PPR1017679,extra,2025,10.21203/rs.3.rs-6413361/v1,,https://europepmc.org/article/PPR/PPR1017679,Preprint of 40640771
+8,a,MED:40696806,extra,2025,10.1111/apa.70243,PMC12599587,https://europepmc.org/article/MED/40696806,
+8,b,PPR:PPR870713,direct,2024,10.21203/rs.3.rs-4488058/v1,,https://europepmc.org/article/PPR/PPR870713,
+9,a,MED:40700231,extra,2025,10.3390/audiolres15040088,PMC12285983,https://europepmc.org/article/MED/40700231,Preprint in PPR995616
+9,b,PPR:PPR995616,extra,2025,10.20944/preprints202503.1932.v1,,https://europepmc.org/article/PPR/PPR995616,Preprint of 40700231
+10,a,MED:40829815,extra,2025,10.1136/bmjopen-2025-101692,PMC12366597,https://europepmc.org/article/MED/40829815,
+10,b,MED:42792743,extra,2026,10.3390/biomedicines14091999,PMC13604314,https://europepmc.org/article/MED/42792743,
+11,a,MED:41099347,extra,2025,10.1039/d5fo03814f,,https://europepmc.org/article/MED/41099347,
+11,b,MED:41771066,direct,2026,10.1093/ejhf/xuaf027,,https://europepmc.org/article/MED/41771066,
+12,a,MED:41107355,extra,2025,10.1038/s41598-025-20314-0,PMC12534489,https://europepmc.org/article/MED/41107355,Preprint in PPR1016433
+12,b,PPR:PPR1016433,first,2025,10.21203/rs.3.rs-6123032/v1,,https://europepmc.org/article/PPR/PPR1016433,Preprint of 41107355
+13,a,MED:41287049,extra,2025,10.1002/pds.70248,PMC12644305,https://europepmc.org/article/MED/41287049,
+13,b,PPR:PPR974588,extra,2025,10.1101/2025.02.04.25321459,,https://europepmc.org/article/PPR/PPR974588,
+14,a,MED:41540342,extra,2026,10.1186/s12874-025-02732-w,PMC12896000,https://europepmc.org/article/MED/41540342,Preprint in PPR1055317
+14,b,PPR:PPR1055317,extra,2025,10.1101/2025.07.24.25332123,,https://europepmc.org/article/PPR/PPR1055317,Preprint of 41540342
+15,a,MED:41549237,first,2026,10.1186/s12865-025-00797-2,PMC12927209,https://europepmc.org/article/MED/41549237,
+15,b,PPR:PPR1112638,extra,2025,10.1101/2025.10.29.25339109,,https://europepmc.org/article/PPR/PPR1112638,
+16,a,MED:41712304,extra,2026,10.1172/jci.insight.199951,PMC13134720,https://europepmc.org/article/MED/41712304,Update of 40909810 | Preprint in PPR1072836
+16,b,PPR:PPR1072836,extra,2025,10.1101/2025.08.22.25334001,,https://europepmc.org/article/PPR/PPR1072836,Preprint of 41712304
+17,a,MED:42019625,extra,2026,10.1016/j.anai.2026.04.006,,https://europepmc.org/article/MED/42019625,Retraction in (no ID)
+17,b,MED:42217752,extra,2026,10.1016/j.anai.2026.05.032,,https://europepmc.org/article/MED/42217752,
+18,a,MED:42082374,extra,2026,10.1136/openhrt-2026-004054,PMC13141154,https://europepmc.org/article/MED/42082374,Preprint in PPR1112644
+18,b,PPR:PPR1112644,extra,2025,10.1101/2025.10.30.25339191,,https://europepmc.org/article/PPR/PPR1112644,Preprint of 42082374
+19,a,MED:42152301,extra,2026,10.1097/md.0000000000048571,PMC13183033,https://europepmc.org/article/MED/42152301,
+19,b,PPR:PPR792811,direct,2024,10.21203/rs.3.rs-3873081/v1,,https://europepmc.org/article/PPR/PPR792811,
+20,a,MED:42322484,extra,2026,10.1186/s13244-026-02328-y,PMC13283237,https://europepmc.org/article/MED/42322484,
+20,b,MED:42940089,extra,2026,10.3390/biomedicines14102281,PMC13701566,https://europepmc.org/article/MED/42940089,
+21,a,MED:42443858,extra,2026,10.1186/s12890-026-04499-2,PMC13644042,https://europepmc.org/article/MED/42443858,Preprint in PPR1126297
+21,b,PPR:PPR1126297,extra,2025,10.21203/rs.3.rs-7826341/v1,,https://europepmc.org/article/PPR/PPR1126297,Preprint of 42443858
+22,a,MED:42531293,extra,2026,10.1371/journal.pone.0355281,PMC13422868,https://europepmc.org/article/MED/42531293,Preprint in PPR1125094
+22,b,PPR:PPR1125094,extra,2025,10.1101/2025.11.23.25340811,,https://europepmc.org/article/PPR/PPR1125094,Preprint of 42531293
+23,a,MED:42582514,extra,2026,10.3389/fpubh.2026.1886068,PMC13457713,https://europepmc.org/article/MED/42582514,
+23,b,MED:43067379,direct,2026,10.1016/j.chest.2026.11.014,,https://europepmc.org/article/MED/43067379,
+24,a,MED:42864666,first,2026,10.1186/s12931-026-03933-7,PMC13656524,https://europepmc.org/article/MED/42864666,Preprint in PPR1274046
+24,b,PPR:PPR1274046,extra,2026,10.21203/rs.3.rs-10080993/v1,,https://europepmc.org/article/PPR/PPR1274046,Preprint of 42864666
+25,a,MED:42930027,extra,2026,10.3390/geriatrics11050148,PMC13704052,https://europepmc.org/article/MED/42930027,
+25,b,PPR:PPR1150653,extra,2026,10.21203/rs.3.rs-8700958/v1,,https://europepmc.org/article/PPR/PPR1150653,
+26,a,MED:42989318,extra,2026,10.1186/s12944-026-03102-1,PMC13741772,https://europepmc.org/article/MED/42989318,
+26,b,PPR:PPR1289031,extra,2026,10.21203/rs.3.rs-10388017/v1,,https://europepmc.org/article/PPR/PPR1289031,
+27,a,MED:43126657,extra,2026,10.15326/jcopdf.2026.0774,,https://europepmc.org/article/MED/43126657,
+27,b,PPR:PPR1023081,extra,2025,10.21203/rs.3.rs-6405575/v1,,https://europepmc.org/article/PPR/PPR1023081,
+28,a,PPR:PPR1028452,extra,2025,10.21203/rs.3.rs-6751874/v1,,https://europepmc.org/article/PPR/PPR1028452,
+28,b,PPR:PPR1113604,extra,2025,10.21203/rs.3.rs-6751874/v2,,https://europepmc.org/article/PPR/PPR1113604,
+29,a,PPR:PPR1168922,extra,2026,10.21203/rs.3.rs-9022657/v1,,https://europepmc.org/article/PPR/PPR1168922,
+29,b,PPR:PPR1314332,extra,2026,10.21203/rs.3.rs-10386483/v1,,https://europepmc.org/article/PPR/PPR1314332,
